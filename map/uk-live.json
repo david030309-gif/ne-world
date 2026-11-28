@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:52:54.170Z",
+ "updated": "2026-11-28T19:39:29.591Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -158,19 +158,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 13,
+  "total": 12,
   "items": [
-   {
-    "badge": "A41",
-    "title": "Hendon Way (Barnet)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.21921,
-     51.577073
-    ]
-   },
    {
     "badge": "A102",
     "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
@@ -183,17 +172,6 @@
     ]
    },
    {
-    "badge": "A112",
-    "title": "High Street (Newham)",
-    "text": "Авария, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     0.024582,
-     51.529396
-    ]
-   },
-   {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -202,6 +180,17 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "A112",
+    "title": "High Street (Newham)",
+    "text": "Авария, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     0.024582,
+     51.529396
     ]
    },
    {
@@ -225,15 +214,26 @@
      -0.219311,
      51.509197
     ]
+   },
+   {
+    "badge": "A4020",
+    "title": "Uxbridge Road (Ealing)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.31411,
+     51.511686
+    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 13,
+  "total": 14,
   "severe": 0,
   "warnings": 1,
-  "alerts": 12,
+  "alerts": 13,
   "items": [
    {
     "level": 2,
@@ -299,6 +299,17 @@
     "ll": [
      -0.17992,
      54.06263
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Clanfield Brook for Clanfield Village and the Shill Brook for Bampton",
+    "county": "Oxfordshire",
+    "river": "Clanfield Brook, Shill Brook",
+    "ll": [
+     -1.5665,
+     51.73606
     ]
    },
    {
