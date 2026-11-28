@@ -1,5 +1,5 @@
-"""NeKosher (Israel): Western Wall on the left, Tower of David in the centre (hangs longest, like Big Ben),
-Tel Aviv skyline (Azrieli towers, Bauhaus White City) on the right, and a kippah hanging on the K."""
+"""NeShabbat (Israel): Western Wall on the left, Tower of David in the centre (hangs longest, like Big Ben),
+Tel Aviv skyline (Azrieli towers, Bauhaus White City) on the right, and a kippah sitting on the S."""
 import math, os
 import make
 from make import rect, BLACK, build, text_path, S, OUT
@@ -124,12 +124,12 @@ def kippah(cx, cy, w, ang):
             f'</g>')
 
 if __name__ == '__main__':
-    word = 'NeKosher'
-    svg = build('ne_kosher', word, 'il', israel, 'r', 0.66, False)
-    # hang the kippah on the upper arm of the K
+    word = 'NeShabbat'
+    svg = build('ne_shabbat', word, 'il', israel, 't', 0.66, False)
+    # the kippah sits on the S like on a head
     size = 150; d, w, _ = text_path(word, size, 0, 0); k = 760 / w
     _, _, boxes = text_path(word, size * k, (S - 760) / 2, 430)
-    b = [bx for bx in boxes if bx[0] == 'K'][0]
-    svg = svg.replace('</svg>', kippah(b[3] - 14, b[2] + 10, 88, 26) + '\n</svg>')
-    open(os.path.join(OUT, 'ne_kosher.svg'), 'w').write(svg)
+    b = [bx for bx in boxes if bx[0] == 'S'][0]
+    svg = svg.replace('</svg>', kippah((b[1] + b[3]) / 2 + 4, b[2] - 6, 84, -10) + '\n</svg>')
+    open(os.path.join(OUT, 'ne_shabbat.svg'), 'w').write(svg)
     print('ok')

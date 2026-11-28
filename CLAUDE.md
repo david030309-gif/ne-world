@@ -15,8 +15,8 @@ The site is in Russian, and David writes in Russian and English.
 | `de` | Ne Ordnung 🇩🇪 | — | coming soon |
 | `fr` | Ne Provence 🇫🇷 | — | coming soon |
 | `mc` | Ne Lazurka 🇲🇨 (Monaco + Nice) | — (site only) | live since 28.11.2026 |
-| `il` | Ne Kosher 🇮🇱 | — | coming soon |
-Planned later: Ne Zhabka 🇵🇱 (logo in `brand/`, not on the site yet). The old Ne Shalom idea was replaced by Ne Kosher.
+| `il` | Ne Shabbat 🇮🇱 | — | coming soon |
+Planned later: Ne Zhabka 🇵🇱 (logo in `brand/`, not on the site yet). The Israel channel was Ne Shalom, then Ne Kosher; since 28.11.2026 it is **Ne Shabbat** (Ne Kosher could be read the wrong way).
 
 ## Files
 - `index.html`: the whole app in one file (HTML + CSS + JS). Routing uses the hash: `#globe`, `#ch`, `#uk`, `#ch-dvizh`, `#ch-1107` (article), `#eho-NNN`, `#ch-map`, `#uk-map`.
