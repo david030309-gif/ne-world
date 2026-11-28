@@ -12,7 +12,7 @@ The site is in Russian, and David writes in Russian and English.
 | `ch` | Ne Alpy 🇨🇭 | t.me/golosswiss | live |
 | `uk` | Ne Mayfair 🇬🇧 | t.me/NeMyfair | live |
 | `eho` | ehoschweiz (youth CH, "Движ" tab) | t.me/ehochweiz | live |
-| `de` | Ne Ordnung 🇩🇪 | — | coming soon |
+| `de` | Ne Kaputt 🇩🇪 (was Ne Ordnung until 29.11.2026) | — | coming soon |
 | `fr` | Ne Provence 🇫🇷 | — | coming soon |
 | `mc` | Ne Lazurka 🇲🇨 (Monaco + Nice) | — (site only) | live since 28.11.2026 |
 | `il` | Ne Shabbat 🇮🇱 | — | coming soon |
