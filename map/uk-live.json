@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:54:29.567Z",
+ "updated": "2026-11-28T23:29:01.294Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -20,7 +20,7 @@
     "status": "Не ходит на части линии",
     "cause": "неисправность поезда",
     "text": "Не ходит на части линии, неисправность поезда",
-    "reason": "Piccadilly Line: No service between Uxbridge and Rayners Lane to prevent damage to train wheels caused by significant leaf fall expected during severe weather conditions. NO SERVICE between King's Cross St. Pancras and Cockfosters while we fix a faulty train at Arnos Grove. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line."
+    "reason": "Piccadilly Line: No service between Uxbridge and Rayners Lane to prevent damage to train wheels caused by significant leaf fall expected during severe weather conditions. SEVERE DELAYS due to an earlier faulty train at Arnos Grove. Tickets are being accepted on London Buses, Great Northern, Weaver Line and South Western Railway services via any reasonable route."
    },
    {
     "id": "hammersmith-city",
@@ -207,17 +207,6 @@
     ]
    },
    {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.098252,
-     51.593518
-    ]
-   },
-   {
     "badge": "A112",
     "title": "High Street (Newham)",
     "text": "Авария, дорога частично перекрыта",
@@ -226,6 +215,17 @@
     "ll": [
      0.024582,
      51.529396
+    ]
+   },
+   {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.098252,
+     51.593518
     ]
    },
    {
@@ -256,20 +256,9 @@
   "ok": true,
   "total": 21,
   "severe": 0,
-  "warnings": 1,
-  "alerts": 20,
+  "warnings": 0,
+  "alerts": 21,
   "items": [
-   {
-    "level": 2,
-    "label": "Наводнение ожидается",
-    "area": "North Sea coast at Bridlington - Harbour Road and Floral Pavilion",
-    "county": "East Riding of Yorkshire",
-    "river": "North Sea",
-    "ll": [
-     -0.18741,
-     54.08197
-    ]
-   },
    {
     "level": 3,
     "label": "Может подняться вода",
@@ -400,6 +389,17 @@
     "ll": [
      -0.86206,
      54.22369
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Severn Vyrnwy confluence",
+    "county": "Shropshire",
+    "river": "River Severn, River Vyrnwy",
+    "ll": [
+     -2.9956,
+     52.7687
     ]
    },
    {
