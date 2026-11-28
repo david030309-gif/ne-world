@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:22:46.989Z",
+ "updated": "2026-11-28T22:08:22.102Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -18,9 +18,9 @@
     "mode": "tube",
     "severity": 3,
     "status": "Не ходит на части линии",
-    "cause": "погода",
-    "text": "Не ходит на части линии, погода",
-    "reason": "Piccadilly Line: No service between Uxbridge and Rayners Lane to prevent damage to train wheels caused by significant leaf fall expected during severe weather conditions. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line."
+    "cause": "неисправность поезда",
+    "text": "Не ходит на части линии, неисправность поезда",
+    "reason": "Piccadilly Line: No service between Uxbridge and Rayners Lane to prevent damage to train wheels caused by significant leaf fall expected during severe weather conditions. NO SERVICE between King's Cross St. Pancras and Cockfosters while we fix a faulty train at Arnos Grove. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "hammersmith-city",
@@ -174,25 +174,25 @@
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Northern Line: Minor delays between Finchley Central and Mill Hill East due to train cancellations. GOOD SERVICE on the rest of the line."
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Northern Line: Minor delays due to an earlier faulty train at Leicester Square."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 13,
+  "total": 10,
   "items": [
    {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
+    "badge": "A102",
+    "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
     "text": "Дорожные работы, дорога частично перекрыта",
     "severity": "Serious",
     "rank": 6,
     "ll": [
-     -0.098252,
-     51.593518
+     -0.004133,
+     51.506783
     ]
    },
    {
@@ -218,17 +218,6 @@
     ]
    },
    {
-    "badge": "A102",
-    "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.004133,
-     51.506783
-    ]
-   },
-   {
     "badge": "A112",
     "title": "High Street (Newham)",
     "text": "Авария, дорога частично перекрыта",
@@ -237,6 +226,17 @@
     "ll": [
      0.024582,
      51.529396
+    ]
+   },
+   {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.098252,
+     51.593518
     ]
    },
    {
