@@ -421,13 +421,14 @@ body.dz header{background:#15111dee}
 .mck{display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#cfd3dc}
 .mchero .mcwx{font-size:20px;line-height:1.25}.mhead .mcwx{font-size:13px;color:var(--mut);font-weight:400}.mcs{color:#c9ccd4;font-size:14px}
 .chhero{cursor:pointer}.chhero .mck .mt{margin-left:6px;color:#9ea3ad;letter-spacing:0;text-transform:none}
-.chhero .chwx{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:18px}
+.chhero .chwx{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:18px}@media(max-width:860px){.chhero .chwx{font-size:min(17px,4.15vw);letter-spacing:-.01em}}
 .chrow{display:flex;align-items:center;gap:8px;margin-top:6px;position:relative;z-index:1}.chhero .chrow .mgo{position:static;margin:0 0 0 auto}
 .chcity{display:inline-flex;align-items:center;gap:5px;padding:6px 11px 5px 8px;border-radius:999px;background:#ffffff1f;border:1px solid #ffffff2e;color:#fff;font-size:13px;font-weight:600;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .chcity .ic{width:15px;height:15px}
-.chmenu{position:absolute;z-index:60;width:220px;max-height:320px;overflow:auto;padding:6px;border-radius:14px;background:#16171cf2;border:1px solid var(--line);box-shadow:0 14px 40px #000a;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.chmenu{position:absolute;z-index:60;width:240px;max-height:360px;overflow:auto;padding:6px;border-radius:14px;background:#16171cf2;border:1px solid var(--line);box-shadow:0 14px 40px #000a;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
 .chmenu button{display:flex;align-items:center;gap:8px;width:100%;padding:9px 10px;border:0;border-radius:9px;background:none;color:#e9e9ee;font:500 14px Onest,system-ui,sans-serif;text-align:left;cursor:pointer}
-.chmenu button:hover{background:#ffffff14}.chmenu .ic{width:16px;height:16px}
+.chmenu button:hover{background:#ffffff14}.chq{width:100%;margin:4px 0;padding:9px 10px;border-radius:9px;border:1px solid var(--line);background:#0c0d10;color:#fff;font:500 16px Onest,system-ui,sans-serif;box-sizing:border-box}
+.chmenu small{display:block;color:#8d929c;font-size:12px}.chmsg{padding:8px 10px;color:#9ea3ad;font-size:13px}.chlist{border-top:1px solid var(--line);margin-top:4px;padding-top:4px}.chmenu .ic{width:16px;height:16px}
 .mchero .mgo{position:absolute;right:20px;bottom:16px;background:var(--ink);color:#0c0c0d;font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px}
 .mcdz{margin-bottom:22px}.mcdz .sh{margin-bottom:10px}
 .mcrow{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:none}.mcrow::-webkit-scrollbar{display:none}
@@ -709,6 +710,10 @@ const KT={1:'ZH',2:'BE',3:'LU',4:'UR',5:'SZ',6:'OW',7:'NW',8:'GL',9:'ZG',10:'FR'
 /* ---------- Live Swiss map: the same live.json the server uses for t.me/golosswiss/1094, published to a gist every 5 min ---------- */
 const CHLIVE='https://gist.githubusercontent.com/rezniklev341-create/b6997af7d51f5a673ce7978503adf4c1/raw/live.json';
 const CHG=[['trains','train','Поезда и транспорт'],['roads','road','Дороги'],['alerts','warn','Предупреждения властей'],['weather','aval','Горы']];
+/* map badges stay short: a long operator name becomes its usual abbreviation (the full name stays in the card) */
+const OPS={'appenzeller bahnen':'AB','zentralbahn':'ZB','rhätische bahn':'RhB','rhaetische bahn':'RhB','matterhorn gotthard bahn':'MGB','südostbahn':'SOB','schweizerische südostbahn':'SOB','montreux oberland bernois':'MOB','transports publics fribourgeois':'TPF','regionalverkehr bern-solothurn':'RBS','frauenfeld-wil-bahn':'FW','aare seeland mobil':'ASm','sihltal zürich uetliberg bahn':'SZU','forchbahn':'FB','jungfraubahn':'JB','berner oberland-bahnen':'BOB','thurbo':'THURBO','travys':'TRAVYS'};
+function shortOp(o){o=String(o).trim();if(o.length<=8)return o;const k=o.toLowerCase();if(OPS[k])return OPS[k];
+ const w=o.split(/[\s\-–]+/).filter(x=>/^[A-ZÄÖÜА-Я]/.test(x));return w.length>1?w.map(x=>x[0]).join('').slice(0,4):o.slice(0,4)+'.'}
 function chFromLive(J){const groups=[],cnt={};
  for(const [sec,k,name] of CHG){
   const its=(J.items||[]).filter(i=>i.sec===sec).sort((a,b)=>(a.minor?1:0)-(b.minor?1:0));cnt[k]=its.length;
@@ -716,7 +721,8 @@ function chFromLive(J){const groups=[],cnt={};
    const m=x.match(/\.?\s*Примерно (до \d{1,2}:\d\d)\.?$/);if(m){u=m[1];x=x.slice(0,m.index)}
    const at=Array.isArray(it.at)?it.at:[];
    if(k==='aval')return {b:((it.kicker||'').match(/(\d) из 5/)||[,'!'])[1]+(/из 5/.test(it.kicker||'')?'/5':''),t:it.kicker||'Лавины',x:[it.place,x].filter(Boolean).join('. ')};
-   return {b:k==='warn'?'!':(it.op||h||'•'),t:[k==='warn'?'':(it.line||rest.join(' · ')),it.place].filter(Boolean).join(' · ')||h,x,u,ll:at[0]||null}});
+   const op=it.op||h||'•',b=k==='warn'?'!':shortOp(op),full=k!=='warn'&&b!==op?op:'';
+   return {b,t:[full,k==='warn'?'':(it.line||rest.join(' · ')),it.place].filter(Boolean).join(' · ')||h,x,u,ll:at[0]||null}});
   if(rows.length)groups.push([k,name,rows.slice(0,8),rows.length>8?`Ещё ${rows.length-8}`:''])}
  const av=(J.items||[]).find(i=>i.sec==='weather'),lvl=av&&((av.kicker||'').match(/(\d) из 5/)||[])[1];
  const stats=[[cnt.train,pl(cnt.train,['нарушение','нарушения','нарушений'])+' в работе транспорта'],[cnt.road,pl(cnt.road,['затруднение','затруднения','затруднений'])+' на дорогах'],[cnt.warn,pl(cnt.warn,['предупреждение','предупреждения','предупреждений'])+' властей']];
@@ -725,7 +731,7 @@ function chFromLive(J){const groups=[],cnt={};
 function loadCH(){return fetch(CHLIVE+'?v='+Math.floor(Date.now()/6e4)).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.items))chFromLive(j)}).catch(()=>{})}
 function mapStrip(){const M=MAPS[region];if(!M||chip!=='Главная'||query)return '';
  if(region==='mc')return mcTop();
- if(region==='ch')return chTop();
+ if(HERO[region])return heroTop(region);
  if(region==='uk'){const U=UKLIVE;if(!U)return `<button class="mstrip" data-go="uk-map"><i class="live"></i><b>Ne Mayfair Live</b><span class="ms">метро, дороги, погода, наводнения</span><span class="mgo">Карта →</span></button>`;
   return `<button class="mstrip" data-go="uk-map"><i class="live"></i><b>Ne Mayfair Live</b><span class="mt">${hm(U.updated,'Europe/London')}</span><span class="ms">${ukSummary(U)}</span><span class="mgo">Карта →</span></button>`}
  return `<button class="mstrip" data-go="${region}-map"><i class="live"></i><b>${M.title}</b><span class="mt">${M.updated}</span><span class="ms">${M.stats.map(([n,l])=>`${n} ${l}`).join(' · ')}</span><span class="mgo">Карта →</span></button>`}
@@ -996,31 +1002,62 @@ function mcTop(){const ev=mcEvents();loadMCW().then(mcPaint);
   <span class="mcv"><span class="mck"><i class="live"></i>Лазурка сейчас</span><b class="mcwx">${mcWxLine()}</b>
   <span class="mcs">${ev.filter(mcNow).length?`${ev.filter(mcNow).length} идёт сейчас · `:''}${ev.length} ${pl(ev.length,['событие','события','событий'])} на карте</span><span class="mgo">Карта движа →</span></span></button>
   ${ev.length?`<section class="mcdz"><h3 class="sh">Движ — ближайшие события</h3><div class="mcrow">${ev.slice(0,10).map(mcCard).join('')}</div></section>`:''}`}
-/* ---------- «Швейцария сейчас»: video hero, three cities (+ the reader's own) and the live-map counters ---------- */
-const CH_MAIN=[['Цюрих',47.3769,8.5417],['Женева',46.2044,6.1432],['Лугано',46.0037,8.9511]];
-const CH_CITIES=[['Цюрих',47.3769,8.5417],['Женева',46.2044,6.1432],['Базель',47.5596,7.5886],['Берн',46.948,7.4474],['Лозанна',46.5197,6.6323],['Люцерн',47.0502,8.3093],['Лугано',46.0037,8.9511],['Санкт-Галлен',47.4245,9.3767],['Винтертур',47.4988,8.7237],['Биль',47.1368,7.2468],['Тун',46.758,7.628],['Цуг',47.1662,8.5155],['Аарау',47.3904,8.0457],['Шаффхаузен',47.6973,8.6349],['Фрибур',46.8065,7.1619],['Невшатель',46.99,6.9293],['Монтрё',46.4312,6.9107],['Сьон',46.2331,7.3606],['Кур',46.8508,9.532],['Локарно',46.1709,8.7995],['Интерлакен',46.6863,7.8632],['Давос',46.8027,9.836],['Церматт',46.0207,7.7491],['Санкт-Мориц',46.4908,9.8355]];
-const CHW={};
-function chMine(){try{const c=JSON.parse(localStorage.getItem('nwCityCH')||'null');return c&&CH_CITIES.find(x=>x[0]===c)||null}catch(e){return null}}
-function chList(){const m=chMine();return m?[m,...CH_MAIN.filter(x=>x[0]!==m[0])].slice(0,3):CH_MAIN}
-function loadCHW(){const L=chList(),key=L.map(x=>x[0]).join();if(CHW.key===key&&Date.now()-CHW.t<6e5)return Promise.resolve();
- return fetch(`https://api.open-meteo.com/v1/forecast?latitude=${L.map(x=>x[1]).join()}&longitude=${L.map(x=>x[2]).join()}&current=temperature_2m,weather_code&timezone=Europe%2FZurich`).then(r=>r.json()).then(w=>{const a=Array.isArray(w)?w:[w];
-  Object.assign(CHW,{key,t:Date.now(),v:L.map((c,i)=>[c[0],a[i]&&a[i].current&&a[i].current.temperature_2m])})}).catch(()=>{})}
-function chWxLine(){if(!CHW.v)return chList().map(c=>c[0]).join(' · ');return CHW.v.map(([n,t])=>t==null?n:`${n} ${deg(t)}`).join(' · ')}
-function chPaint(){document.querySelectorAll('.chwx').forEach(e=>e.textContent=chWxLine())}
-function chTop(){const M=MAPS.ch;loadCHW().then(chPaint);const m=chMine();
- const st=(M.stats||[]).filter(([n])=>n&&n!=='0').slice(0,2).map(([n,l])=>`${n} ${l}`).join(' · ');
- return `<div class="mchero chhero" data-go="ch-map" role="button" tabindex="0"><video src="video/ch.mp4" poster="video/ch.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
-  <span class="mcv"><span class="mck"><i class="live"></i>Швейцария сейчас<span class="mt">${esc(M.updated||'')}</span></span><b class="mcwx chwx">${chWxLine()}</b>
-  <span class="mcs">${st||'поезда, дороги, лавины и предупреждения'}</span>
-  <span class="chrow"><span class="chcity" data-city>${IC('<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/>')}${m?esc(m[0]):'мой город'}</span><span class="mgo">Карта →</span></span></span></div>`}
-function chCityMenu(anchor){document.querySelector('.chmenu')?.remove();const m=document.createElement('div');m.className='chmenu';
- m.innerHTML=`<button data-cgeo>${IC('<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>')}Определить автоматически</button>`+CH_CITIES.map(c=>`<button data-cset="${c[0]}">${c[0]}</button>`).join('')+(chMine()?'<button data-cset="">Сбросить</button>':'');
- document.body.appendChild(m);const r=anchor.getBoundingClientRect();m.style.left=Math.max(10,Math.min(innerWidth-230,r.left))+'px';m.style.top=(r.bottom+scrollY+6)+'px';
+/* ---------- «<Страна> сейчас»: video hero on top of each live feed (not Lazurka, it has its own).
+   Weather for three main cities, or the reader's own place first ("мой город": list, search or geolocation),
+   the live-map counters and «Карта →». To add a channel: a HERO entry + video/<key>.mp4 via video/sources.json. ---------- */
+const HERO={
+ ch:{title:'Швейцария сейчас',cc:'ch',tz:'Europe/Zurich',
+  main:[['Цюрих',47.3769,8.5417],['Женева',46.2044,6.1432],['Лугано',46.0037,8.9511]],
+  list:[['Цюрих',47.3769,8.5417],['Женева',46.2044,6.1432],['Базель',47.5596,7.5886],['Берн',46.948,7.4474],['Лозанна',46.5197,6.6323],['Люцерн',47.0502,8.3093],['Лугано',46.0037,8.9511],['Санкт-Галлен',47.4245,9.3767],['Винтертур',47.4988,8.7237],['Биль',47.1368,7.2468],['Тун',46.758,7.628],['Цуг',47.1662,8.5155],['Аарау',47.3904,8.0457],['Шаффхаузен',47.6973,8.6349],['Фрибур',46.8065,7.1619],['Невшатель',46.99,6.9293],['Монтрё',46.4312,6.9107],['Сьон',46.2331,7.3606],['Кур',46.8508,9.532],['Локарно',46.1709,8.7995],['Интерлакен',46.6863,7.8632],['Давос',46.8027,9.836],['Церматт',46.0207,7.7491],['Санкт-Мориц',46.4908,9.8355]],
+  time:()=>MAPS.ch.updated||'',
+  stats:()=>(MAPS.ch.stats||[]).filter(([n])=>n&&n!=='0').slice(0,2).map(([n,l])=>`${n} ${l}`).join(' · ')||'поезда, дороги, лавины и предупреждения'},
+ uk:{title:'Британия сейчас',cc:'gb',tz:'Europe/London',
+  main:[['Лондон',51.5074,-0.1278],['Манчестер',53.4808,-2.2426],['Эдинбург',55.9533,-3.1883]],
+  list:[['Лондон',51.5074,-0.1278],['Манчестер',53.4808,-2.2426],['Бирмингем',52.4862,-1.8904],['Эдинбург',55.9533,-3.1883],['Глазго',55.8642,-4.2518],['Ливерпуль',53.4084,-2.9916],['Лидс',53.8008,-1.5491],['Бристоль',51.4545,-2.5879],['Кембридж',52.2053,0.1218],['Оксфорд',51.752,-1.2577],['Брайтон',50.8225,-0.1372],['Ньюкасл',54.9783,-1.6178],['Шеффилд',53.3811,-1.4701],['Ноттингем',52.9548,-1.1581],['Кардифф',51.4816,-3.1791],['Белфаст',54.5973,-5.9301],['Абердин',57.1497,-2.0943],['Бат',51.3811,-2.359],['Йорк',53.959,-1.0815],['Саутгемптон',50.9097,-1.4044]],
+  time:()=>UKLIVE?hm(UKLIVE.updated,'Europe/London'):'',
+  stats:()=>UKLIVE?ukSummary(UKLIVE).split(' · ').slice(0,2).join(' · '):'метро, дороги, погода, наводнения'}};
+const HW={};let heroFound=[];
+const myKey=r=>'nwCity_'+r;
+function heroMine(r){const H=HERO[r];try{let c=JSON.parse(localStorage.getItem(myKey(r))||'null');
+  if(!c&&r==='ch'){const o=JSON.parse(localStorage.getItem('nwCityCH')||'null');const f=o&&H.list.find(x=>x[0]===o);if(f)c=f}
+  return Array.isArray(c)&&c.length===3?c:null}catch(e){return null}}
+function heroCities(r){const H=HERO[r],m=heroMine(r);return m?[m,...H.main.filter(x=>x[0]!==m[0])].slice(0,3):H.main}
+function loadHW(r){const H=HERO[r],L=heroCities(r),key=r+L.map(x=>x[0]).join();if(HW[r]&&HW[r].key===key&&Date.now()-HW[r].t<6e5)return Promise.resolve();
+ return fetch(`https://api.open-meteo.com/v1/forecast?latitude=${L.map(x=>x[1].toFixed(3)).join()}&longitude=${L.map(x=>x[2].toFixed(3)).join()}&current=temperature_2m,weather_code&timezone=${encodeURIComponent(H.tz)}`).then(x=>x.json()).then(w=>{const a=Array.isArray(w)?w:[w];
+  HW[r]={key,t:Date.now(),v:L.map((c,i)=>[c[0],a[i]&&a[i].current&&a[i].current.temperature_2m])}}).catch(()=>{})}
+function heroWx(r){const L=heroCities(r),W=HW[r];if(!W||W.key!==r+L.map(x=>x[0]).join())return L.map(c=>c[0]).join(' · ');return W.v.map(([n,t])=>t==null?n:`${n} ${deg(t)}`).join(' · ')}
+function heroPaint(r){document.querySelectorAll(`.chwx[data-r="${r}"]`).forEach(e=>e.textContent=heroWx(r))}
+const PIN='<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/>';
+function heroTop(r){const H=HERO[r];loadHW(r).then(()=>heroPaint(r));const m=heroMine(r);
+ return `<div class="mchero chhero" data-go="${r}-map" role="button" tabindex="0"><video src="video/${r}.mp4" poster="video/${r}.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
+  <span class="mcv"><span class="mck"><i class="live"></i>${H.title}<span class="mt">${esc(H.time())}</span></span><b class="mcwx chwx" data-r="${r}">${esc(heroWx(r))}</b>
+  <span class="mcs">${esc(H.stats())}</span>
+  <span class="chrow"><span class="chcity" data-city="${r}">${IC(PIN)}${m?esc(m[0]):'мой город'}</span><span class="mgo">Карта →</span></span></span></div>`}
+function chCityMenu(anchor){document.querySelector('.chmenu')?.remove();const r=anchor.dataset.city,H=HERO[r];heroFound=[];
+ const m=document.createElement('div');m.className='chmenu';m.dataset.r=r;
+ m.innerHTML=`<button data-cgeo>${IC('<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>')}Определить по геолокации</button>
+  <input class="chq" type="search" placeholder="Найти свой город или деревню" autocomplete="off"><div class="chres"></div><div class="chmsg" hidden></div>
+  <div class="chlist">${H.list.map((c,i)=>`<button data-cset="${i}">${c[0]}</button>`).join('')}</div>`+(heroMine(r)?'<button data-cset="-1">Сбросить</button>':'');
+ document.body.appendChild(m);const b=anchor.getBoundingClientRect();m.style.left=Math.max(10,Math.min(innerWidth-250,b.left))+'px';m.style.top=(b.bottom+scrollY+6)+'px';
+ let tm;m.querySelector('.chq').addEventListener('input',e=>{clearTimeout(tm);const q=e.target.value.trim();tm=setTimeout(()=>heroSearch(m,r,q),650)});
  setTimeout(()=>addEventListener('click',function off(e){if(!e.target.closest('.chmenu')){m.remove();removeEventListener('click',off,true)}},true),0)}
-function chSetCity(n){try{n?localStorage.setItem('nwCityCH',JSON.stringify(n)):localStorage.removeItem('nwCityCH')}catch(e){}document.querySelector('.chmenu')?.remove();CHW.key='';route()}
-function chGeo(){if(!navigator.geolocation)return;navigator.geolocation.getCurrentPosition(p=>{const {latitude:a,longitude:o}=p.coords;
- const best=CH_CITIES.map(c=>[c,Math.hypot(c[1]-a,(c[2]-o)*Math.cos(a*Math.PI/180))]).sort((x,y)=>x[1]-y[1])[0];
- if(best&&best[1]<0.6)chSetCity(best[0][0]);else{document.querySelector('.chmenu')?.remove()}},()=>{},{timeout:8000,maximumAge:36e5})}
+function heroMsg(m,t){const e=m.querySelector('.chmsg');e.hidden=!t;e.textContent=t||''}
+/* place name from OpenStreetMap (Nominatim, free, no key; only called on the reader's own request) */
+const osmName=a=>a&&(a.village||a.town||a.city||a.hamlet||a.suburb||a.municipality);
+function heroSearch(m,r,q){const box=m.querySelector('.chres');if(q.length<3){box.innerHTML='';return}
+ fetch(`https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=6&countrycodes=${HERO[r].cc}&accept-language=ru&q=${encodeURIComponent(q)}`).then(x=>x.json()).then(a=>{
+  heroFound=a.map(p=>{const n=osmName(p.address)||p.name;return n?[n,+p.lat,+p.lon,p.address&&(p.address.state||p.address.county)||'']:null}).filter(Boolean).filter((p,i,A)=>A.findIndex(x=>x[0]===p[0]&&x[3]===p[3])===i);
+  box.innerHTML=heroFound.length?heroFound.map((p,i)=>`<button data-cfound="${i}">${IC(PIN)}<span>${esc(p[0])}<small>${esc(p[3])}</small></span></button>`).join(''):'<div class="chmsg">Ничего не нашли</div>'}).catch(()=>{box.innerHTML='<div class="chmsg">Поиск сейчас недоступен</div>'})}
+function heroSet(r,c){try{c?localStorage.setItem(myKey(r),JSON.stringify(c)):localStorage.removeItem(myKey(r));if(r==='ch')localStorage.removeItem('nwCityCH')}catch(e){}document.querySelector('.chmenu')?.remove();route()}
+function chGeo(){const m=document.querySelector('.chmenu');if(!m)return;const r=m.dataset.r,H=HERO[r];
+ if(!navigator.geolocation){heroMsg(m,'Геолокация недоступна, выберите город из списка');return}heroMsg(m,'Определяем…');
+ navigator.geolocation.getCurrentPosition(p=>{const {latitude:a,longitude:o}=p.coords;
+  const near=()=>H.list.map(c=>[c,Math.hypot(c[1]-a,(c[2]-o)*Math.cos(a*Math.PI/180))]).sort((x,y)=>x[1]-y[1])[0];
+  fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=14&accept-language=ru&lat=${a.toFixed(4)}&lon=${o.toFixed(4)}`).then(x=>x.json()).then(j=>{
+   const ad=j&&j.address;if(ad&&ad.country_code&&ad.country_code!==H.cc){heroMsg(m,'Похоже, вы сейчас не здесь — выберите город из списка');return}
+   const n=osmName(ad);if(n)heroSet(r,[n,+a.toFixed(3),+o.toFixed(3)]);else{const b=near();if(b[1]<0.6)heroSet(r,b[0]);else heroMsg(m,'Не получилось — выберите город из списка')}})
+  .catch(()=>{const b=near();if(b&&b[1]<0.6)heroSet(r,b[0]);else heroMsg(m,'Не получилось — выберите город из списка')})},
+  ()=>heroMsg(m,'Нет доступа к геолокации — найдите город поиском'),{timeout:10000,maximumAge:6e5})}
 function needLeaflet(){if(window.L)return Promise.resolve();return needLeaflet.p||(needLeaflet.p=new Promise((ok,no)=>{
  // wait for BOTH the stylesheet and the script: a map built before leaflet.css applies measures itself wrong (grey tiles, wrong view)
  const c=document.createElement('link');c.rel='stylesheet';c.href='leaflet/leaflet.css';const css=new Promise(r=>{c.onload=c.onerror=r});document.head.appendChild(c);
@@ -1316,7 +1353,10 @@ $('#choices').innerHTML=Object.keys(R).map(k=>`<button class="choice" data-r="${
 document.addEventListener('click',e=>{
  if(e.target.closest('[data-globe]')){location.hash='globe';return}
  if(e.target.closest('[data-city]')){e.stopPropagation();chCityMenu(e.target.closest('[data-city]'));return}
- {const cs=e.target.closest('[data-cset]');if(cs){chSetCity(cs.dataset.cset);return}if(e.target.closest('[data-cgeo]')){chGeo();return}}
+ {const cs=e.target.closest('[data-cset]'),cf=e.target.closest('[data-cfound]'),mn=e.target.closest('.chmenu');
+  if(cs&&mn){const i=+cs.dataset.cset;heroSet(mn.dataset.r,i<0?null:HERO[mn.dataset.r].list[i]);return}
+  if(cf&&mn){const f=heroFound[+cf.dataset.cfound];if(f)heroSet(mn.dataset.r,f.slice(0,3));return}
+  if(e.target.closest('[data-cgeo]')){chGeo();return}if(mn)return}
  const bk=e.target.closest('[data-back]');if(bk){const f=bk.dataset.back;if(prevFeed===f&&history.length>1)history.back();else location.hash=f;return}
  const c=e.target.closest('[data-id]');if(c){location.hash=c.dataset.id;return}
  const nx=e.target.closest('[data-next]');if(nx){globe.peek(nx.dataset.next);return}
