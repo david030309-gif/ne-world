@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:39:29.591Z",
+ "updated": "2026-11-28T20:29:49.377Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -230,10 +230,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 14,
+  "total": 17,
   "severe": 0,
   "warnings": 1,
-  "alerts": 13,
+  "alerts": 16,
   "items": [
    {
     "level": 2,
@@ -282,6 +282,17 @@
    {
     "level": 3,
     "label": "Может подняться вода",
+    "area": "Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream",
+    "county": "Surrey, West Sussex",
+    "river": "Ifield Brook, River Mole, Gatwick Stream, Burstow Stream",
+    "ll": [
+     -0.17359,
+     51.15541
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
     "area": "South East Somerset Rivers, Upper Reaches",
     "county": "Dorset Council, Somerset",
     "river": "River Yeo, River Cam, River Wriggle, Barwick Stream, West Coker Stream",
@@ -299,6 +310,28 @@
     "ll": [
      -0.17992,
      54.06263
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Tern and Perry catchments",
+    "county": "Shropshire, Staffordshire, Telford and Wrekin",
+    "river": "River Tern, River Perry",
+    "ll": [
+     -2.52261,
+     52.76361
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper Teme",
+    "county": "Herefordshire, Shropshire",
+    "river": "River Teme, River Onny, River Corve",
+    "ll": [
+     -2.8852,
+     52.40735
     ]
    },
    {
