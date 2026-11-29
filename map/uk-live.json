@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:19:07.863Z",
+ "updated": "2026-11-29T15:07:43.482Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 12,
+  "total": 11,
   "items": [
    {
     "id": "hammersmith-city",
@@ -131,18 +131,6 @@
     "reason": "Central Line: Minor delays between White City and Ealing Broadway / West Ruislip, and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Jubilee Line: Minor delays due to train cancellations."
-   },
-   {
     "id": "northern",
     "name": "Northern",
     "bg": "#000000",
@@ -160,6 +148,17 @@
   "ok": true,
   "total": 12,
   "items": [
+   {
+    "badge": "A41",
+    "title": "Hendon Way (Barnet)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     -0.21921,
+     51.577073
+    ]
+   },
    {
     "badge": "A102",
     "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
@@ -180,17 +179,6 @@
     "ll": [
      -0.31411,
      51.511686
-    ]
-   },
-   {
-    "badge": "A41",
-    "title": "Hendon Way (Barnet)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.21921,
-     51.577073
     ]
    },
    {
