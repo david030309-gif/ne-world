@@ -134,7 +134,7 @@ header{position:sticky;top:0;z-index:20;background:#0c0c0dee;backdrop-filter:blu
 .logo{display:flex;align-items:center;gap:9px;text-decoration:none}
 .logo .fl{width:32px;height:32px}
 .logo img{height:46px;width:auto;display:block}
-.brandc{display:flex;align-items:center;gap:14px;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:6px 0 4px}
+.brandc{display:flex;align-items:center;gap:14px;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px 10px 14px;margin:6px 0 4px}
 .brandc img{height:64px;width:auto;flex:none}.brandc b{display:block;font-family:Unbounded;font-size:17px}.brandc small{display:block;color:var(--mut);font-size:13px;margin-top:2px}
 .brandc .subs{margin-left:auto;background:var(--red);color:#fff;font-weight:600;font-size:14px;border-radius:999px;padding:9px 14px;white-space:nowrap}
 .logo b{font-family:Unbounded;font-weight:800;font-size:22px;letter-spacing:-.01em;white-space:nowrap}
@@ -395,7 +395,7 @@ body.dz header{background:#15111dee}
  .hero{min-height:440px}.hero .in{padding:20px 18px}.hero li:nth-child(3){display:none}
  
  .region .nm{display:none}.region{padding:6px}
- .logo b{font-size:18px}.logo img{height:38px}.brandc img{height:52px}.brandc .subs{display:none}
+ .logo b{font-size:18px}.logo img{height:38px}.brandc b{font-size:15px}.brandc small{font-size:12px}.brandc>span:first-child{min-width:0}.brandc .subs{flex:none;font-size:13px;padding:7px 12px}
  .bar{grid-template-columns:auto 1fr auto}.logo{justify-self:center}
 }
 #picker>.ptop{transition:opacity .3s}#picker.gz>.ptop{opacity:.12}
@@ -667,7 +667,7 @@ function applyRegion(){
 /* ---------- article ---------- */
 function renderPost(p){
  const r=R[region];
- $('#post').innerHTML=(r.channel?`<a class="brandc" href="https://t.me/${r.channel}"><img src="${r.logo}" alt="${r.name}"><span><b>${r.name}</b><small>Новости ${r.about||(region==='ch'?'Швейцарии':'Лондона и Британии')} на русском · t.me/${r.channel}</small></span><span class="subs">Подписаться</span></a>`:`<div class="brandc"><img src="${r.logo}" alt="${r.name}"><span><b>${r.name}</b><small>Новости ${r.about} на русском</small></span></div>`)+`
+ $('#post').innerHTML=(r.channel?`<a class="brandc" href="https://t.me/${r.channel}"><span><b>${r.name}</b><small>Новости ${r.about||(region==='ch'?'Швейцарии':'Лондона и Британии')} на русском · t.me/${r.channel}</small></span><span class="subs">Подписаться</span></a>`:'')+`
   <div class="cat" style="color:var(--red)">${esc(p.cat)}</div><h1 class="h">${esc(p.title)}</h1>${meta(p)}
   ${p.img?`<figure><img src="${p.img}" alt="">${p.credit?`<figcaption class="cred">Фото: <a href="${p.credit.url}">${esc(p.credit.by)}</a>, ${esc(p.credit.lic)} · Wikimedia Commons</figcaption>`:''}</figure>`:''}
   <div class="body">${p.paras.map(x=>`<p>${x}</p>`).join('')}</div>
