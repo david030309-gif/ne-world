@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-29T08:39:35.021Z",
+ "updated": "2026-11-29T09:36:45.820Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
-  "floods": "ok",
+  "floods": "error: HTTP 429",
   "weather": "ok"
  },
  "lines": {
   "ok": true,
-  "total": 10,
+  "total": 11,
   "items": [
    {
     "id": "hammersmith-city",
@@ -107,6 +107,18 @@
     "reason": "WINDRUSH LINE: From 0100 Saturday 28 and all day Sunday 29 November, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
    },
    {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 7,
+    "status": "Сокращённое движение",
+    "cause": "",
+    "text": "Сокращённое движение",
+    "reason": "MILDMAY LINE: Sunday 29 November, the 0848 Willesden Junction to Clapham Junction and 0915 Gospel Oak to Clapham Junction trains both start at Shepherds Bush instead."
+   },
+   {
     "id": "jubilee",
     "name": "Jubilee",
     "bg": "#A0A5A9",
@@ -134,7 +146,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 9,
   "items": [
    {
     "badge": "A41",
@@ -181,6 +193,17 @@
     ]
    },
    {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.15332,
+     51.504823
+    ]
+   },
+   {
     "badge": "A3220",
     "title": "West Cross Route (Hammersmith & Fulham,Kensington & Chelsea)",
     "text": "Задержки",
@@ -190,226 +213,11 @@
      -0.219311,
      51.509197
     ]
-   },
-   {
-    "badge": "A1010",
-    "title": "High Road (Enfield,Haringey)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.068175,
-     51.605584
-    ]
    }
   ]
  },
  "floods": {
-  "ok": true,
-  "total": 18,
-  "severe": 0,
-  "warnings": 0,
-  "alerts": 18,
-  "items": [
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper Bristol Avon area",
-    "county": "Gloucestershire, South Gloucestershire, Wiltshire",
-    "river": "Bristol River Avon",
-    "ll": [
-     -2.05331,
-     51.53083
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Axe area",
-    "county": "Devon, Dorset Council, Somerset",
-    "river": "River Coly, River Yarty, Umborne Brook",
-    "ll": [
-     -3.01594,
-     50.78851
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Otter and Sid, and Exmouth area",
-    "county": "Devon, Somerset",
-    "river": "River Otter, River Sid",
-    "ll": [
-     -3.18402,
-     50.82516
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "South Somerset Rivers, Upper Reaches",
-    "county": "Dorset Council, Somerset",
-    "river": "River Parrett, River Isle",
-    "ll": [
-     -2.85611,
-     50.96685
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "South East Somerset Rivers, Upper Reaches",
-    "county": "Dorset Council, Somerset",
-    "river": "River Yeo, River Cam, River Wriggle, Barwick Stream, West Coker Stream",
-    "ll": [
-     -2.59811,
-     50.90841
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "North Sea coast at Bridlington",
-    "county": "East Riding of Yorkshire",
-    "river": "North Sea",
-    "ll": [
-     -0.17992,
-     54.06263
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Tern and Perry catchments",
-    "county": "Shropshire, Staffordshire, Telford and Wrekin",
-    "river": "River Tern, River Perry",
-    "ll": [
-     -2.52261,
-     52.76361
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper Teme",
-    "county": "Herefordshire, Shropshire",
-    "river": "River Teme, River Onny, River Corve",
-    "ll": [
-     -2.8852,
-     52.40735
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Clanfield Brook for Clanfield Village and the Shill Brook for Bampton",
-    "county": "Oxfordshire",
-    "river": "Clanfield Brook, Shill Brook",
-    "ll": [
-     -1.5665,
-     51.73606
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Seven catchment",
-    "county": "North Yorkshire",
-    "river": "River Seven",
-    "ll": [
-     -0.86206,
-     54.22369
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Severn Vyrnwy confluence",
-    "county": "Shropshire",
-    "river": "River Severn, River Vyrnwy",
-    "ll": [
-     -2.9956,
-     52.7687
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Erewash in Derbyshire and Nottinghamshire",
-    "county": "Derbyshire, Nottinghamshire",
-    "river": "River Erewash",
-    "ll": [
-     -1.2794,
-     52.94101
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Maun in Nottinghamshire",
-    "county": "Nottinghamshire",
-    "river": "River Maun",
-    "ll": [
-     -1.05888,
-     53.19738
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Cole, Dorcan Brook and South Marston Brook",
-    "county": "Oxfordshire, Swindon",
-    "river": "River Cole",
-    "ll": [
-     -1.69256,
-     51.6096
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Purbeck Rivers and Streams",
-    "county": "Dorset Council",
-    "river": "Swan Brook, Corfe Stream",
-    "ll": [
-     -2.05996,
-     50.64501
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Duddon, Crake and Mill Beck",
-    "county": "Cumberland, Westmorland and Furness",
-    "river": "River Duddon, River Crake, Mill Beck",
-    "ll": [
-     -3.21857,
-     54.30575
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Kent and Bela",
-    "county": "Lancashire, Westmorland and Furness",
-    "river": "River Kent, River Bela",
-    "ll": [
-     -2.76589,
-     54.3691
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Brathay, Rothay and Winster",
-    "county": "Westmorland and Furness",
-    "river": "River Brathay, River Rothay, River Winster",
-    "ll": [
-     -2.97249,
-     54.38244
-    ]
-   }
-  ]
+  "ok": false
  },
  "weather": {
   "ok": true,
