@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:51:08.062Z",
+ "updated": "2026-11-29T08:39:35.021Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -192,24 +192,24 @@
     ]
    },
    {
-    "badge": "A4020",
-    "title": "Uxbridge Road (Ealing)",
+    "badge": "A1010",
+    "title": "High Road (Enfield,Haringey)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.31411,
-     51.511686
+     -0.068175,
+     51.605584
     ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 21,
+  "total": 18,
   "severe": 0,
   "warnings": 0,
-  "alerts": 21,
+  "alerts": 18,
   "items": [
    {
     "level": 3,
@@ -242,28 +242,6 @@
     "ll": [
      -3.18402,
      50.82516
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "West Dorset Rivers and Streams",
-    "county": "Devon, Dorset Council",
-    "river": "River Asker, River Brit, River Bride, River Char, River Lim",
-    "ll": [
-     -2.74036,
-     50.75397
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream",
-    "county": "Surrey, West Sussex",
-    "river": "Ifield Brook, River Mole, Gatwick Stream, Burstow Stream",
-    "ll": [
-     -0.17359,
-     51.15541
     ]
    },
    {
@@ -352,17 +330,6 @@
     "ll": [
      -2.9956,
      52.7687
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Churnet and River Tean",
-    "county": "Staffordshire",
-    "river": "River Churnet, River Tean",
-    "ll": [
-     -1.99927,
-     53.05848
     ]
    },
    {
