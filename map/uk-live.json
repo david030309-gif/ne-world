@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:40:33.884Z",
+ "updated": "2026-11-29T21:30:09.251Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 10,
+  "total": 8,
   "items": [
    {
     "id": "hammersmith-city",
@@ -105,48 +105,13 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "WINDRUSH LINE: From 0100 Saturday 28 and all day Sunday 29 November, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
-   },
-   {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Jubilee Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Mildmay Line: Minor delays while we fix a faulty train at Stratford."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 9,
   "items": [
-   {
-    "badge": "A41",
-    "title": "Hendon Way (Barnet)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.21921,
-     51.577073
-    ]
-   },
    {
     "badge": "A102",
     "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
@@ -167,6 +132,17 @@
     "ll": [
      -0.15332,
      51.504823
+    ]
+   },
+   {
+    "badge": "A41",
+    "title": "Hendon Way (Barnet)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.21921,
+     51.577073
     ]
    },
    {
