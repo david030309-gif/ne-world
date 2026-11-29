@@ -77,6 +77,7 @@ for (const { key, channel, keep } of CHANNELS) {
     if (HIDDEN.has(id)) continue;
     if (old) {   // known post: refresh the view count and the text (edited in Telegram, or parsed better now)
       if (p.views > (old.views || 0)) old.views = p.views;
+      if (p.ad && !old.ad) old.ad = true;
       if (p.title !== old.title || JSON.stringify(p.paras) !== JSON.stringify(old.paras)) { const f = toPost(p, key, channel, old.img); old.title = f.title; old.paras = f.paras; if (f.bullets) old.bullets = f.bullets; }
       continue; }
     let img = null;

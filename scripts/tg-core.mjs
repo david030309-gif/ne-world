@@ -59,21 +59,26 @@ export function fromMessage(m, channel) {
   if (!title && paras.length) title = cut(paras.shift().replace(/<br>/g, ' '), 90);
   if (!title) return null;   // picture without any text: nothing to show as news
   const all = [title, ...paras].join(' ');
-  if (/#?реклама|erid|партн[её]рск(ий|ая) материал|промокод|вход за репост|резервация стол|розыгрыш|^друзья[,!]|небольшой анонс/i.test(all)) return null;
+  if (/вход за репост|розыгрыш|^друзья[,!]|небольшой анонс/i.test(all)) return null;   // channel announcements: not news, not ads
+  const ad = AD_RE.test(all);   // paid posts are kept, flagged ad:true: the site shows them in the ad slot, never in the news feed
   const pad = parseFloat((m.padStyle || '').match(/padding-top:\s*([\d.]+)%/)?.[1] || 0);
   return {
     num: m.num, date: m.datetime || new Date().toISOString(), views: views(m.viewsText),
     title, paras, img: bgUrl(m.photoStyle) || bgUrl(m.thumbStyle), ar: pad ? +(100 / pad).toFixed(3) : null,
     video: !!m.video, dur: (m.dur || '').trim(),
     urgent: /‼|❗|⚡|🚨|срочно/i.test(raw.slice(0, 2).join(' ')),
-    sub: /^от подписчик/i.test(title), whole: raw.join(' '),
+    sub: /^от подписчик/i.test(title), whole: raw.join(' '), ad,
   };
 }
+
+/** Paid-post markers. Keep in sync with AD_RE in index.html. */
+export const AD_RE = /#?реклама|erid|партн[её]рск(ий|ая) материал|промокод|резервация стол|билеты уже ждут|переходи(те)? и забира|забирай(те)? сво[йи]|купить билеты|билеты по ссылке|karabas\.|ticketmaster\.|eventbrite\./i;
 
 /** Turn a parsed post into the shape stored in posts.json. `img` = saved path (bot) or the Telegram CDN url (browser). */
 export function toPost(p, key, channel, img) {
   const id = `${key}-${p.num}`, text = `${p.title} ${p.whole}`;
   const post = { id, tg: `https://t.me/${channel}/${p.num}`, date: p.date, views: p.views, title: p.title, paras: p.paras };
+  if (p.ad) return Object.assign(post, { ad: true, img: img || null, ar: p.ar || null });
   if (key === 'eho') return Object.assign(post, { video: p.video, dur: p.dur, urgent: p.urgent, sub: p.sub, ...(img ? { img, ar: p.ar || 1.25 } : {}) });
   const cat = catOf(text);
   return Object.assign(post, { bullets: sentences(p.paras.join(' ')).slice(0, 3).map(s => cut(s)), cat, img, video: p.video,

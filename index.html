@@ -187,6 +187,16 @@ footer div{max-width:1060px;margin:0 auto;padding:22px 16px;display:flex;flex-wr
 .pback{position:fixed;left:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 18px);z-index:1200;display:inline-flex;align-items:center;gap:4px;padding:12px 18px 12px 12px;box-shadow:0 8px 28px #000b;border-radius:999px;border:0;background:var(--red,#e4232f);color:#fff;transform:translateY(calc(100% + 40px));opacity:0;transition:transform .32s cubic-bezier(.2,.8,.2,1),opacity .25s;font:600 15px Onest,system-ui,sans-serif;cursor:pointer}
 #post,#feed{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 84px)}
 #toglobe span{letter-spacing:.01em}
+.adslot{position:relative;margin:6px 0 26px;padding:14px;border-radius:16px;background:linear-gradient(135deg,#17181e,#121317);border:1px solid var(--line)}
+.adslot .adk{display:block;margin:0 0 10px;font:600 10.5px Onest,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#7c808b}
+.adin{display:flex;gap:14px;align-items:center;color:inherit;text-decoration:none}
+.adim{flex:none;width:96px;height:96px;border-radius:12px;background:#222 center/cover}
+.adt{display:flex;flex-direction:column;gap:5px;min-width:0}
+.adt b{font:700 16px/1.25 Onest,system-ui,sans-serif;color:#f2f2f5}.adt span{font-size:13.5px;line-height:1.4;color:#a3a7b1}
+.adt i,.adt a{font-style:normal;font-weight:600;font-size:13.5px;color:var(--red,#e4232f);text-decoration:none;margin-top:2px}
+.adfree{border-style:dashed;border-color:#ffffff26;background:repeating-linear-gradient(135deg,#ffffff05 0 12px,transparent 12px 24px),#111215}
+.adic{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:#e4232f1f;color:#ff5a63}.adic .ic{width:26px;height:26px}
+body:has(#intro:not([hidden]):not(.out)) #toglobe{opacity:0;pointer-events:none}
 .pback.show{transform:none;opacity:1}
 .pback:active{transform:scale(.96)}
 .pback svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
@@ -575,9 +585,21 @@ const eye='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="c
 const views=n=>n>=1000?(n/1000).toFixed(1).replace('.',',')+' тыс.':String(n);
 
 /* ---------- feed ---------- */
+/* ---------- ads: Telegram ad posts never go into the news feed; the newest one (≤ 14 days) sits in its own slot ----------
+   Same markers as scripts/tg-core.mjs (AD_RE): the bot flags ads with ad:true, the regex also catches older posts. */
+const AD_RE=/#?реклама|erid|партн[её]рск(ий|ая) материал|промокод|резервация стол|билеты уже ждут|переходи(те)? и забира|забирай(те)? сво[йи]|купить билеты|билеты по ссылке|karabas\.|ticketmaster\.|eventbrite\./i;
+const isAd=p=>!!p&&(p.ad||AD_RE.test(p.title+' '+(p.paras||[]).join(' ')));
+const AD_FOR={ch:'русскоязычной аудитории Швейцарии',uk:'русскоязычной аудитории Британии',mc:'русскоязычным на Лазурном берегу'};
+function adSlot(){const r=R[region];if(region==='eho')return '';
+ const ad=(DATA[region]||[]).filter(isAd).find(p=>Date.now()-new Date(p.date)<14*864e5);
+ const contact=r.channel?`https://t.me/${r.channel}`:'https://t.me/golosswiss';
+ if(ad){const url=((ad.paras||[]).join(' ').match(/https?:\/\/\S+/)||[ad.tg])[0].replace(/[).,]+$/,''),txt=(ad.paras||[]).map(x=>x.replace(/<br>/g,' ')).filter(x=>!/^https?:\/\/\S+$/.test(x)).join(' ');
+  return `<aside class="adslot"><span class="adk">Реклама</span><a class="adin" href="${esc(url)}" target="_blank" rel="noopener sponsored">${ad.img?`<span class="adim" style="background-image:url(${ad.img})"></span>`:''}<span class="adt"><b>${esc(ad.title)}</b>${txt?`<span>${esc(cut0(txt,140))}</span>`:''}<i>Подробнее →</i></span></a></aside>`}
+ return `<aside class="adslot adfree"><span class="adk">Реклама</span><div class="adin"><span class="adic">${IC('<path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/>')}</span><span class="adt"><b>Здесь может быть ваша реклама</b><span>Расскажите о себе ${AD_FOR[region]||'русскоязычной аудитории'}.</span><a href="${contact}" target="_blank" rel="noopener">Разместить рекламу →</a></span></div></aside>`}
+const cut0=(t,n)=>t.length>n?t.slice(0,n).replace(/\s+\S*$/,'')+'…':t;
 function filtered(){
  const r=R[region];const seen=new Set(),mt=MAPS[region]&&MAPS[region].tg;
- let ps=DATA[region].filter(p=>p.tg!==mt&&!seen.has(p.title)&&seen.add(p.title));
+ let ps=DATA[region].filter(p=>!isAd(p)&&p.tg!==mt&&!seen.has(p.title)&&seen.add(p.title));
  if(chip===r.home)ps=ps.filter(p=>p.cat!=='Мир');
  else if(chip==='Лондон')ps=ps.filter(p=>p.london);
  else if(r.cities&&r.cities.includes(chip))ps=ps.filter(p=>p.city===chip);
@@ -625,6 +647,7 @@ function renderFeed(){
     <aside class="also"><h3 class="sh">Также важно</h3>${also.map(side).join('')}</aside></section>`;
   if(dig)html+=`<button class="night" data-id="${dig.id}"><span class="nh"><b>${esc(dig.title.replace(/^.*?(за ночь.*)$/i,(m,x)=>'Британия '+x))}</b><span>${hm(dig.date,tz)}</span></span><ul>${(dig.bullets||[]).slice(0,3).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></button>`;
   const shown=new Set([lead,...also,dig].filter(Boolean));rest=ps.filter(p=>!shown.has(p));
+  html+=adSlot();
  }
  // the rest: a calm timeline grouped by day
  const groups=[];for(const p of rest){const [d,dm]=dayLabel(p.date,tz);let g=groups[groups.length-1];if(!g||g.d!==d+dm){g={d:d+dm,t:d,dm,ps:[]};groups.push(g)}g.ps.push(p)}
@@ -714,15 +737,18 @@ const CHG=[['trains','train','Поезда и транспорт'],['roads','roa
 const OPS={'postauto':'Bus','appenzeller bahnen':'AB','zentralbahn':'ZB','rhätische bahn':'RhB','rhaetische bahn':'RhB','matterhorn gotthard bahn':'MGB','südostbahn':'SOB','schweizerische südostbahn':'SOB','montreux oberland bernois':'MOB','transports publics fribourgeois':'TPF','regionalverkehr bern-solothurn':'RBS','frauenfeld-wil-bahn':'FW','aare seeland mobil':'ASm','sihltal zürich uetliberg bahn':'SZU','forchbahn':'FB','jungfraubahn':'JB','berner oberland-bahnen':'BOB','thurbo':'THURBO','travys':'TRAVYS'};
 function shortOp(o){o=String(o).trim();const k=o.toLowerCase();if(OPS[k])return OPS[k];if(o.length<=5)return o;
  const w=o.split(/[\s\-–]+/).filter(x=>/^[A-ZÄÖÜА-Я]/.test(x));return w.length>1?w.map(x=>x[0]).join('').slice(0,4):o.slice(0,4)+'.'}
+/* the AMG server sometimes writes the SBB 'Ersatzbusse' notice as «Вместо автобусов автобусы, автобусы не ходят…» */
+function chFixWhat(x){return x.replace(/Вместо автобусов автобусы[,.]?\s*автобусы не ходят/i,'Вместо поездов ходят автобусы').replace(/Вместо автобусов автобусы/i,'Вместо поездов ходят автобусы')}
 function chFromLive(J){const groups=[],cnt={};
  for(const [sec,k,name] of CHG){
   const its=(J.items||[]).filter(i=>i.sec===sec).sort((a,b)=>(a.minor?1:0)-(b.minor?1:0));cnt[k]=its.length;
-  const rows=its.map(it=>{const [h,...rest]=(it.kicker||'').split(' · ');let x=it.what||'',u='';
-   const m=x.match(/\.?\s*Примерно (до \d{1,2}:\d\d)\.?$/);if(m){u=m[1];x=x.slice(0,m.index)}
+  const rows=its.map(it=>{const [h,...rest]=(it.kicker||'').split(' · ');let x=chFixWhat(it.what||''),u='',line=it.line;
+   if(/^автобус$/i.test(line||'')&&/на путях|поезд|вместо поездов/i.test(x))line='Поезда';   // trains replaced by buses, not a bus line
+   const m=x.match(/[.,]?\s*[Пп]римерно (до \d{1,2}:\d\d)\.?$/);if(m){u=m[1];x=x.slice(0,m.index)}
    const at=Array.isArray(it.at)?it.at:[];
    if(k==='aval')return {b:((it.kicker||'').match(/(\d) из 5/)||[,'!'])[1]+(/из 5/.test(it.kicker||'')?'/5':''),t:it.kicker||'Лавины',x:[it.place,x].filter(Boolean).join('. ')};
    const op=it.op||h||'•',b=k==='warn'?'!':shortOp(op),full=k!=='warn'&&b!==op?op:'';
-   return {b,t:[full,k==='warn'?'':(it.line||rest.join(' · ')),it.place].filter(Boolean).join(' · ')||h,x,u,ll:at[0]||null}});
+   return {b,t:[full,k==='warn'?'':(line||rest.join(' · ')),it.place].filter(Boolean).join(' · ')||h,x,u,ll:at[0]||null}});
   if(rows.length)groups.push([k,name,rows.slice(0,8),rows.length>8?`Ещё ${rows.length-8}`:''])}
  const av=(J.items||[]).find(i=>i.sec==='weather'),lvl=av&&((av.kicker||'').match(/(\d) из 5/)||[])[1];
  const stats=[[cnt.train,pl(cnt.train,['нарушение','нарушения','нарушений'])+' в работе транспорта'],[cnt.road,pl(cnt.road,['затруднение','затруднения','затруднений'])+' на дорогах'],[cnt.warn,pl(cnt.warn,['предупреждение','предупреждения','предупреждений'])+' властей']];
