@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:25:47.473Z",
+ "updated": "2026-11-29T18:10:49.251Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -10,6 +10,18 @@
   "ok": true,
   "total": 8,
   "items": [
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "неисправность поезда",
+    "text": "Не ходит на части линии, неисправность поезда",
+    "reason": "District Line: No service between Edgware Road and High Street Kensington due to planned engineering work and NO SERVICE between Earl's Court and Ealing Broadway / Richmond westbound only and SEVERE DELAYS between Earl's Court and Wimbledon while we fix a faulty train at West Kensington. GOOD SERVICE on the rest of the line."
+   },
    {
     "id": "hammersmith-city",
     "name": "Hammersmith & City",
@@ -59,18 +71,6 @@
     "reason": "Circle Line : Saturday 28 and Sunday 29 November - No service between Hammersmith and Tower Hill, Edgware Road and High Street Kensington due to planned engineering work."
    },
    {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 5,
-    "status": "Частично закрыта",
-    "cause": "погода",
-    "text": "Частично закрыта, погода",
-    "reason": "DISTRICT LINE: Saturday 28 and Sunday 29 November, no service between High Street Kensington and Edgware Road. There will also be no CIRCLE LINE service on this section."
-   },
-   {
     "id": "elizabeth",
     "name": "Elizabeth",
     "bg": "#6950A1",
@@ -110,7 +110,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 11,
+  "total": 13,
   "items": [
    {
     "badge": "A41",
@@ -135,25 +135,14 @@
     ]
    },
    {
-    "badge": "A3220",
-    "title": "West Cross Route (Hammersmith & Fulham,Kensington & Chelsea)",
-    "text": "Задержки, дорога частично перекрыта",
+    "badge": "A13",
+    "title": "East India Dock Road (Newham,Tower Hamlets)",
+    "text": "Авария",
     "severity": "Serious",
-    "rank": 6,
+    "rank": 5,
     "ll": [
-     -0.219311,
-     51.509197
-    ]
-   },
-   {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.098252,
-     51.593518
+     0.001731,
+     51.513368
     ]
    },
    {
@@ -165,6 +154,17 @@
     "ll": [
      -0.15332,
      51.504823
+    ]
+   },
+   {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.098252,
+     51.593518
     ]
    },
    {
