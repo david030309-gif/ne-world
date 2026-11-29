@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:11:58.912Z",
+ "updated": "2026-11-29T23:55:57.256Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 9,
+  "total": 8,
   "items": [
    {
     "id": "hammersmith-city",
@@ -105,45 +105,22 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "WINDRUSH LINE: From 0100 Saturday 28 and all day Sunday 29 November, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
-   },
-   {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "происшествие с пассажиром",
-    "text": "Небольшие задержки, происшествие с пассажиром",
-    "reason": "Jubilee Line: Minor delays due to an earlier customer incident at West Hampstead."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 9,
   "items": [
    {
     "badge": "A102",
     "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
     "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
+    "severity": "Moderate",
+    "rank": 4,
     "ll": [
      -0.004133,
      51.506783
-    ]
-   },
-   {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.15332,
-     51.504823
     ]
    },
    {
@@ -166,6 +143,17 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.15332,
+     51.504823
     ]
    },
    {
