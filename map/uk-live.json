@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:30:09.251Z",
+ "updated": "2026-11-29T22:23:59.184Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -110,7 +110,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 9,
+  "total": 8,
   "items": [
    {
     "badge": "A102",
@@ -132,17 +132,6 @@
     "ll": [
      -0.15332,
      51.504823
-    ]
-   },
-   {
-    "badge": "A41",
-    "title": "Hendon Way (Barnet)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.21921,
-     51.577073
     ]
    },
    {
@@ -176,6 +165,17 @@
     "ll": [
      -0.219311,
      51.509197
+    ]
+   },
+   {
+    "badge": "A1010",
+    "title": "High Road (Enfield,Haringey)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.068175,
+     51.605584
     ]
    }
   ]
