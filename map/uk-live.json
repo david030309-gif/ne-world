@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:14:20.368Z",
+ "updated": "2026-11-29T13:16:34.421Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -107,6 +107,18 @@
     "reason": "WINDRUSH LINE: From 0100 Saturday 28 and all day Sunday 29 November, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
    },
    {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "сбой сигнализации",
+    "text": "Сильные задержки, сбой сигнализации",
+    "reason": "Mildmay Line: Severe delays between Willesden Junction and Richmond while we deal with a signalling problem at Turnham Green, and MINOR DELAYS on the rest of the line due to the temporary unavailability of train operators."
+   },
+   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
@@ -129,18 +141,6 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Jubilee Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Mildmay Line: Minor delays between Willesden Junction and Stratford due to the temporary unavailability of train operators. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "northern",
