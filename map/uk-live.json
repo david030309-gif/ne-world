@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:56:12.440Z",
+ "updated": "2026-11-29T20:40:33.884Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 9,
+  "total": 10,
   "items": [
    {
     "id": "hammersmith-city",
@@ -107,6 +107,18 @@
     "reason": "WINDRUSH LINE: From 0100 Saturday 28 and all day Sunday 29 November, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
    },
    {
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Jubilee Line: Minor delays due to train cancellations."
+   },
+   {
     "id": "mildmay",
     "name": "Mildmay",
     "bg": "#006FE6",
@@ -122,7 +134,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 11,
+  "total": 10,
   "items": [
    {
     "badge": "A41",
