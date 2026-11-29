@@ -16,7 +16,7 @@
     "Стадион «Луи II», Фонвьей",
     "Лига 1"
    ],
-   "img": null,
+   "img": "img/mc/mc-41.jpg",
    "src": {
     "name": "Sky Sport (расписание AS Monaco)",
     "url": "https://sport.sky.de/as-monaco-spielplan-ergebnisse/2026-12-01"
@@ -33,7 +33,13 @@
    "place": "Стадион «Луи II»",
    "when": "5 декабря",
    "start": "2026-12-05T20:45:00+01:00",
-   "end": "2026-12-05T22:45:00+01:00"
+   "end": "2026-12-05T22:45:00+01:00",
+   "credit": {
+    "by": "Валерий Дед",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monaco_Stade_Louis-II_1.jpg",
+    "file": "File:Monaco Stade Louis-II 1.jpg"
+   }
   },
   {
    "id": "mc-40",
@@ -51,7 +57,7 @@
     "Стадион «Луи II»",
     "До этого: 10.12 «Брайтон» (в гостях), 13.12 «Ренн» (в гостях)"
    ],
-   "img": null,
+   "img": "img/mc/mc-40.jpg",
    "src": {
     "name": "Sky Sport (расписание AS Monaco)",
     "url": "https://sport.sky.de/as-monaco-spielplan-ergebnisse/2026-12-01"
@@ -68,7 +74,13 @@
    "place": "Стадион «Луи II»",
    "when": "17 декабря",
    "start": "2026-12-17T21:00:00+01:00",
-   "end": "2026-12-17T23:00:00+01:00"
+   "end": "2026-12-17T23:00:00+01:00",
+   "credit": {
+    "by": "kajikawa",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Stade_Louis_II_-_monaco_-_panoramio.jpg",
+    "file": "File:Stade Louis II - monaco - panoramio.jpg"
+   }
   },
   {
    "id": "mc-39",
@@ -86,7 +98,7 @@
     "Palais Nikaïa, 163 bd du Mercantour",
     "Билеты 48–69 €"
    ],
-   "img": null,
+   "img": "img/mc/mc-39.jpg",
    "src": {
     "name": "Provence-Alpes-Côte d'Azur Tourisme",
     "url": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/casse-noisette-ballet-orchestre-nice-fr-6136131/"
@@ -103,7 +115,13 @@
    "place": "Palais Nikaïa",
    "when": "17 декабря",
    "start": "2026-12-17T20:00:00+01:00",
-   "end": "2026-12-17T22:30:00+01:00"
+   "end": "2026-12-17T22:30:00+01:00",
+   "credit": {
+    "by": "Jesmar",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Palais_Nikaia_P1010083.JPG",
+    "file": "File:Palais Nikaia P1010083.JPG"
+   }
   },
   {
    "id": "mc-38",
@@ -121,7 +139,7 @@
     "Из Глазго: по воскресеньям, с 16 мая",
     "Рейсы BA3296 / BA3297"
    ],
-   "img": null,
+   "img": "img/mc/mc-38.jpg",
    "src": {
     "name": "British Airways",
     "url": "https://mediacentre.britishairways.com/pressrelease/details/26532"
@@ -135,7 +153,13 @@
     43.6584,
     7.2159
    ],
-   "place": "Аэропорт Ниццы"
+   "place": "Аэропорт Ниццы",
+   "credit": {
+    "by": "Mike_fleming",
+    "lic": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Terminal_1_Nice_C%C3%B4te_d%27Azur_Airport_in_2014.jpg",
+    "file": "File:Terminal 1 Nice Côte d'Azur Airport in 2014.jpg"
+   }
   },
   {
    "id": "mc-33",
