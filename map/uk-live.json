@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:36:35.870Z",
+ "updated": "2026-11-29T17:25:47.473Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -201,6 +201,17 @@
    {
     "level": 3,
     "label": "Может подняться вода",
+    "area": "River Lugg south of Leominster",
+    "county": "Herefordshire",
+    "river": "River Lugg",
+    "ll": [
+     -2.68563,
+     52.11056
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
     "area": "Tern and Perry catchments",
     "county": "Shropshire, Staffordshire, Telford and Wrekin",
     "river": "River Tern, River Perry",
@@ -218,17 +229,6 @@
     "ll": [
      -1.5665,
      51.73606
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Duddon, Crake and Mill Beck",
-    "county": "Cumberland, Westmorland and Furness",
-    "river": "River Duddon, River Crake, Mill Beck",
-    "ll": [
-     -3.21857,
-     54.30575
     ]
    }
   ]
