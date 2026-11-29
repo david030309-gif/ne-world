@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-29T09:36:45.820Z",
+ "updated": "2026-11-29T10:32:12.440Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
-  "floods": "error: HTTP 429",
+  "floods": "ok",
   "weather": "ok"
  },
  "lines": {
   "ok": true,
-  "total": 11,
+  "total": 12,
   "items": [
    {
     "id": "hammersmith-city",
@@ -112,11 +112,23 @@
     "bg": "#006FE6",
     "fg": "#fff",
     "mode": "overground",
-    "severity": 7,
-    "status": "Сокращённое движение",
+    "severity": 6,
+    "status": "Сильные задержки",
     "cause": "",
-    "text": "Сокращённое движение",
-    "reason": "MILDMAY LINE: Sunday 29 November, the 0848 Willesden Junction to Clapham Junction and 0915 Gospel Oak to Clapham Junction trains both start at Shepherds Bush instead."
+    "text": "Сильные задержки",
+    "reason": "Mildmay Line: Severe delays due to a late running freight train. London Underground are accepting tickets via any reasonable route."
+   },
+   {
+    "id": "dlr",
+    "name": "DLR",
+    "bg": "#00A4A7",
+    "fg": "#fff",
+    "mode": "dlr",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "сбой сигнализации",
+    "text": "Небольшие задержки, сбой сигнализации",
+    "reason": "Docklands Light Railway: Minor delays between Stratford International and Woolwich Arsenal while we fix a signal failure at Star Lane. GOOD SERVICE on all other routes."
    },
    {
     "id": "jubilee",
@@ -217,11 +229,105 @@
   ]
  },
  "floods": {
-  "ok": false
+  "ok": true,
+  "total": 8,
+  "severe": 0,
+  "warnings": 0,
+  "alerts": 8,
+  "items": [
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper Bristol Avon area",
+    "county": "Gloucestershire, South Gloucestershire, Wiltshire",
+    "river": "Bristol River Avon",
+    "ll": [
+     -2.05331,
+     51.53083
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Axe area",
+    "county": "Devon, Dorset Council, Somerset",
+    "river": "River Coly, River Yarty, Umborne Brook",
+    "ll": [
+     -3.01594,
+     50.78851
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Rivers Otter and Sid, and Exmouth area",
+    "county": "Devon, Somerset",
+    "river": "River Otter, River Sid",
+    "ll": [
+     -3.18402,
+     50.82516
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "South Somerset Rivers, Upper Reaches",
+    "county": "Dorset Council, Somerset",
+    "river": "River Parrett, River Isle",
+    "ll": [
+     -2.85611,
+     50.96685
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Tern and Perry catchments",
+    "county": "Shropshire, Staffordshire, Telford and Wrekin",
+    "river": "River Tern, River Perry",
+    "ll": [
+     -2.52261,
+     52.76361
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Clanfield Brook for Clanfield Village and the Shill Brook for Bampton",
+    "county": "Oxfordshire",
+    "river": "Clanfield Brook, Shill Brook",
+    "ll": [
+     -1.5665,
+     51.73606
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Purbeck Rivers and Streams",
+    "county": "Dorset Council",
+    "river": "Swan Brook, Corfe Stream",
+    "ll": [
+     -2.05996,
+     50.64501
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Rivers Duddon, Crake and Mill Beck",
+    "county": "Cumberland, Westmorland and Furness",
+    "river": "River Duddon, River Crake, Mill Beck",
+    "ll": [
+     -3.21857,
+     54.30575
+    ]
+   }
+  ]
  },
  "weather": {
   "ok": true,
-  "total": 8,
+  "total": 7,
   "items": [
    {
     "color": "Yellow",
@@ -237,11 +343,6 @@
     "color": "Yellow",
     "text": "Жёлтое предупреждение: дождь",
     "title": "Yellow warning of rain affecting Highlands &amp; Eilean Siar"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: дождь",
-    "title": "Yellow warning of rain affecting North West England"
    },
    {
     "color": "Yellow",
