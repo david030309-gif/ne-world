@@ -184,7 +184,7 @@ footer div{max-width:1060px;margin:0 auto;padding:22px 16px;display:flex;flex-wr
 
 /* ---------- article ---------- */
 #post{max-width:720px;margin:0 auto;padding:18px 16px 60px}
-.pback{position:fixed;left:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 18px);z-index:40;display:inline-flex;align-items:center;gap:4px;padding:12px 18px 12px 12px;box-shadow:0 8px 28px #000b;border-radius:999px;border:0;background:var(--red,#e4232f);color:#fff;transform:translateY(calc(100% + 40px));opacity:0;transition:transform .32s cubic-bezier(.2,.8,.2,1),opacity .25s;font:600 15px Onest,system-ui,sans-serif;cursor:pointer}
+.pback{position:fixed;left:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 18px);z-index:1200;display:inline-flex;align-items:center;gap:4px;padding:12px 18px 12px 12px;box-shadow:0 8px 28px #000b;border-radius:999px;border:0;background:var(--red,#e4232f);color:#fff;transform:translateY(calc(100% + 40px));opacity:0;transition:transform .32s cubic-bezier(.2,.8,.2,1),opacity .25s;font:600 15px Onest,system-ui,sans-serif;cursor:pointer}
 #post,#feed{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 84px)}
 #toglobe span{letter-spacing:.01em}
 .pback.show{transform:none;opacity:1}
@@ -476,7 +476,7 @@ figure .cred,.cred{display:block;color:var(--mut);font-size:12px;margin-top:6px}
 </style>
 </head>
 <body>
-<button id="toglobe" class="pback" data-globe hidden aria-label="Все страны на глобусе"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span>Все страны</span></button>
+<button id="toglobe" class="pback" data-navback hidden aria-label="Назад"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span>Назад</span></button>
 
 <div id="intro" hidden aria-hidden="true">
   <div class="bgl"></div><div class="stars"></div>
@@ -644,7 +644,7 @@ function applyRegion(){
 /* ---------- article ---------- */
 function renderPost(p){
  const r=R[region];
- $('#post').innerHTML=`<button class="pback" data-back="${region}" aria-label="Назад к новостям"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span>Назад</span></button>`+(r.channel?`<a class="brandc" href="https://t.me/${r.channel}"><img src="${r.logo}" alt="${r.name}"><span><b>${r.name}</b><small>Новости ${r.about||(region==='ch'?'Швейцарии':'Лондона и Британии')} на русском · t.me/${r.channel}</small></span><span class="subs">Подписаться</span></a>`:`<div class="brandc"><img src="${r.logo}" alt="${r.name}"><span><b>${r.name}</b><small>Новости ${r.about} на русском</small></span></div>`)+`
+ $('#post').innerHTML=(r.channel?`<a class="brandc" href="https://t.me/${r.channel}"><img src="${r.logo}" alt="${r.name}"><span><b>${r.name}</b><small>Новости ${r.about||(region==='ch'?'Швейцарии':'Лондона и Британии')} на русском · t.me/${r.channel}</small></span><span class="subs">Подписаться</span></a>`:`<div class="brandc"><img src="${r.logo}" alt="${r.name}"><span><b>${r.name}</b><small>Новости ${r.about} на русском</small></span></div>`)+`
   <div class="cat" style="color:var(--red)">${esc(p.cat)}</div><h1 class="h">${esc(p.title)}</h1>${meta(p)}
   ${p.img?`<figure><img src="${p.img}" alt="">${p.credit?`<figcaption class="cred">Фото: <a href="${p.credit.url}">${esc(p.credit.by)}</a>, ${esc(p.credit.lic)} · Wikimedia Commons</figcaption>`:''}</figure>`:''}
   <div class="body">${p.paras.map(x=>`<p>${x}</p>`).join('')}</div>
@@ -711,8 +711,8 @@ const KT={1:'ZH',2:'BE',3:'LU',4:'UR',5:'SZ',6:'OW',7:'NW',8:'GL',9:'ZG',10:'FR'
 const CHLIVE='https://gist.githubusercontent.com/rezniklev341-create/b6997af7d51f5a673ce7978503adf4c1/raw/live.json';
 const CHG=[['trains','train','Поезда и транспорт'],['roads','road','Дороги'],['alerts','warn','Предупреждения властей'],['weather','aval','Горы']];
 /* map badges stay short: a long operator name becomes its usual abbreviation (the full name stays in the card) */
-const OPS={'appenzeller bahnen':'AB','zentralbahn':'ZB','rhätische bahn':'RhB','rhaetische bahn':'RhB','matterhorn gotthard bahn':'MGB','südostbahn':'SOB','schweizerische südostbahn':'SOB','montreux oberland bernois':'MOB','transports publics fribourgeois':'TPF','regionalverkehr bern-solothurn':'RBS','frauenfeld-wil-bahn':'FW','aare seeland mobil':'ASm','sihltal zürich uetliberg bahn':'SZU','forchbahn':'FB','jungfraubahn':'JB','berner oberland-bahnen':'BOB','thurbo':'THURBO','travys':'TRAVYS'};
-function shortOp(o){o=String(o).trim();if(o.length<=8)return o;const k=o.toLowerCase();if(OPS[k])return OPS[k];
+const OPS={'postauto':'Bus','appenzeller bahnen':'AB','zentralbahn':'ZB','rhätische bahn':'RhB','rhaetische bahn':'RhB','matterhorn gotthard bahn':'MGB','südostbahn':'SOB','schweizerische südostbahn':'SOB','montreux oberland bernois':'MOB','transports publics fribourgeois':'TPF','regionalverkehr bern-solothurn':'RBS','frauenfeld-wil-bahn':'FW','aare seeland mobil':'ASm','sihltal zürich uetliberg bahn':'SZU','forchbahn':'FB','jungfraubahn':'JB','berner oberland-bahnen':'BOB','thurbo':'THURBO','travys':'TRAVYS'};
+function shortOp(o){o=String(o).trim();const k=o.toLowerCase();if(OPS[k])return OPS[k];if(o.length<=5)return o;
  const w=o.split(/[\s\-–]+/).filter(x=>/^[A-ZÄÖÜА-Я]/.test(x));return w.length>1?w.map(x=>x[0]).join('').slice(0,4):o.slice(0,4)+'.'}
 function chFromLive(J){const groups=[],cnt={};
  for(const [sec,k,name] of CHG){
@@ -1143,13 +1143,26 @@ setInterval(()=>{if(location.hash==='#mc-map'||(location.hash==='#mc'&&chip==='�
 // back buttons: slide in when a screen opens and then stay visible
 let navT;function peekNav(){const b=[...document.querySelectorAll('.pback')].filter(x=>!x.hidden&&!x.closest('[hidden]'));b.forEach(x=>x.classList.add('show'))}
 addEventListener('scroll',()=>{if(!$('#feedview').hidden)peekNav()},{passive:true});
-let prevH='',prevFeed='';const FEEDY={};const isFeedH=h=>/^(ch|uk|mc)$/.test(h);
+/* Navigation memory: every page the reader opens goes on NAV with where they were on it (scroll, chip, search).
+   Going back (button, swipe or browser) pops it and puts the previous page back exactly where it was left. */
+const NAV=[];let navBack=null;
+function navStep(h){const top=NAV[NAV.length-1];
+ if(top&&top.h===h)return null;                       // same page re-rendered (city change, live update)
+ if(top)Object.assign(top,{y:scrollY,chip,query});
+ if(NAV.length>1&&NAV[NAV.length-2].h===h){NAV.pop();return NAV[NAV.length-1]}
+ NAV.push({h});return 'new'}
+function navPrev(){return NAV.length>1?NAV[NAV.length-2].h:null}
+function goBack(){if($('#sheet')){closeSheet();return}document.querySelector('.chmenu')?.remove();const p=navPrev();if(p!==null){history.back();return}
+ const h=location.hash.slice(1),m=h.match(/^(ch|uk|mc|eho)/),reg=m&&(m[1]==='eho'?'ch':m[1]);
+ if(reg&&h!==reg){NAV.length=0;location.replace('#'+reg)}else location.hash='globe'}
+function backLabel(){const h=location.hash.slice(1),p=navPrev();
+ if(p===null)return /^(ch|uk|mc)$/.test(h)?'Все страны':'Назад';return p===''||p==='globe'?'Все страны':'Назад'}
 function route(){
- const h=location.hash.slice(1),from=prevH;prevH=h;
- if(isFeedH(from)&&from!==h){FEEDY[from]=scrollY;prevFeed=from}else if(!from.startsWith(h.split('-')[0]+'-'))prevFeed='';   // leaving a feed: remember where the reader was
+ const h=location.hash.slice(1),st=navStep(h),back=st&&st!=='new'?st:null,same=st===null;
+ if(back&&back.chip!=null){chip=back.chip;query=back.query||'';const q=$('#q');if(q)q.value=query}
  const m=h.match(/^(ch|uk|mc|eho)(?:-(\d+|dvizh|map))?$/);if(m&&m[1]==='eho'){m[1]='ch';m.dvizh=true}if(m&&m[2]==='dvizh')m.dvizh=true;
- if(!m){ if(h==='globe'||!store.get()){show('picker');return} location.replace('#'+store.get());return }
- if(region!==m[1]){region=m[1];chip='Главная';query='';$('#q').value='';store.set(region);applyRegion()}
+ if(!m){ if(h==='globe'||!store.get()){show('picker');return} NAV.pop();location.replace('#'+store.get());return }
+ if(region!==m[1]){region=m[1];if(!back){chip='Главная';query='';$('#q').value=''}store.set(region);applyRegion()}
  show('feed');
  const dz=!!m.dvizh,mp=m[2]==='map'&&!!MAPS[region];
  const tabs=[[region,'Новости',R[region].name,!dz&&!mp]];
@@ -1158,10 +1171,11 @@ function route(){
  $('#seg').hidden=tabs.length<2;
  $('#seg').innerHTML=tabs.map(([go,b,sp,on])=>`<button data-go="${go}" class="${on?'on':''}"><b>${b}</b><span>${sp}</span></button>`).join('');
  const p=!dz&&!mp&&m[2]&&DATA[region].find(x=>x.id===h);
- $('#feed').hidden=!!p;$('#post').hidden=!p;$('#toglobe').hidden=!!p||mp;$('#chips').hidden=!!p||dz||mp;
+ $('#feed').hidden=!!p;$('#post').hidden=!p;$('#toglobe').hidden=false;$('#toglobe span').textContent=backLabel();$('#toglobe').setAttribute('aria-label',backLabel());$('#chips').hidden=!!p||dz||mp;
  document.body.classList.toggle('dz',dz);if(!dz)closeSheet();
- if(dz){renderDvizh(h.startsWith('eho-')?h:null)} else if(mp){renderMap();scrollTo(0,0)} else if(p){renderPost(p);scrollTo(0,0)} else{renderFeed();
-  if(isFeedH(h)&&FEEDY[h]!=null&&from.startsWith(h+'-')){const y=FEEDY[h];requestAnimationFrame(()=>{scrollTo(0,y);requestAnimationFrame(()=>scrollTo(0,y))})}}   // back from an article: same place in the feed
+ const y0=scrollY;
+ if(dz){renderDvizh(h.startsWith('eho-')?h:null)} else if(mp){renderMap()} else if(p){renderPost(p)} else{renderFeed()}
+ const y=back?back.y||0:same?y0:0;scrollTo(0,y);if(y)requestAnimationFrame(()=>{scrollTo(0,y);requestAnimationFrame(()=>scrollTo(0,y));setTimeout(()=>{if(Math.abs(scrollY-y)>4)scrollTo(0,y)},350)})   // back: same place as it was left
  requestAnimationFrame(()=>requestAnimationFrame(peekNav));   // let a newcomer see the way back
 }
 let lastView=null;
@@ -1357,7 +1371,7 @@ document.addEventListener('click',e=>{
   if(cs&&mn){const i=+cs.dataset.cset;heroSet(mn.dataset.r,i<0?null:HERO[mn.dataset.r].list[i]);return}
   if(cf&&mn){const f=heroFound[+cf.dataset.cfound];if(f)heroSet(mn.dataset.r,f.slice(0,3));return}
   if(e.target.closest('[data-cgeo]')){chGeo();return}if(mn)return}
- const bk=e.target.closest('[data-back]');if(bk){const f=bk.dataset.back;if(prevFeed===f&&history.length>1)history.back();else location.hash=f;return}
+ if(e.target.closest('[data-navback]')){goBack();return}
  const c=e.target.closest('[data-id]');if(c){location.hash=c.dataset.id;return}
  const nx=e.target.closest('[data-next]');if(nx){globe.peek(nx.dataset.next);return}
  const ch=e.target.closest('.choice');if(ch){globe.fly(ch.dataset.r);return}
