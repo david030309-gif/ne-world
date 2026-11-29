@@ -18,7 +18,7 @@
     "До 30 лет, студенты и недавние выпускники",
     "Заявка — строго до начала стажировки"
    ],
-   "img": null,
+   "img": "img/mc/mc-33.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/monaco-moves-internship-grant-applications-online/"
@@ -32,7 +32,13 @@
     43.7302,
     7.42
    ],
-   "place": "DENJS, Promenade Honoré II"
+   "place": "DENJS, Promenade Honoré II",
+   "credit": {
+    "by": "Ximonic (Simo Räsänen)",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Path_up_to_Le_Rocher_in_Monaco-Ville,_Monaco,_2012_July.jpg",
+    "file": "File:Path up to Le Rocher in Monaco-Ville, Monaco, 2012 July.jpg"
+   }
   },
   {
    "id": "mc-34",
@@ -126,7 +132,7 @@
     "60+ шале, домик Деда Мороза",
     "Иллюминация на Paillon и площади Массена"
    ],
-   "img": null,
+   "img": "img/mc/mc-36.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/nice-christmas-village-opens-thursday-with-lights-switch-on-at-place-massena/"
@@ -143,7 +149,13 @@
    "place": "Сад Альбера I",
    "start": "2026-11-26T18:30:00+01:00",
    "end": "2027-01-03T20:00:00+01:00",
-   "when": "26 ноября — 3 января"
+   "when": "26 ноября — 3 января",
+   "credit": {
+    "by": "Omar Ansari",
+    "lic": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jardin_Albert_1er.jpg",
+    "file": "File:Jardin Albert 1er.jpg"
+   }
   },
   {
    "id": "mc-37",
@@ -163,7 +175,7 @@
     "Сумма с процентами — около 210 млн €",
     "Пересмотр отложен до конца уголовного дела"
    ],
-   "img": null,
+   "img": "img/mc/mc-37.jpg",
    "src": {
     "name": "Monaco Hebdo",
     "url": "https://monaco-hebdo.com/actualites/judiciaire/esplanade-des-pecheurs-les-condamnations-de-letat-a-hauteur-de-210-millions-deuros-demeurent-executoires/"
@@ -177,7 +189,13 @@
     43.7338,
     7.4238
    ],
-   "place": "Эспланада Рыбаков"
+   "place": "Эспланада Рыбаков",
+   "credit": {
+    "by": "Zairon",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monaco_Rocher_de_Monaco_Vue_sur_le_Port_Hercule_25.jpg",
+    "file": "File:Monaco Rocher de Monaco Vue sur le Port Hercule 25.jpg"
+   }
   },
   {
    "id": "mc-28",
