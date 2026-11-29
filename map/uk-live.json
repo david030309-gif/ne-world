@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:34:29.906Z",
+ "updated": "2026-11-29T07:51:08.062Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -10,18 +10,6 @@
   "ok": true,
   "total": 10,
   "items": [
-   {
-    "id": "northern",
-    "name": "Northern",
-    "bg": "#000000",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "проблема с путями",
-    "text": "Не ходит на части линии, проблема с путями",
-    "reason": "Northern Line: No service between Stockwell and Kennington via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line."
-   },
    {
     "id": "hammersmith-city",
     "name": "Hammersmith & City",
@@ -129,6 +117,18 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Jubilee Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "northern",
+    "name": "Northern",
+    "bg": "#000000",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Northern Line: Minor delays due to a points failure at Kennington."
    }
   ]
  },
@@ -192,14 +192,14 @@
     ]
    },
    {
-    "badge": "A1010",
-    "title": "High Road (Enfield,Haringey)",
+    "badge": "A4020",
+    "title": "Uxbridge Road (Ealing)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.068175,
-     51.605584
+     -0.31411,
+     51.511686
     ]
    }
   ]
