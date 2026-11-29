@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:38:47.155Z",
+ "updated": "2026-11-29T03:38:50.940Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -125,17 +125,6 @@
   "total": 8,
   "items": [
    {
-    "badge": "A102",
-    "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.004133,
-     51.506783
-    ]
-   },
-   {
     "badge": "A41",
     "title": "Hendon Way (Barnet)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -144,6 +133,17 @@
     "ll": [
      -0.21921,
      51.577073
+    ]
+   },
+   {
+    "badge": "A102",
+    "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.004133,
+     51.506783
     ]
    },
    {
@@ -180,14 +180,14 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
+    "badge": "A1010",
+    "title": "High Road (Enfield,Haringey)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     0.058788,
-     51.554479
+     -0.068175,
+     51.605584
     ]
    }
   ]
