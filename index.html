@@ -588,7 +588,7 @@ const views=n=>n>=1000?(n/1000).toFixed(1).replace('.',',')+' тыс.':String(n)
 /* ---------- ads: Telegram ad posts never go into the news feed; the newest one (≤ 14 days) sits in its own slot ----------
    Same markers as scripts/tg-core.mjs (AD_RE): the bot flags ads with ad:true, the regex also catches older posts. */
 const AD_RE=/#?реклама|erid|партн[её]рск(ий|ая) материал|промокод|резервация стол|билеты уже ждут|переходи(те)? и забира|забирай(те)? сво[йи]|купить билеты|билеты по ссылке|karabas\.|ticketmaster\.|eventbrite\./i;
-const isAd=p=>!!p&&(p.ad||AD_RE.test(p.title+' '+(p.paras||[]).join(' ')));
+const isAd=p=>!!p&&!p.src&&(p.ad||AD_RE.test(p.title+' '+(p.paras||[]).join(' ')));   // our own site posts (Lazurka, with src) are never ads
 const AD_FOR={ch:'русскоязычной аудитории Швейцарии',uk:'русскоязычной аудитории Британии',mc:'русскоязычным на Лазурном берегу'};
 function adSlot(){const r=R[region];if(region==='eho')return '';
  const ad=(DATA[region]||[]).filter(isAd).find(p=>Date.now()-new Date(p.date)<14*864e5);
