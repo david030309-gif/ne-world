@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:10:49.251Z",
+ "updated": "2026-11-29T19:04:03.253Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 8,
+  "total": 9,
   "items": [
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "неисправность поезда",
-    "text": "Не ходит на части линии, неисправность поезда",
-    "reason": "District Line: No service between Edgware Road and High Street Kensington due to planned engineering work and NO SERVICE between Earl's Court and Ealing Broadway / Richmond westbound only and SEVERE DELAYS between Earl's Court and Wimbledon while we fix a faulty train at West Kensington. GOOD SERVICE on the rest of the line."
-   },
    {
     "id": "hammersmith-city",
     "name": "Hammersmith & City",
@@ -71,6 +59,18 @@
     "reason": "Circle Line : Saturday 28 and Sunday 29 November - No service between Hammersmith and Tower Hill, Edgware Road and High Street Kensington due to planned engineering work."
    },
    {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 5,
+    "status": "Частично закрыта",
+    "cause": "погода",
+    "text": "Частично закрыта, погода",
+    "reason": "DISTRICT LINE: Saturday 28 and Sunday 29 November, no service between High Street Kensington and Edgware Road. There will also be no CIRCLE LINE service on this section."
+   },
+   {
     "id": "elizabeth",
     "name": "Elizabeth",
     "bg": "#6950A1",
@@ -105,12 +105,24 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "WINDRUSH LINE: From 0100 Saturday 28 and all day Sunday 29 November, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Mildmay Line: Minor delays while we fix a faulty train at Stratford."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 13,
+  "total": 12,
   "items": [
    {
     "badge": "A41",
@@ -132,17 +144,6 @@
     "ll": [
      -0.004133,
      51.506783
-    ]
-   },
-   {
-    "badge": "A13",
-    "title": "East India Dock Road (Newham,Tower Hamlets)",
-    "text": "Авария",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     0.001731,
-     51.513368
     ]
    },
    {
@@ -176,6 +177,17 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "A3220",
+    "title": "West Cross Route (Hammersmith & Fulham,Kensington & Chelsea)",
+    "text": "Задержки",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.219311,
+     51.509197
     ]
    }
   ]
