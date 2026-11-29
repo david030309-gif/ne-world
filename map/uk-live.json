@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:07:43.482Z",
+ "updated": "2026-11-29T15:55:43.542Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 11,
+  "total": 8,
   "items": [
    {
     "id": "hammersmith-city",
@@ -105,48 +105,12 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "WINDRUSH LINE: From 0100 Saturday 28 and all day Sunday 29 November, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
-   },
-   {
-    "id": "bakerloo",
-    "name": "Bakerloo",
-    "bg": "#B36305",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Bakerloo Line: Severe delays between Stonebridge Park and Harrow & Wealdstone due to an earlier track fault at Piccadilly Circus. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses and the Lioness line via any reasonable route."
-   },
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Central Line: Minor delays between White City and Ealing Broadway / West Ruislip, and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "northern",
-    "name": "Northern",
-    "bg": "#000000",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "Northern Line: Minor delays due to a points failure at Kennington."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 12,
+  "total": 11,
   "items": [
    {
     "badge": "A41",
@@ -168,6 +132,17 @@
     "ll": [
      -0.004133,
      51.506783
+    ]
+   },
+   {
+    "badge": "A3220",
+    "title": "West Cross Route (Hammersmith & Fulham,Kensington & Chelsea)",
+    "text": "Задержки, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     -0.219311,
+     51.509197
     ]
    },
    {
@@ -201,17 +176,6 @@
     "ll": [
      -0.174278,
      51.520091
-    ]
-   },
-   {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.15332,
-     51.504823
     ]
    }
   ]
