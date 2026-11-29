@@ -303,7 +303,7 @@ footer div{max-width:1060px;margin:0 auto;padding:22px 16px;display:flex;flex-wr
 .lb2{flex:none;border-radius:6px;padding:4px 9px;font-weight:700;font-size:13px;white-space:nowrap}
 .more3{color:#9aa1b8;font-size:14px;margin:4px 0}.okl{display:flex;align-items:center;gap:8px;margin:4px 0}
 .okl i,.wx i{width:10px;height:10px;border-radius:50%;flex:none}.okl .g,.wx .g{background:#22c55e}.wx .y{background:#facc15}.wx .b{background:#8ab4ff}.wx .r{background:#ef4444}
-.wxs{grid-column:1/-1}.wx{display:flex;align-items:baseline;gap:10px;margin:8px 0;font-size:15px}.wx span{color:#c4c8d6}
+.wxs{grid-column:1/-1}.wx{display:flex;align-items:baseline;gap:10px;margin:8px 0;font-size:15px}.wx span{color:#c4c8d6;flex:1;min-width:0}.wx b{flex:none}@media(max-width:600px){.wx{flex-wrap:wrap;align-items:center;row-gap:3px}.wx span{flex-basis:100%;padding-left:20px}.wx span::first-letter{text-transform:uppercase}}
 .fl summary{cursor:pointer;color:#9aa1b8;font-size:14px;margin:6px 0}.fl p{margin:4px 0;font-size:14px;color:#c4c8d6}
 .ukfoot{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:center;border-top:1px solid #2a2e3d;margin-top:22px;padding-top:14px;font-size:14px;color:#9aa1b8}
 .ukfoot b{color:#fff;letter-spacing:.02em}.ukfoot a{color:#ef4444;font-weight:700;text-decoration:none}
@@ -852,6 +852,9 @@ const BORO={'Barking and Dagenham':'Баркинг','Barnet':'Барнет','Bex
 const SMALLB=['City of London','Kensington and Chelsea','Islington','Hackney','Camden','Hammersmith and Fulham','Tower Hamlets','Southwark','Lambeth','Westminster'];
 const CITIES=[['Newcastle',-1.61,54.98],['Leeds',-1.55,53.80],['Manchester',-2.24,53.48],['Liverpool',-2.98,53.41,1],['Sheffield',-1.47,53.38],['Birmingham',-1.89,52.49],['Norwich',1.30,52.63,1],['Cambridge',0.12,52.21],['Bristol',-2.59,51.45,1],['Southampton',-1.40,50.91],['Plymouth',-4.14,50.38,1]];
 const rbadge=r=>/^M\d/.test(r)?['#0b5cad','#fff']:['#1f7a3a','#ffd800'];
+/* identical Met Office warnings (one per region) collapse into one line with the number of regions */
+function wxGroup(items){const c=new Map();items.forEach(x=>c.set(x.text,(c.get(x.text)||0)+1));
+ return [...c].map(([t,n])=>esc(t)+(n>1?` — ${n} ${pl(n,['регион','региона','регионов'])}`:'')).join(' · ')}
 function renderMapUK(){
  const U=UKLIVE,t=U?hm(U.updated,'Europe/London'):'—',L=U&&U.lines&&U.lines.ok?U.lines:null,RD=U&&U.roads&&U.roads.ok?U.roads:null,F=U&&U.floods&&U.floods.ok?U.floods:null,W=U&&U.weather&&U.weather.ok?U.weather:null,MW=U&&U.motorways&&U.motorways.ok?U.motorways:null;
  const badge=(txt,bg,fg)=>`<span class="lb2" style="background:${bg};color:${fg}">${esc(txt)}</span>`;
@@ -866,7 +869,7 @@ function renderMapUK(){
    <section><h3>Дороги Лондона</h3>${RD?(RD.items.length?RD.items.slice(0,5).map(x=>{const [bg,fg]=rbadge(x.badge);return `<div class="li tall">${badge(x.badge,bg,fg)}<span><b>${esc(x.title)}</b><small>${esc(x.text)}</small></span></div>`}).join(''):'<p class="okl"><i class="g"></i>Крупных перекрытий нет</p>'):'<p class="more3">Данные загружаются</p>'}
     <h3>Трассы</h3>${MW?(MW.items.length?MW.items.slice(0,6).map(x=>{const m=/^M/.test(x.road);return `<div class="li tall">${badge(x.road,m?'#0b5fae':'#00703c',m?'#fff':'#ffd200')}<span><b>${esc(x.what)}</b><small>${esc(x.place)}</small></span></div>`}).join('')+(MW.items.length>6?`<p class="more3">ещё ${MW.items.length-6} ${pl(MW.items.length-6,['ограничение','ограничения','ограничений'])} движения на трассах — <a href="https://t.me/NeMyfair">в Telegram</a></p>`:''):'<p class="okl"><i class="g"></i>Перекрытий на трассах нет</p>'):'<p class="more3">Данные о трассах загружаются…</p>'}</section>
    <section class="wxs">
-    <div class="wx"><i class="${W&&W.total?'y':'g'}"></i><b>Погода</b><span>${W?(W.total?W.items.map(x=>esc(x.text)).join(' · '):'предупреждений Met Office нет'):'—'}</span></div>
+    <div class="wx"><i class="${W&&W.total?'y':'g'}"></i><b>Погода</b><span>${W?(W.total?wxGroup(W.items):'предупреждений Met Office нет'):'—'}</span></div>
     <div class="wx"><i class="${F&&(F.severe||F.warnings)?'r':F&&F.total?'b':'g'}"></i><b>Наводнения</b><span>${F?(F.severe||F.warnings?`${F.severe+F.warnings} ${pl(F.severe+F.warnings,['предупреждение','предупреждения','предупреждений'])}, ещё в ${F.alerts} ${fp(F.alerts)} может подняться вода`:F.total?`серьёзных предупреждений нет, в ${F.total} ${fp(F.total)} может подняться вода`:'предупреждений нет'):'—'}</span></div>
     ${F&&F.items.length?`<details class="fl"><summary>Где может подняться вода</summary>${F.items.map(x=>`<p><b>${esc(x.area)}</b> · ${esc(x.county)} · ${esc(x.label)}</p>`).join('')}</details>`:''}
    </section>
