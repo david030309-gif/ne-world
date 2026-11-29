@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:25:29.205Z",
+ "updated": "2026-11-29T12:14:20.368Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 13,
+  "total": 12,
   "items": [
    {
     "id": "hammersmith-city",
@@ -107,18 +107,6 @@
     "reason": "WINDRUSH LINE: From 0100 Saturday 28 and all day Sunday 29 November, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
    },
    {
-    "id": "bakerloo",
-    "name": "Bakerloo",
-    "bg": "#B36305",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "Bakerloo Line: Minor delays while we fix a track fault at Piccadilly Circus."
-   },
-   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
@@ -131,18 +119,6 @@
     "reason": "Central Line: Minor delays between White City and Ealing Broadway / West Ruislip, and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "dlr",
-    "name": "DLR",
-    "bg": "#00A4A7",
-    "fg": "#fff",
-    "mode": "dlr",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "сбой сигнализации",
-    "text": "Небольшие задержки, сбой сигнализации",
-    "reason": "Docklands Light Railway: Minor delays between Stratford International and Woolwich Arsenal while we fix a signal failure at Star Lane. GOOD SERVICE on all other routes."
-   },
-   {
     "id": "jubilee",
     "name": "Jubilee",
     "bg": "#A0A5A9",
@@ -153,6 +129,18 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Jubilee Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Mildmay Line: Minor delays between Willesden Junction and Stratford due to the temporary unavailability of train operators. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "northern",
@@ -170,7 +158,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 11,
+  "total": 12,
   "items": [
    {
     "badge": "A41",
@@ -242,10 +230,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 6,
+  "total": 5,
   "severe": 0,
   "warnings": 0,
-  "alerts": 6,
+  "alerts": 5,
   "items": [
    {
     "level": 3,
@@ -289,17 +277,6 @@
     "ll": [
      -1.5665,
      51.73606
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Purbeck Rivers and Streams",
-    "county": "Dorset Council",
-    "river": "Swan Brook, Corfe Stream",
-    "ll": [
-     -2.05996,
-     50.64501
     ]
    },
    {
