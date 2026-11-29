@@ -483,6 +483,24 @@ figure .cred,.cred{display:block;color:var(--mut);font-size:12px;margin-top:6px}
 .ic{width:18px;height:18px;flex:0 0 auto;vertical-align:-3px}
 .mcwt .wt{position:relative}.mcwt .wt .ic{position:absolute;right:12px;top:12px;width:22px;height:22px;color:#9fb3c8;opacity:.9}
 .ltr{display:flex;align-items:center;gap:6px}.ltr .ic{width:15px;height:15px}
+
+/* ---------- per-country look (accent colour, sky glow, signature line under the header) ---------- */
+#feedview{--acc:var(--red);--accbg:#2a1215;--accink:#fff;--glow:transparent;--sig:none;position:relative;isolation:isolate}
+#feedview[data-r=ch]{--acc:#e4232f;--accbg:#2a1316;--glow:rgba(140,185,255,.11);
+ --sig:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 22' preserveAspectRatio='none'%3E%3Cpath d='M0 22L38 13 64 17 102 5 128 12 150 9 186 18 224 7 246 11 284 2 318 14 352 9 384 16 420 4 452 12 488 8 524 17 556 6 600 15V22Z' fill='%23ffffff' fill-opacity='.05' stroke='%23dfe9ff' stroke-opacity='.28' stroke-width='1.2'/%3E%3C/svg%3E")}
+#feedview[data-r=eho]{--acc:#b45cff;--accbg:#211433;--glow:rgba(180,92,255,.13);
+ --sig:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 22' preserveAspectRatio='none'%3E%3Cpath d='M0 11H600' stroke='%23b45cff' stroke-opacity='.7' stroke-width='2' stroke-dasharray='18 10'/%3E%3C/svg%3E")}
+#feedview[data-r=uk]{--acc:#4d7cff;--accbg:#121b35;--glow:rgba(45,85,210,.17);
+ --sig:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 22' preserveAspectRatio='none'%3E%3Cpath d='M0 15H600' stroke='%23c8102e' stroke-opacity='.75' stroke-width='2'/%3E%3Cpath d='M0 19H600' stroke='%234d7cff' stroke-opacity='.75' stroke-width='2'/%3E%3C/svg%3E")}
+#feedview[data-r=mc]{--acc:#e6bf62;--accbg:#2a2412;--accink:#141006;--glow:rgba(0,175,205,.14);
+ --sig:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 22' preserveAspectRatio='none'%3E%3Cpath d='M0 12C25 4 50 4 75 12S125 20 150 12 200 4 225 12 275 20 300 12 350 4 375 12 425 20 450 12 500 4 525 12 575 20 600 12' fill='none' stroke='%23e6bf62' stroke-opacity='.55' stroke-width='1.4'/%3E%3C/svg%3E")}
+#feedview::before{content:"";position:absolute;left:0;right:0;top:0;height:560px;z-index:-1;pointer-events:none;background:radial-gradient(90% 100% at 50% 0,var(--glow),transparent 75%)}
+#feedview header{background:linear-gradient(180deg,color-mix(in srgb,var(--glow) 60%,#0c0c0d) ,#0c0c0de6)}
+#feedview[data-r=uk] header{background:repeating-linear-gradient(90deg,rgba(255,255,255,.028) 0 1px,transparent 1px 13px),linear-gradient(180deg,color-mix(in srgb,var(--glow) 60%,#0c0c0d),#0c0c0de6)}
+#feedview header::after{content:"";position:absolute;left:0;right:0;bottom:-11px;height:11px;background:var(--sig) center/100% 100% no-repeat;pointer-events:none}
+#feedview .chips button.on{background:var(--acc);color:var(--accink)}
+#feedview .seg button.on{border-color:var(--acc);background:var(--accbg)}
+#feedview .cat,#feedview .card .k,#feedview .lab:not(.urg){color:var(--acc)}
 </style>
 </head>
 <body>
@@ -662,13 +680,14 @@ function applyRegion(){
  $('#logo').href='#'+region;
  $('#foot').innerHTML=r.channel?`${esc(r.name)} · <a href="https://t.me/${r.channel}">t.me/${r.channel}</a> · ${r.subs}`:`${esc(r.name)} · ${esc(r.subs)} · пишем своими словами, со ссылкой на источник`;
  document.title=r.title;
+ $('#feedview').dataset.r=region;
 }
 
 /* ---------- article ---------- */
 function renderPost(p){
  const r=R[region];
  $('#post').innerHTML=(r.channel?`<a class="brandc" href="https://t.me/${r.channel}"><span><b>${r.name}</b><small>Новости ${r.about||(region==='ch'?'Швейцарии':'Лондона и Британии')} на русском · t.me/${r.channel}</small></span><span class="subs">Подписаться</span></a>`:'')+`
-  <div class="cat" style="color:var(--red)">${esc(p.cat)}</div><h1 class="h">${esc(p.title)}</h1>${meta(p)}
+  <div class="cat" style="color:var(--acc,var(--red))">${esc(p.cat)}</div><h1 class="h">${esc(p.title)}</h1>${meta(p)}
   ${p.img?`<figure><img src="${p.img}" alt="">${p.credit?`<figcaption class="cred">Фото: <a href="${p.credit.url}">${esc(p.credit.by)}</a>, ${esc(p.credit.lic)} · Wikimedia Commons</figcaption>`:''}</figure>`:''}
   <div class="body">${p.paras.map(x=>`<p>${x}</p>`).join('')}</div>
   ${p.src?`<a class="tg" href="${p.src.url}">Источник: ${esc(p.src.name)} ↗</a>`:`<a class="tg" href="${p.tg}">Открыть в Telegram ↗</a>`}`;
