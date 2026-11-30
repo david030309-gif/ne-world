@@ -1,1 +1,50 @@
-{}
+{
+ "ch-1116": {
+  "t": "Genf will Crack-Abhängigen Kokain verschreiben",
+  "p": [
+   "Die Kantonsbehörden haben ein Pilotprojekt angekündigt, das als weltweit erstes gilt. Teilnehmen können 10 bis 20 Freiwillige.",
+   "Laut 20 Minuten soll der Start Anfang 2027 erfolgen, das Projekt ist auf ein Jahr angelegt. Die Patientinnen und Patienten sollen pharmazeutisches Kokain aus E-Zigaretten-Kartuschen inhalieren, unter Aufsicht von Fachleuten der Genfer Universitätsspitäler.",
+   "Laut RTS werden die Kosten auf 130 000 Franken geschätzt, und für jede Verschreibung braucht es eine eigene Bewilligung. Die Behörden betonen, dass es sich nicht um eine Abgabe von Kokain handelt.",
+   "Unterstützen Sie ein solches Experiment?<br>Ja<br>Nein"
+  ],
+  "b": [
+   "Die Kantonsbehörden haben ein Pilotprojekt angekündigt, das als weltweit erstes gilt.",
+   "Teilnehmen können 10 bis 20 Freiwillige",
+   "Laut 20 Minuten soll das Projekt Anfang 2027 starten und ein Jahr dauern."
+  ],
+  "src": "Женева начнёт выписывать кокаин людям с крэк-зависимостью"
+ },
+ "ch-1114": {
+  "t": "Die Schweiz lehnt die MWST-Erhöhung für die 13. AHV-Rente ab",
+  "p": [
+   "54,6% haben sich gegen die Zusatzfinanzierung der 13. AHV-Rente ausgesprochen, wie die Hochrechnung von Leewas zeigt.<br>Der Normalsatz der Mehrwertsteuer hätte von 8,1 auf 8,5% steigen sollen.",
+   "Die 13. Rente selbst wird damit nicht abgeschafft. Ende 2026 wird sie erstmals ausbezahlt, schreibt SRF. Das Geld für 2026 und 2027 stammt aus dem AHV-Fonds.",
+   "Die Initiative der Mitte gegen die «Heiratsstrafe» bei der direkten Bundessteuer wird von rund 59% abgelehnt.",
+   "Die Lockerung des Kriegsmaterialgesetzes wird mit 54,1% Ja angenommen. Sie erlaubt unter bestimmten Bedingungen Lieferungen in 36 Partnerländer, auch während bewaffneter Konflikte.",
+   "Die Zahlen sind provisorisch."
+  ],
+  "b": [
+   "54,6% haben sich gegen die Zusatzfinanzierung der 13. AHV-Rente ausgesprochen, wie die Hochrechnung von Leewas zeigt",
+   "Der Normalsatz der Mehrwertsteuer hätte von 8,1 auf 8,5% steigen sollen",
+   "Die 13. Rente selbst wird damit nicht abgeschafft"
+  ],
+  "src": "Швейцария отклонила повышение НДС ради 13-й пенсии"
+ },
+ "ch-1113": {
+  "t": "Heute stimmt die Schweiz über vier Vorlagen ab",
+  "p": [
+   "Die wichtigste Frage des Tages betrifft die Finanzierung der 13. AHV-Rente. Bundesrat und Parlament schlagen vor, die Mehrwertsteuer von 8,1 auf 8,5% zu erhöhen. Lebensmittel und Medikamente sind von der Erhöhung nicht betroffen; sie soll rund 1,4 Milliarden Franken pro Jahr einbringen. Die FDP ist dagegen und fordert Reformen und Einsparungen.",
+   "Die Feuerwerksinitiative will Privatpersonen den Verkauf und das Abbrennen von lautem Feuerwerk verbieten. Wunderkerzen und Vulkane ohne Knall bleiben erlaubt.",
+   "Eine Änderung des Kriegsmaterialgesetzes soll Waffenexporte in 36 Partnerländer erleichtern, auch während Konflikten. Dagegen wurde das Referendum ergriffen.",
+   "Die Initiative der Mitte will die «Heiratsstrafe» bei der Bundessteuer abschaffen. Im März haben die Stimmberechtigten bereits die Individualbesteuerung von Ehepaaren ab 2032 angenommen.",
+   "Die Urnen schliessen um 12:00 Uhr, erste Resultate gibt es am Nachmittag.",
+   "Wie stimmen Sie beim Feuerwerk?<br>Für das Verbot<br>Dagegen"
+  ],
+  "b": [
+   "Die wichtigste Frage des Tages betrifft die Finanzierung der 13. AHV-Rente",
+   "Bundesrat und Parlament schlagen vor, die Mehrwertsteuer von 8,1 auf 8,5% zu erhöhen",
+   "Lebensmittel und Medikamente sind nicht betroffen; die Erhöhung soll rund 1,4 Milliarden Franken pro Jahr einbringen"
+  ],
+  "src": "Сегодня Швейцария голосует сразу по четырём вопросам"
+ }
+}

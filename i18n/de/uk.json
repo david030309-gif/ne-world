@@ -1,1 +1,49 @@
-{}
+{
+ "uk-218": {
+  "t": "Grossbritannien über Nacht, 30. November",
+  "p": [
+   "In London waren um 5:00 Uhr die Circle und die Hammersmith &amp; City Line wegen verlängerter Bauarbeiten komplett ausser Betrieb. Die Tickets gelten in den Bussen.",
+   "Wegen Regen gelten heute gelbe Warnungen des Met Office für Teile von Schottland, Wales und Nordengland. Im Südwesten Englands ab Mittag.",
+   "In Wembley brannte in der Nacht eine gewerbliche Wäscherei an der Bell Lane East, rund 70 Feuerwehrleute standen im Einsatz. Verletzt wurde niemand, umliegende Strassen waren gesperrt, die Anwohner wurden gebeten, die Fenster zu schliessen.",
+   "Ab heute wird Awaab's Law im Sozialwohnungsbau in England ausgeweitet. Akute Gefahren, etwa gefährliche Elektroleitungen oder starke Kälte, muss der Vermieter innert 24 Stunden beheben.",
+   "Schatzkanzler John Healey wird in den kommenden Wochen den Empfängern der Januar-Zahlung von £100 schreiben und ihnen raten, einen Festpreistarif für Energie in Betracht zu ziehen.",
+   "Wer mit der Circle oder der Hammersmith &amp; City Line fährt, sollte vor dem Losgehen bei TfL nachsehen und Zeit für einen Umweg einplanen."
+  ],
+  "b": [
+   "In London waren um 5:00 Uhr die Circle und die Hammersmith &amp; City Line wegen verlängerter Bauarbeiten komplett ausser Betrieb.",
+   "Die Tickets gelten in den Bussen",
+   "Wegen Regen gelten heute gelbe Warnungen des Met Office für Teile von Schottland, Wales und Nordengland."
+  ],
+  "src": "Британия за ночь, 30 ноября"
+ },
+ "uk-217": {
+  "t": "Abonnenten von Netflix und Disney+ könnten BBC-Gebühren zahlen müssen",
+  "p": [
+   "Laut der Sunday Times bereitet die Regierung die grösste Reform der BBC-Finanzierung seit 80 Jahren vor. Die Rundfunkgebühr müssten alle zahlen, die Netflix, Amazon Prime Video, Disney+, Discovery+, Paramount+, NOW oder HBO Max abonniert haben – selbst wenn sie die BBC überhaupt nicht schauen.",
+   "Derzeit kostet die Lizenz £180 pro Jahr. Das ist fast doppelt so viel wie ein einfaches Jahresabo von Netflix oder Amazon Prime (rund £95). YouTube und soziale Netzwerke sollen laut der Zeitung nicht unter die Gebühr fallen, ebenso wenig das BBC-Radio und die Nachrichtenwebsite der BBC.",
+   "Bekanntgeben soll die Reform Kulturministerin Lisa Nandy noch vor Weihnachten. Das Kulturministerium teilte der BBC mit, man prüfe verschiedene Optionen, endgültige Entscheide gebe es aber noch nicht. Eine Petition gegen die Pläne hatte bis Sonntagmorgen mehr als 50 000 Unterschriften gesammelt.",
+   "Wer nur Streamingdienste nutzt und keine Lizenz bezahlt, für den könnte sich das bald ändern."
+  ],
+  "b": [
+   "Laut der Sunday Times bereitet die Regierung die grösste Reform der BBC-Finanzierung seit 80 Jahren vor",
+   "Die Rundfunkgebühr müssten alle zahlen, die Netflix, Amazon Prime Video, Disney+ oder andere Streamingdienste abonniert haben",
+   "Derzeit kostet die Lizenz £180 pro Jahr"
+  ],
+  "src": "Подписчиков Netflix и Disney+ могут обязать платить за лицензию BBC"
+ },
+ "uk-216": {
+  "t": "Internationale Studierende brauchen ab Montag mehr Geld auf dem Konto für ein Visum",
+  "p": [
+   "Ab dem 30. November erhöht das Home Office den Betrag, den man bei einem Antrag auf ein Studentenvisum nachweisen muss. Das steht in den Änderungen der Einwanderungsregeln HC 584, die auf gov.uk veröffentlicht sind.",
+   "Für ein Studium in London braucht man künftig £1570 pro Monat statt £1529, im übrigen Grossbritannien £1203 statt £1171. Gerechnet wird mit höchstens 9 Monaten, also £14 130 für London und £10 827 für andere Städte. Das sind £369 bzw. £288 mehr als bisher.",
+   "Die neuen Beträge gelten für alle, die ab dem 30. November einen Antrag stellen, auch für Verlängerungen im Inland. Wer bereits ein Visum hat, muss nichts erneut nachweisen.",
+   "Anträge, die vor dem 30. November eingereicht wurden, werden nach den alten Regeln geprüft. Das Geld muss mindestens 28 Tage am Stück auf dem Konto liegen, deshalb plant man am besten frühzeitig eine Reserve ein."
+  ],
+  "b": [
+   "Ab dem 30. November erhöht das Home Office den Betrag, den man bei einem Antrag auf ein Studentenvisum nachweisen muss",
+   "Das steht in den Änderungen der Einwanderungsregeln HC 584, die auf gov.uk veröffentlicht sind",
+   "uk"
+  ],
+  "src": "Иностранным студентам с понедельника нужно больше денег на счету для визы"
+ }
+}

@@ -1,1 +1,258 @@
-{}
+{
+ "mc-49": {
+  "t": "Wunschkennzeichen in Monaco: 10 000 € pro Buchstabe",
+  "p": [
+   "Monaco hat kostenpflichtige Wunschkennzeichen für Autos eingeführt. Die Kombination darf man selbst wählen, das Format bleibt aber gleich: vier Zeichen in Blau, darunter mindestens zwei Buchstaben.",
+   "Jeder Buchstabe kostet 10 000 €, dazu kommen 2 500 € pro Jahr für die Nutzung. Ein Kennzeichen aus vier Buchstaben wie JUJU kostet im ersten Jahr 42 500 €. Die Buchstaben I, K, O, W und Z sind nicht erlaubt, und Kombinationen, die anderen Serien ähneln, anstössig sind oder dem Image des Fürstentums schaden, lehnt die Zulassungsstelle ab.",
+   "Das Kennzeichen bleibt Eigentum des Staates: Es darf weder verkauft noch an eine andere Person weitergegeben werden. Für die Montage am Auto hat man zwei Jahre Zeit; wird das Auto verkauft, kann das Kennzeichen innerhalb von weiteren zwei Jahren auf ein neues übertragen werden. Antragsberechtigt sind Monegassen, Einwohner und in Monaco registrierte Firmen, und zwar nur für Personenwagen."
+  ],
+  "b": [
+   "10 000 € pro Buchstabe",
+   "2 500 € pro Jahr",
+   "Nur für Personenwagen"
+  ],
+  "pl": "Monaco",
+  "src": "Номер на машину по своему желанию: 10 000 € за каждую букву"
+ },
+ "mc-50": {
+  "t": "Die teuerste Wohnung der Welt steht in Monaco",
+  "p": [
+   "Der Rekord auf dem weltweiten Immobilienmarkt gehört weder einem Schloss noch einer Villa, sondern einer Wohnung im neuen Quartier Mareterra. Gekauft hat sie Rinat Achmetow, der reichste Mann der Ukraine: Laut Bloomberg wurde der Deal bereits 2024 abgeschlossen und im Frühling 2026 bekannt.",
+   "Die Wohnung erstreckt sich über fünf Etagen im Gebäude Le Renzo: rund 2 500 m², 21 Zimmer, ein eigener Pool, ein Jacuzzi und mindestens acht Parkplätze. Der Preis lag bei rund 471 Mio. € (etwa 550 Mio. $) – mehr als bei jedem bekannten Verkauf einer einzelnen Wohnimmobilie.",
+   "Ein Quadratmeter in Mareterra kostet laut Marktschätzungen über 100 000 €, im Durchschnitt Monacos sind es etwa 50 000–57 000 €. Achmetows Firma SCM bestätigte, dass sie von Anfang an in das Projekt Le Renzo investiert."
+  ],
+  "b": [
+   "Rund 471 Mio. €",
+   "5 Etagen, ~2 500 m²",
+   "Gebäude Le Renzo, Mareterra"
+  ],
+  "pl": "Gebäude Le Renzo, Mareterra",
+  "src": "Самая дорогая квартира в мире находится в Монако"
+ },
+ "mc-51": {
+  "t": "Was Wohnen in Monaco kostet: Neubauwohnung im Schnitt 40,8 Mio. €",
+  "p": [
+   "Das monegassische Statistikamt IMSEE hat Bilanz über den Immobilienmarkt 2025 gezogen, und die Zahlen sind erneut Rekordwerte. Der Durchschnittspreis einer Neubauwohnung stieg um fast 12% auf 40,8 Mio. €. Die Hälfte dieser Verkäufe lag über 21 Mio. €.",
+   "Das teuerste Quartier ist Larvotto, wo der Quadratmeter mehr als 70 000 € kostet. Im Durchschnitt des Fürstentums sind es 57 569 € pro m². Die Wiederverkäufe überstiegen erstmals 3 Mrd. €: 429 Transaktionen für 3,2 Mrd. €, und der Durchschnittspreis einer Bestandswohnung stieg gleich um 1,6 Mio. auf 7,6 Mio. €.",
+   "Insgesamt gab es in Monaco im Jahr 493 Transaktionen für 5,9 Mrd. €. Makler erklären den Anstieg ganz einfach: Es gibt kein Land, kaum neue Häuser, und die Zahl derer, die im Fürstentum ohne Einkommenssteuer leben möchten, wird nicht kleiner."
+  ],
+  "b": [
+   "Quadratmeter im Schnitt: 57 569 €",
+   "Larvotto: über 70 000 €/m²",
+   "Wiederverkäufe: Rekord von 3,2 Mrd. €"
+  ],
+  "pl": "Larvotto",
+  "src": "Сколько стоит жильё в Монако: средняя новостройка — 40,8 млн €"
+ },
+ "mc-52": {
+  "t": "Villa von Philippe Starck auf Cap-Ferrat für 44,5 Mio. € verkauft",
+  "p": [
+   "Auf der Halbinsel Saint-Jean-Cap-Ferrat, zwischen Nizza und Monaco, wurde die Villa Alpha verkauft – ein modernistisches Haus mit 900 m², einem Poolpavillon und eigenem Meerzugang an der Bucht Les Flots Bleus.",
+   "Das Haus wurde vom Designer Philippe Starck komplett umgestaltet: Glas und Beton im kalifornischen Stil, einer der ersten Bauten dieser Art auf dem Kap. Der Verkaufspreis betrug 44,5 Mio. €. Die Namen von Verkäufer und Käufer wurden nicht bekanntgegeben, vermittelt hat die Agentur Douglas Elliman France-Monaco.",
+   "Cap-Ferrat bleibt eine der teuersten Adressen Europas. Den Rekord hält hier die Villa Les Cèdres, die frühere Residenz des belgischen Königs Leopold II.: Sie wurde seinerzeit für rund 200 Mio. € verkauft."
+  ],
+  "b": [
+   "44,5 Mio. €",
+   "900 m², Meerzugang",
+   "Umbau von Philippe Starck"
+  ],
+  "pl": "Saint-Jean-Cap-Ferrat",
+  "src": "Виллу Филиппа Старка на Кап-Ферра продали за 44,5 млн €"
+ },
+ "mc-53": {
+  "t": "Proteste in der Innenstadt von Nizza zur Eröffnung des Weihnachtsmarkts verboten",
+  "p": [
+   "Am Samstag, 28. November, verbot die Präfektur der Alpes-Maritimes Demonstrationen und Umzüge in einem Teil der Innenstadt von Nizza von 8 bis 21 Uhr. Betroffen waren die Place Masséna, die Avenue Jean-Médecin, ein Abschnitt der Promenade des Anglais und angrenzende Strassen.",
+   "Grund waren Aufrufe zu einer nicht bewilligten Aktion in den sozialen Medien sowie Ausschreitungen bei früheren Samstagsprotesten gegen steigende Preise: Eine Woche zuvor waren rund 550 Menschen auf die Strasse gegangen, ein Teil versuchte, in eine Sperrzone vorzudringen. Die Behörden wollten die Händler am Eröffnungstag des Weihnachtsmarkts auf der Place Masséna schützen.",
+   "Wer an einer verbotenen Aktion teilnimmt, riskiert eine Busse von 135 €, Organisatoren drohen bis zu sechs Monate Haft und 7 500 €. Am selben Tag fand in Nizza dennoch eine Demonstration gegen die hohen Lebenshaltungskosten und gegen Gewalt an Frauen statt, die Polizei nahm fünf Personen fest."
+  ],
+  "b": [
+   "Busse für Teilnehmende: 135 €",
+   "Organisatoren: bis zu 6 Monate und 7 500 €",
+   "5 Personen festgenommen"
+  ],
+  "pl": "Place Masséna",
+  "src": "В центре Ниццы запретили протесты на открытие рождественского рынка"
+ },
+ "mc-48": {
+  "t": "Bis 4. Dezember nachts gesperrt: Tunnel A500 und Zufahrt nach Monaco von der A8",
+  "p": [
+   "Von Montag, 30. November, bis Freitag, 4. Dezember, führt VINCI Autoroutes nachts Arbeiten auf der A8 und der A500 durch. In der Regel sind von 20.30 bis 5.30 Uhr der Monaco-Tunnel auf der A500, der Anschluss Monaco (Ausfahrt 56) und der Anschluss La Turbie – Laghet (Ausfahrt 57) gesperrt. In der ersten Nacht, am 30. November, ist der Tunnel Richtung A8 noch offen.",
+   "Umleitung: Auf die Autobahn und von der Autobahn über Roquebrune-Cap-Martin / Monaco-Est (Ausfahrt 58); nach Monaco und Nizza kann man über La Turbie hinunterfahren. Lastwagen werden über Nice-Est (Ausfahrt 55) geleitet.",
+   "Auch bei Nizza gibt es nächtliche Sperrungen: Die Auffahrten Saint-Laurent-du-Var und Villeneuve-Loubet sind bis 4. Dezember nachts von 21 bis 5 Uhr gesperrt, der Anschluss Nice-Nord vom 1. bis 4. Dezember. Wer spät vom Flughafen oder aus Italien kommt, sollte ein paar Minuten mehr einplanen."
+  ],
+  "b": [
+   "30. November – 4. Dezember, nachts von 20.30 bis 5.30 Uhr",
+   "Tunnel A500 und Ausfahrten 56 und 57 gesperrt",
+   "Umleitung über Ausfahrt 58 oder La Turbie"
+  ],
+  "pl": "Anschluss Monaco, A8",
+  "src": "До 4 декабря ночью закрыт туннель A500 и въезд в Монако с трассы A8"
+ },
+ "mc-47": {
+  "t": "Eine Terrasse in Mareterra kostet doppelt so viel wie anderswo in Monaco",
+  "p": [
+   "Die Mairie von Monaco hat die Tarife für Sommer- und Aussenterrassen von Cafés und Restaurants für 2027 festgelegt. Bürgermeister Georges Marsan unterzeichnete den Erlass am 18. November nach einer Abstimmung im Gemeinderat, die neuen Preise gelten ab 1. Januar.",
+   "Die teuerste Zone ist das neue Quartier Mareterra: 633 € pro Quadratmeter und Jahr für eine normale Terrasse (bisher 621 €) und bis zu 740 € für eine geschlossene. In der «ausserordentlichen» Zone – Avenue Princesse Grace, Promenade du Larvotto, Spélugues und Rue du Portier – kostet eine normale Terrasse 285 €, in den übrigen Strassen ab 124 €.",
+   "Umgerechnet kostet eine Terrasse von 50 m² ein Lokal in Mareterra rund 31 800 € pro Jahr, am Larvotto etwa 14 400 €, an einer gewöhnlichen Strasse etwa 6 400 €. Das ist einer der Gründe, warum der Kaffee an der Uferpromenade teurer ist als in La Condamine."
+  ],
+  "b": [
+   "Ab 1. Januar 2027",
+   "Mareterra: 633 €/m² pro Jahr",
+   "Gewöhnliche Strassen: ab 124 €/m²"
+  ],
+  "pl": "Mareterra",
+  "src": "Терраса в Мареттерре стоит вдвое дороже, чем где-либо ещё в Монако"
+ },
+ "mc-46": {
+  "t": "Monaco gewinnt 3:1 in Lyon und beendet die sieglose Serie in der Ligue 1",
+  "p": [
+   "Am Sonntagabend gewann Monaco auswärts in Lyon mit 3:1. Die Gastgeber gingen durch ein Tor von Keito Nakamura in Führung, doch dann glich Mathis Abline aus, Vanderson brachte das Team nach Vorlage von Takumi Minamino in Führung, und Folarin Balogun überlupfte in der Nachspielzeit den Torhüter.",
+   "Es ist der erste Ligasieg der Mannschaft von Filipe Luís seit dem 18. September: Zuvor war Monaco sechs Spiele in Folge sieglos geblieben. Ein Tor von Lyon durch Nicolás Tagliafico wurde aberkannt.",
+   "Das nächste Spiel findet zu Hause statt: Am Samstag, 5. Dezember, kommt Angers ins Stade Louis II."
+  ],
+  "b": [
+   "Lyon – Monaco 1:3",
+   "Tore: Abline, Vanderson, Balogun",
+   "Als Nächstes: Angers zu Hause, 5. Dezember"
+  ],
+  "pl": "Stade Louis II",
+  "src": "«Монако» обыграл «Лион» 3:1 и прервал серию без побед в Лиге 1"
+ },
+ "mc-45": {
+  "t": "Formel E in Monaco: Tickets für den E-Prix 2027 ab 9. Dezember im Verkauf",
+  "p": [
+   "Der Monaco E-Prix findet 2027 in einem neuen Format und mit den Autos der neuen Generation GEN4 statt. Am Samstag, 1. Mai, gibt es ein klassisches 40-Minuten-Rennen, am Sonntag, 2. Mai, feiert der kurze 25-Minuten-Sprint E-Prix Unleashed Premiere.",
+   "Derzeit läuft ein exklusiver Vorverkauf für Mitglieder des Automobile Club de Monaco und für alle, die 2024–2026 beim Rennen waren: 35 € für einen Tag und 56 € für zwei Tage. Der allgemeine Verkauf beginnt am 9. Dezember: 50 € pro Tag und 80 € für das Wochenende.",
+   "Für Studierende und unter 25-Jährige gibt es Ermässigung, Kinder unter 16 Jahren haben freien Eintritt. Tickets gibt es auf der offiziellen Website des Monaco E-Prix und an der Kasse des Clubs an der Rue Grimaldi 44. Die Vereinbarung über die Austragung des Rennens wurde bis 2031 verlängert."
+  ],
+  "b": [
+   "Rennen am 1. und 2. Mai 2027",
+   "Allgemeiner Verkauf ab 9. Dezember: 50 € / 80 €",
+   "Ermässigung bis 25, unter 16 gratis"
+  ],
+  "pl": "Automobile Club de Monaco",
+  "src": "Формула E в Монако: билеты на E-Prix 2027 поступят в продажу 9 декабря"
+ },
+ "mc-44": {
+  "t": "Acid Pauli spielt am 4. Dezember in Nizza: REF Session im Frigo 16",
+  "p": [
+   "Am Freitag, 4. Dezember, findet im Frigo 16 — einem Veranstaltungsort des städtischen Kulturzentrums Le 109 an der Route de Turin — die 18. Party der Reihe REF Sessions statt. Headliner ist der deutsche DJ und Produzent Acid Pauli, bekannt für House mit psychedelischen und experimentellen Elementen.",
+   "Beginn ist um 20:00 Uhr, Tickets gibt es online beim Veranstalter. Am Abend darauf, Samstag, 5. Dezember, spielt am selben Ort Dakeez — R&amp;B und Trap Soul mit Hip-Hop-Sound.",
+   "Ein guter Plan für den Freitag, wenn man elektronische Musik will, ohne nach Monte-Carlo zu fahren."
+  ],
+  "b": [
+   "Fr, 4. Dezember, ab 20:00 Uhr",
+   "Frigo 16, Le 109, Route de Turin",
+   "Sa, 5. Dezember: Dakeez"
+  ],
+  "w": "4. Dezember",
+  "pl": "Frigo 16, Le 109",
+  "src": "Acid Pauli играет в Ницце 4 декабря: REF Session во Frigo 16"
+ },
+ "mc-43": {
+  "t": "Afterwork mit Jazz, Soul und Funk in den Caves Bianchi am 9. und 10. Dezember",
+  "p": [
+   "Die Oper Nizza lädt nach Feierabend in die Caves Bianchi ein — alte Keller in der Altstadt an der Rue Raoul Bosio 7. Am Mittwoch, 9. Dezember, und Donnerstag, 10. Dezember, gibt es ab 18:00 Uhr Jazz, Soul und Funk: Es singen Valérie Orts und Cristina Greco mit Band.",
+   "Das Format: Livemusik in einem intimen Saal direkt nach der Arbeit, ideal, um Kollegen oder Freunde zu treffen. Plätze werden im Voraus über die Kasse der Oper Nizza reserviert."
+  ],
+  "b": [
+   "Mi 9. und Do 10. Dezember, 18:00 Uhr",
+   "Caves Bianchi, 7 rue Raoul Bosio",
+   "Reservation über die Oper Nizza"
+  ],
+  "w": "9.–10. Dezember",
+  "pl": "Caves Bianchi",
+  "src": "Афтерворк с джазом, соулом и фанком в Caves Bianchi 9 и 10 декабря"
+ },
+ "mc-42": {
+  "t": "Grigori Sokolow spielt am 17. Dezember in Monaco",
+  "p": [
+   "Am Donnerstag, 17. Dezember, tritt im Auditorium Rainier III am Boulevard Louis II Grigori Sokolow auf — einer der meistverehrten Pianisten der Welt, für dessen Soloabende das Publikum aus anderen Ländern anreist.",
+   "Beginn ist um 19:30 Uhr, das Konzert dauert rund zwei Stunden. Tickets für solche Abende in Monaco sind schnell weg, deshalb kauft man sie besser frühzeitig."
+  ],
+  "b": [
+   "Do, 17. Dezember, 19:30 Uhr",
+   "Auditorium Rainier III",
+   "Klavierabend"
+  ],
+  "w": "17. Dezember",
+  "pl": "Auditorium Rainier III",
+  "src": "Григорий Соколов играет в Монако 17 декабря"
+ },
+ "mc-41": {
+  "t": "Monaco – Angers im Stade Louis II am Samstag, 5. Dezember",
+  "p": [
+   "Nach einer Auswärtsserie in der Conference League kehrt Monaco in der französischen Meisterschaft nach Hause zurück: Am Samstag, 5. Dezember, empfängt das Team im Stade Louis II Angers. Anpfiff ist um 20:45 Uhr.",
+   "Punkte in der Ligue 1 braucht der Club derzeit am dringendsten: Im Europacup hat Monaco vier Spiele in Folge gewonnen, in der Meisterschaft sind die Resultate bisher bescheidener. Torhüter Lukáš Hrádecký sagte am Vortag offen, das Team brauche Siege und Punkte in der Liga."
+  ],
+  "b": [
+   "Sa, 5. Dezember, 20:45 Uhr",
+   "Stade Louis II, Fontvieille",
+   "Ligue 1"
+  ],
+  "w": "5. Dezember",
+  "pl": "Stade Louis II",
+  "src": "«Монако» — «Анже» на «Луи II» в субботу, 5 декабря"
+ },
+ "mc-40": {
+  "t": "Conference League: Monaco empfängt am 17. Dezember Lincoln Red Imps",
+  "p": [
+   "Europacup-Abend in Monaco am Donnerstag, 17. Dezember: Im Stade Louis II gastiert Lincoln Red Imps aus Gibraltar. Anpfiff ist um 21:00 Uhr.",
+   "Zuvor spielt Monaco am 10. Dezember auswärts bei Brighton und am 13. Dezember in der Meisterschaft in Rennes. Das Heimspiel gegen Lincoln ist also eine gute Gelegenheit, die Mannschaft vor den Feiertagen live zu sehen."
+  ],
+  "b": [
+   "Do, 17. Dezember, 21:00 Uhr",
+   "Stade Louis II",
+   "Davor: 10.12. Brighton (auswärts), 13.12. Rennes (auswärts)"
+  ],
+  "w": "17. Dezember",
+  "pl": "Stade Louis II",
+  "src": "Лига конференций: 17 декабря «Монако» принимает «Линкольн Ред Импс»"
+ },
+ "mc-39": {
+  "t": "«Der Nussknacker» mit Orchester im Palais Nikaïa am 17. Dezember",
+  "p": [
+   "Ein Klassiker vor Weihnachten: Am Donnerstag, 17. Dezember, zeigt das Palais Nikaïa Tschaikowskis Ballett «Der Nussknacker» in einer Inszenierung des Paris Ballet Theater, mit Live-Orchester.",
+   "Beginn ist um 20:00 Uhr. Tickets kosten 48 bis 69 Euro und sind über Ticketmaster erhältlich. Die Halle liegt am Boulevard du Mercantour 163 im Westen von Nizza – am bequemsten erreicht man sie mit dem Tram oder dem Auto."
+  ],
+  "b": [
+   "Do, 17. Dezember, 20:00 Uhr",
+   "Palais Nikaïa, 163 bd du Mercantour",
+   "Tickets 48–69 €"
+  ],
+  "w": "17. Dezember",
+  "pl": "Palais Nikaïa",
+  "src": "«Щелкунчик» с оркестром в Palais Nikaïa 17 декабря"
+ },
+ "mc-38": {
+  "t": "Ab Sommer 2027 gibt es einen Direktflug von Nizza nach Glasgow",
+  "p": [
+   "British Airways (über ihre Tochter BA CityFlyer) eröffnet eine saisonale Direktverbindung zwischen Nizza und Glasgow. Der erste Flug startet am Samstag, 15. Mai 2027, in Nizza und am Sonntag, 16. Mai, in Glasgow.",
+   "Geflogen wird einmal pro Woche in jede Richtung: ab Nizza samstags um 13:00 Uhr, ab Glasgow sonntags am Morgen. Die Saison dauert bis Anfang Oktober. Bisher musste man von der Côte d'Azur nach Schottland umsteigen."
+  ],
+  "b": [
+   "Ab Nizza: samstags, vom 15. Mai bis 2. Oktober 2027",
+   "Ab Glasgow: sonntags, ab 16. Mai",
+   "Flüge BA3296 / BA3297"
+  ],
+  "pl": "Flughafen Nizza",
+  "src": "Летом 2027-го из Ниццы можно будет улететь прямым рейсом в Глазго"
+ },
+ "mc-33": {
+  "t": "Praktikumsstipendium in Monaco jetzt online beantragen",
+  "p": [
+   "Seit dem 26. November wird der Antrag auf das staatliche Stipendium für Praktikanten über das Portal MonGuichet.mc eingereicht. Den neuen Dienst hat die Direktion für Bildung, Jugend und Sport (DENJS) zusammen mit der Abteilung für digitale Dienste lanciert.",
+   "Das Portal ist rund um die Uhr erreichbar. Das Formular lässt sich Schritt für Schritt ausfüllen, speichern und später fortsetzen, und vor dem Absenden kann man alles überprüfen. Danach sieht man dort, in welchem Stadium die Prüfung ist, kann fehlende Unterlagen nachreichen und die Zahlungen verfolgen: Diese erfolgen monatlich oder als Einmalbetrag am Ende des Praktikums.",
+   "Antragsberechtigt sind Personen unter 30 Jahren: Studierende und frische Absolventinnen und Absolventen, die derzeit keine bezahlte Arbeit haben. Die wichtigste Regel: Der Antrag muss vor Beginn des Praktikums eingereicht werden, sonst wird er nicht angenommen.",
+   "Wer lieber auf Papier einreicht, kann weiterhin ins Büro der DENJS an der Promenade Honoré II gehen und erhält eine offizielle Empfangsbestätigung. Die Höhe des Stipendiums wird in der Mitteilung nicht genannt."
+  ],
+  "b": [
+   "Online über MonGuichet.mc seit 26. November",
+   "Unter 30, Studierende und frische Absolventen",
+   "Antrag strikt vor Beginn des Praktikums"
+  ],
+  "pl": "DENJS, Promenade Honoré II",
+  "src": "Стипендию на стажировку в Монако теперь можно оформить онлайн"
+ }
+}

@@ -1,1 +1,50 @@
-{}
+{
+ "ch-1116": {
+  "t": "Geneva to prescribe cocaine to people addicted to crack",
+  "p": [
+   "The cantonal authorities have announced a pilot project described as the first in the world. Between 10 and 20 volunteers will be able to take part.",
+   "According to 20 Minuten, it is due to start in early 2027 and will run for one year. Patients will inhale pharmaceutical cocaine from e-cigarette cartridges under the supervision of specialists at Geneva University Hospitals.",
+   "According to RTS, costs are estimated at 130,000 francs, and each prescription requires a separate authorisation. The authorities stress that this is not a cocaine handout.",
+   "Do you support this experiment?<br>Yes<br>No"
+  ],
+  "b": [
+   "The cantonal authorities have announced a pilot project described as the first in the world.",
+   "Between 10 and 20 volunteers will be able to take part",
+   "According to 20 Minuten, the project is due to start in early 2027 and will run for one year."
+  ],
+  "src": "Женева начнёт выписывать кокаин людям с крэк-зависимостью"
+ },
+ "ch-1114": {
+  "t": "Switzerland rejects VAT increase to fund the 13th pension",
+  "p": [
+   "54.6% voted against additional funding for the 13th AHV pension payment, according to the Leewas projection.<br>The proposal was to raise the standard VAT rate from 8.1 to 8.5%.",
+   "This does not cancel the 13th pension itself. It will be paid out for the first time at the end of 2026, SRF reports. The money for 2026 and 2027 will come from the AHV fund.",
+   "The Mitte party's initiative against the \"marriage penalty\" in federal tax is being rejected by around 59%.",
+   "The relaxation of the war material export law is passing with 54.1% in favour. Under certain conditions it allows deliveries to 36 partner countries, including during armed conflicts.",
+   "The figures are provisional."
+  ],
+  "b": [
+   "54.6% voted against additional funding for the 13th AHV pension payment, according to the Leewas projection",
+   "The proposal was to raise the standard VAT rate from 8.1 to 8.5%",
+   "This does not cancel the 13th pension itself"
+  ],
+  "src": "Швейцария отклонила повышение НДС ради 13-й пенсии"
+ },
+ "ch-1113": {
+  "t": "Switzerland votes on four questions today",
+  "p": [
+   "The main question of the day concerns funding for the 13th AHV pension payment. The Federal Council and Parliament propose raising VAT from 8.1 to 8.5%. Food and medicines will not be affected; the increase is expected to bring in around 1.4 billion francs a year. The FDP is against it and is calling for reforms and savings.",
+   "The fireworks initiative proposes banning the sale and use of loud pyrotechnics by private individuals. Sparklers and fountains without bangs would remain allowed.",
+   "An amendment to the War Material Act would make it easier to export arms to 36 partner countries, including during conflicts. A referendum was launched against it.",
+   "The Mitte initiative wants to abolish the \"marriage tax\" in federal tax. In March, voters already approved individual taxation of spouses from 2032.",
+   "Polling stations close at 12:00, with first results in the afternoon.",
+   "How are you voting on fireworks?<br>For the ban<br>Against"
+  ],
+  "b": [
+   "The main question of the day concerns funding for the 13th AHV pension payment",
+   "The Federal Council and Parliament propose raising VAT from 8.1 to 8.5%",
+   "Food and medicines will not be affected; the increase is expected to bring in around 1.4 billion francs a year"
+  ],
+  "src": "Сегодня Швейцария голосует сразу по четырём вопросам"
+ }
+}

@@ -1,1 +1,49 @@
-{}
+{
+ "uk-218": {
+  "t": "La Grande-Bretagne cette nuit, 30 novembre",
+  "p": [
+   "À Londres, à 5h00, les lignes Circle et Hammersmith &amp; City étaient entièrement fermées en raison de travaux qui se prolongent. Les billets sont acceptés dans les bus.",
+   "En raison de la pluie, des alertes jaunes du Met Office sont en vigueur aujourd'hui sur une partie de l'Écosse, du pays de Galles et du nord de l'Angleterre. Dans le sud-ouest de l'Angleterre, à partir de midi.",
+   "À Wembley, une blanchisserie industrielle de Bell Lane East a pris feu dans la nuit ; environ 70 pompiers sont intervenus. Il n'y a pas de blessés ; des routes ont été fermées aux alentours et les habitants ont été invités à garder leurs fenêtres fermées.",
+   "À partir d'aujourd'hui, la loi Awaab est étendue au logement social en Angleterre. Le bailleur doit éliminer sous 24 heures les dangers urgents, notamment une installation électrique dangereuse ou un froid intense.",
+   "Le chancelier John Healey écrira dans les prochaines semaines aux bénéficiaires du versement de 100 £ de janvier pour leur conseiller d'envisager un tarif d'énergie fixe.",
+   "Si vous prenez les lignes Circle ou Hammersmith &amp; City, consultez TfL avant de partir et prévoyez du temps pour un détour."
+  ],
+  "b": [
+   "À Londres, à 5h00, les lignes Circle et Hammersmith &amp; City étaient entièrement fermées en raison de travaux qui se prolongent.",
+   "Les billets sont acceptés dans les bus",
+   "En raison de la pluie, des alertes jaunes du Met Office sont en vigueur aujourd'hui sur une partie de l'Écosse, du pays de Galles et du nord de l'Angleterre."
+  ],
+  "src": "Британия за ночь, 30 ноября"
+ },
+ "uk-217": {
+  "t": "Les abonnés de Netflix et Disney+ pourraient devoir payer la redevance de la BBC",
+  "p": [
+   "Selon le Sunday Times, le gouvernement prépare la plus grande réforme du financement de la BBC depuis 80 ans. Tous les abonnés à Netflix, Amazon Prime Video, Disney+, Discovery+, Paramount+, NOW ou HBO Max devraient payer la redevance, même s'ils ne regardent jamais la BBC.",
+   "La licence coûte actuellement 180 £ par an. C'est presque le double d'un abonnement annuel de base à Netflix ou Amazon Prime (environ 95 £). Selon le journal, YouTube et les réseaux sociaux ne seront pas concernés, pas plus que la radio de la BBC ou son site d'information.",
+   "La ministre de la Culture, Lisa Nandy, doit annoncer la réforme avant Noël. Le ministère de la Culture a indiqué à la BBC étudier différentes options, sans décision définitive à ce stade. Une pétition contre ce projet avait recueilli plus de 50 000 signatures dimanche matin.",
+   "Si vous ne regardez que des plateformes de streaming sans payer de licence, cela pourrait bientôt changer."
+  ],
+  "b": [
+   "Selon le Sunday Times, le gouvernement prépare la plus grande réforme du financement de la BBC depuis 80 ans",
+   "Tous les abonnés à Netflix, Amazon Prime Video, Disney+ et autres plateformes devraient payer la redevance",
+   "La licence coûte actuellement 180 £ par an"
+  ],
+  "src": "Подписчиков Netflix и Disney+ могут обязать платить за лицензию BBC"
+ },
+ "uk-216": {
+  "t": "Étudiants étrangers : il faut plus d'argent sur son compte pour le visa dès lundi",
+  "p": [
+   "À partir du 30 novembre, le Home Office relève le montant à justifier lors d'une demande de visa étudiant. C'est inscrit dans les modifications des règles d'immigration HC 584, publiées sur gov.uk.",
+   "Pour étudier à Londres, il faudra disposer de 1570 £ par mois au lieu de 1529 £, et dans le reste du Royaume-Uni de 1203 £ au lieu de 1171 £. Le calcul porte sur 9 mois maximum, soit 14 130 £ pour Londres et 10 827 £ pour les autres villes. C'est 369 £ et 288 £ de plus qu'aujourd'hui.",
+   "Les nouveaux montants s'appliquent à toutes les demandes déposées à partir du 30 novembre, y compris les prolongations depuis le territoire. Ceux qui ont déjà un visa n'ont rien à prouver de nouveau.",
+   "Les demandes déposées avant le 30 novembre seront examinées selon les anciennes règles. L'argent doit rester sur le compte au moins 28 jours consécutifs : mieux vaut donc prévoir une marge à l'avance."
+  ],
+  "b": [
+   "À partir du 30 novembre, le Home Office relève le montant à justifier lors d'une demande de visa étudiant",
+   "C'est inscrit dans les modifications des règles d'immigration HC 584, publiées sur gov.uk",
+   "uk"
+  ],
+  "src": "Иностранным студентам с понедельника нужно больше денег на счету для визы"
+ }
+}

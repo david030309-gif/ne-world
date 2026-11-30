@@ -1,1 +1,50 @@
-{}
+{
+ "ch-1116": {
+  "t": "Genève va prescrire de la cocaïne aux personnes dépendantes au crack",
+  "p": [
+   "Les autorités cantonales ont annoncé un projet pilote présenté comme une première mondiale. Entre 10 et 20 volontaires pourront y participer.",
+   "Selon 20 Minuten, le lancement est prévu début 2027 et le projet doit durer un an. Les patients inhaleront de la cocaïne pharmaceutique à partir de cartouches de cigarette électronique, sous la surveillance de spécialistes des Hôpitaux universitaires de Genève.",
+   "Selon la RTS, le coût est estimé à 130 000 francs, et chaque prescription nécessite une autorisation distincte. Les autorités soulignent qu'il ne s'agit pas d'une distribution de cocaïne.",
+   "Soutenez-vous une telle expérience ?<br>Oui<br>Non"
+  ],
+  "b": [
+   "Les autorités cantonales ont annoncé un projet pilote présenté comme une première mondiale.",
+   "Entre 10 et 20 volontaires pourront y participer",
+   "Selon 20 Minuten, le projet doit démarrer début 2027 et durer un an."
+  ],
+  "src": "Женева начнёт выписывать кокаин людям с крэк-зависимостью"
+ },
+ "ch-1114": {
+  "t": "La Suisse rejette la hausse de la TVA pour financer la 13e rente",
+  "p": [
+   "54,6% des votants se sont prononcés contre le financement supplémentaire de la 13e rente AVS, selon la projection de Leewas.<br>Il était proposé de relever le taux normal de TVA de 8,1 à 8,5%.",
+   "La 13e rente elle-même n'est pas supprimée pour autant. Elle sera versée pour la première fois fin 2026, écrit la SRF. L'argent pour 2026 et 2027 sera pris dans le fonds AVS.",
+   "L'initiative du Centre contre la « pénalisation du mariage » dans l'impôt fédéral direct est rejetée par environ 59%.",
+   "L'assouplissement de la loi sur le matériel de guerre passe avec 54,1% de oui. Il autorise, sous certaines conditions, les livraisons à 36 pays partenaires, y compris en période de conflit armé.",
+   "Les chiffres sont provisoires."
+  ],
+  "b": [
+   "54,6% des votants se sont prononcés contre le financement supplémentaire de la 13e rente AVS, selon la projection de Leewas",
+   "Il était proposé de relever le taux normal de TVA de 8,1 à 8,5%",
+   "La 13e rente elle-même n'est pas supprimée pour autant"
+  ],
+  "src": "Швейцария отклонила повышение НДС ради 13-й пенсии"
+ },
+ "ch-1113": {
+  "t": "La Suisse vote aujourd'hui sur quatre objets",
+  "p": [
+   "La grande question du jour porte sur le financement de la 13e rente AVS. Le Conseil fédéral et le Parlement proposent de relever la TVA de 8,1 à 8,5%. L'alimentation et les médicaments ne seront pas concernés ; la hausse devrait rapporter environ 1,4 milliard de francs par an. Le PLR s'y oppose et réclame des réformes et des économies.",
+   "L'initiative sur les feux d'artifice propose d'interdire aux particuliers la vente et l'utilisation d'engins pyrotechniques bruyants. Les cierges magiques et les fontaines sans détonation resteraient autorisés.",
+   "Une modification de la loi sur le matériel de guerre faciliterait l'exportation d'armes vers 36 pays partenaires, y compris en période de conflit. Un référendum a été lancé contre elle.",
+   "L'initiative du Centre veut supprimer la « pénalisation du mariage » dans l'impôt fédéral. En mars, les électeurs ont déjà approuvé l'imposition individuelle des époux à partir de 2032.",
+   "Les bureaux de vote ferment à 12h00, premiers résultats dans l'après-midi.",
+   "Comment votez-vous sur les feux d'artifice ?<br>Pour l'interdiction<br>Contre"
+  ],
+  "b": [
+   "La grande question du jour porte sur le financement de la 13e rente AVS",
+   "Le Conseil fédéral et le Parlement proposent de relever la TVA de 8,1 à 8,5%",
+   "L'alimentation et les médicaments ne seront pas concernés ; la hausse devrait rapporter environ 1,4 milliard de francs par an"
+  ],
+  "src": "Сегодня Швейцария голосует сразу по четырём вопросам"
+ }
+}

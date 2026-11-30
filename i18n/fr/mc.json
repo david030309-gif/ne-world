@@ -1,1 +1,258 @@
-{}
+{
+ "mc-49": {
+  "t": "Plaque d'immatriculation personnalisée : 10 000 € par lettre",
+  "p": [
+   "Monaco a lancé des plaques d'immatriculation personnalisées payantes. On peut choisir soi-même la combinaison, mais le format ne change pas : quatre caractères en bleu, dont au moins deux lettres.",
+   "Chaque lettre coûte 10 000 €, plus 2 500 € par an pour l'utilisation. Une plaque de quatre lettres comme JUJU revient à 42 500 € la première année. Les lettres I, K, O, W et Z sont exclues, et le service des immatriculations refusera les combinaisons qui ressemblent à d'autres séries, sont indécentes ou nuisent à l'image de la Principauté.",
+   "La plaque reste propriété de l'État : elle ne peut être ni vendue ni cédée à une autre personne. Le titulaire dispose de deux ans pour la poser sur un véhicule, et si la voiture est vendue, la plaque peut être transférée sur une nouvelle dans un délai de deux ans supplémentaires. Les Monégasques, les résidents et les sociétés immatriculées à Monaco peuvent en faire la demande, uniquement pour des voitures particulières."
+  ],
+  "b": [
+   "10 000 € par lettre",
+   "2 500 € par an",
+   "Voitures particulières uniquement"
+  ],
+  "pl": "Monaco",
+  "src": "Номер на машину по своему желанию: 10 000 € за каждую букву"
+ },
+ "mc-50": {
+  "t": "L'appartement le plus cher du monde se trouve à Monaco",
+  "p": [
+   "Le record mondial de l'immobilier résidentiel n'appartient ni à un château ni à une villa, mais à un appartement du nouveau quartier de Mareterra. Il a été acheté par Rinat Akhmetov, l'homme le plus riche d'Ukraine : selon Bloomberg, la transaction a eu lieu dès 2024 et a été révélée au printemps 2026.",
+   "L'appartement occupe cinq étages de la résidence Le Renzo : environ 2 500 m², 21 pièces, une piscine privée, un jacuzzi et au moins huit places de parking. Le prix avoisine 471 millions d'euros (environ 550 millions de dollars), plus que toute vente connue d'un logement individuel.",
+   "Selon les estimations du marché, le mètre carré à Mareterra dépasse 100 000 €, contre environ 50 000 à 57 000 € en moyenne à Monaco. La société d'Akhmetov, SCM, a confirmé investir dans le projet Le Renzo depuis le début."
+  ],
+  "b": [
+   "Environ 471 millions d'euros",
+   "5 étages, ~2 500 m²",
+   "Résidence Le Renzo, Mareterra"
+  ],
+  "pl": "Résidence Le Renzo, Mareterra",
+  "src": "Самая дорогая квартира в мире находится в Монако"
+ },
+ "mc-51": {
+  "t": "Combien coûte un logement à Monaco : 40,8 M€ en moyenne pour un appartement neuf",
+  "p": [
+   "L'IMSEE, l'institut monégasque de la statistique, a dressé le bilan du marché immobilier 2025, et les chiffres battent à nouveau des records. Le prix moyen d'un appartement neuf a augmenté de près de 12 % pour atteindre 40,8 millions d'euros. La moitié de ces ventes ont dépassé 21 millions d'euros.",
+   "Le quartier le plus cher est le Larvotto, où le mètre carré dépasse 70 000 €. La moyenne de la Principauté s'établit à 57 569 € le m². Les reventes ont dépassé pour la première fois 3 milliards d'euros : 429 transactions pour 3,2 milliards, et le prix moyen d'un appartement ancien a bondi de 1,6 million, à 7,6 millions d'euros.",
+   "Au total, Monaco a enregistré 493 transactions pour 5,9 milliards d'euros sur l'année. Les agents immobiliers expliquent simplement la hausse : il n'y a pas de terrain, peu de nouveaux immeubles, et les candidats à la vie dans une principauté sans impôt sur le revenu ne se font pas plus rares."
+  ],
+  "b": [
+   "Prix moyen au mètre carré : 57 569 €",
+   "Larvotto : plus de 70 000 €/m²",
+   "Reventes : record de 3,2 milliards d'euros"
+  ],
+  "pl": "Larvotto",
+  "src": "Сколько стоит жильё в Монако: средняя новостройка — 40,8 млн €"
+ },
+ "mc-52": {
+  "t": "La villa de Philippe Starck au Cap-Ferrat vendue 44,5 M€",
+  "p": [
+   "Sur la presqu'île de Saint-Jean-Cap-Ferrat, entre Nice et Monaco, la Villa Alpha a été vendue : une maison moderniste de 900 m² avec un pavillon de piscine et un accès privé à la mer dans l'anse des Flots Bleus.",
+   "La maison a été entièrement repensée par le designer Philippe Starck : verre et béton dans le style californien, l'une des premières constructions de ce type sur le cap. Le prix de vente s'élève à 44,5 millions d'euros. Les noms du vendeur et de l'acheteur ne sont pas divulgués ; la transaction a été menée par l'agence Douglas Elliman France-Monaco.",
+   "Le Cap-Ferrat reste l'une des adresses les plus chères d'Europe. Le record y est détenu par la Villa Les Cèdres, ancienne résidence du roi des Belges Léopold II, vendue en son temps environ 200 millions d'euros."
+  ],
+  "b": [
+   "44,5 millions d'euros",
+   "900 m², accès à la mer",
+   "Rénovation signée Philippe Starck"
+  ],
+  "pl": "Saint-Jean-Cap-Ferrat",
+  "src": "Виллу Филиппа Старка на Кап-Ферра продали за 44,5 млн €"
+ },
+ "mc-53": {
+  "t": "Manifestations interdites dans le centre de Nice pour l'ouverture du marché de Noël",
+  "p": [
+   "Le samedi 28 novembre, la préfecture des Alpes-Maritimes a interdit les manifestations et les cortèges dans une partie du centre de Nice de 8 h à 21 h. L'interdiction concernait la place Masséna, l'avenue Jean-Médecin, une portion de la promenade des Anglais et les rues voisines.",
+   "En cause : des appels à une action non déclarée sur les réseaux sociaux et des débordements lors des précédentes manifestations du samedi contre la hausse des prix. Une semaine plus tôt, environ 550 personnes étaient descendues dans la rue, et certaines avaient tenté de forcer l'accès à une zone fermée. Les autorités voulaient protéger les commerçants le jour de l'ouverture du marché de Noël place Masséna.",
+   "Participer à une manifestation interdite expose à une amende de 135 €, les organisateurs risquant jusqu'à six mois de prison et 7 500 €. Le même jour, une manifestation contre la vie chère et les violences faites aux femmes a malgré tout eu lieu à Nice ; la police a interpellé cinq personnes."
+  ],
+  "b": [
+   "Amende pour les participants : 135 €",
+   "Organisateurs : jusqu'à 6 mois et 7 500 €",
+   "5 personnes interpellées"
+  ],
+  "pl": "Place Masséna",
+  "src": "В центре Ниццы запретили протесты на открытие рождественского рынка"
+ },
+ "mc-48": {
+  "t": "Jusqu'au 4 décembre, le tunnel de l'A500 et l'accès à Monaco depuis l'A8 fermés la nuit",
+  "p": [
+   "Du lundi 30 novembre au vendredi 4 décembre, VINCI Autoroutes mène des travaux de nuit sur l'A8 et l'A500. En règle générale, de 20 h 30 à 5 h 30, le tunnel de Monaco sur l'A500, l'échangeur de Monaco (sortie 56) et l'échangeur de La Turbie – Laghet (sortie 57) sont fermés. La première nuit, le 30 novembre, le tunnel en direction de l'A8 reste ouvert.",
+   "Déviation : pour entrer sur l'autoroute ou en sortir, passer par Roquebrune-Cap-Martin / Monaco-Est (sortie 58) ; on peut descendre vers Monaco et Nice par La Turbie. Les poids lourds sont déviés par Nice-Est (sortie 55).",
+   "Près de Nice aussi, des fermetures nocturnes : les accès de Saint-Laurent-du-Var et de Villeneuve-Loubet sont fermés la nuit jusqu'au 4 décembre de 21 h à 5 h, l'échangeur de Nice-Nord du 1er au 4 décembre. Si vous rentrez tard de l'aéroport ou d'Italie, prévoyez quelques minutes de plus."
+  ],
+  "b": [
+   "Du 30 novembre au 4 décembre, la nuit de 20 h 30 à 5 h 30",
+   "Tunnel de l'A500 et sorties 56 et 57 fermés",
+   "Déviation par la sortie 58 ou La Turbie"
+  ],
+  "pl": "Échangeur de Monaco, A8",
+  "src": "До 4 декабря ночью закрыт туннель A500 и въезд в Монако с трассы A8"
+ },
+ "mc-47": {
+  "t": "Une terrasse à Mareterra coûte deux fois plus cher qu'ailleurs à Monaco",
+  "p": [
+   "La mairie de Monaco a fixé les tarifs 2027 des terrasses d'été et extérieures des cafés et restaurants. Le maire Georges Marsan a signé l'arrêté le 18 novembre après un vote du Conseil communal ; les nouveaux prix s'appliquent à partir du 1er janvier.",
+   "La zone la plus chère est le nouveau quartier de Mareterra : 633 € le mètre carré par an pour une terrasse ordinaire (contre 621 €) et jusqu'à 740 € pour une terrasse fermée. Dans la zone « exceptionnelle » — avenue Princesse-Grace, promenade du Larvotto, Spélugues et rue du Portier — une terrasse ordinaire coûte 285 €, et dans les autres rues à partir de 124 €.",
+   "Concrètement, une terrasse de 50 m² coûtera à un établissement environ 31 800 € par an à Mareterra, environ 14 400 € au Larvotto et environ 6 400 € dans une rue ordinaire. C'est l'une des raisons pour lesquelles le café en bord de mer coûte plus cher qu'à la Condamine."
+  ],
+  "b": [
+   "À partir du 1er janvier 2027",
+   "Mareterra : 633 €/m² par an",
+   "Rues ordinaires : à partir de 124 €/m²"
+  ],
+  "pl": "Mareterra",
+  "src": "Терраса в Мареттерре стоит вдвое дороже, чем где-либо ещё в Монако"
+ },
+ "mc-46": {
+  "t": "Monaco s'impose 3-1 à Lyon et met fin à sa série sans victoire en Ligue 1",
+  "p": [
+   "Dimanche soir, Monaco s'est imposé 3-1 sur la pelouse de Lyon. Les Lyonnais ont ouvert le score par Keito Nakamura, mais Mathis Abline a ensuite égalisé, Vanderson a donné l'avantage à son équipe sur une passe de Takumi Minamino, et Folarin Balogun a lobé le gardien dans le temps additionnel.",
+   "C'est la première victoire en championnat de l'équipe de Filipe Luís depuis le 18 septembre : Monaco restait sur six matchs consécutifs sans victoire. Un but lyonnais inscrit par Nicolás Tagliafico a été refusé.",
+   "Le prochain match se joue à domicile : samedi 5 décembre, Angers se déplace au stade Louis-II."
+  ],
+  "b": [
+   "Lyon – Monaco 1-3",
+   "Buts : Abline, Vanderson, Balogun",
+   "Prochain match : Angers à domicile, le 5 décembre"
+  ],
+  "pl": "Stade Louis-II",
+  "src": "«Монако» обыграл «Лион» 3:1 и прервал серию без побед в Лиге 1"
+ },
+ "mc-45": {
+  "t": "Formule E à Monaco : la billetterie de l'E-Prix 2027 ouvre le 9 décembre",
+  "p": [
+   "En 2027, le Monaco E-Prix adoptera un nouveau format avec les monoplaces de nouvelle génération GEN4. Le samedi 1er mai, une course classique de 40 minutes ; le dimanche 2 mai, les débuts d'un sprint court de 25 minutes, l'E-Prix Unleashed.",
+   "Une prévente réservée est en cours pour les membres de l'Automobile Club de Monaco et les spectateurs des éditions 2024 à 2026 : 35 € la journée et 56 € les deux jours. La vente générale ouvrira le 9 décembre : 50 € la journée et 80 € le week-end.",
+   "Les étudiants et les moins de 25 ans bénéficient d'une réduction, l'entrée est gratuite pour les enfants de moins de 16 ans. Les billets sont en vente sur le site officiel du Monaco E-Prix et à la billetterie du club, 44 rue Grimaldi. L'accord d'organisation de la course a été prolongé jusqu'en 2031."
+  ],
+  "b": [
+   "Courses les 1er et 2 mai 2027",
+   "Vente générale dès le 9 décembre : 50 € / 80 €",
+   "Réductions pour les moins de 25 ans, gratuit pour les moins de 16 ans"
+  ],
+  "pl": "Automobile Club de Monaco",
+  "src": "Формула E в Монако: билеты на E-Prix 2027 поступят в продажу 9 декабря"
+ },
+ "mc-44": {
+  "t": "Acid Pauli joue à Nice le 4 décembre : REF Session au Frigo 16",
+  "p": [
+   "Le vendredi 4 décembre, le Frigo 16 — salle du centre culturel municipal Le 109, route de Turin — accueille la 18e soirée de la série REF Sessions. En tête d'affiche, le DJ et producteur allemand Acid Pauli, connu pour une house aux accents psychédéliques et expérimentaux.",
+   "Début à 20h00, billets en vente en ligne auprès de l'organisateur. Le lendemain soir, samedi 5 décembre, c'est Dakeez qui joue au même endroit : R&amp;B et trap soul aux sonorités hip-hop.",
+   "Une bonne idée pour le vendredi si l'on veut de l'électro sans aller jusqu'à Monte-Carlo."
+  ],
+  "b": [
+   "Ven. 4 décembre, dès 20h00",
+   "Frigo 16, Le 109, route de Turin",
+   "Sam. 5 décembre : Dakeez"
+  ],
+  "w": "4 décembre",
+  "pl": "Frigo 16, Le 109",
+  "src": "Acid Pauli играет в Ницце 4 декабря: REF Session во Frigo 16"
+ },
+ "mc-43": {
+  "t": "Afterwork jazz, soul et funk aux Caves Bianchi les 9 et 10 décembre",
+  "p": [
+   "L'Opéra de Nice donne rendez-vous après le travail aux Caves Bianchi, d'anciennes caves du Vieux-Nice au 7 rue Raoul Bosio. Le mercredi 9 et le jeudi 10 décembre, dès 18h00, place au jazz, à la soul et au funk avec Valérie Orts et Cristina Greco accompagnées de leur groupe.",
+   "Le principe : de la musique live dans une salle intimiste juste après la journée de travail, idéal pour retrouver collègues ou amis. Les places se réservent à l'avance auprès de la billetterie de l'Opéra de Nice."
+  ],
+  "b": [
+   "Mer. 9 et jeu. 10 décembre, 18h00",
+   "Caves Bianchi, 7 rue Raoul Bosio",
+   "Réservation auprès de l'Opéra de Nice"
+  ],
+  "w": "9–10 décembre",
+  "pl": "Caves Bianchi",
+  "src": "Афтерворк с джазом, соулом и фанком в Caves Bianchi 9 и 10 декабря"
+ },
+ "mc-42": {
+  "t": "Grigory Sokolov en concert à Monaco le 17 décembre",
+  "p": [
+   "Le jeudi 17 décembre, l'Auditorium Rainier III, boulevard Louis-II, accueille Grigory Sokolov, l'un des pianistes les plus vénérés au monde, dont les récitals attirent un public venu d'autres pays.",
+   "Début à 19h30, le concert dure environ deux heures. À Monaco, les billets pour ce type de soirée partent vite : mieux vaut les acheter à l'avance."
+  ],
+  "b": [
+   "Jeu. 17 décembre, 19h30",
+   "Auditorium Rainier III",
+   "Récital de piano"
+  ],
+  "w": "17 décembre",
+  "pl": "Auditorium Rainier III",
+  "src": "Григорий Соколов играет в Монако 17 декабря"
+ },
+ "mc-41": {
+  "t": "Monaco – Angers au stade Louis-II, samedi 5 décembre",
+  "p": [
+   "Après une série de déplacements en Ligue Conférence, Monaco retrouve son public en championnat de France : le samedi 5 décembre, l'équipe reçoit Angers au stade Louis-II. Coup d'envoi à 20h45.",
+   "Ce sont les points en Ligue 1 dont le club a le plus besoin en ce moment : en Coupe d'Europe, Monaco a gagné quatre matchs d'affilée, mais en championnat les résultats sont jusqu'ici plus modestes. Le gardien Lukáš Hrádecký a dit franchement la veille que l'équipe avait besoin de victoires et de points en championnat."
+  ],
+  "b": [
+   "Sam. 5 décembre, 20h45",
+   "Stade Louis-II, Fontvieille",
+   "Ligue 1"
+  ],
+  "w": "5 décembre",
+  "pl": "Stade Louis-II",
+  "src": "«Монако» — «Анже» на «Луи II» в субботу, 5 декабря"
+ },
+ "mc-40": {
+  "t": "Ligue Conference : Monaco reçoit Lincoln Red Imps le 17 décembre",
+  "p": [
+   "Soirée de Coupe d'Europe à Monaco le jeudi 17 décembre : les Gibraltariens de Lincoln Red Imps se déplacent au stade Louis-II. Coup d'envoi à 21h00.",
+   "Auparavant, Monaco jouera à Brighton le 10 décembre, puis à Rennes en championnat le 13 décembre. Le match à domicile contre Lincoln est donc une bonne occasion de voir l'équipe en vrai avant les fêtes."
+  ],
+  "b": [
+   "Jeu. 17 décembre, 21h00",
+   "Stade Louis-II",
+   "Avant cela : 10.12 Brighton (extérieur), 13.12 Rennes (extérieur)"
+  ],
+  "w": "17 décembre",
+  "pl": "Stade Louis-II",
+  "src": "Лига конференций: 17 декабря «Монако» принимает «Линкольн Ред Импс»"
+ },
+ "mc-39": {
+  "t": "« Casse-Noisette » avec orchestre au Palais Nikaïa le 17 décembre",
+  "p": [
+   "Un classique avant Noël : le jeudi 17 décembre, le Palais Nikaïa présente le ballet de Tchaïkovski « Casse-Noisette », dans une production du Paris Ballet Theater, avec orchestre live.",
+   "Début à 20h00. Les billets coûtent de 48 à 69 euros et sont en vente sur Ticketmaster. La salle se trouve au 163, boulevard du Mercantour, dans l'ouest de Nice ; le plus simple est d'y aller en tram ou en voiture."
+  ],
+  "b": [
+   "Jeu. 17 décembre, 20h00",
+   "Palais Nikaïa, 163 bd du Mercantour",
+   "Billets de 48 à 69 €"
+  ],
+  "w": "17 décembre",
+  "pl": "Palais Nikaïa",
+  "src": "«Щелкунчик» с оркестром в Palais Nikaïa 17 декабря"
+ },
+ "mc-38": {
+  "t": "Dès l'été 2027, un vol direct Nice–Glasgow",
+  "p": [
+   "British Airways (via sa filiale BA CityFlyer) lance une liaison saisonnière directe entre Nice et Glasgow. Le premier vol partira de Nice le samedi 15 mai 2027, et de Glasgow le dimanche 16 mai.",
+   "Il y aura un vol par semaine dans chaque sens : au départ de Nice le samedi à 13h00, au départ de Glasgow le dimanche matin. La saison durera jusqu'à début octobre. Jusqu'ici, rejoindre l'Écosse depuis la Côte d'Azur imposait une correspondance."
+  ],
+  "b": [
+   "Au départ de Nice : le samedi, du 15 mai au 2 octobre 2027",
+   "Au départ de Glasgow : le dimanche, à partir du 16 mai",
+   "Vols BA3296 / BA3297"
+  ],
+  "pl": "Aéroport de Nice",
+  "src": "Летом 2027-го из Ниццы можно будет улететь прямым рейсом в Глазго"
+ },
+ "mc-33": {
+  "t": "Monaco : la bourse de stage se demande désormais en ligne",
+  "p": [
+   "Depuis le 26 novembre, la demande de bourse publique de stage se dépose sur le portail MonGuichet.mc. Le nouveau service a été lancé par la Direction de l'Éducation nationale, de la Jeunesse et des Sports (DENJS) avec le service du numérique.",
+   "Le portail est accessible 24 heures sur 24. On peut remplir le formulaire étape par étape, l'enregistrer et y revenir plus tard, puis tout vérifier avant l'envoi. On y suit ensuite l'avancement du dossier, on peut ajouter des pièces manquantes et suivre les versements : ils sont effectués chaque mois ou en une seule fois à la fin du stage.",
+   "Peuvent postuler les moins de 30 ans : étudiants et jeunes diplômés sans emploi rémunéré actuellement. Règle essentielle : la demande doit être envoyée avant le début du stage, faute de quoi elle ne sera pas acceptée.",
+   "Ceux qui préfèrent le papier peuvent toujours se rendre au bureau de la DENJS, Promenade Honoré II, et obtenir un récépissé officiel. Le montant de la bourse n'est pas précisé dans l'annonce."
+  ],
+  "b": [
+   "En ligne sur MonGuichet.mc depuis le 26 novembre",
+   "Moins de 30 ans, étudiants et jeunes diplômés",
+   "Demande obligatoirement avant le début du stage"
+  ],
+  "pl": "DENJS, Promenade Honoré II",
+  "src": "Стипендию на стажировку в Монако теперь можно оформить онлайн"
+ }
+}

@@ -1,1 +1,49 @@
-{}
+{
+ "uk-218": {
+  "t": "Britain overnight, 30 November",
+  "p": [
+   "In London at 5:00 the Circle and Hammersmith &amp; City lines were completely closed because of overrunning engineering works. Tickets are being accepted on buses.",
+   "Because of rain, Met Office yellow warnings are in force today for parts of Scotland, Wales and northern England. In south-west England from midday.",
+   "In Wembley, a commercial laundry on Bell Lane East caught fire overnight, with around 70 firefighters at the scene. No one was hurt; nearby roads were closed and residents were asked to keep their windows shut.",
+   "From today Awaab's Law is being extended in social housing in England. Landlords must fix emergency hazards, including dangerous wiring or severe cold, within 24 hours.",
+   "Chancellor John Healey will write in the coming weeks to recipients of the £100 January payment, advising them to consider a fixed energy tariff.",
+   "If you travel on the Circle or Hammersmith &amp; City lines, check TfL before you leave and allow time for a detour."
+  ],
+  "b": [
+   "In London at 5:00 the Circle and Hammersmith &amp; City lines were completely closed because of overrunning engineering works.",
+   "Tickets are being accepted on buses",
+   "Because of rain, Met Office yellow warnings are in force today for parts of Scotland, Wales and northern England."
+  ],
+  "src": "Британия за ночь, 30 ноября"
+ },
+ "uk-217": {
+  "t": "Netflix and Disney+ subscribers could be made to pay the BBC licence fee",
+  "p": [
+   "According to the Sunday Times, the government is preparing the biggest reform of BBC funding in 80 years. Everyone subscribed to Netflix, Amazon Prime Video, Disney+, Discovery+, Paramount+, NOW or HBO Max would have to pay the licence fee, even if they never watch the BBC.",
+   "A licence currently costs £180 a year. That is almost twice the price of a basic annual Netflix or Amazon Prime subscription (around £95). According to the paper, YouTube and social media will not be covered by the fee, nor will BBC radio or its news website.",
+   "Culture Secretary Lisa Nandy is due to announce the reform before Christmas. The culture department told the BBC it is considering various options but no final decisions have been made. A petition against the plans had gathered more than 50,000 signatures by Sunday morning.",
+   "If you only watch streaming services and don't pay for a licence, that could soon change."
+  ],
+  "b": [
+   "According to the Sunday Times, the government is preparing the biggest reform of BBC funding in 80 years",
+   "Everyone subscribed to Netflix, Amazon Prime Video, Disney+ and other streamers would have to pay the licence fee",
+   "A licence currently costs £180 a year"
+  ],
+  "src": "Подписчиков Netflix и Disney+ могут обязать платить за лицензию BBC"
+ },
+ "uk-216": {
+  "t": "International students need more money in the bank for a visa from Monday",
+  "p": [
+   "From 30 November the Home Office is raising the amount you must show when applying for a student visa. This is set out in the HC 584 statement of changes to the Immigration Rules, published on gov.uk.",
+   "To study in London you will need £1,570 a month instead of £1,529, and elsewhere in the UK £1,203 instead of £1,171. The calculation covers up to 9 months, i.e. £14,130 for London and £10,827 for other cities. That is £369 and £288 more than now.",
+   "The new amounts apply to everyone applying from 30 November, including in-country extensions. Those who already have a visa do not need to prove anything again.",
+   "Applications submitted before 30 November will be assessed under the old rules. The money must be held in the account for at least 28 consecutive days, so it is best to build in a buffer in advance."
+  ],
+  "b": [
+   "From 30 November the Home Office is raising the amount you must show when applying for a student visa",
+   "This is set out in the HC 584 statement of changes to the Immigration Rules, published on gov.uk",
+   "uk"
+  ],
+  "src": "Иностранным студентам с понедельника нужно больше денег на счету для визы"
+ }
+}
