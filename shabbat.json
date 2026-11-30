@@ -2,7 +2,7 @@
  "il": [
   {
    "views": 0,
-   "img": null,
+   "img": "img/il/il-1.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -32,11 +32,17 @@
     34.7895
    ],
    "place": "Кирья, Тель-Авив",
-   "tg": "https://www.timesofisrael.com/liveblog_entry/likud-yashar-say-netanyahu-eisenkot-talks-were-businesslike-no-breakthrough-reported-or-further-meetings-planned/"
+   "tg": "https://www.timesofisrael.com/liveblog_entry/likud-yashar-say-netanyahu-eisenkot-talks-were-businesslike-no-breakthrough-reported-or-further-meetings-planned/",
+   "credit": {
+    "by": "Chenspec",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Marganit_Tower_in_Kirya,_Tel_Aviv-Yafo_March_2024_28.jpg",
+    "file": "File:Marganit Tower in Kirya, Tel Aviv-Yafo March 2024 28.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/il/il-2.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -65,7 +71,13 @@
     34.284
    ],
    "place": "Сектор Газа",
-   "tg": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html"
+   "tg": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html",
+   "credit": {
+    "by": "Rakoon",
+    "lic": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:20180306-101516-prime-minister-office-jerusalem-kiryat-haleom-march-2018.jpg",
+    "file": "File:20180306-101516-prime-minister-office-jerusalem-kiryat-haleom-march-2018.jpg"
+   }
   },
   {
    "views": 0,
@@ -226,7 +238,7 @@
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/il/il-7.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -255,7 +267,13 @@
     35.2033
    ],
    "place": "Центральная автостанция, Иерусалим",
-   "tg": "https://en.globes.co.il/en/article-jerusalem-light-rail-green-line-to-launch-friday-1001552733"
+   "tg": "https://en.globes.co.il/en/article-jerusalem-light-rail-green-line-to-launch-friday-1001552733",
+   "credit": {
+    "by": "Maor X",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Storm_Elpis_in_Jerusalem_-_January_26,_2022_-_Machane_Yehuda_Light_Rail_station.jpg",
+    "file": "File:Storm Elpis in Jerusalem - January 26, 2022 - Machane Yehuda Light Rail station.jpg"
+   }
   },
   {
    "views": 0,
