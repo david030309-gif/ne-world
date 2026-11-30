@@ -26,6 +26,39 @@ export default {
       ctx.waitUntil(cache.put(key, new Response(buf.slice(0), { headers: { 'content-type': 'application/octet-stream', 'Cache-Control': 'public, max-age=15' } })));
       return new Response(buf, { headers: { ...cors, 'content-type': 'application/octet-stream', 'x-ne-live': 'fresh' } });
     }
+    // Israel trains, live positions: open data of the Israeli Ministry of Transport (SIRI) as republished by the
+    // Open Bus project of Hasadna (open-bus-stride-api.hasadna.org.il, no key). Only Israel Railways (operator 2),
+    // newest position per train, line names from the same API. Cached 30 s, so Hasadna sees at most 2 requests a minute.
+    if (url.searchParams.get('t') === 'iltrains') {
+      const cache = caches.default, key = new Request('https://ne-live.cache/il-trains');
+      const hit = await cache.match(key);
+      if (hit) return new Response(hit.body, { headers: { ...cors, 'content-type': 'application/json', 'x-ne-live': 'cache' } });
+      const B = 'https://open-bus-stride-api.hasadna.org.il', H = { 'User-Agent': 'Ne Globus live relay (ne-world.david030309.workers.dev)' };
+      const now = Date.now(), from = new Date(now - 90e3).toISOString();
+      const r = await fetch(`${B}/siri_vehicle_locations/list?limit=6000&recorded_at_time_from=${encodeURIComponent(from)}`, { headers: H });
+      if (!r.ok) return new Response('stride ' + r.status, { status: 502, headers: cors });
+      const all = await r.json(), last = {};
+      for (const v of all) {
+        if (v.siri_route__operator_ref !== 2 || v.lat == null) continue;
+        const t = Date.parse(v.recorded_at_time); if (!(t > now - 6 * 60e3 && t < now + 6e5)) continue;
+        const id = v.siri_ride__vehicle_ref || v.siri_ride__journey_ref || String(v.id);
+        if (!last[id] || Date.parse(last[id].recorded_at_time) < t) last[id] = v;
+      }
+      // line names (Hebrew «from<->to»), cached for 6 hours
+      const nkey = new Request('https://ne-live.cache/il-train-lines'); let names = {};
+      const nh = await cache.match(nkey);
+      if (nh) names = await nh.json(); else {
+        try { const d = new Date(now).toISOString().slice(0, 10);
+          const g = await (await fetch(`${B}/gtfs_routes/list?limit=1000&operator_refs=2&date_from=${d}&date_to=${d}`, { headers: H })).json();
+          for (const x of g) names[x.line_ref] = x.route_long_name || '';
+          ctx.waitUntil(cache.put(nkey, new Response(JSON.stringify(names), { headers: { 'content-type': 'application/json', 'Cache-Control': 'public, max-age=21600' } })));
+        } catch (e) {}
+      }
+      const out = JSON.stringify({ at: new Date(now).toISOString(), v: Object.entries(last).map(([id, v]) => ({
+        id, lat: +v.lat.toFixed(5), lng: +v.lon.toFixed(5), b: v.bearing, s: v.velocity, at: v.recorded_at_time, l: names[v.siri_route__line_ref] || '' })) });
+      ctx.waitUntil(cache.put(key, new Response(out, { headers: { 'content-type': 'application/json', 'Cache-Control': 'public, max-age=30' } })));
+      return new Response(out, { headers: { ...cors, 'content-type': 'application/json', 'x-ne-live': 'fresh' } });
+    }
     const channel = url.searchParams.get('c') || '';
     if (!CHANNELS.includes(channel)) {
       // Deployed together with the site (wrangler.jsonc): everything that is not a relay request is the site itself.

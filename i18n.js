@@ -124,6 +124,11 @@ const W=`Главная|Top stories|Top|À la une
 Здесь пока пусто.|Nothing here yet.|Hier ist noch nichts.|Rien pour l'instant.
 Лазурка Live|Riviera Live|Riviera Live|Riviera Live
 Израиль Live|Israel Live|Israel Live|Israel Live
+Поезда live|Trains live|Züge live|Trains en direct
+Поезд live|Live train|Zug live|Train en direct
+Железная дорога|Railway|Eisenbahn|Chemin de fer
+Лёгкое метро|Light rail|Stadtbahn|Métro léger
+Поезд Israel Railways|Israel Railways train|Zug der Israel Railways|Train Israel Railways
 Землетрясения|Earthquakes|Erdbeben|Séismes
 Землетрясения за 30 дней|Earthquakes in the last 30 days|Erdbeben der letzten 30 Tage|Séismes des 30 derniers jours
 Землетрясение M2+ за 30 дней|Earthquake M2+ in 30 days|Erdbeben M2+ in 30 Tagen|Séisme M2+ en 30 jours

@@ -219,3 +219,4 @@
 - Новости Ne Shabbat больше не публикуются сами. Claude дважды в день присылает в чат подборку; Давид пишет «публикуй», и только тогда новости попадают на сайт. Порядок — в `docs/PUBLISH.md`.
 - Ne Lazurka остаётся как есть: её задача работает на другом компьютере Давида («компьютер B»). Ne Shabbat — на этом.
 - 30.11.2026 (David): Israel got a map, «Израиль Live» (#il-map): news pins, weather in 6 cities, both seas, air/UV, Shabbat times, earthquakes (USGS), light rail lines (OSM). No sources that need registration.
+- 01.12.2026 (David: «без регистрации»): Israel map shows trains live from the Ministry of Transport data via Hasadna Open Bus (through our Cloudflare worker, ?t=iltrains, 30 s cache) plus the rail network from OSM. Official SIRI access (registration with the National Public Transport Authority) stays an option for later.

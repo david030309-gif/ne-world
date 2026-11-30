@@ -742,13 +742,32 @@ function loadQuakes(){if(ilQuakes)return Promise.resolve(ilQuakes);
  const st=new Date(Date.now()-30*864e5).toISOString().slice(0,10);
  return fetch(`https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=${st}&minlatitude=29&maxlatitude=33.6&minlongitude=33.8&maxlongitude=36.4&minmagnitude=2&orderby=time`)
   .then(r=>r.json()).then(j=>ilQuakes=(j.features||[]).map(f=>({m:f.properties.mag,t:f.properties.time,ll:[f.geometry.coordinates[1],f.geometry.coordinates[0]],d:f.geometry.coordinates[2]}))).catch(()=>ilQuakes=[])}
-function loadRail(){return fetch('map/il-rail.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{lines:[]}).then(j=>j.lines||[]).catch(()=>[])}
+function loadRail(){return fetch('map/il-rail.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}))}
+
+// --- Israel trains live (Ministry of Transport SIRI via Hasadna Open Bus, through our Cloudflare relay ?t=iltrains, every 30 s) ---
+const HECITY={'נהריה':'Нагария','עכו':'Акко','חיפה':'Хайфа','קריית מוצקין':'Кирьят-Моцкин','קריית חיים':'Кирьят-Хаим','כרמיאל':'Кармиэль','בית שאן':'Бейт-Шеан','עפולה':'Афула','יקנעם עילית':'Йокнеам','מגדל העמק':'Мигдаль-ха-Эмек','בנימינה':'Биньямина','בנימינה-גבעת עדה':'Биньямина','חדרה':'Хадера','קיסריה':'Кейсария','נתניה':'Нетания','הרצליה':'Герцлия','רעננה':'Раанана','כפר סבא':'Кфар-Саба','הוד השרון':'Ход-ха-Шарон','ראש העין':'Рош-ха-Аин','פתח תקווה':'Петах-Тиква','בני ברק':'Бней-Брак','תל אביב יפו':'Тель-Авив','תל אביב -יפו':'Тель-Авив','תל אביב':'Тель-Авив','חולון':'Холон','בת ים':'Бат-Ям','ראשון לציון':'Ришон-ле-Цион','לוד':'Лод','רמלה':'Рамла','מודיעין מכבים רעות':'Модиин','מודיעין':'Модиин','נמל תעופה בן גוריון':'аэропорт Бен-Гурион','ירושלים':'Иерусалим','בית שמש':'Бейт-Шемеш','רחובות':'Реховот','יבנה':'Явне','אשדוד':'Ашдод','אשקלון':'Ашкелон','שדרות':'Сдерот','נתיבות':'Нетивот','אופקים':'Офаким','קריית גת':'Кирьят-Гат','באר שבע':'Беэр-Шева','דימונה':'Димона','להבים':'Лехавим','כפר יהושע':'Кфар-Иешуа','נצרת עילית':'Ноф-ха-Галиль','ערד':'Арад'};
+function heTo(l){if(!l)return '';const to=(l.split('<->')[1]||l).trim();const city=to.split('-').pop().trim();return HECITY[city]||HECITY[to]||city}
+let ilTr=null,ilTrOn=true,ilTrTimer=null;
+function ilTrains(m){
+ const relay=(localStorage.getItem('nwRelay')||LIVE_RELAY||'').replace(/\/?$/,'/');
+ const tick=()=>{if(ilMap!==m||!document.getElementById('lmap')){clearInterval(ilTrTimer);ilTrTimer=null;return}
+  if(!ilTrOn||!relay||document.hidden)return;
+  fetch(relay+'?t=iltrains').then(r=>r.ok?r.json():Promise.reject()).then(j=>{if(ilMap!==m)return;
+   if(ilTr)ilTr.remove();ilTr=L.layerGroup().addTo(m);
+   const tm=x=>DTF('ru-RU',{timeZone:'Asia/Jerusalem',hour:'2-digit',minute:'2-digit'}).format(new Date(x));
+   (j.v||[]).forEach(v=>{const to=heTo(v.l);
+    L.marker([v.lat,v.lng],{icon:L.divIcon({className:'lic',html:`<span class="ltrain" style="--r:${(v.b||0)}deg"><i></i></span>`,iconSize:null}),zIndexOffset:700,title:to?'Поезд → '+to:'Поезд'})
+     .bindPopup(`<div class="lpop"><small style="color:#5aa9ff">Поезд Israel Railways</small><b>${to?'→ '+esc(to):'Поезд'}</b><span>${v.s!=null?`${Math.round(v.s)} км/ч · `:''}положение на ${tm(v.at)}</span><span>Данные Минтранса Израиля через Open Bus (Ха-Садна), задержка 1–2 мин</span></div>`,{maxWidth:250}).addTo(ilTr)});
+   const n=$('#iltn');if(n){const shb=/^Сейчас шаббат/.test(shabbatLine());n.textContent=j.v&&j.v.length?`· ${j.v.length}`:shb?'· шаббат, не ходят':'· сейчас нет'}})
+  .catch(()=>{const n=$('#iltn');if(n)n.textContent='· нет данных'})};
+ const bt=$('#iltr');if(bt)bt.onclick=()=>{ilTrOn=!ilTrOn;bt.classList.toggle('on',ilTrOn);if(!ilTrOn&&ilTr){ilTr.remove();ilTr=null;$('#iltn').textContent=''}else tick()};
+ clearInterval(ilTrTimer);tick();ilTrTimer=setInterval(tick,3e4)}
 function renderMapIL(){const news=ilPins();
  $('#feed').innerHTML=`<section class="mapv mcmapv ilmapv">
   <div class="mapcard"><div class="mhead"><b>Израиль Live</b><span class="mlive"><i class="live"></i><span class="ilwx">${ilWxLine()}</span></span></div>
    <div class="mcfl">${Object.keys(ILF).map(k=>`<button class="${k===ilf?'on':''}" data-ilf="${k}">${k}</button>`).join('')}</div>
-   <div class="lwrap"><div class="lmap" id="lmap"></div><div class="ljump"><button data-ilj="all" class="on">Израиль</button><button data-ilj="ta">Тель-Авив</button><button data-ilj="jer">Иерусалим</button><button data-ilj="haifa">Хайфа</button></div><button class="ltr on" id="ilq">Землетрясения <b id="ilqn"></b></button></div>
-   <div class="mleg">${Object.entries(IL_COL).map(([k,c])=>`<span><i style="background:${c}"></i>${k}</span>`).join('')}<span><i style="background:transparent;border:2px solid #fff"></i>Землетрясение M2+ за 30 дней</span><span><i style="background:#e33b3b;border-radius:1px;height:3px;width:14px"></i>Лёгкое метро и трамвай</span></div>
+   <div class="lwrap"><div class="lmap" id="lmap"></div><div class="ljump"><button data-ilj="all" class="on">Израиль</button><button data-ilj="ta">Тель-Авив</button><button data-ilj="jer">Иерусалим</button><button data-ilj="haifa">Хайфа</button></div><div class="ltrs"><button class="ltr on" id="iltr">Поезда live <b id="iltn"></b></button><button class="ltr on" id="ilq">Землетрясения <b id="ilqn"></b></button></div></div>
+   <div class="mleg">${Object.entries(IL_COL).map(([k,c])=>`<span><i style="background:${c}"></i>${k}</span>`).join('')}<span><i style="background:transparent;border:2px solid #fff"></i>Землетрясение M2+ за 30 дней</span><span><i style="background:#5aa9ff;border:2px solid #fff"></i>Поезд live</span><span><i style="background:#7d8aa3;border-radius:1px;height:2px;width:14px"></i>Железная дорога</span><span><i style="background:#e33b3b;border-radius:1px;height:3px;width:14px"></i>Лёгкое метро</span></div>
    <p class="zline">Нажмите на точку, чтобы открыть новость. Цифры на карте — погода сейчас.</p></div>
   <div class="minfo"><div class="mlive"><i class="live"></i>Погода, море и воздух — в реальном времени · новости обновляются дважды в день</div>
    <h1 class="h">Израиль Live</h1>
@@ -756,7 +775,7 @@ function renderMapIL(){const news=ilPins();
    <div class="mstats ilwt">${ilTiles()}</div>
    <h3>Новости на карте</h3><div class="evl">${news.map(ilRow).join('')||'<p class="more2">Скоро добавим новые.</p>'}</div>
    <h3>Землетрясения за 30 дней</h3><div class="evl" id="ilql"><p class="more2">Загружаем данные USGS…</p></div>
-   <p class="msrc">Карта и линии лёгкого метро © OpenStreetMap · погода, море, воздух и UV — Open-Meteo · землетрясения — USGS · время шаббата рассчитано по закату (Open-Meteo) · новости — по источникам в каждой статье</p></div></section>`;
+   <p class="msrc">Карта, железная дорога и лёгкое метро © OpenStreetMap · поезда live — данные Минтранса Израиля через Open Bus (Ха-Садна), задержка 1–2 мин · погода, море, воздух и UV — Open-Meteo · землетрясения — USGS · время шаббата рассчитано по закату (Open-Meteo) · новости — по источникам в каждой статье</p></div></section>`;
  document.querySelectorAll('[data-ilf]').forEach(b=>b.onclick=()=>{ilf=b.dataset.ilf;document.querySelectorAll('[data-ilf]').forEach(x=>x.classList.toggle('on',x===b));ilDraw()});
  document.querySelectorAll('[data-ilev]').forEach(b=>b.onclick=()=>{const m=ilMk[b.dataset.ilev];if(!m){ilf='Всё';document.querySelectorAll('[data-ilf]').forEach(x=>x.classList.toggle('on',x.dataset.ilf==='Всё'));ilDraw()}
   $('#lmap').scrollIntoView({behavior:'smooth',block:'center'});const mk=ilMk[b.dataset.ilev];if(mk&&ilMap){ilMap.flyTo(mk.getLatLng(),13,{duration:.8});setTimeout(()=>mk.openPopup(),850)}});
@@ -772,7 +791,8 @@ function renderMapIL(){const news=ilPins();
   const names=L.layerGroup();ILL.forEach(([n,a,c])=>L.marker([a,c],{icon:L.divIcon({className:'lic',html:`<span class="ldist">${n}</span>`,iconSize:null}),interactive:false,zIndexOffset:-1000}).addTo(names));
   const up=()=>{m.getZoom()<=10?names.addTo(m):names.remove()};m.on('zoomend',up);up();
   m._wx=L.layerGroup().addTo(m);
-  loadRail().then(ls=>{if(ilMap!==m)return;ls.forEach(l=>l.w.forEach(w=>L.polyline(w,{color:l.c,weight:4,opacity:.9}).bindTooltip(esc(l.n),{sticky:true}).addTo(m)))});
+  loadRail().then(j=>{if(ilMap!==m)return;(j.rail||[]).forEach(w=>L.polyline(w,{color:'#7d8aa3',weight:2,opacity:.8,interactive:false}).addTo(m));(j.lines||[]).forEach(l=>l.w.forEach(w=>L.polyline(w,{color:l.c,weight:4,opacity:.9}).bindTooltip(esc(l.n),{sticky:true}).addTo(m)))});
+  ilTrains(m);
   const qLayer=L.layerGroup().addTo(m);let qOn=true;
   loadQuakes().then(qs=>{if(ilMap!==m)return;const n=$('#ilqn');if(n)n.textContent=qs.length?'· '+qs.length:'· 0';
    qs.forEach(q=>L.circleMarker(q.ll,{radius:4+q.m*3,color:'#fff',weight:1.5,fillColor:'#fff',fillOpacity:.12})

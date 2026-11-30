@@ -26,5 +26,17 @@ for (const e of j.elements || []) {
 }
 const res = out.filter(l => l.w.length).map(({ n, c, w }) => ({ n, c, w }));
 if (!res.length) { console.error('no lines found'); process.exit(1) }
-writeFileSync('map/il-rail.json', JSON.stringify({ updated: new Date().toISOString(), source: '© OpenStreetMap contributors (ODbL)', lines: res }));
+// Israel Railways network (main and branch lines inside Israel, no sidings), simplified, for the live-trains layer
+const QR = '[out:json][timeout:90];area["ISO3166-1"="IL"][admin_level=2]->.a;way(area.a)["railway"="rail"]["usage"~"^(main|branch)$"]["service"!~"."];out geom;';
+let rail = [];
+for (const u of MIRRORS) {
+  try { const r = await fetch(u, { method: 'POST', body: 'data=' + encodeURIComponent(QR), headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'User-Agent': 'ne-globus-bot' } });
+    if (!r.ok) continue; const jr = await r.json();
+    rail = (jr.elements || []).filter(w => w.geometry && w.geometry.length > 1).map(w => {
+      const p = w.geometry.map(g => [+g.lat.toFixed(4), +g.lon.toFixed(4)]);
+      return p.filter((q, k) => k % 3 === 0 || k === p.length - 1) });
+    break } catch (e) { console.error(u, e.message) }
+}
+writeFileSync('map/il-rail.json', JSON.stringify({ updated: new Date().toISOString(), source: '© OpenStreetMap contributors (ODbL)', lines: res, rail }));
+console.log('rail ways:', rail.length);
 console.log(res.map(l => l.n + ': ' + l.w.length + ' segments').join('\n'));

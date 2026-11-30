@@ -460,3 +460,8 @@ html.vt-back::view-transition-new(root){animation-name:vtInL}
 .ilwxm{display:inline-flex;flex-direction:column;align-items:center;font:500 11px/1.2 var(--sans);color:#cfd2d6;text-shadow:0 1px 3px #000;transform:translate(-50%,-130%);white-space:nowrap}
 .ilwxm b{font:700 15px/1 var(--sans);color:#fff}
 .ilshbp{margin:6px 0 14px;font:500 15px/1.45 var(--sans);color:var(--ink2,#c9ccd1)}
+
+.ltrs{position:absolute;left:54px;top:10px;z-index:500;display:flex;gap:6px;flex-wrap:wrap}@media(max-width:860px){.ltrs{top:auto;bottom:26px;left:10px}}
+.ltrs .ltr{position:static}
+.ltrain{display:block;width:14px;height:14px;border-radius:50%;background:#5aa9ff;border:2px solid #fff;box-shadow:0 0 0 3px rgba(90,169,255,.35);transform:translate(-50%,-50%);position:relative}
+.ltrain i{position:absolute;left:50%;top:50%;width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-bottom:7px solid #fff;transform:translate(-50%,-50%) rotate(var(--r)) translateY(-11px)}
