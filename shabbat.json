@@ -1,6 +1,48 @@
 {
  "il": [
   {
+   "id": "il-15",
+   "date": "2026-11-30T23:55:43+01:00",
+   "views": 0,
+   "city": "Израиль",
+   "cat": "Экономика",
+   "title": "Nvidia поставит в Израиль больше 200 тысяч чипов для ИИ до 2030 года",
+   "paras": [
+    "О проекте объявили на мероприятии в Тель-Авиве. Сеть дата-центров будут строить поэтапно до 2030 года, пишет Times of Israel.",
+    "Times of Israel оценивает стройку в несколько миллиардов долларов, а Calcalist считает, что общая стоимость может достичь 20 млрд долларов и выше. Официально цифры не называли.",
+    "По данным Calcalist, в Nvidia в Израиле работают больше 6000 человек, а в ближайшие месяцы ожидается начало строительства кампуса компании возле Тивона. Число новых рабочих мест в проекте не названо."
+   ],
+   "bullets": [
+    "Чипы купили компании Nebius, Crusoe, Highrise AI и SDS AI",
+    "SDS AI из Модиина планирует 30 240 процессоров Rubin в 2027 году и 100 тысяч к 2029-му",
+    "Суммы не раскрыты, оценки изданий расходятся от нескольких миллиардов до 20 млрд долларов и выше"
+   ],
+   "img": "img/il/il-15.jpg",
+   "src": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/nvidia-and-partners-to-deploy-over-200000-ai-chips-at-data-centers-in-israel-by-2030/"
+   },
+   "tg": "https://www.timesofisrael.com/nvidia-and-partners-to-deploy-over-200000-ai-chips-at-data-centers-in-israel-by-2030/",
+   "digest": false,
+   "london": false,
+   "urgent": false,
+   "lead": "30 ноября Nvidia объявила, что за четыре года поставит партнёрам в Израиле свыше 200 тысяч чипов для дата-центров искусственного интеллекта.",
+   "sources": [
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/nvidia-and-partners-to-deploy-over-200000-ai-chips-at-data-centers-in-israel-by-2030/"
+    },
+    {
+     "name": "CTech (Calcalist)",
+     "url": "https://www.calcalistech.com/ctechnews/article/dxjgchqry"
+    }
+   ],
+   "credit": {
+    "by": "Wikimedia Commons, Amir Shtanger",
+    "lic": "CC BY-SA 4.0"
+   }
+  },
+  {
    "views": 0,
    "img": "img/il/il-10.jpg",
    "digest": false,
