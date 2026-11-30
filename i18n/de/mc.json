@@ -520,22 +520,6 @@
   "pl": "Quai Albert Ier",
   "src": "Рождественская деревня в порту Эркюль: с 4 декабря"
  },
- "mc-12": {
-  "t": "Am Montag heulen in Nizza und Cannes die Sirenen — es ist eine Übung",
-  "p": [
-   "Am Montag, 30. November, von 14:00 bis 16:00 Uhr führt die Präfektur der Alpes-Maritimes zusammen mit Nizza, Cannes und dem Radiosender ICI eine Tsunami-Übung durch. In den Übungszonen beider Städte werden die Warnsirenen eingeschaltet.",
-   "Alle Smartphones in diesen Gebieten erhalten über FR-Alert eine Nachricht mit Warnton, auf Französisch und Englisch. Darin wird stehen, dass es sich um einen Test handelt und nichts zu tun ist. Erstmals in Frankreich wird auch die Warnung über DAB+-Radio getestet.",
-   "In Nizza übt die Stadt die Evakuierungsrouten, in Cannes werden an der Uferpromenade Lautsprecher eingeschaltet und am Quai Saint-Pierre ein Informationsstand aufgestellt. Nach Einschätzung der Präfektur könnte ein Tsunami die Küste in den kommenden Jahrzehnten erreichen.",
-   "Panik ist nicht nötig. Die Präfektur bittet, den Notruf nicht unnötig zu wählen und keine Gerüchte zu verbreiten. Bei einem echten Alarm sollte man sich zu Fuss mehr als 200 Meter vom Meer entfernen oder höher als 5 Meter steigen."
-  ],
-  "b": [
-   "Montag, 30. November, 14:00–16:00 Uhr",
-   "Sirenen und Test-Nachricht über FR-Alert in Nizza und Cannes",
-   "Während der Übung ist nichts zu tun"
-  ],
-  "pl": "Nizza und Cannes",
-  "src": "В понедельник в Ницце и Каннах завоют сирены — это учения"
- },
  "mc-1": {
   "t": "AS Monaco gewinnt zum vierten Mal in Folge in der Conference League",
   "p": [
@@ -754,5 +738,80 @@
   ],
   "pl": "Place Masséna",
   "src": "Карнавал Ниццы 2027: «Vive l'Amour» и бесплатные места на шествиях"
+ },
+ "mc-58": {
+  "t": "Bronze-Elefant von Bugatti erzielt 87 000 € an Monacos erster Auktion von beschlagnahmtem Vermögen",
+  "p": [
+   "Am 26. November wurden im Justizpalast von Monaco erstmals Vermögenswerte versteigert, die die Gerichte des Fürstentums Verurteilten entzogen hatten. Alle 71 Lose stammten aus einer einzigen eingezogenen Sammlung, die Versteigerung leitete ein Gerichtsvollzieher, Gebote wurden auch online über Drouot angenommen.",
+   "Das wichtigste Los war ein Bronze-Elefant des Bildhauers Rembrandt Bugatti: Bei einer Schätzung von 30 000–50 000 Euro ging er für 87 000 € weg. Insgesamt brachte die Auktion dem Staat mehr als 330 000 € ein. Veranstalter war die Verwaltungsstelle für beschlagnahmte und eingezogene Vermögenswerte (SGA), die mit einem Gesetz von 2022 geschaffen wurde; ihr Direktor Richard Dubant kündigt weitere Verkäufe an.",
+   "Die Dimensionen sind beeindruckend: Laut SGA verwaltete die Stelle per 25. November 85 Fälle und 321 Vermögenswerte im Wert von 434 Mio. €. Darunter sind 95 Bankkonten mit 227 Mio., 166 Mio. € an Einlagen, 16 Immobilien im Wert von 40 Mio. und 30 Autos im Wert von fast 19,4 Mio. €."
+  ],
+  "b": [
+   "Der Bugatti-Elefant erzielte 87 000 € statt der geschätzten 30 000–50 000.",
+   "Insgesamt wurden 71 Lose verkauft, der Erlös lag bei über 330 000 €.",
+   "Vermögenswerte von 434 Mio. € sind beschlagnahmt."
+  ],
+  "pl": "Justizpalast, Monaco-Ville",
+  "src": "Бронзовый слон Бугатти ушёл за 87 000 € на первом в Монако аукционе конфиската"
+ },
+ "mc-57": {
+  "t": "Betrüger schreiben Einwohnern von Monaco im Namen der Polizei: Absenderadresse prüfen",
+  "p": [
+   "Die Polizei von Monaco (Sûreté Publique) warnte am 30. November vor einer neuen Betrugswelle. Die Betroffenen erhalten E-Mails im Stil der Polizei: Angeblich sei auf ihren Namen eine Adressänderung registriert worden, und sie müssten dringend die angegebene Nummer anrufen. Ziel ist es, an Bankkartennummern und Codes zu gelangen.",
+   "Manche erhalten zuerst einen Anruf von einem «Ermittler» und danach eine E-Mail der «Direction de la Sûreté Publique» von der Adresse dossiers@gov.mc. Das wichtigste Erkennungsmerkmal der Fälschung ist die Domain: Echte Behörden in Monaco verwenden Adressen auf @gouv.mc, die Betrüger dagegen @gov.mc, ohne «u».",
+   "Die Polizei rät, sofort aufzulegen, nichts preiszugeben, keine Links oder Anhänge zu öffnen und verdächtige E-Mails an cyber@gouv.mc weiterzuleiten und dann zu löschen. Monaco ist nicht zum ersten Mal Ziel solcher Angriffe: Im Dezember 2023 gab es innerhalb von zwei Tagen rund 1 500 betrügerische Anrufe an über 600 Nummern."
+  ],
+  "b": [
+   "Echte E-Mails kommen von @gouv.mc, gefälschte von @gov.mc.",
+   "Kartendaten und Codes nie am Telefon nennen.",
+   "Verdächtige E-Mails an cyber@gouv.mc weiterleiten."
+  ],
+  "pl": "Sûreté Publique, Monaco",
+  "src": "Мошенники пишут жителям Монако от имени полиции: проверьте адрес отправителя"
+ },
+ "mc-56": {
+  "t": "Ehemaliger Bürgermeister von Nizza Christian Estrosi und seine Frau kommen vor Gericht",
+  "p": [
+   "Die Ermittlungen, die drei Jahre dauerten, endeten mit der Überweisung des Falls an das Strafgericht: Christian Estrosi, langjähriger Bürgermeister von Nizza, und seine Frau, die Fernsehmoderatorin Laura Tenoudji, müssen sich wegen unzulässiger Interessenverquickung (prise illégale d'intérêts) verantworten.",
+   "Es geht um die Organisation des Nice Climate Summit, den die Zeitung La Tribune veranstaltete, sowie um mehrere Sendungen von France Télévisions. Linke Gemeinderäte hatten im September 2023 Anzeige bei der Staatsanwaltschaft erstattet; Estrosi selbst bezeichnet das Verfahren als politisch. Das Gesetz sieht für dieses Delikt bis zu fünf Jahre Haft und eine Geldstrafe von bis zu 500 000 € vor.",
+   "Ein Prozesstermin steht noch nicht fest. Bis zum Urteil gilt für Estrosi und Tenoudji die Unschuldsvermutung."
+  ],
+  "b": [
+   "Der Vorwurf lautet auf unzulässige Interessenverquickung.",
+   "Anlass sind der Nice Climate Summit und Sendungen von France TV.",
+   "Der Prozesstermin ist noch nicht bekannt."
+  ],
+  "pl": "Justizpalast, Nizza",
+  "src": "Бывшего мэра Ниццы Кристиана Эстрози и его жену будут судить"
+ },
+ "mc-55": {
+  "t": "Auf der A8 bei Nizza soll eine reine Busspur entstehen",
+  "p": [
+   "Der Bürgermeister von Nizza, Éric Ciotti, hat die Idee einer eigenen Busspur auf der A8 zwischen Nizza und dem Technologiepark Sophia Antipolis wiederbelebt, einer der in den Stosszeiten am stärksten belasteten Strecken der Côte d'Azur. Die Spur soll durch eine Verbreiterung des Pannenstreifens entstehen.",
+   "Gebaut wird in Etappen: zuerst der Abschnitt Villeneuve-Loubet – Antibes in Richtung Sophia Antipolis, dann die Gegenrichtung und erst danach die Verlängerung bis Nizza in beide Richtungen. Die Studien finanzieren das Departement Alpes-Maritimes und Vinci Autoroutes. Ob dort auch Fahrgemeinschaften fahren dürfen, ist noch nicht entschieden.",
+   "Das Projekt ist Teil des Mobilitätsplans 2025–2028 und des künftigen regionalen Express-Netzes (SERM). Kosten und Starttermin wurden noch nicht bekanntgegeben."
+  ],
+  "b": [
+   "Die Spur soll Nizza mit Sophia Antipolis verbinden.",
+   "Zuerst kommt der Abschnitt Villeneuve-Loubet – Antibes.",
+   "Zeitplan und Kosten sind noch nicht bekannt."
+  ],
+  "pl": "A8, Villeneuve-Loubet",
+  "src": "На трассе A8 у Ниццы хотят сделать полосу только для автобусов"
+ },
+ "mc-54": {
+  "t": "Stimme, die sich zum Anschlag vom 14. Juli in Nizza bekannte, im Irak zu lebenslanger Haft verurteilt",
+  "p": [
+   "Ein Gericht in Bagdad hat am 30. November sieben Franzosen wegen Beteiligung am IS zu lebenslanger Haft verurteilt. Unter ihnen ist Adrien Guihal: Seine Stimme war in der Aufnahme zu hören, in der sich die Terrormiliz zum Anschlag auf der Promenade des Anglais am 14. Juli 2016 bekannte. Damals tötete ein Lastwagen 86 Menschen.",
+   "Guihal schloss sich 2015 den Dschihadisten an und befand sich seit Mai 2018 in kurdischem Gewahrsam in Syrien. Vor Gericht sagte er, er wolle nach Frankreich zurückkehren und habe sich von der Gruppe abgewandt. Auch Thomas Collange erhielt lebenslang.",
+   "Seit September haben irakische Gerichte bereits 45 der 47 Franzosen verurteilt, die 2025 aus Syrien dorthin überstellt worden waren. Frankreich holt Familien zurück, lehnt die Rücknahme der meisten Männer, denen eine aktive Rolle vorgeworfen wird, jedoch ab."
+  ],
+  "b": [
+   "Ein Gericht in Bagdad verhängte lebenslange Haftstrafen.",
+   "Der Anschlag von 2016 forderte 86 Todesopfer.",
+   "45 der 47 Franzosen sind verurteilt."
+  ],
+  "pl": "Promenade des Anglais",
+  "src": "Голос, взявший на себя теракт 14 июля в Ницце, получил пожизненный срок в Ираке"
  }
 }

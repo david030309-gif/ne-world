@@ -520,22 +520,6 @@
   "pl": "Quai Albert Ier",
   "src": "Рождественская деревня в порту Эркюль: с 4 декабря"
  },
- "mc-12": {
-  "t": "Sirens will sound in Nice and Cannes on Monday — it’s a drill",
-  "p": [
-   "On Monday 30 November, from 14:00 to 16:00, the Alpes-Maritimes prefecture, together with Nice, Cannes and ICI radio, is holding a tsunami drill. Warning sirens will sound in the drill zones in both cities.",
-   "All smartphones in these areas will receive a FR-Alert message with an audible signal, in French and English. It will say that this is a test and no action is needed. DAB+ radio alerts will also be tested for the first time in France.",
-   "In Nice, the city will practise evacuation routes; in Cannes, loudspeakers will be switched on along the seafront and an information stand will be set up on the Quai Saint-Pierre. According to the prefecture, a tsunami could reach the coast in the coming decades.",
-   "There is no need to panic. The prefecture asks people not to call emergency services unnecessarily and not to spread rumours. In a real alert, walk away from the sea more than 200 metres or climb higher than 5 metres."
-  ],
-  "b": [
-   "Monday 30 November, 14:00–16:00",
-   "Sirens and a test FR-Alert message in Nice and Cannes",
-   "No action is needed during the drill"
-  ],
-  "pl": "Nice and Cannes",
-  "src": "В понедельник в Ницце и Каннах завоют сирены — это учения"
- },
  "mc-1": {
   "t": "AS Monaco win for the fourth time in a row in the Conference League",
   "p": [
@@ -754,5 +738,80 @@
   ],
   "pl": "Place Masséna",
   "src": "Карнавал Ниццы 2027: «Vive l'Amour» и бесплатные места на шествиях"
+ },
+ "mc-58": {
+  "t": "Bugatti bronze elephant fetches €87,000 at Monaco's first auction of confiscated property",
+  "p": [
+   "On 26 November, Monaco's Palace of Justice held its first-ever auction of property that the principality's courts had confiscated from convicted offenders. All 71 lots came from a single seized collection; the sale was run by a court bailiff, with online bids accepted via Drouot.",
+   "The star lot was a bronze elephant by sculptor Rembrandt Bugatti: estimated at €30,000–50,000, it sold for €87,000. In total the auction brought the state more than €330,000. It was organised by the Seized and Confiscated Assets Management Service (SGA), created by a 2022 law; its director Richard Dubant promises more sales.",
+   "The scale is striking: according to the SGA, as of 25 November the service handles 85 cases and 321 assets worth €434 million. That includes 95 bank accounts worth €227 million, €166 million in deposits, 16 properties worth €40 million and 30 cars worth almost €19.4 million."
+  ],
+  "b": [
+   "The Bugatti elephant fetched €87,000 instead of the estimated 30,000–50,000.",
+   "In total 71 lots were sold, raising more than €330,000.",
+   "Assets worth €434 million are under seizure."
+  ],
+  "pl": "Palace of Justice, Monaco-Ville",
+  "src": "Бронзовый слон Бугатти ушёл за 87 000 € на первом в Монако аукционе конфиската"
+ },
+ "mc-57": {
+  "t": "Scammers posing as police are emailing Monaco residents: check the sender's address",
+  "p": [
+   "Monaco's police (Sûreté Publique) warned on 30 November of a new wave of fraud. People are receiving emails styled like official police correspondence, claiming that a change of address has been registered in their name and that they must urgently call the number given. The goal is to obtain bank card numbers and codes.",
+   "Some first get a call from an \"investigator\", followed by an email from the \"Direction de la Sûreté Publique\" sent from dossiers@gov.mc. The key sign of a fake is the domain: genuine Monaco government addresses end in @gouv.mc, while the scammers use @gov.mc, without the \"u\".",
+   "Police advise hanging up immediately, giving out no information, not opening links or attachments, and forwarding suspicious emails to cyber@gouv.mc before deleting them. This is not the first such attack on Monaco: in December 2023 there were around 1,500 fraudulent calls to more than 600 numbers in two days."
+  ],
+  "b": [
+   "Genuine emails come from @gouv.mc, fake ones from @gov.mc.",
+   "Never give card details or codes over the phone.",
+   "Forward suspicious emails to cyber@gouv.mc."
+  ],
+  "pl": "Sûreté Publique, Monaco",
+  "src": "Мошенники пишут жителям Монако от имени полиции: проверьте адрес отправителя"
+ },
+ "mc-56": {
+  "t": "Former Nice mayor Christian Estrosi and his wife to stand trial",
+  "p": [
+   "A three-year investigation has ended with the case being sent to the criminal court: Christian Estrosi, Nice's long-serving mayor, and his wife, TV presenter Laura Tenoudji, will stand trial on charges of illegal conflict of interest (prise illégale d'intérêts).",
+   "The case concerns how the Nice Climate Summit, run by the newspaper La Tribune, was organised, as well as several France Télévisions programmes. Left-wing city councillors filed a complaint with the prosecutor in September 2023; Estrosi himself calls the case political. By law, the offence carries up to five years in prison and a fine of up to €500,000.",
+   "No trial date has been set yet. Until the court rules, Estrosi and Tenoudji are presumed innocent."
+  ],
+  "b": [
+   "The charge is illegal conflict of interest.",
+   "The case concerns the Nice Climate Summit and France TV broadcasts.",
+   "The trial date is not yet known."
+  ],
+  "pl": "Palace of Justice, Nice",
+  "src": "Бывшего мэра Ниццы Кристиана Эстрози и его жену будут судить"
+ },
+ "mc-55": {
+  "t": "Bus-only lane planned on the A8 near Nice",
+  "p": [
+   "Nice mayor Éric Ciotti has revived the idea of a dedicated bus lane on the A8 between Nice and the Sophia Antipolis technology park, one of the Riviera's busiest routes at rush hour. The lane would be created by widening the hard shoulder.",
+   "It will be built in stages: first the Villeneuve-Loubet – Antibes section towards Sophia Antipolis, then the opposite direction, and only after that the extension to Nice in both directions. The studies are funded by the Alpes-Maritimes department and Vinci Autoroutes. It has not yet been decided whether car-sharing vehicles will be allowed to use it.",
+   "The project is part of the 2025–2028 mobility plan and the future regional express network (SERM). The cost and launch date have not yet been announced."
+  ],
+  "b": [
+   "The lane would run between Nice and Sophia Antipolis.",
+   "The Villeneuve-Loubet – Antibes section comes first.",
+   "Timing and cost have not yet been announced."
+  ],
+  "pl": "A8, Villeneuve-Loubet",
+  "src": "На трассе A8 у Ниццы хотят сделать полосу только для автобусов"
+ },
+ "mc-54": {
+  "t": "Voice that claimed the 14 July Nice attack gets life sentence in Iraq",
+  "p": [
+   "On 30 November a court in Baghdad sentenced seven French nationals to life imprisonment for taking part in ISIS. Among them is Adrien Guihal, whose voice was heard on the recording in which the group claimed the attack on the Promenade des Anglais on 14 July 2016. A truck killed 86 people that day.",
+   "Guihal left to join the jihadists in 2015 and had been held by Kurdish forces in Syria since May 2018. At his trial he said he wanted to return to France and had distanced himself from the group. Thomas Collange was also sentenced to life.",
+   "Since September, Iraqi courts have convicted 45 of the 47 French nationals transferred there from Syria in 2025. France repatriates families, but refuses to take back most of the men accused of playing an active role."
+  ],
+  "b": [
+   "A court in Baghdad handed down life sentences.",
+   "The 2016 attack claimed 86 lives.",
+   "45 of the 47 French nationals have been convicted."
+  ],
+  "pl": "Promenade des Anglais",
+  "src": "Голос, взявший на себя теракт 14 июля в Ницце, получил пожизненный срок в Ираке"
  }
 }

@@ -520,22 +520,6 @@
   "pl": "Quai Albert Ier",
   "src": "Рождественская деревня в порту Эркюль: с 4 декабря"
  },
- "mc-12": {
-  "t": "Lundi, les sirènes retentiront à Nice et à Cannes : c’est un exercice",
-  "p": [
-   "Lundi 30 novembre, de 14h00 à 16h00, la préfecture des Alpes-Maritimes organise avec Nice, Cannes et la radio ICI un exercice d’alerte au tsunami. Les sirènes d’alerte seront déclenchées dans les zones concernées des deux villes.",
-   "Tous les smartphones situés dans ces secteurs recevront via FR-Alert un message accompagné d’un signal sonore, en français et en anglais. Il précisera qu’il s’agit d’un test et qu’il n’y a rien à faire. Pour la première fois en France, l’alerte par la radio DAB+ sera également testée.",
-   "À Nice, la ville testera les itinéraires d’évacuation ; à Cannes, des haut-parleurs seront activés sur le front de mer et un stand d’information sera installé sur le quai Saint-Pierre. Selon la préfecture, un tsunami pourrait atteindre le littoral dans les prochaines décennies.",
-   "Inutile de paniquer. La préfecture demande de ne pas appeler les secours sans raison et de ne pas propager de rumeurs. En cas d’alerte réelle, il faut s’éloigner à pied de la mer de plus de 200 mètres ou monter à plus de 5 mètres de hauteur."
-  ],
-  "b": [
-   "Lundi 30 novembre, 14h00–16h00",
-   "Sirènes et message test FR-Alert à Nice et à Cannes",
-   "Rien à faire pendant l’exercice"
-  ],
-  "pl": "Nice et Cannes",
-  "src": "В понедельник в Ницце и Каннах завоют сирены — это учения"
- },
  "mc-1": {
   "t": "L’AS Monaco gagne pour la quatrième fois d’affilée en Ligue Conférence",
   "p": [
@@ -754,5 +738,80 @@
   ],
   "pl": "Place Masséna",
   "src": "Карнавал Ниццы 2027: «Vive l'Amour» и бесплатные места на шествиях"
+ },
+ "mc-58": {
+  "t": "Un éléphant en bronze de Bugatti adjugé 87 000 € lors de la première vente aux enchères de biens confisqués à Monaco",
+  "p": [
+   "Le 26 novembre, le palais de justice de Monaco a accueilli pour la première fois une vente aux enchères de biens confisqués par les tribunaux de la Principauté à des personnes condamnées. Les 71 lots provenaient tous d'une même collection saisie ; la vente était conduite par un commissaire de justice et les enchères étaient aussi possibles en ligne via Drouot.",
+   "Le lot phare était un éléphant en bronze du sculpteur Rembrandt Bugatti : estimé entre 30 000 et 50 000 euros, il a été adjugé 87 000 €. Au total, la vente a rapporté plus de 330 000 € à l'État. Elle était organisée par le Service de gestion des avoirs saisis et confisqués (SGA), créé par une loi de 2022 ; son directeur Richard Dubant promet de nouvelles ventes.",
+   "L'ampleur est impressionnante : selon le SGA, au 25 novembre, le service gère 85 dossiers et 321 actifs d'une valeur de 434 M€. Parmi eux, 95 comptes bancaires pour 227 M€, 166 M€ en dépôts, 16 biens immobiliers pour 40 M€ et 30 voitures pour près de 19,4 M€."
+  ],
+  "b": [
+   "L'éléphant de Bugatti a été adjugé 87 000 € au lieu des 30 000 à 50 000 estimés.",
+   "Au total, 71 lots ont été vendus pour plus de 330 000 €.",
+   "Des avoirs de 434 M€ sont sous saisie."
+  ],
+  "pl": "Palais de justice, Monaco-Ville",
+  "src": "Бронзовый слон Бугатти ушёл за 87 000 € на первом в Монако аукционе конфиската"
+ },
+ "mc-57": {
+  "t": "Des escrocs écrivent aux habitants de Monaco au nom de la police : vérifiez l'adresse de l'expéditeur",
+  "p": [
+   "La police monégasque (Sûreté Publique) a mis en garde le 30 novembre contre une nouvelle vague d'escroqueries. Des courriels aux couleurs de la police affirment qu'un changement d'adresse a été enregistré au nom du destinataire et qu'il doit appeler d'urgence le numéro indiqué. Le but : obtenir des numéros de carte bancaire et des codes.",
+   "Certains reçoivent d'abord l'appel d'un « enquêteur », puis un courriel de la « Direction de la Sûreté Publique » envoyé depuis dossiers@gov.mc. Le principal indice de la fraude est le domaine : les adresses des vrais services de l'État monégasque se terminent par @gouv.mc, celles des escrocs par @gov.mc, sans le « u ».",
+   "La police conseille de raccrocher immédiatement, de ne rien communiquer, de n'ouvrir ni liens ni pièces jointes, de transférer les courriels suspects à cyber@gouv.mc puis de les supprimer. Ce n'est pas la première attaque de ce type à Monaco : en décembre 2023, environ 1 500 appels frauduleux avaient visé plus de 600 numéros en deux jours."
+  ],
+  "b": [
+   "Les vrais courriels viennent de @gouv.mc, les faux de @gov.mc.",
+   "Ne jamais donner ses données de carte ni ses codes par téléphone.",
+   "Transférer tout courriel suspect à cyber@gouv.mc."
+  ],
+  "pl": "Sûreté Publique, Monaco",
+  "src": "Мошенники пишут жителям Монако от имени полиции: проверьте адрес отправителя"
+ },
+ "mc-56": {
+  "t": "L'ancien maire de Nice Christian Estrosi et son épouse seront jugés",
+  "p": [
+   "Une enquête de trois ans s'est conclue par un renvoi devant le tribunal correctionnel : Christian Estrosi, maire de Nice pendant de longues années, et son épouse, l'animatrice de télévision Laura Tenoudji, seront jugés pour prise illégale d'intérêts.",
+   "L'affaire porte sur l'organisation du Nice Climate Summit, organisé par le journal La Tribune, et sur plusieurs émissions de France Télévisions. Des élus de gauche du conseil municipal avaient saisi le procureur en septembre 2023 ; Christian Estrosi qualifie lui-même l'affaire de politique. La loi prévoit pour ce délit jusqu'à cinq ans de prison et 500 000 € d'amende.",
+   "La date du procès n'a pas encore été fixée. Jusqu'au jugement, Christian Estrosi et Laura Tenoudji sont présumés innocents."
+  ],
+  "b": [
+   "Le chef d'accusation est la prise illégale d'intérêts.",
+   "L'affaire concerne le Nice Climate Summit et des émissions de France TV.",
+   "La date du procès n'est pas encore connue."
+  ],
+  "pl": "Palais de justice, Nice",
+  "src": "Бывшего мэра Ниццы Кристиана Эстрози и его жену будут судить"
+ },
+ "mc-55": {
+  "t": "Une voie réservée aux bus envisagée sur l'A8 près de Nice",
+  "p": [
+   "Le maire de Nice, Éric Ciotti, a relancé l'idée d'une voie réservée aux bus sur l'A8 entre Nice et la technopole de Sophia Antipolis, l'un des axes les plus encombrés de la Côte d'Azur aux heures de pointe. La voie serait créée en élargissant la bande d'arrêt d'urgence.",
+   "Les travaux se feront par étapes : d'abord le tronçon Villeneuve-Loubet – Antibes en direction de Sophia Antipolis, puis le sens inverse, et ensuite seulement le prolongement jusqu'à Nice dans les deux sens. Les études sont financées par le département des Alpes-Maritimes et Vinci Autoroutes. L'ouverture de la voie au covoiturage n'a pas encore été tranchée.",
+   "Le projet s'inscrit dans le plan de mobilité 2025–2028 et dans le futur service express régional métropolitain (SERM). Le coût et la date de mise en service n'ont pas encore été annoncés."
+  ],
+  "b": [
+   "La voie relierait Nice à Sophia Antipolis.",
+   "Le tronçon Villeneuve-Loubet – Antibes sera le premier.",
+   "Le calendrier et le coût n'ont pas encore été annoncés."
+  ],
+  "pl": "A8, Villeneuve-Loubet",
+  "src": "На трассе A8 у Ниццы хотят сделать полосу только для автобусов"
+ },
+ "mc-54": {
+  "t": "La voix qui avait revendiqué l'attentat du 14 juillet à Nice condamnée à la perpétuité en Irak",
+  "p": [
+   "Le 30 novembre, un tribunal de Bagdad a condamné sept Français à la réclusion à perpétuité pour appartenance à l'État islamique. Parmi eux figure Adrien Guihal, dont la voix se faisait entendre dans l'enregistrement par lequel l'organisation avait revendiqué l'attentat de la promenade des Anglais du 14 juillet 2016. Un camion avait alors tué 86 personnes.",
+   "Adrien Guihal avait rejoint les djihadistes en 2015 et était détenu par les Kurdes en Syrie depuis mai 2018. Lors du procès, il a affirmé vouloir rentrer en France et s'être éloigné de l'organisation. Thomas Collange a lui aussi été condamné à perpétuité.",
+   "Depuis septembre, les tribunaux irakiens ont déjà condamné 45 des 47 Français transférés de Syrie en 2025. La France rapatrie les familles, mais refuse de reprendre la plupart des hommes accusés d'avoir joué un rôle actif."
+  ],
+  "b": [
+   "Un tribunal de Bagdad a prononcé des peines de perpétuité.",
+   "L'attentat de 2016 a fait 86 morts.",
+   "45 des 47 Français ont été condamnés."
+  ],
+  "pl": "Promenade des Anglais",
+  "src": "Голос, взявший на себя теракт 14 июля в Ницце, получил пожизненный срок в Ираке"
  }
 }
