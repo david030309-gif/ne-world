@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:34:00.054Z",
+ "updated": "2026-11-30T05:50:03.868Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,24 +8,26 @@
  },
  "lines": {
   "ok": true,
-  "total": 0,
-  "items": []
+  "total": 1,
+  "items": [
+   {
+    "id": "circle",
+    "name": "Circle",
+    "bg": "#FFD300",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "плановые работы",
+    "text": "Небольшие задержки, плановые работы",
+    "reason": "Circle Line: Minor delays following a late finish of engineering work."
+   }
+  ]
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 7,
   "items": [
-   {
-    "badge": "A12",
-    "title": "East Cross Route (Hackney,Tower Hamlets)",
-    "text": "Авария",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.026532,
-     51.540947
-    ]
-   },
    {
     "badge": "A102",
     "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
@@ -71,14 +73,25 @@
     ]
    },
    {
-    "badge": "A1010",
-    "title": "High Road (Enfield,Haringey)",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.068175,
-     51.605584
+     0.058788,
+     51.554479
+    ]
+   },
+   {
+    "badge": "A4020",
+    "title": "Uxbridge Road (Ealing)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.31411,
+     51.511686
     ]
    }
   ]
