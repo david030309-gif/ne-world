@@ -296,6 +296,18 @@ function renderMap(){if(region==='uk')return renderMapUK();if(region==='mc')retu
   </div></section>`;
  chLeaflet(M,evs);
 }
+/* Country focus (since 01.12.2026): everything outside the country is dimmed and the border is drawn,
+   so the eye stays on the country. Borders: Natural Earth 1:10m (world-atlas), cut by hand into map/outline-<key>.json
+   as [[ [lat,lon]… ]…] polygons (outer ring first). */
+const OUTL={};
+function focusCountry(m,key){
+ const go=P=>{if(!m._container||!m._container.isConnected)return;
+  const W=[[-89,-360],[-89,360],[89,360],[89,-360]];
+  L.polygon([W,...P.map(p=>p[0])],{stroke:false,fillColor:'#000',fillOpacity:.55,interactive:false,smoothFactor:.5}).addTo(m);
+  const acc=getComputedStyle(document.documentElement).getPropertyValue('--acc').trim()||'#fff';
+  L.polygon(P,{color:acc,weight:2,opacity:.95,fill:false,interactive:false,smoothFactor:.5}).addTo(m)};
+ (OUTL[key]||(OUTL[key]=fetch(`map/outline-${key}.json`).then(r=>r.json()))).then(go).catch(()=>{delete OUTL[key]})}
+
 /* Swiss live map on the same dark OpenStreetMap base as Lazurka and Israel (since 01.12.2026):
    event badges (trains / roads / warnings), SLF avalanche areas, Russian city names at country zoom, jumps to the big cities.
    A live update every 5 minutes redraws the page but keeps where the reader has moved the map. */
@@ -312,7 +324,7 @@ function chLeaflet(M,evs){
   ['pointerdown','wheel','touchstart'].forEach(t=>el.addEventListener(t,()=>{m._nwMoved=true},{passive:true}));
   const fit=k=>m.fitBounds(CHB[k][1],{animate:false});
   chView?m.setView(chView.c,chView.z,{animate:false}):fit('all');
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,className:'osmdark',attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · SBB · ASTRA · SLF'}).addTo(m);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,className:'osmdark',attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · Natural Earth · SBB · ASTRA · SLF'}).addTo(m);focusCountry(m,'ch');
   const ro=new ResizeObserver(()=>{if(chMap!==m){ro.disconnect();return}m.invalidateSize(false);if(!m._nwMoved)fit(document.querySelector('[data-chj].on')?.dataset.chj||'all')});ro.observe(el);
   document.querySelectorAll('[data-chj]').forEach(x=>x.onclick=()=>{m._nwMoved=true;document.querySelectorAll('[data-chj]').forEach(y=>y.classList.toggle('on',y===x));m.flyToBounds(CHB[x.dataset.chj][1],{duration:.8})});
   // Russian city names while the whole country is in view (the tiles show local names)
@@ -402,7 +414,7 @@ function ukLeaflet(U){
   ['pointerdown','wheel','touchstart'].forEach(t=>el.addEventListener(t,()=>{m._nwMoved=true},{passive:true}));
   const fit=k=>m.fitBounds(UKB[k][1],{animate:false});
   ukView?m.setView(ukView.c,ukView.z,{animate:false}):fit('all');
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,className:'osmdark',attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · TfL · National Highways · Environment Agency'}).addTo(m);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,className:'osmdark',attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · Natural Earth · TfL · National Highways · Environment Agency'}).addTo(m);focusCountry(m,'uk');
   const ro=new ResizeObserver(()=>{if(ukMap!==m){ro.disconnect();return}m.invalidateSize(false);if(!m._nwMoved)fit(document.querySelector('[data-ukj].on')?.dataset.ukj||'all')});ro.observe(el);
   document.querySelectorAll('[data-ukj]').forEach(x=>x.onclick=()=>{m._nwMoved=true;document.querySelectorAll('[data-ukj]').forEach(y=>y.classList.toggle('on',y===x));m.flyToBounds(UKB[x.dataset.ukj][1],{duration:.8})});
   const names=L.layerGroup();(HERO.uk.list||[]).filter(c=>!['Бат','Оксфорд','Брайтон','Ноттингем','Шеффилд','Йорк'].includes(c[0])).forEach(([n,y,x])=>L.marker([y,x],{icon:L.divIcon({className:'lic',html:`<span class="ldist">${esc(n)}</span>`,iconSize:null}),interactive:false,zIndexOffset:-1000}).addTo(names));
@@ -751,12 +763,12 @@ function renderMapIL(){const news=ilPins();
   $('#lmap').scrollIntoView({behavior:'smooth',block:'center'});const mk=ilMk[b.dataset.ilev];if(mk&&ilMap){ilMap.flyTo(mk.getLatLng(),13,{duration:.8});setTimeout(()=>mk.openPopup(),850)}});
  loadILW().then(ilPaint);
  needLeaflet().then(()=>{const el=$('#lmap');if(!el)return;if(ilMap){ilMap.remove();ilMap=null}
-  ilMap=L.map(el,{zoomSnap:.5}).fitBounds(ILB.all);const m=ilMap;let moved=false;
+  ilMap=L.map(el,{zoomSnap:.5,zoomControl:false}).fitBounds(ILB.all);const m=ilMap;L.control.zoom({position:innerWidth<600?'bottomleft':'topleft'}).addTo(m);let moved=false;
   ['pointerdown','wheel','touchstart'].forEach(t=>el.addEventListener(t,()=>{moved=true},{passive:true}));
   const b=()=>document.querySelector('[data-ilj].on')?.dataset.ilj||'all';
   const ro=new ResizeObserver(()=>{if(ilMap!==m){ro.disconnect();return}m.invalidateSize(false);if(!moved)m.fitBounds(ILB[b()],{animate:false})});ro.observe(el);
   document.querySelectorAll('[data-ilj]').forEach(x=>x.onclick=()=>{moved=false;document.querySelectorAll('[data-ilj]').forEach(y=>y.classList.toggle('on',y===x));m.flyToBounds(ILB[x.dataset.ilj],{duration:.8})});
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,className:'osmdark',attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · USGS · Open-Meteo'}).addTo(m);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,className:'osmdark',attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · Natural Earth · USGS · Open-Meteo'}).addTo(m);focusCountry(m,'il');
   // Russian city names at country zoom (the tiles show local names)
   const names=L.layerGroup();ILL.forEach(([n,a,c])=>L.marker([a,c],{icon:L.divIcon({className:'lic',html:`<span class="ldist">${n}</span>`,iconSize:null}),interactive:false,zIndexOffset:-1000}).addTo(names));
   const up=()=>{m.getZoom()<=10?names.addTo(m):names.remove()};m.on('zoomend',up);up();

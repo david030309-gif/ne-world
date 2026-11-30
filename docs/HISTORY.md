@@ -227,3 +227,4 @@
 - Глобус при перетаскивании пальцем больше не становится «размытым»: упрощённую отрисовку во время движения убрали, глобус всегда рисуется в полной детализации.
 
 - 01.12.2026: Switzerland and Britain maps moved to the Lazurka/Israel style: Leaflet on dark OpenStreetMap tiles with street detail, city jump buttons, popups on tap. All live data stays (SBB/ASTRA badges, SLF avalanche areas, motorways, floods, London roads); the lists below the map are unchanged. David asked for one map style everywhere.
+- 01.12.2026: on the Swiss, UK and Israel maps the land outside the country is dimmed and the border drawn in the accent colour, so the eye stays on the country (David: the old map «расплывается»).
