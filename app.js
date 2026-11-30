@@ -44,8 +44,13 @@ const LOADED={},LOADING={};
 let HIDDEN=new Set();
 const byDate=(a,b)=>new Date(b.date)-new Date(a.date);
 function fetchJSON(u){const p=window.__pre&&window.__pre[u];if(p){delete window.__pre[u];return p}return fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null)}
+const LANG=(window.NWI18N&&NWI18N.lang)||'ru',tr=s=>window.NWI18N?NWI18N.tr(s):s;
+/* other languages: the news texts come from i18n/<lang>/<key>.json ({id:{t,p,b,w,pl}}), written by a scheduled task.
+   A story without a translation yet stays in Russian and says so in its kicker */
+function translate(list,T){if(!T)return list.map(p=>Object.assign({},p,{_ru:1}));return list.map(p=>{const x=T[p.id];if(!x)return Object.assign({},p,{_ru:1});
+ return Object.assign({},p,{title:x.t||p.title,paras:x.p||p.paras,bullets:x.b||p.bullets,when:x.w||p.when,place:x.pl||p.place})})}
 function loadRegion(k){if(LOADED[k])return Promise.resolve();if(LOADING[k])return LOADING[k];
- return LOADING[k]=Promise.all(R[k].files.map(([u,key,wrapped])=>fetchJSON(u).then(j=>{const list=wrapped?(j&&j[key]):j;if(Array.isArray(list))DATA[key]=[...list].filter(p=>!HIDDEN.has(p.id)).sort(byDate)})))
+ return LOADING[k]=Promise.all(R[k].files.map(([u,key,wrapped])=>Promise.all([fetchJSON(u),LANG==='ru'?null:fetch(`i18n/${LANG}/${key}.json`,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([j,T])=>{let list=wrapped?(j&&j[key]):j;if(Array.isArray(list)){list=list.filter(p=>!HIDDEN.has(p.id)).sort(byDate);DATA[key]=LANG==='ru'?list:translate(list,T)}})))
   .then(()=>{LOADED[k]=true;DATA=mergeLive(DATA)}).finally(()=>{delete LOADING[k]})}
 
 /* ---------- dates ---------- */
@@ -86,7 +91,7 @@ function filtered(){
 function score(p){const h=(Date.now()-new Date(p.date))/36e5;return (p.img?1:.35)*((p.views||0)+40)/Math.pow(h+6,0.9)}
 /* whole sentences only: a bullet the bot had to cut («…») is left out */
 const fullBullets=p=>(p.bullets||[]).filter(b=>b&&!/…$|\.\.\.$/.test(b.trim()));
-const kick=(p,tz)=>p.urgent?`<span class="kick urg">Срочно · ${hm(p.date,tz)}</span>`:`<span class="kick">${esc(p.cat||'Движ')} · ${hm(p.date,tz)}</span>`;
+const kick=(p,tz)=>{const ru=p._ru?' · на русском':'';return p.urgent?`<span class="kick urg">Срочно · ${hm(p.date,tz)}${ru}</span>`:`<span class="kick">${esc(p.cat||'Движ')} · ${hm(p.date,tz)}${ru}</span>`};
 /* every list item has a picture: the post's photo or a typographic placeholder with its rubric */
 function pic(p,cls,w,h,eager){
  if(p.img)return `<span class="${cls}"><img src="${esc(p.img)}" alt="" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async" width="${w}" height="${h}"></span>`;
@@ -117,7 +122,7 @@ function renderFeed(){
   const dig=ps.find(p=>p.digest);
   const bl=fullBullets(lead).slice(0,3);
   html+=`<section class="top"><a class="lead" href="${href(lead)}">${pic(lead,'lth',1200,800,true)}
-     ${kick(lead,tz)}<h2 class="lt">${T(lead.title)}</h2>${bl.length?`<ul class="lb">${bl.map(x=>`<li>${T(x)}</li>`).join('')}</ul>`:''}<span class="meta">${when(lead.date,tz)}${lead.src?' · '+esc(lead.src.name):''}</span></a>
+     ${kick(lead,tz)}<h2 class="ltt">${T(lead.title)}</h2>${bl.length?`<ul class="lb">${bl.map(x=>`<li>${T(x)}</li>`).join('')}</ul>`:''}<span class="meta">${when(lead.date,tz)}${lead.src?' · '+esc(lead.src.name):''}</span></a>
     <aside class="also" aria-labelledby="alsoh"><h2 class="sec" id="alsoh">Также важно</h2>${also.map(side).join('')}</aside></section>`;
   const sh=new Set([lead,...also]);
   if(dig&&!sh.has(dig)){html+=`<section class="grp"><h2 class="sec">Главное за ночь</h2>${row(dig)}</section>`;sh.add(dig)}
@@ -146,7 +151,7 @@ function applyRegion(){
  $('#foot').innerHTML=r.channel?`${esc(r.name)}: <a href="https://t.me/${r.channel}" target="_blank" rel="noopener">t.me/${r.channel}</a>`:`${esc(r.name)}: пишем своими словами, со ссылкой на источник`;
 }
 /* tab title, description, canonical and share preview for the current view */
-function setMeta(title,desc,url,img){document.title=title;const m=(sel,attr,v)=>{const e=document.querySelector(sel);if(e&&v)e.setAttribute(attr,v)};
+function setMeta(title,desc,url,img){title=tr(title);desc=tr(desc);document.title=title;const m=(sel,attr,v)=>{const e=document.querySelector(sel);if(e&&v)e.setAttribute(attr,v)};
  m('meta[name=description]','content',desc);m('meta[property="og:title"]','content',title);m('meta[property="og:description"]','content',desc);
  m('meta[property="og:url"]','content',url);m('link[rel=canonical]','href',url);m('meta[property="og:image"]','content',img||BASE+'og.jpg')}
 const pageURL=p=>{const [k,n]=p.id.split('-');return `${BASE}${k}/${n}/`};
@@ -552,7 +557,7 @@ const HERO={
 /* Ne Shabbat: Hebrew date and the coming Shabbat (candle lighting: Jerusalem sunset −40 min, Tel Aviv −20; end ≈ sunset +40),
    from Open-Meteo sunset times, no key. Hanukkah nights from a small table. */
 const HEBM={'тишрей':'тишрея','хешван':'хешвана','кислев':'кислева','тевет':'тевета','шеват':'швата','адар':'адара','адар I':'адара I','адар II':'адара II','нисан':'нисана','ияр':'ияра','сиван':'сивана','таммуз':'таммуза','ав':'ава','элул':'элула'};
-function hebDate(){try{const p=new Intl.DateTimeFormat('ru-RU-u-ca-hebrew',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Jerusalem'}).formatToParts(new Date()),g=t=>(p.find(x=>x.type===t)||{}).value||'',m=g('month');return `${g('day')} ${HEBM[m]||m} ${g('year')}`}catch(e){return ''}}
+function hebDate(){if(LANG!=='ru')try{return new Intl.DateTimeFormat(NWI18N.LOC+'-u-ca-hebrew',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Jerusalem'}).format(new Date()).replace(/ AM$/,'')}catch(e){return ''}try{const p=new Intl.DateTimeFormat('ru-RU-u-ca-hebrew',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Jerusalem'}).formatToParts(new Date()),g=t=>(p.find(x=>x.type===t)||{}).value||'',m=g('month');return `${g('day')} ${HEBM[m]||m} ${g('year')}`}catch(e){return ''}}
 const SHB={};
 function loadShabbat(){if(SHB.t&&Date.now()-SHB.t<36e5)return Promise.resolve();
  return fetch('https://api.open-meteo.com/v1/forecast?latitude=31.7683,32.0853&longitude=35.2137,34.7818&daily=sunset&timezone=Asia%2FJerusalem&forecast_days=9').then(r=>r.json()).then(w=>{const a=Array.isArray(w)?w:[w];
@@ -741,7 +746,7 @@ function paint(v){v=v||parseHash(location.hash.slice(1));if(!v)return;
  applyTheme();
  if(p){renderPost(p,v.k);return}
  setMeta(v.dz?'Движ — ehoschweiz · Ne Alpy':v.map?`${MAPS[region].title} — ${r.name}`:r.title,r.desc,BASE);
- if(v.post&&LOADED[region]){document.title='Новость не найдена — '+r.name;$('#feed').innerHTML=`<h1 tabindex="-1" class="vh">Новость не найдена</h1><p class="empty">Этой новости больше нет на сайте. <a href="#${region}">Все новости ${esc(r.in)}</a></p>`;return}
+ if(v.post&&LOADED[region]){document.title=tr('Новость не найдена')+' — '+r.name;$('#feed').innerHTML=`<h1 tabindex="-1" class="vh">Новость не найдена</h1><p class="empty">Этой новости больше нет на сайте. <a href="#${region}">Все новости ${esc(r.in)}</a></p>`;return}
  if(v.map&&!LOADED[region]){$('#feed').innerHTML='<p class="loading">Загружаем…</p>';return}
  if(v.dz)renderDvizh();else if(v.map&&MAPS[region])renderMap();else renderFeed();
 }
@@ -794,7 +799,7 @@ const globe=(()=>{
     for(const k of Object.keys(R_)){if(!vis(R_[k].coord))continue;const [x,y]=proj(R_[k].coord),on=hl===k||(hover&&hover.reg===k);
      ctx.beginPath();ctx.arc(x,y,on?7:5,0,7);ctx.fillStyle=C.acc[k]||C.ink;ctx.fill();ctx.lineWidth=2;ctx.strokeStyle=C.bg;ctx.stroke()}
     const lab=hl||(hover&&(hover.reg||hover.next&&hover.next.id));
-    if(lab){const o=R_[lab]||NEXT[lab];if(o&&vis(o.coord)){const [x,y]=proj(o.coord);label(x,y,R_[lab]?`${o.label} · ${o.name}`:`${o.label} · скоро`,!!R_[lab])}}
+    if(lab){const o=R_[lab]||NEXT[lab];if(o&&vis(o.coord)){const [x,y]=proj(o.coord);label(x,y,tr(R_[lab]?`${o.label} · ${o.name}`:`${o.label} · скоро`),!!R_[lab])}}
     ctx.restore()}
   }
   ctx.beginPath();path(sphere);ctx.strokeStyle=C.rim;ctx.lineWidth=1;ctx.stroke();
@@ -827,7 +832,7 @@ const globe=(()=>{
  const openSoon=n=>{tip.style.opacity=0;
   soon.innerHTML=`<button type="button" class="x" aria-label="Закрыть">×</button><img src="video/${n.id}.jpg" alt="" width="640" height="360" loading="lazy"><div class="sx"><span class="kick">Скоро</span><h2>${esc(n.name)}</h2><p class="sl">${esc(n.label)}</p><p>${esc(n.desc)}</p></div>`;
   soon.querySelector('.x').onclick=e=>{e.stopPropagation();hideSoon()};soon.classList.add('on')};
- const tipFor=f=>f.next?`${f.next.label} · скоро`:R_[f.reg]?`${R_[f.reg].label} · открыть ленту`:`${esc(f.properties.ru||f.properties.name||'')}${f.soon?' · скоро':''}`;
+ const tipFor=f=>tr(f.next?`${f.next.label} · скоро`:R_[f.reg]?`${R_[f.reg].label} · открыть ленту`:`${esc(LANG==='ru'?(f.properties.ru||f.properties.name||''):(f.properties.name||''))}${f.soon?' · скоро':''}`);
  const showTip=(f,x,y)=>{if(f.reg||f.next){tip.style.opacity=0;return}tip.innerHTML=tipFor(f);const tw=tip.offsetWidth;x=Math.max(tw/2+8,Math.min(innerWidth-tw/2-8,x));tip.style.left=x+'px';tip.style.top=y+'px';tip.style.opacity=1};
  const syncList=()=>{const k=hl||(hover&&(hover.reg||hover.next&&hover.next.id));document.querySelectorAll('.crow').forEach(c=>c.classList.toggle('hl',(c.dataset.r||c.dataset.next)===k))};
  function fly(f){
@@ -918,7 +923,7 @@ document.querySelectorAll('.crow').forEach(c=>{const k=c.dataset.r||c.dataset.ne
  ['mouseenter','focus'].forEach(t=>c.addEventListener(t,()=>globe.hl(k)));['mouseleave','blur'].forEach(t=>c.addEventListener(t,()=>globe.hl(null)))});
 
 /* ---------- header: country menu, search, theme, rubric scroller, hide-on-scroll on phones ---------- */
-function closeMenus(){const m=$('#cmenu');if(m&&!m.hidden){m.hidden=true;$('#regionBtn').setAttribute('aria-expanded','false')}document.querySelector('.chmenu')?.remove()}
+function closeMenus(){const lm=$('#lmenu');if(lm)lm.hidden=true;const m=$('#cmenu');if(m&&!m.hidden){m.hidden=true;$('#regionBtn').setAttribute('aria-expanded','false')}document.querySelector('.chmenu')?.remove()}
 function openCMenu(){const m=$('#cmenu');
  m.innerHTML=`<ul>${Object.values(R).map(r=>`<li><a href="#${r.id}" ${r.id===region?'aria-current="true"':''}>${flag(r.id)}<span>${esc(r.label)}</span></a></li>`).join('')}<li class="sep"><a href="#globe">Все страны на глобусе</a></li></ul>`;
  m.hidden=false;$('#regionBtn').setAttribute('aria-expanded','true');m.querySelector('a')?.focus()}
@@ -929,6 +934,16 @@ $('#cmore').onclick=()=>{const n=$('#chips');n.scrollBy({left:n.clientWidth*.7,b
 $('#chips').addEventListener('scroll',catMore,{passive:true});addEventListener('resize',catMore);
 {let lastY=0;addEventListener('scroll',()=>{if($('#feedview').hidden)return;const y=scrollY,sub=$('#sub');
   if(innerWidth<760&&y>160&&y>lastY+6)sub.classList.add('up');else if(y<lastY-6||y<160)sub.classList.remove('up');lastY=y},{passive:true})}
+
+
+/* ---------- language: header button + menu, and the row on the globe page ---------- */
+{const L=window.NWI18N;if(L){const cur=L.lang,names=L.LANGS;
+ $('#langBtn').textContent=cur.toUpperCase();
+ $('#langs').innerHTML=Object.keys(names).map(k=>`<a href="#" data-lang="${k}" lang="${k}" ${k===cur?'aria-current="true"':''}>${k.toUpperCase()}</a>`).join('');
+ $('#lmenu').innerHTML=`<ul>${Object.entries(names).map(([k,n])=>`<li><a href="#" data-lang="${k}" lang="${k}" ${k===cur?'aria-current="true"':''}>${n}</a></li>`).join('')}</ul>`;
+ $('#langBtn').onclick=e=>{e.stopPropagation();const m=$('#lmenu'),open=m.hidden;closeMenus();m.hidden=!open;$('#langBtn').setAttribute('aria-expanded',String(open))};
+ document.addEventListener('click',e=>{const a=e.target.closest('[data-lang]');if(a){e.preventDefault();if(a.dataset.lang!==cur)L.set(a.dataset.lang);return}
+  if(!e.target.closest('#lmenu,#langBtn'))$('#lmenu').hidden=true})}}
 
 /* ---------- light / dark: follows the phone, the header button overrides (nwTheme = light|dark) ---------- */
 const THEME_MQ=matchMedia('(prefers-color-scheme: light)');
