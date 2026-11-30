@@ -455,3 +455,8 @@ html.vt-back::view-transition-new(root){animation-name:vtInL}
 
 /* posts without a photo: text only, full width */
 .row.np,.side.np{grid-template-columns:minmax(0,1fr)!important}
+
+/* Израиль Live map */
+.ilwxm{display:inline-flex;flex-direction:column;align-items:center;font:500 11px/1.2 var(--sans);color:#cfd2d6;text-shadow:0 1px 3px #000;transform:translate(-50%,-130%);white-space:nowrap}
+.ilwxm b{font:700 15px/1 var(--sans);color:#fff}
+.ilshbp{margin:6px 0 14px;font:500 15px/1.45 var(--sans);color:var(--ink2,#c9ccd1)}

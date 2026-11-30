@@ -123,6 +123,26 @@ const W=`Главная|Top stories|Top|À la une
 до концерта|until the concert|bis zum Konzert|avant le concert
 Здесь пока пусто.|Nothing here yet.|Hier ist noch nichts.|Rien pour l'instant.
 Лазурка Live|Riviera Live|Riviera Live|Riviera Live
+Израиль Live|Israel Live|Israel Live|Israel Live
+Землетрясения|Earthquakes|Erdbeben|Séismes
+Землетрясения за 30 дней|Earthquakes in the last 30 days|Erdbeben der letzten 30 Tage|Séismes des 30 derniers jours
+Землетрясение M2+ за 30 дней|Earthquake M2+ in 30 days|Erdbeben M2+ in 30 Tagen|Séisme M2+ en 30 jours
+Лёгкое метро и трамвай|Light rail and tram|Stadtbahn und Tram|Métro léger et tram
+Новости на карте|News on the map|Nachrichten auf der Karte|Actualités sur la carte
+Средиземное море|Mediterranean Sea|Mittelmeer|Mer Méditerranée
+Красное море, Эйлат|Red Sea, Eilat|Rotes Meer, Eilat|Mer Rouge, Eilat
+UV-индекс|UV index|UV-Index|Indice UV
+Безопасность|Security|Sicherheit|Sécurité
+Технологии|Technology|Technologie|Technologie
+Мёртвое море|Dead Sea|Totes Meer|Mer Morte
+Загружаем данные USGS…|Loading USGS data…|USGS-Daten werden geladen…|Chargement des données USGS…
+За 30 дней толчков сильнее M2 не было.|No quakes above M2 in the last 30 days.|Keine Beben über M2 in den letzten 30 Tagen.|Aucun séisme au-dessus de M2 en 30 jours.
+Нажмите на точку, чтобы открыть новость. Цифры на карте — погода сейчас.|Tap a dot to open the story. The numbers on the map are the current weather.|Tippen Sie auf einen Punkt, um die Meldung zu öffnen. Die Zahlen auf der Karte zeigen das aktuelle Wetter.|Touchez un point pour ouvrir l'article. Les chiffres sur la carte indiquent la météo actuelle.
+Погода, море и воздух — в реальном времени · новости обновляются дважды в день|Weather, sea and air in real time · news updated twice a day|Wetter, Meer und Luft in Echtzeit · Nachrichten zweimal täglich|Météo, mer et air en temps réel · actualités deux fois par jour
+погода, море и новости на карте|weather, sea and news on the map|Wetter, Meer und Nachrichten auf der Karte|météo, mer et actualités sur la carte
+Тверия|Tiberias|Tiberias|Tibériade
+Эйлат|Eilat|Eilat|Eilat
+Назарет|Nazareth|Nazareth|Nazareth
 Сейчас идёт|On now|Läuft gerade|En cours
 Новости недели на карте|This week's news on the map|News der Woche auf der Karte|L'actualité de la semaine sur la carte
 Прямо сейчас ничего — смотрите, что дальше.|Nothing on right now — see what's next.|Gerade nichts — schauen Sie, was kommt.|Rien en ce moment — voyez la suite.
