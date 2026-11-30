@@ -2,7 +2,7 @@
  "il": [
   {
    "views": 0,
-   "img": "img/il/il-1.jpg",
+   "img": null,
    "digest": false,
    "london": false,
    "urgent": false,
@@ -26,23 +26,17 @@
     "name": "The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/likud-yashar-say-netanyahu-eisenkot-talks-were-businesslike-no-breakthrough-reported-or-further-meetings-planned/"
    },
-   "pic": "HaKirya Tel Aviv",
+   "pic": "Marganit Tower Kirya",
    "geo": [
     32.0737,
     34.7895
    ],
    "place": "Кирья, Тель-Авив",
-   "tg": "https://www.timesofisrael.com/liveblog_entry/likud-yashar-say-netanyahu-eisenkot-talks-were-businesslike-no-breakthrough-reported-or-further-meetings-planned/",
-   "credit": {
-    "by": "Nizzan Cohen",
-    "lic": "CC BY 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Goo_-_HaKirya_electrical_substation.jpg",
-    "file": "File:Goo - HaKirya electrical substation.jpg"
-   }
+   "tg": "https://www.timesofisrael.com/liveblog_entry/likud-yashar-say-netanyahu-eisenkot-talks-were-businesslike-no-breakthrough-reported-or-further-meetings-planned/"
   },
   {
    "views": 0,
-   "img": "img/il/il-2.jpg",
+   "img": null,
    "digest": false,
    "london": false,
    "urgent": false,
@@ -65,19 +59,13 @@
     "name": "CNBC",
     "url": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html"
    },
-   "pic": "Kerem Shalom crossing",
+   "pic": "Prime Minister Office Jerusalem building",
    "geo": [
     31.228,
     34.284
    ],
    "place": "Сектор Газа",
-   "tg": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html",
-   "credit": {
-    "by": "U.S. Embassy Jerusalem",
-    "lic": "CC BY 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Kerem_Shalom_border_crossing_-_US_Shannon_visit_(29233312732).jpg",
-    "file": "File:Kerem Shalom border crossing - US Shannon visit (29233312732).jpg"
-   }
+   "tg": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html"
   },
   {
    "views": 0,
@@ -238,7 +226,7 @@
   },
   {
    "views": 0,
-   "img": "img/il/il-7.jpg",
+   "img": null,
    "digest": false,
    "london": false,
    "urgent": false,
@@ -261,19 +249,13 @@
     "name": "Globes",
     "url": "https://en.globes.co.il/en/article-jerusalem-light-rail-green-line-to-launch-friday-1001552733"
    },
-   "pic": "Jerusalem Light Rail Green Line",
+   "pic": "Jerusalem Light Rail Citadis",
    "geo": [
     31.7893,
     35.2033
    ],
    "place": "Центральная автостанция, Иерусалим",
-   "tg": "https://en.globes.co.il/en/article-jerusalem-light-rail-green-line-to-launch-friday-1001552733",
-   "credit": {
-    "by": "MassDOT",
-    "lic": "Public domain",
-    "url": "https://commons.wikimedia.org/wiki/File:Brush_clearing_for_Green_Line_Extension_(2),_May_2018.jpg",
-    "file": "File:Brush clearing for Green Line Extension (2), May 2018.jpg"
-   }
+   "tg": "https://en.globes.co.il/en/article-jerusalem-light-rail-green-line-to-launch-friday-1001552733"
   },
   {
    "views": 0,
