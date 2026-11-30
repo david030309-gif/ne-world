@@ -226,3 +226,4 @@
 - Все списки стран (на глобусе, меню стран, «Другие страны») идут по алфавиту — по-русски или по-английски, смотря какой язык выбран. Работающие страны сначала, «скоро» — после.
 - Глобус при перетаскивании пальцем больше не становится «размытым»: упрощённую отрисовку во время движения убрали, глобус всегда рисуется в полной детализации.
 
+- 01.12.2026: Switzerland and Britain maps moved to the Lazurka/Israel style: Leaflet on dark OpenStreetMap tiles with street detail, city jump buttons, popups on tap. All live data stays (SBB/ASTRA badges, SLF avalanche areas, motorways, floods, London roads); the lists below the map are unchanged. David asked for one map style everywhere.

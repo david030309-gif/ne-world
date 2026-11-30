@@ -276,17 +276,14 @@ function nowFilm(){const v=document.querySelector('.now video');if(!v||v.dataset
  const go=()=>{if(!v.isConnected)return;v.src=v.dataset.src;v.playbackRate=.8;v.addEventListener('playing',()=>v.classList.add('on'),{once:true});
   nowIO?.disconnect();nowIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)v.play().catch(()=>{});else v.pause()}),{threshold:.1});nowIO.observe(v)};
  ('requestIdleCallback' in window?requestIdleCallback:f=>setTimeout(f,300))(go,{timeout:1200})}
-let geoCache=null;
 function renderMap(){if(region==='uk')return renderMapUK();if(region==='mc')return renderMapMC();if(region==='il')return renderMapIL();const M=MAPS[region];
  const evs=[];M.groups.forEach(([k,,items])=>items.forEach(it=>{if(it.ll)evs.push(Object.assign(it,{k,i:evs.length}))}));
  $('#feed').innerHTML=`<section class="mapv">
   <div class="mapcard">
    <div class="mhead"><b>${M.title}</b><span class="mlive"><i class="live"></i>${M.updated}</span></div>
-   <div class="vmap" id="vmap"><svg id="vsvg" role="img" aria-label="Карта Швейцарии с событиями"></svg>
-    <div class="vctl"><button data-mz="in" aria-label="Приблизить">+</button><button data-mz="out" aria-label="Отдалить">−</button><button data-mz="0" aria-label="Сбросить">⟲</button></div>
-    <div class="vpop" id="vpop" hidden></div></div>
+   <div class="lwrap"><div class="lmap" id="lmap" role="region" aria-label="Карта Швейцарии с событиями"></div><div class="ljump">${Object.keys(CHB).map((k,i)=>`<button data-chj="${k}"${i?'':' class="on"'}>${CHB[k][0]}</button>`).join('')}</div></div>
    <div class="mleg"><span><i class="k-train"></i>Поезда</span><span><i class="k-road"></i>Дороги</span><span><i class="k-warn"></i>Предупреждения</span><span><i class="k-aval"></i>${M.areas&&M.areas.length?'Лавинная опасность (районы SLF)':'Лавинная опасность 3+ (по кантонам, упрощённо)'}</span></div>
-   <p class="zline">Двумя пальцами — приблизить. Нажмите на значок, чтобы увидеть событие.</p>
+   <p class="zline">Нажмите на значок, чтобы увидеть событие.</p>
   </div>
   <div class="minfo">
    <div class="mlive"><i class="live"></i>Обновлено в ${M.updated} · каждые 5 минут</div>
@@ -297,75 +294,47 @@ function renderMap(){if(region==='uk')return renderMapUK();if(region==='mc')retu
    <p class="msrc">Источники: ${M.src}</p>
    <a class="tg" href="${M.tg}">Открыть пост в Telegram ↗</a>
   </div></section>`;
- const go=geo=>drawVMap(M,evs,geo);
- geoCache?go(geoCache):fetch(M.geo).then(r=>r.json()).then(g=>{geoCache=g;go(g)});
+ chLeaflet(M,evs);
 }
-function drawVMap(M,evs,topo){
- const box=$('#vmap'),svgEl=$('#vsvg');if(!box)return;
- const W=box.clientWidth,H=Math.round(W*0.66);svgEl.setAttribute('viewBox',`0 0 ${W} ${H}`);svgEl.style.height=H+'px';
- const cant=topojson.feature(topo,topo.objects.cantons),lakes=topojson.feature(topo,topo.objects.lakes),ctry=topojson.feature(topo,topo.objects.country);
- const proj=d3.geoMercator().fitExtent([[12,12],[W-12,H-12]],ctry),path=d3.geoPath(proj);
- const svg=d3.select(svgEl);svg.selectAll('*').remove();
- const defs=svg.append('defs');
- defs.append('pattern').attr('id','hatch').attr('width',6).attr('height',6).attr('patternUnits','userSpaceOnUse').attr('patternTransform','rotate(45)')
-   .append('rect').attr('width',2.2).attr('height',6).attr('fill','rgba(255,207,51,.22)');
- const g=svg.append('g');
- const AR=M.areas&&M.areas.length?M.areas:null,av=new Set(AR?[]:M.aval);
- g.append('g').selectAll('path').data(cant.features).join('path').attr('d',path)
-   .attr('fill',d=>av.has(+d.id)?'#4a3d22':'#262a36').attr('stroke','#11131a').attr('stroke-width',1).attr('vector-effect','non-scaling-stroke');
- g.append('g').selectAll('path').data(cant.features.filter(d=>av.has(+d.id))).join('path').attr('d',path).attr('fill','url(#hatch)').attr('pointer-events','none');
- if(AR)g.append('g').attr('pointer-events','none').selectAll('path').data(AR.filter(a=>a.poly&&a.poly.length>2)).join('path')
-   .attr('d',a=>'M'+a.poly.map(p=>proj(p).map(v=>v.toFixed(1)).join(',')).join('L')+'Z')
-   .attr('fill',a=>`rgba(${(a.col||[255,150,0]).join(',')},.30)`).attr('stroke',a=>`rgba(${(a.col||[255,150,0]).join(',')},.75)`).attr('stroke-width',.8).attr('vector-effect','non-scaling-stroke');
- g.append('g').selectAll('path').data(lakes.features).join('path').attr('d',path).attr('fill','#16243a').attr('stroke','#1f3150').attr('stroke-width',.6).attr('vector-effect','non-scaling-stroke');
- g.append('path').datum(ctry).attr('d',path).attr('fill','none').attr('stroke','#5b6278').attr('stroke-width',1.4).attr('vector-effect','non-scaling-stroke');
- const lbl=g.append('g').attr('class','klab').selectAll('text').data(cant.features).join('text')
-   .attr('transform',d=>{const c=path.centroid(d);return `translate(${c})`}).attr('text-anchor','middle').attr('dy','.35em').text(d=>KT[+d.id]||'');
- const mk=g.append('g').selectAll('g').data(evs).join('g').attr('class',d=>'mk k-'+d.k).attr('tabindex',0).attr('role','button').attr('aria-label',d=>d.t);
- mk.append('circle').attr('class','halo').attr('r',13);
- mk.each(function(d){const el=d3.select(this),w=Math.max(22,d.b.length*8+12);
-   el.append('rect').attr('x',-w/2).attr('y',-11).attr('width',w).attr('height',22).attr('rx',6);
-   el.append('text').attr('text-anchor','middle').attr('dy','.35em').text(d.b)});
- let k=1;
- const place=()=>{mk.attr('transform',d=>{const [x,y]=proj(d.ll);return `translate(${x},${y}) scale(${1/k})`});lbl.attr('font-size',11/k)};
- place();
- const pop=$('#vpop');
- function show(d){mk.classed('on',x=>x===d);document.querySelectorAll('.ev').forEach(e=>e.classList.toggle('on',+e.dataset.ev===d.i));
-  const t=d3.zoomTransform(svgEl),[x,y]=proj(d.ll),px=t.applyX(x),py=t.applyY(y);
-  pop.innerHTML=`<span class="bd k-${d.k}">${esc(d.b)}</span><b>${esc(d.t)}</b><small>${esc(d.x)}${d.u?' · '+esc(d.u):''}</small>`;pop.hidden=false;
-  pop.style.left=Math.max(8,Math.min(W-248,px-120))+'px';pop.style.top=(py>H*0.55?py-pop.offsetHeight-18:py+18)+'px'}
- const zoom=d3.zoom().scaleExtent([1,8]).translateExtent([[0,0],[W,H]])
-   .filter(e=>e.type==='wheel'?(e.ctrlKey||k>1.01):e.type.startsWith('touch')?false:!e.button)
-   .on('zoom',e=>{k=e.transform.k;g.attr('transform',e.transform);place();svgEl.style.touchAction=k>1.01?'none':'pan-y';if(!pop.hidden)pop.hidden=true});
- svg.call(zoom).on('dblclick.zoom',null);svgEl.style.touchAction='pan-y';
- // touch: own pinch / pan (one finger scrolls the page until the map is zoomed)
- const tp=new Map();let pz=null;
- svgEl.addEventListener('pointerdown',e=>{if(e.pointerType!=='touch')return;tp.set(e.pointerId,[e.clientX,e.clientY]);
-  if(tp.size===2){const [a,b]=[...tp.values()],t=d3.zoomTransform(svgEl),r=svgEl.getBoundingClientRect(),sc=W/r.width;
-   pz={d:Math.hypot(a[0]-b[0],a[1]-b[1]),t,mx:((a[0]+b[0])/2-r.left)*sc,my:((a[1]+b[1])/2-r.top)*sc,sc,r};tp.forEach((v,id)=>{try{svgEl.setPointerCapture(id)}catch(_){}})}
-  else if(k>1.01){pz={pan:true,t:d3.zoomTransform(svgEl),x:e.clientX,y:e.clientY};svgEl.setPointerCapture(e.pointerId)}});
- svgEl.addEventListener('pointermove',e=>{if(!tp.has(e.pointerId)||!pz)return;tp.set(e.pointerId,[e.clientX,e.clientY]);
-  if(tp.size===2&&!pz.pan){const [a,b]=[...tp.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]),mx=((a[0]+b[0])/2-pz.r.left)*pz.sc,my=((a[1]+b[1])/2-pz.r.top)*pz.sc;
-   const ns=Math.max(1,Math.min(8,pz.t.k*d/pz.d)),ox=(pz.mx-pz.t.x)/pz.t.k,oy=(pz.my-pz.t.y)/pz.t.k;
-   svg.call(zoom.transform,d3.zoomIdentity.translate(mx-ox*ns,my-oy*ns).scale(ns))}
-  else if(pz.pan&&tp.size===1){const sc=W/svgEl.getBoundingClientRect().width;svg.call(zoom.transform,pz.t.translate((e.clientX-pz.x)*sc/pz.t.k,(e.clientY-pz.y)*sc/pz.t.k))}});
- const tup=e=>{tp.delete(e.pointerId);if(tp.size<2&&pz&&!pz.pan)pz=null;if(!tp.size)pz=null};
- svgEl.addEventListener('pointerup',tup);svgEl.addEventListener('pointercancel',tup);
- let lastTap=0,gest={multi:false,moved:false,x:0,y:0};
- svgEl.addEventListener('pointerdown',e=>{if(tp.size<=1&&e.isPrimary)gest={multi:false,moved:false,x:e.clientX,y:e.clientY};if(tp.size>=2||!e.isPrimary)gest.multi=true},true);
- svgEl.addEventListener('pointermove',e=>{if(e.isPrimary&&Math.hypot(e.clientX-gest.x,e.clientY-gest.y)>8)gest.moved=true},true);
- svgEl.addEventListener('pointerup',e=>{if(!e.isPrimary||gest.multi||gest.moved||e.target.closest('.mk')){lastTap=0;return}
-  const now=e.timeStamp;if(now-lastTap<300){const [x,y]=d3.pointer(e);svg.transition().duration(300).call(zoom.scaleTo,k>1.5?1:2.6,[x,y]);lastTap=0}else lastTap=now});
- const focus=d=>{const [x,y]=proj(d.ll);svg.transition().duration(500).call(zoom.transform,d3.zoomIdentity.translate(W/2,H/2).scale(3).translate(-x,-y)).on('end',()=>show(d))};
- mk.on('click',(e,d)=>{e.stopPropagation();show(d)}).on('keydown',(e,d)=>{if(e.key==='Enter')show(d)});
- svg.on('click',e=>{if(!e.target.closest('.mk')){pop.hidden=true;mk.classed('on',false)}});
- box.querySelector('.vctl').onclick=e=>{const b=e.target.closest('[data-mz]');if(!b)return;const z=b.dataset.mz;
-  if(z==='0')svg.transition().duration(400).call(zoom.transform,d3.zoomIdentity);else svg.transition().duration(250).call(zoom.scaleBy,z==='in'?1.7:1/1.7)};
- document.querySelectorAll('.ev[data-ev]').forEach(b=>b.onclick=()=>{box.scrollIntoView({behavior:'smooth',block:'center'});focus(evs[+b.dataset.ev])});
-}
+/* Swiss live map on the same dark OpenStreetMap base as Lazurka and Israel (since 01.12.2026):
+   event badges (trains / roads / warnings), SLF avalanche areas, Russian city names at country zoom, jumps to the big cities.
+   A live update every 5 minutes redraws the page but keeps where the reader has moved the map. */
+const CHB={all:['Швейцария',[[45.8,5.9],[47.85,10.55]]],zh:['Цюрих',[[47.32,8.44],[47.43,8.63]]],ge:['Женева',[[46.15,6.06],[46.26,6.22]]],be:['Берн',[[46.91,7.37],[46.99,7.5]]],bs:['Базель',[[47.52,7.53],[47.6,7.66]]]};
+const CHKIND={train:'Поезда',road:'Дороги',warn:'Предупреждение'};
+const CHNAMES=new Set(['Цюрих','Женева','Базель','Берн','Лозанна','Люцерн','Лугано','Санкт-Галлен','Шаффхаузен','Сьон','Кур','Тун']);
+let chMap=null,chView=null,chTok=0;
+function chLeaflet(M,evs){
+ const tok=++chTok;
+ needLeaflet().then(()=>{const el=$('#lmap');if(!el||tok!==chTok)return;
+  if(chMap){if(chMap._nwMoved)chView={c:chMap.getCenter(),z:chMap.getZoom()};try{chMap.remove()}catch(e){}chMap=null}
+  if(el._leaflet_id)el._leaflet_id=undefined;
+  const m=chMap=L.map(el,{zoomSnap:.5,zoomControl:false});L.control.zoom({position:innerWidth<600?'bottomleft':'topleft'}).addTo(m);m._nwMoved=!!chView;
+  ['pointerdown','wheel','touchstart'].forEach(t=>el.addEventListener(t,()=>{m._nwMoved=true},{passive:true}));
+  const fit=k=>m.fitBounds(CHB[k][1],{animate:false});
+  chView?m.setView(chView.c,chView.z,{animate:false}):fit('all');
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,className:'osmdark',attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · SBB · ASTRA · SLF'}).addTo(m);
+  const ro=new ResizeObserver(()=>{if(chMap!==m){ro.disconnect();return}m.invalidateSize(false);if(!m._nwMoved)fit(document.querySelector('[data-chj].on')?.dataset.chj||'all')});ro.observe(el);
+  document.querySelectorAll('[data-chj]').forEach(x=>x.onclick=()=>{m._nwMoved=true;document.querySelectorAll('[data-chj]').forEach(y=>y.classList.toggle('on',y===x));m.flyToBounds(CHB[x.dataset.chj][1],{duration:.8})});
+  // Russian city names while the whole country is in view (the tiles show local names)
+  const names=L.layerGroup();(HERO.ch.list||[]).filter(c=>CHNAMES.has(c[0])).forEach(([n,a,c])=>L.marker([a,c],{icon:L.divIcon({className:'lic',html:`<span class="ldist">${esc(n)}</span>`,iconSize:null}),interactive:false,zIndexOffset:-1000}).addTo(names));
+  const up=()=>{m.getZoom()<=8.5?names.addTo(m):names.remove()};m.on('zoomend',up);up();
+  // avalanche danger: SLF areas from the AMG server, or (fallback) whole cantons
+  const AR=M.areas&&M.areas.length?M.areas:null;
+  if(AR)AR.filter(a=>a.poly&&a.poly.length>2).forEach(a=>{const c=(a.col||[255,150,0]).join(',');
+   L.polygon(a.poly.map(([x,y])=>[y,x]),{color:`rgb(${c})`,weight:1,opacity:.8,fillColor:`rgb(${c})`,fillOpacity:.28,interactive:!!a.name}).bindTooltip(a.name?esc(a.name)+(a.level?' · '+a.level:''):'',{sticky:true}).addTo(m)});
+  else if(M.aval&&M.aval.length)fetch(M.geo).then(r=>r.json()).then(t=>{if(chMap!==m)return;const av=new Set(M.aval);
+   L.geoJSON({type:'FeatureCollection',features:topojson.feature(t,t.objects.cantons).features.filter(f=>av.has(+f.id))},{style:{color:'#d69e2e',weight:1,fillColor:'#d69e2e',fillOpacity:.22},interactive:false}).addTo(m)}).catch(()=>{});
+  // events
+  const mk={};
+  evs.forEach(d=>{const ll=[d.ll[1],d.ll[0]],mark=L.marker(ll,{icon:L.divIcon({className:'lic',html:`<span class="bd lbadge k-${d.k}">${esc(d.b)}</span>`,iconSize:null}),title:d.t,zIndexOffset:500}).addTo(m);
+   mark.bindPopup(`<div class="lpop"><small>${CHKIND[d.k]||''}</small><b>${esc(d.t)}</b><span>${esc(d.x)}${d.u?' · '+esc(d.u):''}</span></div>`,{maxWidth:260,minWidth:200});
+   mark.on('popupopen',()=>document.querySelectorAll('.ev[data-ev]').forEach(e=>e.classList.toggle('on',+e.dataset.ev===d.i)));mk[d.i]=mark});
+  document.querySelectorAll('.ev[data-ev]').forEach(b=>b.onclick=()=>{const k=mk[+b.dataset.ev];if(!k)return;m._nwMoved=true;el.scrollIntoView({behavior:'smooth',block:'center'});m.flyTo(k.getLatLng(),12,{duration:.8});setTimeout(()=>{if(chMap===m)k.openPopup()},850)});
+  requestAnimationFrame(()=>{if(chMap!==m)return;m.invalidateSize(false);if(!chView)fit('all')})})
+ .catch(e=>{console.error('map',e);const el=$('#lmap');if(el)el.innerHTML='<p class="more2" style="padding:20px">Карта не загрузилась.</p>'})}
 
 /* ---------- Ne Mayfair Live (London & Britain) ---------- */
-let UKLIVE=null,UKGEO=null,THAMES=null;
+let UKLIVE=null;
 // Base data (floods, weather) comes from the bot's file; Tube and London roads are fetched live from TfL in the browser.
 function tflLive(){return import('./map/uk-core.mjs').then(m=>{const get=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(r.status);return r});
   return Promise.all([m.lines(get),m.roads(get)])}).catch(()=>null)}
@@ -391,7 +360,6 @@ function ukSummary(U){const b=[],ln=U.lines&&U.lines.ok?U.lines.total:null,rd=U.
 const BORO={'Barking and Dagenham':'Баркинг','Barnet':'Барнет','Bexley':'Бексли','Brent':'Брент','Bromley':'Бромли','Camden':'Камден','City of London':'Сити','Croydon':'Кройдон','Ealing':'Илинг','Enfield':'Энфилд','Greenwich':'Гринвич','Hackney':'Хакни','Hammersmith and Fulham':'Хаммерсмит','Haringey':'Харингей','Harrow':'Хэрроу','Havering':'Хаверинг','Hillingdon':'Хиллингдон','Hounslow':'Хаунслоу','Islington':'Ислингтон','Kensington and Chelsea':'Кенсингтон','Kingston upon Thames':'Кингстон','Lambeth':'Ламбет','Lewisham':'Луишем','Merton':'Мертон','Newham':'Ньюэм','Redbridge':'Редбридж','Richmond upon Thames':'Ричмонд','Southwark':'Саутуарк','Sutton':'Саттон','Tower Hamlets':'Тауэр-Хамлетс','Waltham Forest':'Уолтем-Форест','Wandsworth':'Уондсуэрт','Westminster':'Вестминстер'};
 window.NWI18N&&NWI18N.add(Object.fromEntries(Object.entries(BORO).map(([en,ru])=>[ru,en])));   // London boroughs: English names in other languages
 const SMALLB=['City of London','Kensington and Chelsea','Islington','Hackney','Camden','Hammersmith and Fulham','Tower Hamlets','Southwark','Lambeth','Westminster'];
-const CITIES=[['Newcastle',-1.61,54.98],['Leeds',-1.55,53.80],['Manchester',-2.24,53.48],['Liverpool',-2.98,53.41,1],['Sheffield',-1.47,53.38],['Birmingham',-1.89,52.49],['Norwich',1.30,52.63,1],['Cambridge',0.12,52.21],['Bristol',-2.59,51.45,1],['Southampton',-1.40,50.91],['Plymouth',-4.14,50.38,1]];
 const rbadge=r=>/^M\d/.test(r)?['#0b5cad','#fff']:['#1f7a3a','#ffd800'];
 /* identical Met Office warnings (one per region) collapse into one line with the number of regions */
 function wxGroup(items){const c=new Map();items.forEach(x=>c.set(x.text,(c.get(x.text)||0)+1));
@@ -403,8 +371,8 @@ function renderMapUK(){
  $('#feed').innerHTML=`<section class="ukv">
   <div class="ukhead"><h1>Ne Mayfair Live</h1><span class="tpill"><i></i>${t}</span></div>
   <p class="uksum">${U?ukSummary(U):'Загружаем свежие данные…'}</p>
-  <div class="ukmaps"><div class="ukmap" id="ukE"><span class="ukleg"><i></i>может подняться вода<i class="mw"></i>трассы</span><svg></svg></div>
-   <div class="ukmap ldn" id="ukL"><b class="ttl">Лондон</b><svg></svg></div></div>
+  <div class="lwrap ukl"><div class="lmap" id="lmap" role="region" aria-label="Карта Британии и Лондона"></div><div class="ljump">${Object.keys(UKB).map((k,i)=>`<button data-ukj="${k}"${i?'':' class="on"'}>${UKB[k][0]}</button>`).join('')}</div></div>
+  <div class="mleg ukleg2"><span><i style="background:#f59e0b;transform:rotate(45deg);border-radius:1px"></i>Трассы: ограничения</span><span><i style="background:#ef4444;transform:rotate(45deg);border-radius:1px"></i>Трассы: перекрыто</span><span><i style="background:#3b82f6"></i>Наводнение</span><span><i style="background:#8ab4ff"></i>Может подняться вода</span><span><i style="background:#fff"></i>Дороги Лондона</span></div>
   <div class="uklists">
    <section><h3>Метро, Elizabeth line, Overground</h3>${L?(L.items.length?L.items.slice(0,8).map(x=>`<div class="li">${badge(x.name,x.bg,x.fg)}<span>${esc(x.text)}</span></div>`).join('')+(L.items.length>8?`<p class="more3">ещё ${L.items.length-8} ${pl(L.items.length-8,['линия','линии','линий'])} с нарушениями в работе</p>`:''):'<p class="okl"><i class="g"></i>Все линии работают нормально</p>'):'<p class="more3">Данные загружаются</p>'}</section>
    <section><h3>Дороги Лондона</h3>${RD?(RD.items.length?RD.items.slice(0,5).map(x=>{const [bg,fg]=rbadge(x.badge);return `<div class="li tall">${badge(x.badge,bg,fg)}<span><b>${esc(x.title)}</b><small>${esc(x.text)}</small></span></div>`}).join(''):'<p class="okl"><i class="g"></i>Крупных перекрытий нет</p>'):'<p class="more3">Данные загружаются</p>'}
@@ -417,43 +385,40 @@ function renderMapUK(){
   </div>
   <footer class="ukfoot"><b>ALPINE MEDIA GROUP</b><span>TfL · National Highways · Environment Agency · Met Office · обновляется каждые 5 минут</span><a href="https://t.me/NeMyfair">t.me/NeMyfair</a></footer>
  </section>`;
- const go=()=>drawUK(U);
- if(UKGEO&&THAMES)go();else Promise.all([fetch('map/uk.json').then(r=>r.json()),fetch('map/thames.json').then(r=>r.json())]).then(([g,th])=>{UKGEO=g;THAMES=th;go()});
+ ukLeaflet(U);
  if(!U&&!renderMapUK.tried){renderMapUK.tried=1;loadUK().then(()=>{if(location.hash==='#uk-map')renderMapUK()})}
 }
-function drawUK(U){
- const E=document.querySelector('#ukE svg'),Ls=document.querySelector('#ukL svg');if(!E)return;
- const regions=topojson.feature(UKGEO,UKGEO.objects.regions),bor=topojson.feature(UKGEO,UKGEO.objects.boroughs);
- {const W=E.parentNode.clientWidth,H=Math.round(W*1.18);E.setAttribute('viewBox',`0 0 ${W} ${H}`);E.style.height=H+'px';
-  const pr=d3.geoMercator().fitExtent([[10,10],[W-10,H-10]],regions),pa=d3.geoPath(pr),s=d3.select(E);s.selectAll('*').remove();
-  s.append('g').selectAll('path').data(regions.features).join('path').attr('d',pa).attr('fill','#363b4f').attr('stroke','#252836').attr('stroke-width',1);
-  const lp=pr([-0.12,51.51]);s.append('rect').attr('x',lp[0]-13).attr('y',lp[1]-10).attr('width',26).attr('height',20).attr('rx',4).attr('fill','none').attr('stroke','#8c93ad').attr('stroke-dasharray','3 2');
-  const cg=s.append('g').attr('class','ukc');
-  for(const [n,x,y,left] of CITIES){const [px,py]=pr([x,y]);cg.append('circle').attr('cx',px).attr('cy',py).attr('r',2.6);cg.append('text').attr('x',left?px-6:px+6).attr('y',py+4).attr('text-anchor',left?'end':'start').text(n)}
-  cg.append('circle').attr('cx',lp[0]).attr('cy',lp[1]).attr('r',3.6).attr('class','ldot');
-  const MWs=U&&U.motorways&&U.motorways.ok?U.motorways.items.filter(x=>x.ll):[];
-  s.append('g').selectAll('rect').data(MWs).join('rect').attr('x',d=>pr(d.ll)[0]-4).attr('y',d=>pr(d.ll)[1]-4).attr('width',8).attr('height',8).attr('rx',2).attr('transform',d=>`rotate(45 ${pr(d.ll)[0]} ${pr(d.ll)[1]})`)
-   .attr('fill',d=>d.sev===0?'#ef4444':'#f59e0b').attr('stroke','#1b1e2a').attr('stroke-width',1.2).append('title').text(d=>`${d.road} — ${d.what}, ${d.place}`);
+/* Britain on the same dark OpenStreetMap base (since 01.12.2026): motorways (National Highways via the AMG server),
+   floods (Environment Agency) and London road closures (TfL), with jumps Britain / London. Tube lines are listed below the map. */
+// all live coordinates from the AMG server and TfL come as [lon,lat]; Leaflet wants [lat,lon]
+const UKB={all:['Британия',[[50.0,-5.8],[55.9,1.8]]],ldn:['Лондон',[[51.33,-0.45],[51.65,0.2]]]};
+let ukMap=null,ukView=null,ukTok=0;
+function ukLeaflet(U){
+ const tok=++ukTok;
+ needLeaflet().then(()=>{const el=$('#lmap');if(!el||tok!==ukTok)return;
+  if(ukMap){if(ukMap._nwMoved)ukView={c:ukMap.getCenter(),z:ukMap.getZoom()};try{ukMap.remove()}catch(e){}ukMap=null}
+  if(el._leaflet_id)el._leaflet_id=undefined;
+  const m=ukMap=L.map(el,{zoomSnap:.5,zoomControl:false});L.control.zoom({position:innerWidth<600?'bottomleft':'topleft'}).addTo(m);m._nwMoved=!!ukView;
+  ['pointerdown','wheel','touchstart'].forEach(t=>el.addEventListener(t,()=>{m._nwMoved=true},{passive:true}));
+  const fit=k=>m.fitBounds(UKB[k][1],{animate:false});
+  ukView?m.setView(ukView.c,ukView.z,{animate:false}):fit('all');
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,className:'osmdark',attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · TfL · National Highways · Environment Agency'}).addTo(m);
+  const ro=new ResizeObserver(()=>{if(ukMap!==m){ro.disconnect();return}m.invalidateSize(false);if(!m._nwMoved)fit(document.querySelector('[data-ukj].on')?.dataset.ukj||'all')});ro.observe(el);
+  document.querySelectorAll('[data-ukj]').forEach(x=>x.onclick=()=>{m._nwMoved=true;document.querySelectorAll('[data-ukj]').forEach(y=>y.classList.toggle('on',y===x));m.flyToBounds(UKB[x.dataset.ukj][1],{duration:.8})});
+  const names=L.layerGroup();(HERO.uk.list||[]).filter(c=>!['Бат','Оксфорд','Брайтон','Ноттингем','Шеффилд','Йорк'].includes(c[0])).forEach(([n,y,x])=>L.marker([y,x],{icon:L.divIcon({className:'lic',html:`<span class="ldist">${esc(n)}</span>`,iconSize:null}),interactive:false,zIndexOffset:-1000}).addTo(names));
+  const up=()=>{m.getZoom()<=7.5?names.addTo(m):names.remove()};m.on('zoomend',up);up();
+  const pop=(k,t,x)=>`<div class="lpop"><small>${k}</small><b>${esc(t)}</b><span>${esc(x||'')}</span></div>`;
   const F=U&&U.floods&&U.floods.ok?U.floods.items.filter(x=>x.ll):[];
-  s.append('g').selectAll('circle').data(F).join('circle').attr('cx',d=>pr(d.ll)[0]).attr('cy',d=>pr(d.ll)[1]).attr('r',d=>d.level<=2?7:5.5)
-   .attr('fill',d=>d.level===1?'#ef4444':d.level===2?'#3b82f6':'#8ab4ff').attr('stroke','#1b1e2a').attr('stroke-width',1.5).append('title').text(d=>`${d.area} — ${d.label}`);
- }
- {const W=Ls.parentNode.clientWidth,H=Math.round(W*0.78);Ls.setAttribute('viewBox',`0 0 ${W} ${H}`);Ls.style.height=H+'px';
-  const pr=d3.geoMercator().fitExtent([[10,34],[W-10,H-10]],bor),pa=d3.geoPath(pr),s=d3.select(Ls);s.selectAll('*').remove();
-  s.append('g').selectAll('path').data(bor.features).join('path').attr('d',pa).attr('fill','#363b4f').attr('stroke','#252836').attr('stroke-width',1);
-  s.append('defs').append('clipPath').attr('id','ldnclip').append('path').datum(topojson.merge(UKGEO,UKGEO.objects.boroughs.geometries)).attr('d',pa);
-  s.append('g').attr('clip-path','url(#ldnclip)').selectAll('path').data(THAMES.features).join('path').attr('d',pa).attr('fill','none').attr('stroke','#3b82f6').attr('stroke-width',4).attr('stroke-linecap','round');
-  const big=W>420;
-  s.append('g').attr('class','ukb').selectAll('text').data(bor.features).join('text').attr('transform',d=>`translate(${pa.centroid(d)})`).attr('text-anchor','middle').attr('dy','.35em')
-   .attr('font-size',d=>SMALLB.includes(d.properties.name)?(big?8:6.5):(big?10.5:8.5)).text(d=>BORO[d.properties.name]||'');
-  const hx=pr([-0.454,51.47]);s.append('rect').attr('x',hx[0]-4).attr('y',hx[1]-4).attr('width',8).attr('height',8).attr('rx',2).attr('fill','#e5e7eb');s.append('text').attr('class','hrw').attr('x',hx[0]).attr('y',hx[1]+16).attr('text-anchor','middle').text('Хитроу');
-  const RR=U&&U.roads&&U.roads.ok?U.roads.items.filter(x=>x.ll).slice(0,W<420?4:5):[];
-  const placed=[];RR.forEach(d=>{const [x,y]=pr(d.ll),w=d.badge.length*8+14;let up=0;while(placed.some(p=>Math.abs(p.x-x)<(p.w+w)/2+4&&Math.abs(p.y-(y-up))<24))up+=26;d.up=up;placed.push({x,y:y-up,w})});
-  const mk=s.append('g').selectAll('g').data(RR).join('g').attr('transform',d=>`translate(${pr(d.ll)})`);
-  mk.append('line').attr('y1',0).attr('y2',d=>-14-d.up).attr('stroke','#fff').attr('stroke-width',1.5);mk.append('circle').attr('r',3.5).attr('fill','#fff');
-  mk.each(function(d){const g=d3.select(this),w=d.badge.length*8+14,[bg,fg]=rbadge(d.badge);g.append('rect').attr('x',-w/2).attr('y',-36-d.up).attr('width',w).attr('height',22).attr('rx',5).attr('fill',bg).attr('stroke','#1e2230').attr('stroke-width',1.5);g.append('text').attr('y',-21-d.up).attr('text-anchor','middle').attr('fill',fg).attr('font-weight',700).attr('font-size',12).text(d.badge);g.append('title').text(`${d.title} — ${d.text}`)});
- }
-}
+  F.forEach(d=>L.circleMarker([d.ll[1],d.ll[0]],{radius:d.level<=2?8:6,color:'#0c0c0d',weight:1.5,fillColor:d.level===1?'#ef4444':d.level===2?'#3b82f6':'#8ab4ff',fillOpacity:.9})
+   .bindPopup(pop('Наводнения · Environment Agency',d.area,[d.county,d.label].filter(Boolean).join(' · ')),{maxWidth:260}).addTo(m));
+  const MW=U&&U.motorways&&U.motorways.ok?U.motorways.items.filter(x=>x.ll):[];
+  MW.forEach(d=>L.marker([d.ll[1],d.ll[0]],{icon:L.divIcon({className:'lic',html:`<span class="ldia" style="--c:${d.sev===0?'#ef4444':'#f59e0b'}"></span>`,iconSize:null}),title:d.road,zIndexOffset:450})
+   .bindPopup(pop('Трассы · '+d.road,d.what,d.place),{maxWidth:260}).addTo(m));
+  const RD=U&&U.roads&&U.roads.ok?U.roads.items.filter(x=>x.ll):[];
+  RD.forEach(d=>{const [bg,fg]=rbadge(d.badge);L.marker([d.ll[1],d.ll[0]],{icon:L.divIcon({className:'lic',html:`<span class="bd lbadge" style="background:${bg};color:${fg}">${esc(d.badge)}</span>`,iconSize:null}),title:d.title,zIndexOffset:500})
+   .bindPopup(pop('Дороги Лондона · TfL',d.title,d.text),{maxWidth:260}).addTo(m)});
+  requestAnimationFrame(()=>{if(ukMap!==m)return;m.invalidateSize(false);if(!ukView)fit('all')})})
+ .catch(e=>{console.error('map',e);const el=$('#lmap');if(el)el.innerHTML='<p class="more2" style="padding:20px">Карта не загрузилась.</p>'})}
 
 /* ---------- zoom viewer (pinch, drag, double-tap, wheel) ---------- */
 function zoomable(box,im,opt={}){
@@ -805,7 +770,7 @@ function renderMapIL(){const news=ilPins();
    const ql=$('#ilql');if(ql)ql.innerHTML=qs.length?qs.slice(0,6).map(q=>`<div class="ev"><span class="bd mcb" style="--c:#fff">M${q.m.toFixed(1)}</span><span><b>${DTF('ru-RU',{timeZone:'Asia/Jerusalem',day:'numeric',month:'long'}).format(new Date(q.t))}</b><small>глубина ${Math.round(q.d)} км · ${q.ll[0].toFixed(2)}, ${q.ll[1].toFixed(2)}</small></span></div>`).join(''):'<p class="more2">За 30 дней толчков сильнее M2 не было.</p>'});
   const qb=$('#ilq');if(qb)qb.onclick=()=>{qOn=!qOn;qb.classList.toggle('on',qOn);qOn?qLayer.addTo(m):qLayer.remove()};
   ilPaint();ilDraw();requestAnimationFrame(()=>{m.invalidateSize(false);m.fitBounds(ILB.all,{animate:false})})})
-  .catch(()=>{const el=$('#lmap');if(el)el.innerHTML='<p class="more2" style="padding:20px">Карта не загрузилась.</p>'})}
+  .catch(e=>{console.error('map',e);const el=$('#lmap');if(el)el.innerHTML='<p class="more2" style="padding:20px">Карта не загрузилась.</p>'})}
 function ilDraw(){if(!ilMap)return;if(ilLayer)ilLayer.remove();ilLayer=L.layerGroup().addTo(ilMap);ilMk={};const seen={};
  const pop=p=>`${p.img?`<img src="${p.img}" alt="">`:''}<small style="color:${ilCol(p.cat)}">${esc(p.cat)}</small><b>${esc(p.title)}</b><span>${esc(p.place||p.city)}</span><a href="#${p.id}">Читать</a>`;
  for(const p of ilPins()){const k=p.geo.join(),n=seen[k]=(seen[k]||0)+1,ll=[p.geo[0]+(n-1)*.004,p.geo[1]+(n-1)*.005];
