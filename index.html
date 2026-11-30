@@ -494,6 +494,12 @@ figure .cred,.cred{display:block;color:var(--mut);font-size:12px;margin-top:6px}
  --sig:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 22' preserveAspectRatio='none'%3E%3Cpath d='M0 15H600' stroke='%23c8102e' stroke-opacity='.75' stroke-width='2'/%3E%3Cpath d='M0 19H600' stroke='%234d7cff' stroke-opacity='.75' stroke-width='2'/%3E%3C/svg%3E")}
 #feedview[data-r=mc]{--acc:#e6bf62;--accbg:#2a2412;--accink:#141006;--glow:rgba(0,175,205,.14);
  --sig:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 22' preserveAspectRatio='none'%3E%3Cpath d='M0 12C25 4 50 4 75 12S125 20 150 12 200 4 225 12 275 20 300 12 350 4 375 12 425 20 450 12 500 4 525 12 575 20 600 12' fill='none' stroke='%23e6bf62' stroke-opacity='.55' stroke-width='1.4'/%3E%3C/svg%3E")}
+#feedview[data-r=il]{--acc:#7cc0f2;--accbg:#112637;--accink:#071420;--glow:rgba(226,196,140,.13);
+ --sig:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 22' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23e2c48c' stroke-opacity='.26' stroke-width='1'%3E%3Cpath d='M0 3.5H600M0 12H600M0 20.5H600'/%3E%3Cpath d='M30 3.5v8.5M92 3.5v8.5M140 3.5v8.5M204 3.5v8.5M262 3.5v8.5M318 3.5v8.5M384 3.5v8.5M440 3.5v8.5M500 3.5v8.5M566 3.5v8.5M8 12v8.5M62 12v8.5M118 12v8.5M172 12v8.5M232 12v8.5M290 12v8.5M352 12v8.5M410 12v8.5M470 12v8.5M532 12v8.5M590 12v8.5'/%3E%3C/g%3E%3C/svg%3E")}
+#feedview[data-r=il] header{background:linear-gradient(180deg,color-mix(in srgb,var(--glow) 60%,#0c0c0d),#0c0c0de6);box-shadow:inset 0 -2px 0 rgba(124,192,242,.55)}
+#feedview[data-r=il] .chhero video{filter:saturate(.9) sepia(.12)}
+.chhero.nomap{cursor:default}
+.mcs[data-st=il]{display:flex;align-items:center;gap:7px;color:#e9dcc1}.mcs[data-st=il] .ic{width:16px;height:16px;color:#e2c48c;flex:0 0 auto}
 #feedview::before{content:"";position:absolute;left:0;right:0;top:0;height:560px;z-index:-1;pointer-events:none;background:radial-gradient(90% 100% at 50% 0,var(--glow),transparent 75%)}
 #feedview header{background:linear-gradient(180deg,color-mix(in srgb,var(--glow) 60%,#0c0c0d) ,#0c0c0de6)}
 #feedview[data-r=uk] header{background:repeating-linear-gradient(90deg,rgba(255,255,255,.028) 0 1px,transparent 1px 13px),linear-gradient(180deg,color-mix(in srgb,var(--glow) 60%,#0c0c0d),#0c0c0de6)}
@@ -575,7 +581,7 @@ figure .cred,.cred{display:block;color:var(--mut);font-size:12px;margin-top:6px}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let uid=0;
-const flag=(r,cls='fl')=>{const i=++uid;if(r==='mc')return `<svg class="${cls}" viewBox="0 0 32 32"><rect width="32" height="16" fill="#CE1126"/><rect y="16" width="32" height="16" fill="#fff"/></svg>`;return r==='ch'
+const flag=(r,cls='fl')=>{const i=++uid;if(r==='il')return `<svg class="${cls}" viewBox="0 0 32 32"><rect width="32" height="32" fill="#fff"/><rect y="4" width="32" height="4" fill="#0038b8"/><rect y="24" width="32" height="4" fill="#0038b8"/><path d="M16 10.6l4.7 8.1h-9.4zM16 21.4l-4.7-8.1h9.4z" fill="none" stroke="#0038b8" stroke-width="1.3" stroke-linejoin="round"/></svg>`;if(r==='mc')return `<svg class="${cls}" viewBox="0 0 32 32"><rect width="32" height="16" fill="#CE1126"/><rect y="16" width="32" height="16" fill="#fff"/></svg>`;return r==='ch'
  ?`<svg class="${cls}" viewBox="0 0 32 32"><rect width="32" height="32" fill="#e4232f"/><path d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z" fill="#fff"/></svg>`
  :`<svg class="${cls}" viewBox="15 0 30 30" preserveAspectRatio="xMidYMid slice"><clipPath id="t${i}"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><rect width="60" height="30" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#t${i})" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg>`};
 
@@ -583,11 +589,9 @@ const R_={};
 // channels that are coming next: clicking one zooms the globe in and opens a short teaser card
 const NEXT={de:{id:'de',iso:'276',name:'Ne Kaputt',label:'Германия',coord:[10.4,51.1],logo:'logo-de.png',lab:[12,-12],zoom:3.2,
    hook:'Германия на русском.',desc:'Главные события страны, важные изменения и повседневная жизнь — в одном русскоязычном приложении.'},
- fr:{id:'fr',iso:'250',name:'Ne Provence',label:'Франция',coord:[2.4,46.8],logo:'logo-fr.png',lab:[-12,20],zoom:2.9,
-   hook:'Франция на русском.',desc:'Главные события страны, важные изменения и повседневная жизнь — в одном русскоязычном приложении.'},
- il:{id:'il',iso:'376',name:'Ne Shabbat',label:'Израиль',coord:[35.0,31.4],logo:'logo-il.png',lab:[12,22],zoom:4.6,
-   hook:'Израиль на русском.',desc:'Главные события страны, важные изменения и повседневная жизнь — в одном русскоязычном приложении.'}};
-const SOON={'276':'Германия','380':'Италия','250':'Франция','724':'Испания','040':'Австрия','528':'Нидерланды','616':'Польша','203':'Чехия','196':'Кипр','376':'Израиль','840':'США','124':'Канада','792':'Турция','784':'ОАЭ','268':'Грузия','688':'Сербия','499':'Черногория','620':'Португалия','428':'Латвия','233':'Эстония','440':'Литва','246':'Финляндия'};
+ fr:{id:'fr',iso:'250',name:'Ne Provence',label:'Франция',coord:[2.4,46.8],logo:'logo-fr.png',lab:[-12,6],zoom:2.9,
+   hook:'Франция на русском.',desc:'Главные события страны, важные изменения и повседневная жизнь — в одном русскоязычном приложении.'}};
+const SOON={'276':'Германия','380':'Италия','250':'Франция','724':'Испания','040':'Австрия','528':'Нидерланды','616':'Польша','203':'Чехия','196':'Кипр','840':'США','124':'Канада','792':'Турция','784':'ОАЭ','268':'Грузия','688':'Сербия','499':'Черногория','620':'Португалия','428':'Латвия','233':'Эстония','440':'Литва','246':'Финляндия'};
 const R={
  ch:{id:'ch',name:'Ne Alpy',label:'Швейцария',iso:'756',coord:[8.23,46.8],tz:'Europe/Zurich',channel:'golosswiss',subs:'2,56 тыс. подписчиков',logo:'logo-ch.png',
      home:'Швейцария',chips:['Главная','Швейцария','Транспорт','Экономика','Происшествия','Политика','Общество','Здоровье','Спорт','Мир','Афиша'],
@@ -598,7 +602,11 @@ const R={
  // Ne Lazurka: a site-only region (no Telegram channel). Its posts live in lazurka.json, written in Russian from local sources.
  mc:{id:'mc',name:'Ne Lazurka',label:'Монако и Ницца',iso:null,coord:[7.42,43.74],tz:'Europe/Monaco',channel:null,site:true,subs:'новости, тусовки и афиша',logo:'logo-mc-head.png',
      about:'Монако и Ниццы',home:null,cities:['Монако','Ницца'],chips:['Главная','Монако','Ницца','Тусовки','Нетворкинг','Афиша','Спорт','Экономика','Общество','Транспорт','Происшествия'],
-     title:'Ne Lazurka — Монако и Ницца на русском'}
+     title:'Ne Lazurka — Монако и Ницца на русском'},
+ // Ne Shabbat: site-only like Lazurka. Posts live in shabbat.json, written in Russian from Israeli sources.
+ il:{id:'il',name:'Ne Shabbat',label:'Израиль',iso:'376',coord:[35.0,31.6],tz:'Asia/Jerusalem',channel:null,site:true,subs:'новости Израиля своими словами',logo:'logo-il.png',
+     about:'Израиля',home:null,cities:['Тель-Авив','Иерусалим','Хайфа'],chips:['Главная','Тель-Авив','Иерусалим','Хайфа','Политика','Безопасность','Экономика','Общество','Технологии','Транспорт'],
+     title:'Ne Shabbat — новости Израиля на русском'}
 };
 let DATA=null, region=null, chip='Главная', query='';
 const store={get(){try{return localStorage.getItem('region')}catch(e){return null}},set(v){try{localStorage.setItem('region',v)}catch(e){}}};
@@ -620,7 +628,7 @@ const views=n=>n>=1000?(n/1000).toFixed(1).replace('.',',')+' тыс.':String(n)
    Same markers as scripts/tg-core.mjs (AD_RE): the bot flags ads with ad:true, the regex also catches older posts. */
 const AD_RE=/#?реклама|erid|партн[её]рск(ий|ая) материал|промокод|резервация стол|билеты уже ждут|переходи(те)? и забира|забирай(те)? сво[йи]|купить билеты|билеты по ссылке|karabas\.|ticketmaster\.|eventbrite\./i;
 const isAd=p=>!!p&&!p.src&&(p.ad||AD_RE.test(p.title+' '+(p.paras||[]).join(' ')));   // our own site posts (Lazurka, with src) are never ads
-const AD_FOR={ch:'русскоязычной аудитории Швейцарии',uk:'русскоязычной аудитории Британии',mc:'русскоязычным на Лазурном берегу'};
+const AD_FOR={ch:'русскоязычной аудитории Швейцарии',uk:'русскоязычной аудитории Британии',mc:'русскоязычным на Лазурном берегу',il:'русскоязычной аудитории Израиля'};
 function adSlot(){const r=R[region];if(region==='eho')return '';
  const ad=(DATA[region]||[]).filter(isAd).find(p=>Date.now()-new Date(p.date)<14*864e5);
  const contact=r.channel?`https://t.me/${r.channel}`:'https://t.me/golosswiss';
@@ -787,9 +795,10 @@ function chFromLive(J){const groups=[],cnt={};
  if(lvl)stats.push([lvl+'/5','лавинная опасность']);
  Object.assign(MAPS.ch,{updated:J.time||MAPS.ch.updated,groups:groups.length?groups:MAPS.ch.groups,stats,areas:Array.isArray(J.areas)?J.areas:[],errors:J.errors||[],live:true})}
 function loadCH(){return fetch(CHLIVE+'?v='+Math.floor(Date.now()/6e4)).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.items))chFromLive(j)}).catch(()=>{})}
-function mapStrip(){const M=MAPS[region];if(!M||chip!=='Главная'||query)return '';
- if(region==='mc')return mcTop();
+function mapStrip(){if(chip!=='Главная'||query)return '';
+ if(region==='mc')return MAPS.mc?mcTop():'';
  if(HERO[region])return heroTop(region);
+ const M=MAPS[region];if(!M)return '';
  if(region==='uk'){const U=UKLIVE;if(!U)return `<button class="mstrip" data-go="uk-map"><i class="live"></i><b>Ne Mayfair Live</b><span class="ms">метро, дороги, погода, наводнения</span><span class="mgo">Карта</span></button>`;
   return `<button class="mstrip" data-go="uk-map"><i class="live"></i><b>Ne Mayfair Live</b><span class="mt">${hm(U.updated,'Europe/London')}</span><span class="ms">${ukSummary(U)}</span><span class="mgo">Карта</span></button>`}
  return `<button class="mstrip" data-go="${region}-map"><i class="live"></i><b>${M.title}</b><span class="mt">${M.updated}</span><span class="ms">${M.stats.map(([n,l])=>`${n} ${l}`).join(' · ')}</span><span class="mgo">Карта</span></button>`}
@@ -1076,7 +1085,33 @@ const HERO={
   main:[['Лондон',51.5074,-0.1278],['Манчестер',53.4808,-2.2426],['Эдинбург',55.9533,-3.1883]],
   list:[['Лондон',51.5074,-0.1278],['Манчестер',53.4808,-2.2426],['Бирмингем',52.4862,-1.8904],['Эдинбург',55.9533,-3.1883],['Глазго',55.8642,-4.2518],['Ливерпуль',53.4084,-2.9916],['Лидс',53.8008,-1.5491],['Бристоль',51.4545,-2.5879],['Кембридж',52.2053,0.1218],['Оксфорд',51.752,-1.2577],['Брайтон',50.8225,-0.1372],['Ньюкасл',54.9783,-1.6178],['Шеффилд',53.3811,-1.4701],['Ноттингем',52.9548,-1.1581],['Кардифф',51.4816,-3.1791],['Белфаст',54.5973,-5.9301],['Абердин',57.1497,-2.0943],['Бат',51.3811,-2.359],['Йорк',53.959,-1.0815],['Саутгемптон',50.9097,-1.4044]],
   time:()=>UKLIVE?hm(UKLIVE.updated,'Europe/London'):'',
-  stats:()=>UKLIVE?ukSummary(UKLIVE).split(' · ').slice(0,2).join(' · '):'метро, дороги, погода, наводнения'}};
+  stats:()=>UKLIVE?ukSummary(UKLIVE).split(' · ').slice(0,2).join(' · '):'метро, дороги, погода, наводнения'},
+ il:{title:'Израиль сейчас',cc:'il',tz:'Asia/Jerusalem',
+  main:[['Тель-Авив',32.0853,34.7818],['Иерусалим',31.7683,35.2137],['Хайфа',32.794,34.9896]],
+  list:[['Тель-Авив',32.0853,34.7818],['Иерусалим',31.7683,35.2137],['Хайфа',32.794,34.9896],['Беэр-Шева',31.2518,34.7913],['Ашдод',31.8044,34.6553],['Ришон-ле-Цион',31.973,34.7925],['Петах-Тиква',32.0871,34.8875],['Нетания',32.3215,34.8532],['Герцлия',32.1663,34.8433],['Рамат-Ган',32.0823,34.8106],['Холон',32.0158,34.7874],['Бат-Ям',32.0171,34.7454],['Ашкелон',31.6688,34.5743],['Реховот',31.8928,34.8113],['Модиин',31.8969,35.0095],['Кфар-Саба',32.175,34.9069],['Раанана',32.1848,34.8713],['Хадера',32.434,34.919],['Кармиэль',32.9171,35.2952],['Акко',32.9281,35.0818],['Нагария',33.0059,35.0941],['Тверия',32.7959,35.531],['Арад',31.2589,35.2128],['Эйлат',29.5577,34.9519]],
+  time:()=>hebDate(),
+  stats:()=>shabbatLine(),html:true}};
+/* Ne Shabbat: Hebrew date and the coming Shabbat (candle lighting: Jerusalem sunset −40 min, Tel Aviv −20; end ≈ sunset +40),
+   from Open-Meteo sunset times, no key. Hanukkah nights from a small table. */
+const HEBM={'тишрей':'тишрея','хешван':'хешвана','кислев':'кислева','тевет':'тевета','шеват':'швата','адар':'адара','адар I':'адара I','адар II':'адара II','нисан':'нисана','ияр':'ияра','сиван':'сивана','таммуз':'таммуза','ав':'ава','элул':'элула'};
+function hebDate(){try{const p=new Intl.DateTimeFormat('ru-RU-u-ca-hebrew',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Jerusalem'}).formatToParts(new Date()),g=t=>(p.find(x=>x.type===t)||{}).value||'',m=g('month');return `${g('day')} ${HEBM[m]||m} ${g('year')}`}catch(e){return ''}}
+const SHB={};
+function loadShabbat(){if(SHB.t&&Date.now()-SHB.t<36e5)return Promise.resolve();
+ return fetch('https://api.open-meteo.com/v1/forecast?latitude=31.7683,32.0853&longitude=35.2137,34.7818&daily=sunset&timezone=Asia%2FJerusalem&forecast_days=9').then(r=>r.json()).then(w=>{const a=Array.isArray(w)?w:[w];
+  const off=s=>{const o=a[0].utc_offset_seconds||0,h=Math.abs(o)/3600|0,m=Math.abs(o)/60%60;return s+(o<0?'-':'+')+String(h).padStart(2,'0')+':'+String(m).padStart(2,'0')};
+  SHB.t=Date.now();SHB.d=a[0].daily.time;SHB.jer=a[0].daily.sunset.map(x=>new Date(off(x)));SHB.ta=a[1].daily.sunset.map(x=>new Date(off(x)))}).catch(()=>{})}
+const HANUKKAH=[['2026-12-04','2026-12-12'],['2027-12-24','2028-01-01']];
+const CANDLE='<path d="M9 21h6M10 21v-9h4v9"/><path d="M12 8.5c-1.4-1-1.4-2.8 0-4.5 1.4 1.7 1.4 3.5 0 4.5z"/>';
+function shabbatLine(){const now=Date.now(),il=d=>d.toLocaleTimeString('ru-RU',{timeZone:'Asia/Jerusalem',hour:'2-digit',minute:'2-digit'});let out='';
+ if(SHB.d){for(let i=0;i<SHB.d.length-1;i++){if(new Date(SHB.d[i]+'T12:00:00Z').getUTCDay()!==5)continue;
+   const cj=new Date(SHB.jer[i]-40*6e4),ct=new Date(SHB.ta[i]-20*6e4),end=new Date(+SHB.jer[i+1]+40*6e4);if(end<now)continue;
+   out=now>=+ct?`Сейчас шаббат, исход около ${il(end)}`:`Шаббат: свечи в пятницу ${il(cj)} Иерусалим, ${il(ct)} Тель-Авив · исход около ${il(end)}`;break}}
+ if(!out)out='Время зажигания свечей появится чуть позже';
+ for(const [a,b] of HANUKKAH){const s=new Date(a+'T16:00:00+02:00'),e=new Date(b+'T18:00:00+02:00');
+  if(now>=+s&&now<=+e){out+=` · Ханука, ${Math.floor((now-s)/864e5)+1}-я свеча`;break}
+  const today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Jerusalem'}),dd=Math.round((Date.parse(a)-Date.parse(today))/864e5);
+  if(dd===0){out+=' · Ханука начинается сегодня вечером';break}if(dd>0&&dd<=10){out+=` · Ханука через ${dd} ${pl(dd,['день','дня','дней'])}`;break}}
+ return `${IC(CANDLE)}<span>${esc(out)}</span>`}
 const HW={};let heroFound=[];
 const myKey=r=>'nwCity_'+r;
 function heroMine(r){const H=HERO[r];try{let c=JSON.parse(localStorage.getItem(myKey(r))||'null');
@@ -1089,11 +1124,12 @@ function loadHW(r){const H=HERO[r],L=heroCities(r),key=r+L.map(x=>x[0]).join();i
 function heroWx(r){const L=heroCities(r),W=HW[r];if(!W||W.key!==r+L.map(x=>x[0]).join())return L.map(c=>c[0]).join(' · ');return W.v.map(([n,t])=>t==null?n:`${n} ${deg(t)}`).join(' · ')}
 function heroPaint(r){document.querySelectorAll(`.chwx[data-r="${r}"]`).forEach(e=>e.textContent=heroWx(r))}
 const PIN='<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/>';
-function heroTop(r){const H=HERO[r];loadHW(r).then(()=>heroPaint(r));const m=heroMine(r);
- return `<div class="mchero chhero" data-go="${r}-map" role="button" tabindex="0"><video src="video/${r}.mp4" poster="video/${r}.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
+function heroTop(r){const H=HERO[r],mp=!!MAPS[r];loadHW(r).then(()=>heroPaint(r));const m=heroMine(r);
+ if(r==='il')loadShabbat().then(()=>document.querySelectorAll('[data-st="il"]').forEach(e=>e.innerHTML=shabbatLine()));
+ return `<div class="mchero chhero${mp?'':' nomap'}" ${mp?`data-go="${r}-map" role="button" tabindex="0"`:''}><video src="video/${r}.mp4" poster="video/${r}.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
   <span class="mcv"><span class="mck"><i class="live"></i>${H.title}<span class="mt">${esc(H.time())}</span></span><b class="mcwx chwx" data-r="${r}">${esc(heroWx(r))}</b>
-  <span class="mcs">${esc(H.stats())}</span>
-  <span class="chrow"><span class="chcity" data-city="${r}">${IC(PIN)}${m?esc(m[0]):'мой город'}</span><span class="mgo">Карта</span></span></span></div>`}
+  <span class="mcs" data-st="${r}">${H.html?H.stats():esc(H.stats())}</span>
+  <span class="chrow"><span class="chcity" data-city="${r}">${IC(PIN)}${m?esc(m[0]):'мой город'}</span>${mp?'<span class="mgo">Карта</span>':''}</span></span></div>`}
 function chCityMenu(anchor){document.querySelector('.chmenu')?.remove();const r=anchor.dataset.city,H=HERO[r];heroFound=[];
  const m=document.createElement('div');m.className='chmenu';m.dataset.r=r;
  m.innerHTML=`<button data-cgeo>${IC('<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>')}Определить по геолокации</button>
@@ -1214,14 +1250,14 @@ function navStep(h){const top=NAV[NAV.length-1];
  NAV.push({h});return 'new'}
 function navPrev(){return NAV.length>1?NAV[NAV.length-2].h:null}
 function goBack(){if($('#sheet')){closeSheet();return}document.querySelector('.chmenu')?.remove();const p=navPrev();if(p!==null){history.back();return}
- const h=location.hash.slice(1),m=h.match(/^(ch|uk|mc|eho)/),reg=m&&(m[1]==='eho'?'ch':m[1]);
+ const h=location.hash.slice(1),m=h.match(/^(ch|uk|mc|il|eho)/),reg=m&&(m[1]==='eho'?'ch':m[1]);
  if(reg&&h!==reg){NAV.length=0;location.replace('#'+reg)}else location.hash='globe'}
 function backLabel(){const h=location.hash.slice(1),p=navPrev();
- if(p===null)return /^(ch|uk|mc)$/.test(h)?'Все страны':'Назад';return p===''||p==='globe'?'Все страны':'Назад'}
+ if(p===null)return /^(ch|uk|mc|il)$/.test(h)?'Все страны':'Назад';return p===''||p==='globe'?'Все страны':'Назад'}
 function route(){
  const h=location.hash.slice(1),st=navStep(h),back=st&&st!=='new'?st:null,same=st===null;
  if(back&&back.chip!=null){chip=back.chip;query=back.query||'';const q=$('#q');if(q)q.value=query}
- const m=h.match(/^(ch|uk|mc|eho)(?:-(\d+|dvizh|map))?$/);if(m&&m[1]==='eho'){m[1]='ch';m.dvizh=true}if(m&&m[2]==='dvizh')m.dvizh=true;
+ const m=h.match(/^(ch|uk|mc|il|eho)(?:-(\d+|dvizh|map))?$/);if(m&&m[1]==='eho'){m[1]='ch';m.dvizh=true}if(m&&m[2]==='dvizh')m.dvizh=true;
  if(!m){ if(h==='globe'||!store.get()){show('picker');return} NAV.pop();location.replace('#'+store.get());return }
  if(region!==m[1]){region=m[1];if(!back){chip='Главная';query='';$('#q').value=''}store.set(region);applyRegion()}
  show('feed');
@@ -1284,7 +1320,7 @@ const globe=(()=>{
      ctx.beginPath();ctx.arc(x,y,6+s*18,0,7);ctx.strokeStyle=`rgba(228,35,47,${1-s})`;ctx.lineWidth=2;ctx.stroke();
      ctx.beginPath();ctx.arc(x,y,5,0,7);ctx.fillStyle='#fff';ctx.fill();
      ctx.font='600 13px Onest,sans-serif';const lab=R_[k].label,tw=ctx.measureText(lab).width;
-     let lx=k==='uk'?x-tw-26:x+14,ly=y-(k==='uk'?14:k==='mc'?-22:-4);if(lx<6){lx=x+14;ly=y-16}
+     let lx=k==='uk'?x-tw-26:k==='il'?x+4:k==='mc'?x-tw+10:x+14,ly=y-(k==='uk'?14:k==='mc'?-22:k==='il'?-30:-4);if(lx<6){lx=x+14;ly=y-16}
      ctx.fillStyle='rgba(0,0,0,.72)';ctx.beginPath();ctx.roundRect(lx-6,ly-14,tw+12,22,6);ctx.fill();
      ctx.fillStyle='#fff';ctx.fillText(lab,lx,ly+1);
     }
@@ -1319,7 +1355,7 @@ const globe=(()=>{
  }
  function inSphere(e){return Math.hypot(e.clientX-cx,e.clientY-cy)<R}
  function at(e){if(!countries||!inSphere(e))return null;const p=proj.invert([e.clientX,e.clientY]);if(!p)return null;
-  for(const k of Object.keys(R_)){const c=R_[k].coord;if(d3.geoDistance(c,[-rot[0],-rot[1]])>1.45)continue;const [x,y]=proj(c);if(Math.hypot(e.clientX-x,e.clientY-y)<(k==='mc'?14:18))return countries.features.find(f=>f.reg===k)||R_[k].pseudo||(R_[k].pseudo={reg:k,properties:{}})}
+  for(const k of Object.keys(R_)){const c=R_[k].coord;if(d3.geoDistance(c,[-rot[0],-rot[1]])>1.45)continue;const [x,y]=proj(c);if(Math.hypot(e.clientX-x,e.clientY-y)<(k==='mc'||k==='il'?14:18))return countries.features.find(f=>f.reg===k)||R_[k].pseudo||(R_[k].pseudo={reg:k,properties:{}})}
   for(const n of Object.values(NEXT)){const c=n.coord;if(d3.geoDistance(c,[-rot[0],-rot[1]])<1.45){const [x,y]=proj(c);if(Math.hypot(e.clientX-x,e.clientY-y)<14)return nextF.find(f=>f.next===n)||n.pseudo||(n.pseudo={next:n,properties:{}})}}
   return countries.features.find(f=>d3.geoContains(f,p))||null}
  const soon=$('#soon');
@@ -1344,7 +1380,7 @@ const globe=(()=>{
   if(matchMedia('(prefers-reduced-motion: reduce)').matches||!countries){go();return}
   const c=R_[f.reg].coord;
   flying=true;pk.classList.add('flying');veil.style.transition='none';
-  fly0={t0:performance.now(),d:900,ir:d3.interpolate(rot.slice(),[-c[0],-c[1],0]),R0:R,cx0:cx,cy0:cy,Z:f.reg==='ch'?2.4:f.reg==='mc'?3.4:2.0,go,done:false};
+  fly0={t0:performance.now(),d:900,ir:d3.interpolate(rot.slice(),[-c[0],-c[1],0]),R0:R,cx0:cx,cy0:cy,Z:f.reg==='ch'?2.4:f.reg==='mc'?3.4:f.reg==='il'?3.0:2.0,go,done:false};
  }
  let down=null,moved=false,pinch=null,uzT=null,lastTap=0,tpin=null;const tps=new Map();
  const mid=()=>{const [a,b]=[...tps.values()];return [(a[0]+b[0])/2,(a[1]+b[1])/2,Math.hypot(a[0]-b[0],a[1]-b[1])]};
@@ -1399,14 +1435,15 @@ const globe=(()=>{
   nextF=Object.values(NEXT).map(n=>{const f=countries.features.find(f=>f.id===n.iso);if(!f)return null;f.next=n;
     if(f.geometry.type==='MultiPolygon')f.geometry={type:'MultiPolygon',coordinates:f.geometry.coordinates.filter(pl=>d3.geoDistance(d3.geoCentroid({type:'Polygon',coordinates:pl}),n.coord)<.2)};
     return f}).filter(Boolean);
-  for(const f of countries.features){f.reg=f.id==='756'?'ch':f.id==='826'?'uk':null;f.soon=SOON[f.id]||null}
-  landM=topojson.merge(w,gs.filter(g=>!SOON[g.id]&&g.id!=='756'&&g.id!=='826'));
+  const ISO={};for(const k in R)if(R[k].iso)ISO[R[k].iso]=k;   // live countries painted red: iso → region key
+  for(const f of countries.features){f.reg=ISO[f.id]||null;f.soon=SOON[f.id]||null}
+  landM=topojson.merge(w,gs.filter(g=>!SOON[g.id]&&!ISO[g.id]));
   soonM=topojson.merge(w,gs.filter(g=>SOON[g.id]));
   borders=topojson.mesh(w,o,(a,b)=>a!==b);
   active=countries.features.filter(f=>f.reg);
   return fetch('world.json').then(r=>r.json()).then(w5=>{   // detailed shapes only for the two active countries
-   const hi=topojson.feature(w5,{type:'GeometryCollection',geometries:w5.objects.countries.geometries.filter(g=>g.id==='756'||g.id==='826')});
-   active=hi.features.map(f=>Object.assign(f,{reg:f.id==='756'?'ch':'uk'}));
+   const hi=topojson.feature(w5,{type:'GeometryCollection',geometries:w5.objects.countries.geometries.filter(g=>ISO[g.id])});
+   if(hi.features.length)active=hi.features.map(f=>Object.assign(f,{reg:ISO[f.id]}));
   });
  }).catch(()=>{});
  const api={start(back){if(running)return;running=true;hideSoon();uzT=null;pk.classList.remove('gz');cv.style.transition='none';cv.style.transform='';cv.style.opacity='';veil.style.opacity='';veil.style.transition='';size();flying=false;fly0=null;hover=null;uz=1;auto=true;intro=back?performance.now():0;raf=requestAnimationFrame(loop)},
@@ -1453,7 +1490,8 @@ addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
 const postsURL=()=>'posts.json?v='+Math.floor(Date.now()/6e4);
 /* Ne Lazurka (site-only region): posts written for the site, kept apart from the bot's posts.json */
 let SITE={};
-const loadSite=()=>fetch('lazurka.json?v='+Math.floor(Date.now()/6e4)).then(r=>r.ok?r.json():{}).then(j=>{SITE=j||{}}).catch(()=>{});
+const SITE_FILES=['lazurka.json','shabbat.json'];   // one file per site-only region: {"mc":[...]}, {"il":[...]}
+const loadSite=()=>Promise.all(SITE_FILES.map(f=>fetch(f+'?v='+Math.floor(Date.now()/6e4)).then(r=>r.ok?r.json():{}).catch(()=>({})))).then(a=>{const n=Object.assign({},...a);if(Object.keys(n).length)SITE=n});
 const withSite=d=>{for(const k in SITE)d[k]=[...SITE[k]].sort((a,b)=>new Date(b.date)-new Date(a.date));return d};
 /* ---------- live posts: new Telegram posts within ~20-30 s, through the Cloudflare relay (worker/ne-live.js) ----------
    The GitHub bot still archives every post (with its photo) into posts.json; until it does, live posts are kept in LIVEP
@@ -1468,12 +1506,12 @@ let liveBusy=false;
 function pollLive(){if(!LIVE_RELAY||!DATA||liveBusy||document.visibilityState==='hidden')return;liveBusy=true;
   import('./live/tg-live.mjs').then(m=>m.freshPosts(LIVE_RELAY,DATA,HIDDEN)).then(fr=>{let n=0;
     for(const k in fr){const cur=LIVEP[k]||(LIVEP[k]=[]),ids=new Set(cur.map(p=>p.id));for(const p of fr[k])if(!ids.has(p.id)){cur.push(p);n++}}
-    if(n){DATA=mergeLive(DATA);if(['ch','uk','mc','ch-dvizh'].includes(location.hash.slice(1))&&scrollY<300)route()}
+    if(n){DATA=mergeLive(DATA);if(['ch','uk','mc','il','ch-dvizh'].includes(location.hash.slice(1))&&scrollY<300)route()}
   }).catch(()=>{}).finally(()=>{liveBusy=false})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){pollLive();refreshPosts()}});   // back in the app: fresh posts and Lazurka right away, not after the 2-min timer
 // new Telegram posts arrive in posts.json via the bot; pick them up while the page is open
 function refreshPosts(){Promise.all([fetch(postsURL()).then(r=>r.ok?r.json():null),loadSite()]).then(([d])=>{if(!d)return;d=withSite(mergeLive(d));if(JSON.stringify(d)===JSON.stringify(DATA))return;DATA=d;
-  if(['ch','uk','mc','ch-dvizh'].includes(location.hash.slice(1))&&scrollY<300)route()}).catch(()=>{})}
+  if(['ch','uk','mc','il','ch-dvizh'].includes(location.hash.slice(1))&&scrollY<300)route()}).catch(()=>{})}
 Promise.all([fetch(postsURL()).then(r=>r.json()),loadUK(),loadCH(),loadSite()]).then(([d])=>{DATA=withSite(d);route();pollLive();setInterval(pollLive,25e3);setInterval(()=>{if(new Date().getMinutes()%5===1)loadCH().then(()=>{if(location.hash==='#ch-map')renderMap()})},6e4);setInterval(refreshPosts,12e4);setInterval(()=>loadUK().then(()=>{if(location.hash==='#uk-map')renderMapUK()}),12e4)}).catch(()=>{document.body.insertAdjacentHTML('beforeend','<p class="empty">Не удалось загрузить новости.</p>')});
 }
 </script>

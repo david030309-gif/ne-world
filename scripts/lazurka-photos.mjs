@@ -1,10 +1,11 @@
-// Finds a free-licensed photo on Wikimedia Commons for every Ne Lazurka post
+// Finds a free-licensed photo on Wikimedia Commons for every site-only post (Ne Lazurka, Ne Shabbat)
 // that has a `pic` (a search phrase, or an exact "File:Name.jpg") and no `img` yet.
-// Saves it as img/mc/<id>.jpg and writes the credit into the post.
+// Saves it as img/<key>/<id>.jpg and writes the credit into the post.
 // Runs in GitHub Actions (.github/workflows/lazurka-photos.yml). No keys needed.
 import fs from 'node:fs';
 
-const FILE = 'lazurka.json';
+// one entry per site-only region: [file, key]; photos go to img/<key>/<id>.jpg
+const SITES = [['lazurka.json', 'mc'], ['shabbat.json', 'il']];
 const API = 'https://commons.wikimedia.org/w/api.php';
 const UA = 'NeGlobus/1.0 (https://david030309-gif.github.io/ne-world/; news site photos)';
 const OK_LIC = /^(cc[ -]?by(-sa)?[ -]?\d|cc[ -]?by(-sa)?$|cc0|public domain|pd)/i;
@@ -49,10 +50,12 @@ function pick(pages, used, exact, q = '') {
   return null;
 }
 
+let total = 0;
+for (const [FILE, KEY] of SITES) {
 const data = JSON.parse(fs.readFileSync(FILE, 'utf8'));
-const posts = data.mc || [];
+const posts = data[KEY] || [];
 const used = new Set(posts.map(p => p.credit?.file).filter(Boolean));
-fs.mkdirSync('img/mc', { recursive: true });
+fs.mkdirSync(`img/${KEY}`, { recursive: true });
 let changed = 0;
 for (const p of posts) {
   if (!p.pic || p.img) continue;
@@ -61,7 +64,7 @@ for (const p of posts) {
     if (!c) { console.log('no photo for', p.id, p.pic); continue; }
     const r = await fetch(c.thumb, { headers: { 'User-Agent': UA } });
     if (!r.ok) { console.log('download failed', p.id, r.status); continue; }
-    const path = `img/mc/${p.id}.jpg`;
+    const path = `img/${KEY}/${p.id}.jpg`;
     fs.writeFileSync(path, Buffer.from(await r.arrayBuffer()));
     p.img = path;
     p.credit = { by: c.by, lic: c.lic, url: c.url, file: c.title };
@@ -71,4 +74,6 @@ for (const p of posts) {
   } catch (e) { console.log('error', p.id, e.message); }
 }
 if (changed) fs.writeFileSync(FILE, JSON.stringify(data, null, 1) + '\n');
-console.log('photos added:', changed);
+console.log(FILE, 'photos added:', changed); total += changed;
+}
+console.log('photos added in all:', total);
