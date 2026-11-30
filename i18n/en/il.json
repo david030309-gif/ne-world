@@ -215,5 +215,19 @@
   ],
   "pl": "Nationwide",
   "src": "Автобус по 8,40, вода и арнона дороже: что подорожает в ближайшие месяцы"
+ },
+ "il-15": {
+  "t": "Nvidia to supply more than 200,000 AI chips to Israel by 2030",
+  "p": [
+   "The project was announced at an event in Tel Aviv. The network of data centres will be built in stages through 2030, the Times of Israel reports.",
+   "The Times of Israel puts the construction at several billion dollars, while Calcalist believes the total cost could reach 20 billion dollars or more. No official figures have been given.",
+   "According to Calcalist, Nvidia employs more than 6,000 people in Israel, and construction of the company's campus near Tivon is expected to begin in the coming months. The number of new jobs the project will create has not been disclosed."
+  ],
+  "b": [
+   "The chips were bought by Nebius, Crusoe, Highrise AI and SDS AI.",
+   "Modiin-based SDS AI plans 30,240 Rubin processors in 2027 and 100,000 by 2029.",
+   "The sums have not been disclosed; media estimates range from several billion to 20 billion dollars or more."
+  ],
+  "src": "Nvidia поставит в Израиль больше 200 тысяч чипов для ИИ до 2030 года"
  }
 }

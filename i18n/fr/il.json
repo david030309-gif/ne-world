@@ -215,5 +215,19 @@
   ],
   "pl": "Tout le pays",
   "src": "Автобус по 8,40, вода и арнона дороже: что подорожает в ближайшие месяцы"
+ },
+ "il-15": {
+  "t": "Nvidia va livrer plus de 200 000 puces d'IA à Israël d'ici 2030",
+  "p": [
+   "Le projet a été annoncé lors d'un événement à Tel-Aviv. Le réseau de centres de données sera construit par étapes jusqu'en 2030, selon le Times of Israel.",
+   "Le Times of Israel évalue le chantier à plusieurs milliards de dollars, tandis que Calcalist estime que le coût total pourrait atteindre 20 milliards de dollars, voire plus. Aucun chiffre officiel n'a été communiqué.",
+   "Selon Calcalist, Nvidia emploie plus de 6000 personnes en Israël, et la construction du campus de l'entreprise près de Tivon devrait commencer dans les prochains mois. Le nombre d'emplois créés par le projet n'a pas été précisé."
+  ],
+  "b": [
+   "Les puces ont été achetées par Nebius, Crusoe, Highrise AI et SDS AI.",
+   "SDS AI, basée à Modiin, prévoit 30 240 processeurs Rubin en 2027 et 100 000 d'ici 2029.",
+   "Les montants n'ont pas été divulgués ; les estimations des médias vont de plusieurs milliards à 20 milliards de dollars et plus."
+  ],
+  "src": "Nvidia поставит в Израиль больше 200 тысяч чипов для ИИ до 2030 года"
  }
 }
