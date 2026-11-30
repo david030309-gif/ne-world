@@ -492,5 +492,94 @@
    "À Folkestone et à Calais, 120 bornes sont déjà installées de chaque côté"
   ],
   "src": "На Eurotunnel будут сдавать отпечатки пальцев, не выходя из машины"
+ },
+ "uk-179": {
+  "t": "Alerte sur une base aérienne britannique abritant des militaires américains en raison d'un drone présumé",
+  "p": [
+   "Le personnel de la base de Lakenheath a reçu l'ordre de se mettre à l'abri. L'US Air Force a confirmé avoir réagi à une activité suspecte de drone. Il n'y a ni blessés ni dégâts.",
+   "Le député local Nick Timothy a indiqué que l'incident était clos et qu'il n'y avait aucune menace pour les habitants. On ignore encore qui a lancé le drone."
+  ],
+  "b": [
+   "Le personnel de la base de Lakenheath a reçu l'ordre de se mettre à l'abri",
+   "L'US Air Force a confirmé avoir réagi à une activité suspecte de drone",
+   "Il n'y a ni blessés ni dégâts"
+  ],
+  "src": "На британской авиабазе с американскими военными объявили тревогу из-за предполагаемого беспилотника"
+ },
+ "uk-178": {
+  "t": "Un ancien garde du corps d'un chef du Hamas, titulaire d'un passeport britannique, reconnu coupable d'une attaque au couteau à Birmingham",
+  "p": [
+   "L'an dernier, Mohammed Alfatih, 40 ans, alias Mohammed Naim, s'est précipité avec deux couteaux de cuisine sur un huissier devant son domicile, dans le quartier de Kings Heath. L'huissier était venu pour les dettes de sa femme et avait immobilisé sa voiture avec un sabot. Le jury a reconnu Alfatih coupable de blessures, de port de couteaux et de dégradations, mais l'a acquitté du chef d'accusation le plus grave.",
+   "Selon la BBC, cet homme né en Allemagne avait autrefois assuré la protection de l'ancien chef du Hamas Ismaïl Haniyeh. Il a obtenu l'asile au Royaume-Uni en 2015, puis la nationalité en 2020. Au moment de l'attaque, il était déjà surveillé par la police antiterroriste, mais le jury n'en a pas été informé.",
+   "<b>Pendant sa détention, l'Allemagne l'a inculpé de préparation d'attentats contre des cibles israéliennes en Europe. Après avoir purgé sa peine au Royaume-Uni, il doit être extradé vers l'Allemagne.</b>"
+  ],
+  "b": [
+   "L'an dernier, Mohammed Alfatih, 40 ans, alias Mohammed Naim, s'est précipité avec…",
+   "L'huissier était venu pour les dettes de sa femme et avait immobilisé sa voiture",
+   "Le jury a reconnu Alfatih coupable de blessures, de port de couteaux et…"
+  ],
+  "src": "Бывшего телохранителя лидера Хамас с британским паспортом признали виновным в нападении с ножами в Бирмингеме"
+ },
+ "uk-177": {
+  "t": "La panne Microsoft se poursuit, le NHS, les pharmacies et la police touchés au Royaume-Uni",
+  "p": [
+   "Outlook, Teams et d'autres services Microsoft 365 sont en panne depuis jeudi soir. Au Royaume-Uni, on a compté au plus fort près de 130 000 signalements pour Outlook seul, et des problèmes ont été relevés dans 74 pays.",
+   "En raison de la panne de messagerie, le NHS pourrait connaître <b>des retards dans les ordonnances</b>, a averti la National Pharmacy Association. Dans certains cabinets de GP, les patients ne peuvent pas prendre rendez-vous.",
+   "La police est également touchée, notamment la Met, Greater Manchester, Hertfordshire et Dorset, et les signalements en ligne ne fonctionnent pas partout. Le gouvernement dit travailler avec Microsoft et avoir activé des plans de secours.",
+   "Microsoft assure qu'il ne s'agit pas d'une cyberattaque. Des signes de stabilisation apparaissent, mais tout ne fonctionne pas encore. L'entreprise promet de continuer à acheminer les e-mails bloqués pendant encore 48 heures.",
+   "Pour signaler un incident, composez le 101, ou le 999 en cas d'urgence. Aujourd'hui, mieux vaut doubler les e-mails importants d'un appel.",
+   "<b>Avez-vous ressenti la panne au travail ou dans vos études ? </b><br><b>Oui 👍</b><br><b>Non 👎 </b>"
+  ],
+  "b": [
+   "Outlook, Teams et d'autres services Microsoft 365 sont en panne depuis jeudi soir",
+   "Au Royaume-Uni, on a compté au plus fort près de 130 000 signalements pour Outlook seul, des problèmes…",
+   "En raison de la panne de messagerie, le NHS pourrait connaître des retards dans les ordonnances, a averti la National…"
+  ],
+  "src": "Сбой Microsoft продолжается, в Британии задеты NHS, аптеки и полиция"
+ },
+ "uk-176": {
+  "t": "15 millions de livres de bons Tesco Clubcard expirent le 30 novembre",
+  "p": [
+   "Tesco a indiqué à MoneySavingExpert que le lundi 30 novembre à 23h59, des bons Clubcard (la carte de fidélité de Tesco) d'une valeur de 15 millions de livres expireront. Les bons sont valables deux ans à compter de leur émission.",
+   "Vous pouvez vérifier les vôtres dans l'application Tesco, rubrique Clubcard puis Vouchers, ou dans votre compte sur le site Clubcard. Sur les bons papier, la date est imprimée.",
+   "<b>💷</b> On peut les dépenser en magasin, et chez les Reward Partners un bon vaut le double, dans des restaurants comme Pizza Express et Zizzi le triple. Autre option : les prolonger. Pour cela, on effectue un petit achat sur la page Clubcard Rewards, le solde revient sous forme de points et se transforme en nouveaux bons valables deux ans de plus.",
+   "<b>MSE met en garde contre les escrocs. Mieux vaut ignorer les e-mails « vos bons expirent demain » contenant des liens et se connecter directement à son compte Tesco.</b>"
+  ],
+  "b": [
+   "Tesco a indiqué à MoneySavingExpert que le lundi 30 novembre à 23h59…",
+   "Les bons sont valables deux ans à compter de leur émission",
+   "Vous pouvez vérifier les vôtres dans l'application Tesco, rubrique Clubcard puis Vouchers…"
+  ],
+  "src": "Ваучеры Tesco Clubcard на 15 миллионов фунтов сгорят 30 ноября"
+ },
+ "uk-175": {
+  "t": "Un fabricant britannique de drones militaires fondé par des Ukrainiens vaut déjà 4,5 milliards de livres",
+  "p": [
+   "L'entreprise londonienne UForce a levé plus de 500 millions de livres et est désormais valorisée à 4,5 milliards, écrit le Guardian. Elle fabrique des drones terrestres, aériens et maritimes, largement utilisés dans la guerre en Ukraine.",
+   "Le fonds public National Wealth Fund a investi 113 millions de livres. Le deuxième investisseur principal est Valor Equity Partners, et l'ancien commandant suprême des forces alliées de l'OTAN en Europe Christopher Cavoli rejoindra le conseil d'administration. L'ancien ministre de la Défense Ben Wallace y siège déjà.",
+   "Le fondateur et dirigeant de l'entreprise, Oleg Roginsky, a grandi à Dnipro. Selon les termes de l'accord, plus de 70% de chaque bateau assemblé au Royaume-Uni seront produits par des fournisseurs britanniques.",
+   "<b>Le ministre de la Défense Wes Streeting a déclaré que le Royaume-Uni était passé de la formation de l'Ukraine à l'apprentissage auprès d'elle. Jeudi, il a lui-même piloté à distance un drone maritime MV7 au large du Portugal, à 1500 miles.</b>"
+  ],
+  "b": [
+   "L'entreprise londonienne UForce a levé plus de 500 millions de livres et est désormais…",
+   "Elle fabrique des drones terrestres, aériens et maritimes, largement utilisés dans la guerre en…",
+   "Le deuxième investisseur principal est Valor Equity Partners, au conseil d'administration…"
+  ],
+  "src": "Британский производитель военных дронов, основанный украинцами, стоит уже £4,5 млрд"
+ },
+ "uk-174": {
+  "t": "Les prêts immobiliers renchérissent au Royaume-Uni dès le 1er décembre chez Barclays, Lloyds, Halifax et Nationwide",
+  "p": [
+   "Les banques répercutent sur les prêts immobiliers la décision de la Banque d'Angleterre du 5 novembre, qui a relevé son taux de 3,75% à 4%. Presque toutes augmentent leurs taux des mêmes 0,25 point. Selon le calcul de MoneySavingExpert, cela représente environ 15 livres par mois pour 100 000 livres de dette.",
+   "Les trackers et le SVR, le taux appliqué à la fin d'une période fixe, augmentent. Chez Barclays, le SVR passera de 5,74% à 5,99%, chez Lloyds de 5,75% à 6%, chez Halifax de 7,24% à 7,49%, chez Nationwide de 6,49% à 6,74%. Santander augmentera le 3 décembre, Clydesdale le 16 novembre.",
+   "Ceux qui ont un taux fixe ne sont pas concernés avant la fin de leur période fixe. NatWest et RBS n'ont pas encore annoncé leur décision.",
+   "<b>Selon MSE, les SVR se situent aujourd'hui généralement entre 6 et 7%, les meilleurs taux fixes autour de 5%, et les nouveaux taux fixes pourraient même baisser.</b>"
+  ],
+  "b": [
+   "Les banques répercutent sur les prêts immobiliers la décision de la Banque d'Angleterre du 5 novembre, qui a relevé…",
+   "Presque toutes augmentent leurs taux des mêmes 0,25 point",
+   "Selon le calcul de MoneySavingExpert, cela représente environ 15 livres par mois pour 100 000 livres de dette"
+  ],
+  "src": "Ипотека в Британии дорожает с 1 декабря у Barclays, Lloyds, Halifax и Nationwide"
  }
 }

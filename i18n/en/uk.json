@@ -492,5 +492,94 @@
    "There are already 120 kiosks each at Folkestone and Calais"
   ],
   "src": "На Eurotunnel будут сдавать отпечатки пальцев, не выходя из машины"
+ },
+ "uk-179": {
+  "t": "Alert at British airbase with US forces over suspected drone",
+  "p": [
+   "Personnel at RAF Lakenheath were ordered to shelter. The US Air Force confirmed it had responded to suspicious drone activity. No one was hurt and nothing was damaged.",
+   "Local MP Nick Timothy said the incident was over and there was no threat to residents. It is not yet known who launched the drone."
+  ],
+  "b": [
+   "Personnel at RAF Lakenheath were ordered to shelter",
+   "The US Air Force confirmed it had responded to suspicious drone activity",
+   "No one was hurt and nothing was damaged"
+  ],
+  "src": "На британской авиабазе с американскими военными объявили тревогу из-за предполагаемого беспилотника"
+ },
+ "uk-178": {
+  "t": "Former Hamas leader's bodyguard with a British passport found guilty of Birmingham knife attack",
+  "p": [
+   "Last year 40-year-old Mohammed Alfatih, also known as Mohammed Naim, ran out of his house in Kings Heath with two kitchen knives at an enforcement agent. The agent had come over his wife's debts and clamped her car. The jury found Alfatih guilty of wounding, possessing knives and criminal damage, but acquitted him of a more serious charge.",
+   "According to the BBC, the German-born man had previously guarded former Hamas leader Ismail Haniyeh. He was granted asylum in Britain in 2015 and citizenship in 2020. At the time of the attack he was already being watched by counter-terrorism police, but the jury was not told this.",
+   "<b>While he was in custody, Germany charged him with plotting attacks on Israeli targets in Europe. After serving his sentence in Britain he is to be extradited to Germany.</b>"
+  ],
+  "b": [
+   "Last year 40-year-old Mohammed Alfatih, also known as Mohammed Naim, ran out with…",
+   "The agent had come over his wife's debts and clamped her car",
+   "The jury found Alfatih guilty of wounding, possessing knives and…"
+  ],
+  "src": "Бывшего телохранителя лидера Хамас с британским паспортом признали виновным в нападении с ножами в Бирмингеме"
+ },
+ "uk-177": {
+  "t": "Microsoft outage continues, hitting the NHS, pharmacies and police in Britain",
+  "p": [
+   "Outlook, Teams and other Microsoft 365 services have been failing since Thursday evening. At the peak there were almost 130,000 reports in Britain for Outlook alone, and problems were recorded in 74 countries.",
+   "Because of the email outage, the NHS may see <b>delays with prescriptions</b>, the National Pharmacy Association warned. At some GP practices patients cannot book appointments.",
+   "Police forces are affected too, including the Met, Greater Manchester, Hertfordshire and Dorset, and online reporting is not working everywhere. The government says it is working with Microsoft and has activated contingency plans.",
+   "Microsoft insists it is not a cyberattack. There are now signs of stabilisation, but not everything is working yet. The company promises to keep delivering stuck emails for another 48 hours.",
+   "You can report an incident on 101, or 999 in an emergency. Today it is best to follow up important emails with a phone call.",
+   "<b>Did you feel the outage at work or at school? </b><br><b>Yes 👍</b><br><b>No 👎 </b>"
+  ],
+  "b": [
+   "Outlook, Teams and other Microsoft 365 services have been failing since Thursday evening",
+   "At the peak there were almost 130,000 reports in Britain for Outlook alone, problems…",
+   "Because of the email outage, the NHS may see delays with prescriptions, warned the National…"
+  ],
+  "src": "Сбой Microsoft продолжается, в Британии задеты NHS, аптеки и полиция"
+ },
+ "uk-176": {
+  "t": "£15 million of Tesco Clubcard vouchers expire on 30 November",
+  "p": [
+   "Tesco told MoneySavingExpert that at 23:59 on Monday 30 November customers' Clubcard vouchers (Tesco's loyalty card) worth £15 million will expire. Vouchers are valid for two years from the date of issue.",
+   "You can check yours in the Tesco app under Clubcard and then Vouchers, or in your account on the Clubcard website. Paper vouchers have the date printed on them.",
+   "<b>💷</b> You can spend them in store, while with the Reward Partners a voucher is worth twice as much, and three times as much at restaurants such as Pizza Express and Zizzi. Another option is to extend them. To do this, make a small purchase on the Clubcard Rewards page; the balance comes back as points and turns into new vouchers valid for another two years.",
+   "<b>MSE warns about scammers. Emails saying \"your vouchers expire tomorrow\" with links are best ignored; go to your Tesco account directly.</b>"
+  ],
+  "b": [
+   "Tesco told MoneySavingExpert that at 23:59 on Monday 30 November…",
+   "Vouchers are valid for two years from the date of issue",
+   "You can check yours in the Tesco app under Clubcard and then Vouchers…"
+  ],
+  "src": "Ваучеры Tesco Clubcard на 15 миллионов фунтов сгорят 30 ноября"
+ },
+ "uk-175": {
+  "t": "British military drone maker founded by Ukrainians now worth £4.5bn",
+  "p": [
+   "London-based UForce has raised more than £500m in investment and is now valued at £4.5bn, the Guardian reports. It makes drones for land, air and sea, which are widely used in the war in Ukraine.",
+   "The state-owned National Wealth Fund invested £113m. The second lead investor is Valor Equity Partners, and former NATO Supreme Allied Commander Europe Christopher Cavoli will join the board. Former defence secretary Ben Wallace already sits on it.",
+   "The company's founder and chief executive Oleg Roginsky grew up in Dnipro. Under the deal, more than 70% of each British-built boat will be produced by British suppliers.",
+   "<b>Defence secretary Wes Streeting said Britain had gone from training Ukraine to learning from it. On Thursday he himself remotely piloted an MV7 sea drone off the coast of Portugal, 1,500 miles away.</b>"
+  ],
+  "b": [
+   "London-based UForce has raised more than £500m in investment and is now…",
+   "It makes drones for land, air and sea, which are widely used in the war in…",
+   "The second lead investor is Valor Equity Partners, and to the board…"
+  ],
+  "src": "Британский производитель военных дронов, основанный украинцами, стоит уже £4,5 млрд"
+ },
+ "uk-174": {
+  "t": "Mortgages in Britain get dearer from 1 December at Barclays, Lloyds, Halifax and Nationwide",
+  "p": [
+   "Banks are passing on to mortgages the Bank of England's 5 November decision, when the rate rose from 3.75% to 4%. Almost all are raising their rates by the same 0.25 points. By MoneySavingExpert's calculation, that is about £15 a month for every £100,000 of debt.",
+   "Trackers and SVR, the rate after a fix ends, are going up. Barclays' SVR will rise from 5.74% to 5.99%, Lloyds' from 5.75% to 6%, Halifax's from 7.24% to 7.49%, Nationwide's from 6.49% to 6.74%. Santander will raise on 3 December, Clydesdale on 16 November.",
+   "Those on a fixed rate are not affected until their fix ends. NatWest and RBS have not yet announced a decision.",
+   "<b>According to MSE, SVRs are now usually 6 to 7%, the best fixes are around 5%, and new fixes may even get cheaper.</b>"
+  ],
+  "b": [
+   "Banks are passing on to mortgages the Bank of England's 5 November decision, when the rate…",
+   "Almost all are raising their rates by the same 0.25 points",
+   "By MoneySavingExpert's calculation, that is about £15 a month for every £100,000 of debt"
+  ],
+  "src": "Ипотека в Британии дорожает с 1 декабря у Barclays, Lloyds, Halifax и Nationwide"
  }
 }
