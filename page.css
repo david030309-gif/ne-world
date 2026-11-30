@@ -23,6 +23,7 @@ h2{font:700 24px/1.2 var(--serif);margin:36px 0 10px}
 .cred{color:var(--mut);font-size:13px;margin-top:8px}
 .body p,.txt p,.txt li{font:400 20px/1.6 var(--serif);margin:0 0 20px}
 .txt li{margin-bottom:8px}
+.txt p.lede{font-size:23px;line-height:1.5}.txt li b{font-weight:700}
 .body a,.txt a{color:var(--acc);text-underline-offset:3px}
 .asrc{margin:28px 0 20px;padding-top:16px;border-top:1px solid var(--line)}
 .src{font:600 16px var(--sans);color:var(--acc);text-underline-offset:4px}
@@ -31,3 +32,4 @@ h2{font:700 24px/1.2 var(--serif);margin:36px 0 10px}
 .foot{max-width:1200px;margin:0 auto;padding:24px var(--pad);border-top:1px solid var(--line);color:var(--mut);font-size:13px;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
 .foot nav{display:flex;flex-wrap:wrap;gap:2px 18px}.foot a{text-decoration:none;min-height:32px;display:inline-flex;align-items:center}.foot a:hover{color:var(--ink)}
 @media(max-width:760px){.body p,.txt p,.txt li{font-size:19px}}
+@media(max-width:760px){.txt p.lede{font-size:21px}}
