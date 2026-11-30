@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:48:26.419Z",
+ "updated": "2026-11-30T16:46:46.339Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -23,16 +23,16 @@
     "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "District Line: Minor delays between Barking and Upminster due to a faulty train at Elm Park. GOOD SERVICE on the rest of the line."
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Jubilee Line: Minor delays due to train cancellations."
    },
    {
     "id": "victoria",
@@ -64,6 +64,17 @@
     ]
    },
    {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     -0.098252,
+     51.593518
+    ]
+   },
+   {
     "badge": "A4202",
     "title": "Park Lane (Westminster)",
     "text": "Мероприятие",
@@ -83,17 +94,6 @@
     "ll": [
      -0.31411,
      51.511686
-    ]
-   },
-   {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.098252,
-     51.593518
     ]
    },
    {
@@ -122,11 +122,22 @@
  },
  "floods": {
   "ok": true,
-  "total": 11,
+  "total": 18,
   "severe": 0,
-  "warnings": 0,
-  "alerts": 11,
+  "warnings": 1,
+  "alerts": 17,
   "items": [
+   {
+    "level": 2,
+    "label": "Наводнение ожидается",
+    "area": "Keswick Campsite",
+    "county": "Cumberland",
+    "river": "Derwentwater",
+    "ll": [
+     -3.15139,
+     54.60049
+    ]
+   },
    {
     "level": 3,
     "label": "Может подняться вода",
@@ -136,6 +147,39 @@
     "ll": [
      -2.05331,
      51.53083
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Axe area",
+    "county": "Devon, Dorset Council, Somerset",
+    "river": "River Coly, River Yarty, Umborne Brook",
+    "ll": [
+     -3.01594,
+     50.78851
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Rivers Otter and Sid, and Exmouth area",
+    "county": "Devon, Somerset",
+    "river": "River Otter, River Sid",
+    "ll": [
+     -3.18402,
+     50.82516
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Teign area",
+    "county": "Devon, Torbay",
+    "river": "River Teign, River Bovey, River Lemon, River Kenn",
+    "ll": [
+     -3.68379,
+     50.61404
     ]
    },
    {
@@ -158,6 +202,39 @@
     "ll": [
      -3.1482,
      54.55941
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Severn Vyrnwy confluence",
+    "county": "Shropshire",
+    "river": "River Severn, River Vyrnwy",
+    "ll": [
+     -2.9956,
+     52.7687
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Dart area",
+    "county": "Devon, Torbay",
+    "river": "River Dart",
+    "ll": [
+     -3.80442,
+     50.50858
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "South Devon Rivers",
+    "county": "Devon",
+    "river": "River Avon, River Erme, River Harbourne",
+    "ll": [
+     -3.81669,
+     50.36763
     ]
    },
    {
