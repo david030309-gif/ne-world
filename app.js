@@ -129,7 +129,7 @@ function renderFeed(){
  const groups=[];for(const p of vis){const d=dayLabel(p.date,tz);let g=groups[groups.length-1];if(!g||g.d!==d){g={d,ps:[]};groups.push(g)}g.ps.push(p)}
  html+=groups.map(g=>`<section class="grp"><h2 class="day">${g.d}</h2>${g.ps.map(row).join('')}</section>`).join('');
  html+=rest.length>shown?`<div class="more"><button type="button" class="btn" data-more>Показать ещё ${Math.min(PAGE,rest.length-shown)} ${pl(Math.min(PAGE,rest.length-shown),['новость','новости','новостей'])}</button></div>`:others();
- feed.innerHTML=html;
+ feed.innerHTML=html;nowFilm();
 }
 function renderChips(){const r=R[region],dz=/-dvizh$|^eho-/.test(location.hash.slice(1));
  const list=dz?DZF:r.chips,on=dz?dzf:chip;
@@ -251,8 +251,16 @@ function mapStrip(){if(chip!=='Главная'||query)return '';
  return ''}
 /* «<Страна> сейчас»: one full-width band with a photo, a dark overlay and live facts */
 function nowBand(k,title,time,line,stats,extra){
- return `<section class="now" aria-label="${esc(title)}"><img src="video/${k}.jpg" alt="" width="1280" height="720" decoding="async">
+ return `<section class="now" aria-label="${esc(title)}"><div class="nmedia" aria-hidden="true"><img src="video/${k}.jpg" alt="" width="1280" height="720" decoding="async"><video muted loop playsinline preload="none" poster="video/${k}.jpg" data-src="video/${k}.mp4"></video></div>
   <div class="nx"><span class="kick">${esc(title)}${time?' · '+esc(time):''}</span><p class="nw" data-nw="${k}">${line}</p>${stats?`<p class="ns" data-st="${k}">${stats}</p>`:''}${extra||''}</div></section>`}
+/* the band's film: starts after the page has drawn (never slows the first view), plays only while on screen,
+   fades in over the photo; stays a still photo with «reduce motion» or data saver on */
+let nowIO=null;
+function nowFilm(){const v=document.querySelector('.now video');if(!v||v.dataset.on)return;v.dataset.on='1';
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches||(navigator.connection&&navigator.connection.saveData))return;
+ const go=()=>{if(!v.isConnected)return;v.src=v.dataset.src;v.playbackRate=.8;v.addEventListener('playing',()=>v.classList.add('on'),{once:true});
+  nowIO?.disconnect();nowIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)v.play().catch(()=>{});else v.pause()}),{threshold:.1});nowIO.observe(v)};
+ ('requestIdleCallback' in window?requestIdleCallback:f=>setTimeout(f,300))(go,{timeout:1200})}
 let geoCache=null;
 function renderMap(){if(region==='uk')return renderMapUK();if(region==='mc')return renderMapMC();const M=MAPS[region];
  const evs=[];M.groups.forEach(([k,,items])=>items.forEach(it=>{if(it.ll)evs.push(Object.assign(it,{k,i:evs.length}))}));
@@ -727,7 +735,7 @@ function paint(v){v=v||parseHash(location.hash.slice(1));if(!v)return;
  if(v.post&&LOADED[region]){document.title='Новость не найдена — '+r.name;$('#feed').innerHTML=`<h1 tabindex="-1" class="vh">Новость не найдена</h1><p class="empty">Этой новости больше нет на сайте. <a href="#${region}">Все новости ${esc(r.in)}</a></p>`;return}
  if(v.dz)renderDvizh();else if(v.map&&MAPS[region])renderMap();else renderFeed();
 }
-function paintNow(){const v=parseHash(location.hash.slice(1));if(v&&!v.post&&!v.dz&&!v.map&&LOADED[region]&&chip==='Главная'&&!query){const n=$('#feed .now');if(n){const t=document.createElement('div');t.innerHTML=mapStrip();const nn=t.querySelector('.now');if(nn)n.replaceWith(nn)}}
+function paintNow(){const v=parseHash(location.hash.slice(1));if(v&&!v.post&&!v.dz&&!v.map&&LOADED[region]&&chip==='Главная'&&!query){const n=$('#feed .now');if(n){const t=document.createElement('div');t.innerHTML=mapStrip();const nn=t.querySelector('.now');if(nn){const ov=n.querySelector('.nmedia'),nv=nn.querySelector('.nmedia');if(ov&&nv)nv.replaceWith(ov);n.replaceWith(nn)}}}
  else if(v&&v.map&&(region==='ch'||region==='uk'))renderMap()}
 let lastView=null;
 function show(v){
