@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:08:22.625Z",
+ "updated": "2026-11-30T03:14:05.823Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -60,17 +60,6 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
-    ]
-   },
-   {
     "badge": "A1010",
     "title": "High Road (Enfield,Haringey)",
     "text": "Дорожные работы",
@@ -79,6 +68,17 @@
     "ll": [
      -0.068175,
      51.605584
+    ]
+   },
+   {
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.058788,
+     51.554479
     ]
    }
   ]
