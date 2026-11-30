@@ -50,7 +50,7 @@
     "Мареттерра: 633 €/м² в год",
     "Обычные улицы: от 124 €/м²"
    ],
-   "img": null,
+   "img": "img/mc/mc-47.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/mareterra-terraces-cost-twice-as-much-as-anywhere-else-in-monaco/"
@@ -64,7 +64,13 @@
     43.7468,
     7.4305
    ],
-   "place": "Мареттерра"
+   "place": "Мареттерра",
+   "credit": {
+    "by": "Indigo&amp;fushia",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:20220621_100755_Monaco.jpg",
+    "file": "File:20220621 100755 Monaco.jpg"
+   }
   },
   {
    "id": "mc-46",
@@ -83,7 +89,7 @@
     "Голы: Аблин, Вандесон, Балоган",
     "Дальше: «Анже» дома, 5 декабря"
    ],
-   "img": null,
+   "img": "img/mc/mc-46.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/football-monaco-come-from-behind-to-end-winless-run-in-ligue-1/"
@@ -97,7 +103,13 @@
     43.7276,
     7.4155
    ],
-   "place": "Стадион «Луи II»"
+   "place": "Стадион «Луи II»",
+   "credit": {
+    "by": "Kranjo at Italian Wikipedia",
+    "lic": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Stade_Louis_II_(esterno).JPG",
+    "file": "File:Stade Louis II (esterno).JPG"
+   }
   },
   {
    "id": "mc-45",
@@ -116,7 +128,7 @@
     "Общая продажа с 9 декабря: 50 € / 80 €",
     "Скидки до 25 лет, до 16 — бесплатно"
    ],
-   "img": null,
+   "img": "img/mc/mc-45.jpg",
    "src": {
     "name": "news.mc",
     "url": "https://news.mc/2026/11/25/new-generation-of-formula-e-cars-set-to-transform-monaco-e-prix-in-2027/"
@@ -130,7 +142,13 @@
     43.7337,
     7.419
    ],
-   "place": "Автомобильный клуб Монако"
+   "place": "Автомобильный клуб Монако",
+   "credit": {
+    "by": "Jordiferrer",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Facade_of_Automobile_Club_de_Monaco.jpg",
+    "file": "File:Facade of Automobile Club de Monaco.jpg"
+   }
   },
   {
    "id": "mc-44",
@@ -149,7 +167,7 @@
     "Frigo 16, Le 109, рут-де-Турен",
     "Сб, 5 декабря — Dakeez"
    ],
-   "img": null,
+   "img": "img/mc/mc-44.jpg",
    "src": {
     "name": "Ville de Nice (афиша)",
     "url": "https://www.nice.fr/agenda/type/concert/"
@@ -166,7 +184,13 @@
    "place": "Frigo 16, Le 109",
    "when": "4 декабря",
    "start": "2026-12-04T20:00:00+01:00",
-   "end": "2026-12-04T23:59:00+01:00"
+   "end": "2026-12-04T23:59:00+01:00",
+   "credit": {
+    "by": "Cayambe",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nice_Baie_des_anges_02.jpg",
+    "file": "File:Nice Baie des anges 02.jpg"
+   }
   },
   {
    "id": "mc-43",
@@ -184,7 +208,7 @@
     "Caves Bianchi, 7 rue Raoul Bosio",
     "Бронь через Оперу Ниццы"
    ],
-   "img": null,
+   "img": "img/mc/mc-43.jpg",
    "src": {
     "name": "Opéra Nice Côte d'Azur",
     "url": "https://opera-nice.notre-billetterie.org/billets?seance=3501"
@@ -201,7 +225,13 @@
    "place": "Caves Bianchi",
    "when": "9–10 декабря",
    "start": "2026-12-09T18:00:00+01:00",
-   "end": "2026-12-10T20:00:00+01:00"
+   "end": "2026-12-10T20:00:00+01:00",
+   "credit": {
+    "by": "GFreihalter",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nice_(06)_Vieux-Nice_Rue_de_la_Croix_725.jpg",
+    "file": "File:Nice (06) Vieux-Nice Rue de la Croix 725.jpg"
+   }
   },
   {
    "id": "mc-42",
