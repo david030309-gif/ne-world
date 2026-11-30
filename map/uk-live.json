@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:46:46.339Z",
+ "updated": "2026-11-30T22:14:17.746Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,32 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 4,
   "items": [
+   {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "погода",
+    "text": "Не ходит на части линии, погода",
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge and MINOR DELAYS between Acton Town and Rayners Lane to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "сбой сигнализации",
+    "text": "Сильные задержки, сбой сигнализации",
+    "reason": "Jubilee Line: Severe delays due to an earlier signal failure at Southwark. London Buses, DLR, Southeastern, Elizabeth line, Mildmay line, C2C and Thameslink are accepting valid tickets."
+   },
    {
     "id": "central",
     "name": "Central",
@@ -18,33 +42,21 @@
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
     "cause": "",
     "text": "Небольшие задержки",
-    "reason": "Jubilee Line: Minor delays due to train cancellations."
+    "reason": "Central Line: Minor delays due to train cancellations."
    },
    {
-    "id": "victoria",
-    "name": "Victoria",
-    "bg": "#0098D4",
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
     "fg": "#fff",
-    "mode": "tube",
+    "mode": "overground",
     "severity": 9,
     "status": "Небольшие задержки",
     "cause": "неисправность поезда",
     "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Victoria Line: Minor delays due to an earlier faulty train at Euston."
+    "reason": "Mildmay Line: Minor delays between Willesden Junction and Clapham Junction due to an earlier faulty train at Shepherd's Bush. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -53,47 +65,25 @@
   "total": 8,
   "items": [
    {
-    "badge": "A102",
-    "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.004133,
-     51.506783
-    ]
-   },
-   {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
+    "severity": "Moderate",
+    "rank": 4,
     "ll": [
      -0.098252,
      51.593518
     ]
    },
    {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Serious",
-    "rank": 5,
+    "badge": "A315",
+    "title": "Chiswick High Road (Hammersmith & Fulham,Hounslow)",
+    "text": "Авария, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
     "ll": [
-     -0.15332,
-     51.504823
-    ]
-   },
-   {
-    "badge": "A4020",
-    "title": "Uxbridge Road (Ealing)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.31411,
-     51.511686
+     -0.250693,
+     51.492916
     ]
    },
    {
@@ -108,24 +98,46 @@
     ]
    },
    {
-    "badge": "A1010",
-    "title": "High Road (Enfield,Haringey)",
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.15332,
+     51.504823
+    ]
+   },
+   {
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.068175,
-     51.605584
+     0.058788,
+     51.554479
+    ]
+   },
+   {
+    "badge": "A4020",
+    "title": "Uxbridge Road (Ealing)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.31411,
+     51.511686
     ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 18,
+  "total": 31,
   "severe": 0,
   "warnings": 1,
-  "alerts": 17,
+  "alerts": 30,
   "items": [
    {
     "level": 2,
@@ -174,12 +186,111 @@
    {
     "level": 3,
     "label": "Может подняться вода",
+    "area": "West Dorset Rivers and Streams",
+    "county": "Devon, Dorset Council",
+    "river": "River Asker, River Brit, River Bride, River Char, River Lim",
+    "ll": [
+     -2.74036,
+     50.75397
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "North Somerset area",
+    "county": "Bath and North East Somerset, North Somerset, Somerset",
+    "river": "Congresbury Yeo, Cheddar Yeo, River Axe, River Banwell",
+    "ll": [
+     -2.82904,
+     51.26
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
     "area": "River Teign area",
     "county": "Devon, Torbay",
     "river": "River Teign, River Bovey, River Lemon, River Kenn",
     "ll": [
      -3.68379,
      50.61404
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "South Somerset Rivers, Upper Reaches",
+    "county": "Dorset Council, Somerset",
+    "river": "River Parrett, River Isle",
+    "ll": [
+     -2.85611,
+     50.96685
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "East Somerset Rivers",
+    "county": "Somerset",
+    "river": "River Brue, River Sheppey, North Drain, South Drain",
+    "ll": [
+     -2.82658,
+     51.19369
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "South East Somerset Rivers, Upper Reaches",
+    "county": "Dorset Council, Somerset",
+    "river": "River Yeo, River Cam, River Wriggle, Barwick Stream, West Coker Stream",
+    "ll": [
+     -2.59811,
+     50.90841
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper River Tamar",
+    "county": "Cornwall, Devon",
+    "river": "River Tamar, River Strat, River Neet, River Ottery, River Kensey",
+    "ll": [
+     -4.39732,
+     50.72813
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Chertsey Bourne",
+    "county": "Bracknell Forest, Surrey, Windsor and Maidenhead",
+    "river": "Chertsey Bourne, The Moat, Moat",
+    "ll": [
+     -0.54411,
+     51.40163
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Lynher",
+    "county": "Cornwall",
+    "river": "River Lynher",
+    "ll": [
+     -4.37839,
+     50.50719
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Mid Bristol Avon area",
+    "county": "Bath and North East Somerset, Wiltshire",
+    "river": "Bristol River Avon",
+    "ll": [
+     -2.13772,
+     51.34434
     ]
    },
    {
@@ -229,12 +340,45 @@
    {
     "level": 3,
     "label": "Может подняться вода",
+    "area": "West Cornwall Rivers",
+    "county": "Cornwall",
+    "river": "River Hayle, Perrancoombe Stream, Bolingey Stream, Portreath Stream, Newlyn Coombe River",
+    "ll": [
+     -5.40613,
+     50.15847
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
     "area": "South Devon Rivers",
     "county": "Devon",
     "river": "River Avon, River Erme, River Harbourne",
     "ll": [
      -3.81669,
      50.36763
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Yealm",
+    "county": "Devon, Plymouth",
+    "river": "River Yealm",
+    "ll": [
+     -3.973,
+     50.38712
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Purbeck Rivers and Streams",
+    "county": "Dorset Council",
+    "river": "Swan Brook, Corfe Stream",
+    "ll": [
+     -2.05996,
+     50.64501
     ]
    },
    {
@@ -279,6 +423,17 @@
     "ll": [
      -2.83228,
      54.56817
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Lower River Eden",
+    "county": "Cumberland, Westmorland and Furness",
+    "river": "River Eden",
+    "ll": [
+     -2.92479,
+     54.91623
     ]
    },
    {
