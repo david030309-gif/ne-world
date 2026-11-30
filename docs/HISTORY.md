@@ -211,3 +211,5 @@
 - Давид убрал немецкий и французский: в переключателе остались RU и EN (у кого был выбран DE/FR — открывается по-русски). Страница «О нас» говорит про два языка.
 - Заставка: под «Ne Globus» теперь «Русскоязычные новости», внизу «ALPINE MEDIA GROUP» (без «от»).
 
+
+- 30.11.2026 (David): no more placeholder boxes with the rubric name. A post without a photo is shown as a text-only row; Lazurka/Shabbat photos are also searched every 2 hours (the photo workflow had missed some pushes).

@@ -94,14 +94,14 @@ function score(p){const h=(Date.now()-new Date(p.date))/36e5;return (p.img?1:.35
 /* whole sentences only: a bullet the bot had to cut («…») is left out */
 const fullBullets=p=>(p.bullets||[]).filter(b=>b&&!/…$|\.\.\.$/.test(b.trim()));
 const kick=(p,tz)=>{const ru=p._ru?' · на русском':'';return p.urgent?`<span class="kick urg">Срочно · ${hm(p.date,tz)}${ru}</span>`:`<span class="kick">${esc(p.cat||'Движ')} · ${hm(p.date,tz)}${ru}</span>`};
-/* every list item has a picture: the post's photo or a typographic placeholder with its rubric */
+/* a list item shows the post's photo; a post without a photo is text only (no placeholder box) */
 function pic(p,cls,w,h,eager){
- if(p.img)return `<span class="${cls}"><img src="${esc(p.img)}" alt="" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async" width="${w}" height="${h}"></span>`;
- return `<span class="${cls} tph" aria-hidden="true"><span>${esc(p.cat||R[region].label)}</span></span>`}
+ if(p.img)return `<span class="${cls}"><img src="${esc(p.img)}" alt="" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async" width="${w}" height="${h}" onerror="this.parentNode.remove()"></span>`;
+ return ''}
 const href=p=>'#'+p.id;
 function row(p){const tz=R[region].tz,b=fullBullets(p)[0];
- return `<a class="row" href="${href(p)}"><span class="rx">${kick(p,tz)}<span class="rt">${T(p.title)}</span>${b?`<span class="rs">${T(b)}</span>`:''}</span>${pic(p,'rth',160,120)}</a>`}
-function side(p){const tz=R[region].tz;return `<a class="side" href="${href(p)}"><span class="sx">${kick(p,tz)}<span class="st">${T(p.title)}</span></span>${pic(p,'sth',96,72)}</a>`}
+ return `<a class="row${p.img?'':' np'}" href="${href(p)}"><span class="rx">${kick(p,tz)}<span class="rt">${T(p.title)}</span>${b?`<span class="rs">${T(b)}</span>`:''}</span>${pic(p,'rth',160,120)}</a>`}
+function side(p){const tz=R[region].tz;return `<a class="side${p.img?'':' np'}" href="${href(p)}"><span class="sx">${kick(p,tz)}<span class="st">${T(p.title)}</span></span>${pic(p,'sth',96,72)}</a>`}
 const PAGE=24;let shown=PAGE;
 function dayLabel(iso,tz){const d=new Date(iso),k=x=>DTF('ru-RU',{timeZone:tz}).format(x);
  const dm=DTF('ru-RU',{timeZone:tz,day:'numeric',month:'long'}).format(d);

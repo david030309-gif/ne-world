@@ -452,3 +452,6 @@ html.vt-back::view-transition-new(root){animation-name:vtInL}
 @keyframes iRing{0%{opacity:.55;transform:scale(1)}100%{opacity:0;transform:scale(1.35)}}
 @keyframes iUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){#intro{display:none}}
+
+/* posts without a photo: text only, full width */
+.row.np,.side.np{grid-template-columns:minmax(0,1fr)!important}

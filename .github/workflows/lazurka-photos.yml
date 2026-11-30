@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths: ["lazurka.json", "shabbat.json", "scripts/lazurka-photos.mjs"]
   workflow_dispatch:
+  schedule:
+    - cron: "17 */2 * * *"
 permissions:
   contents: write
 concurrency:
