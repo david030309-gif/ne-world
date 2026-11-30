@@ -742,13 +742,7 @@ function loadQuakes(){if(ilQuakes)return Promise.resolve(ilQuakes);
  const st=new Date(Date.now()-30*864e5).toISOString().slice(0,10);
  return fetch(`https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=${st}&minlatitude=29&maxlatitude=33.6&minlongitude=33.8&maxlongitude=36.4&minmagnitude=2&orderby=time`)
   .then(r=>r.json()).then(j=>ilQuakes=(j.features||[]).map(f=>({m:f.properties.mag,t:f.properties.time,ll:[f.geometry.coordinates[1],f.geometry.coordinates[0]],d:f.geometry.coordinates[2]}))).catch(()=>ilQuakes=[])}
-function loadRail(){const K='nwIlRail1';try{const c=JSON.parse(localStorage.getItem(K)||'null');if(c&&Date.now()-c.t<7*864e5)return Promise.resolve(c.l)}catch(e){}
- const q='[out:json][timeout:25];relation["route"~"^(light_rail|tram)$"](31.6,34.6,32.9,35.3);out geom;';
- return fetch('https://overpass-api.de/api/interpreter',{method:'POST',body:'data='+encodeURIComponent(q),headers:{'Content-Type':'application/x-www-form-urlencoded'}}).then(r=>r.json()).then(j=>{
-  const seen=new Set(),l=[];(j.elements||[]).forEach(rel=>{const key=(rel.tags.ref||rel.tags.name||'')+(rel.tags.colour||'');if(seen.has(key))return;seen.add(key);
-   const ways=(rel.members||[]).filter(m=>m.type==='way'&&m.geometry).map(m=>m.geometry.map(g=>[+g.lat.toFixed(5),+g.lon.toFixed(5)]));
-   l.push({n:rel.tags['name:ru']||rel.tags.name||rel.tags.ref||'',c:rel.tags.colour||'#d0d0d6',w:ways})});
-  try{localStorage.setItem(K,JSON.stringify({t:Date.now(),l}))}catch(e){}return l}).catch(()=>[])}
+function loadRail(){return fetch('map/il-rail.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{lines:[]}).then(j=>j.lines||[]).catch(()=>[])}
 function renderMapIL(){const news=ilPins();
  $('#feed').innerHTML=`<section class="mapv mcmapv ilmapv">
   <div class="mapcard"><div class="mhead"><b>Израиль Live</b><span class="mlive"><i class="live"></i><span class="ilwx">${ilWxLine()}</span></span></div>
