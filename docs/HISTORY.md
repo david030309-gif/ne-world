@@ -207,3 +207,7 @@
 ### 30.11.2026, вечер — боты на паузе
 - По просьбе Давида все боты GitHub Actions выключены до переезда на новые серверы: «Update posts from Telegram», «Update Ne Mayfair Live map», «Article pages and sitemap», «Site photos», «Nice transit lines», «Build country videos». Публикация сайта (pages-build-deployment) работает. Включить обратно: `gh workflow enable <название>` или в GitHub → Actions → бот → Enable workflow. Пока они выключены, новые посты из Telegram попадают на сайт только через живую ленту (Cloudflare Worker), в файлы не архивируются.
 
+### 30.11.2026, вечер — только русский и английский, новая подпись заставки
+- Давид убрал немецкий и французский: в переключателе остались RU и EN (у кого был выбран DE/FR — открывается по-русски). Страница «О нас» говорит про два языка.
+- Заставка: под «Ne Globus» теперь «Русскоязычные новости», внизу «ALPINE MEDIA GROUP» (без «от»).
+

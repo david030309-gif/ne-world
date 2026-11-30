@@ -28,11 +28,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,700&family=Onest:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=8">
+<link rel="stylesheet" href="app.css?v=9">
 <script>/* theme before first paint, so a light-mode phone never flashes dark */try{const t=localStorage.getItem('nwTheme');if(t?t==='light':matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.classList.add('lt')}catch(e){}</script>
 <script>/* start downloading the open country's news right away, before the app code arrives */try{const h=location.hash.slice(1),k=(h.match(/^(ch|uk|mc|il|eho)/)||[])[1]||(h===''?localStorage.getItem('region'):null),F={ch:['data/ch.json','data/eho.json'],eho:['data/ch.json','data/eho.json'],uk:['data/uk.json'],mc:['lazurka.json'],il:['shabbat.json']};
  if(k&&F[k])window.__pre=Object.fromEntries(F[k].map(u=>[u,fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]))}catch(e){}</script>
-<script defer src="i18n.js?v=6"></script>
+<script defer src="i18n.js?v=7"></script>
 <script defer src="d3.min.js"></script>
 <script defer src="topojson-client.min.js"></script>
 <script defer src="app.js?v=9"></script>
@@ -42,8 +42,8 @@
 <!-- welcome screen: once per visit, on the home page (and again after 10+ minutes away); tap to skip -->
 <div id="intro" hidden aria-hidden="true"><div class="ibg"></div>
  <div class="ibox"><span class="iorb"><span class="iring"></span><img src="brand/ne-globus-mark.png" alt="" width="200" height="200"></span>
-  <p class="iname">Ne <b>Globus</b></p><p class="itag">Новости на русском, там, где вы живёте</p></div>
- <p class="iamg"><span>от</span> ALPINE MEDIA GROUP</p>
+  <p class="iname">Ne <b>Globus</b></p><p class="itag">Русскоязычные новости</p></div>
+ <p class="iamg">ALPINE MEDIA GROUP</p>
 </div>
 <script>try{const h=location.hash.slice(1);if((h===''||h==='globe')&&!sessionStorage.getItem('nwIntro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){sessionStorage.setItem('nwIntro','1');document.getElementById('intro').hidden=false;window.__introT0=performance.now()}}catch(e){}</script>
 

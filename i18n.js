@@ -3,7 +3,7 @@
    everything the app itself writes is translated here: exact phrases (D), and patterns for dates, counts and «A · B» lines.
    Russian stays the source: the app is written in Russian and this layer swaps the words in the page as it is drawn. */
 (()=>{
-const LANGS={ru:'Русский',en:'English',de:'Deutsch',fr:'Français'};
+const LANGS={ru:'Русский',en:'English'};   // German and French were switched off on 30.11.2026 (David); their tables below stay for later
 let lang='ru';try{lang=localStorage.getItem('nwLang')||'ru'}catch(e){}
 if(!LANGS[lang])lang='ru';
 const LOC={ru:'ru-RU',en:'en-GB',de:'de-CH',fr:'fr-FR'}[lang];
@@ -72,8 +72,7 @@ const W=`Главная|Top stories|Top|À la une
 Новость не найдена|Story not found|Meldung nicht gefunden|Article introuvable
 Этой новости больше нет на сайте.|This story is no longer on the site.|Diese Meldung ist nicht mehr auf der Website.|Cet article n'est plus sur le site.
 Где вы находитесь?|Where are you?|Wo sind Sie?|Où êtes-vous ?
-Новости на русском, там, где вы живёте|News in Russian, where you live|Nachrichten auf Russisch, dort, wo Sie leben|Les infos en russe, là où vous vivez
-от ALPINE MEDIA GROUP|by ALPINE MEDIA GROUP|von ALPINE MEDIA GROUP|par ALPINE MEDIA GROUP
+Русскоязычные новости|Russian-language news|Russischsprachige Nachrichten|L'actualité en russe
 Русскоязычные новости там, где вы живёте. Выберите страну на глобусе или в списке — лента подстроится под неё.|News where you live. Pick a country on the globe or in the list and the feed adapts to it.|News dort, wo Sie leben. Wählen Sie ein Land auf dem Globus oder in der Liste, der Feed passt sich an.|L'actualité là où vous vivez. Choisissez un pays sur le globe ou dans la liste : le fil s'adapte.
 О проекте|About|Über uns|À propos
 Контакты|Contact|Kontakt|Contact
