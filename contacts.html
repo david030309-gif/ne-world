@@ -19,12 +19,27 @@
 <body>
 <header class="phd"><a class="plogo" href="./#globe"><img src="brand/ne-globus-mark.webp" alt="" width="28" height="28">Ne Globus</a><a class="pall" href="./#globe">Все страны</a></header>
 <main class="art txt" id="main">
+<div data-l="ru" lang="ru">
 <h1>Контакты</h1>
 <p>Редакция: <span class="fill">[ЗАПОЛНИТЬ: e-mail редакции]</span></p>
 <p>Реклама: <span class="fill">[ЗАПОЛНИТЬ: e-mail или Telegram для рекламы]</span></p>
 <p>Прислать новость или видео: в Telegram-каналы <a href="https://t.me/golosswiss">Ne Alpy</a>, <a href="https://t.me/NeMyfair">Ne Mayfair</a> или <a href="https://t.me/ehochweiz">ehoschweiz</a>.</p>
 <p>Почтовый адрес: <span class="fill">[ЗАПОЛНИТЬ: адрес Alpine Media Group]</span></p>
+</div>
+<div data-l="en" lang="en" hidden>
+<h1>Contact</h1>
+<p>Newsroom: <span class="fill">[TO FILL IN: newsroom e-mail]</span></p><p>Advertising: <span class="fill">[TO FILL IN: e-mail or Telegram for advertising]</span></p><p>Send us news or a video: on the Telegram channels <a href="https://t.me/golosswiss">Ne Alpy</a>, <a href="https://t.me/NeMyfair">Ne Mayfair</a> or <a href="https://t.me/ehochweiz">ehoschweiz</a>.</p><p>Postal address: <span class="fill">[TO FILL IN: address of Alpine Media Group]</span></p>
+</div>
+<div data-l="de" lang="de" hidden>
+<h1>Kontakt</h1>
+<p>Redaktion: <span class="fill">[AUSFÜLLEN: E-Mail der Redaktion]</span></p><p>Werbung: <span class="fill">[AUSFÜLLEN: E-Mail oder Telegram für Werbung]</span></p><p>Nachrichten oder Videos schicken: über die Telegram-Kanäle <a href="https://t.me/golosswiss">Ne Alpy</a>, <a href="https://t.me/NeMyfair">Ne Mayfair</a> oder <a href="https://t.me/ehochweiz">ehoschweiz</a>.</p><p>Postadresse: <span class="fill">[AUSFÜLLEN: Adresse der Alpine Media Group]</span></p>
+</div>
+<div data-l="fr" lang="fr" hidden>
+<h1>Contact</h1>
+<p>Rédaction : <span class="fill">[À COMPLÉTER : e-mail de la rédaction]</span></p><p>Publicité : <span class="fill">[À COMPLÉTER : e-mail ou Telegram pour la publicité]</span></p><p>Envoyer une info ou une vidéo : sur les chaînes Telegram <a href="https://t.me/golosswiss">Ne Alpy</a>, <a href="https://t.me/NeMyfair">Ne Mayfair</a> ou <a href="https://t.me/ehochweiz">ehoschweiz</a>.</p><p>Adresse postale : <span class="fill">[À COMPLÉTER : adresse d'Alpine Media Group]</span></p>
+</div>
 </main>
 <footer class="foot"><nav aria-label="О сайте"><a href="about.html">О проекте</a><a href="contacts.html">Контакты</a><a href="ads.html">Реклама в Ne Globus</a><a href="privacy.html">Конфиденциальность</a><a href="impressum.html">Импрессум</a></nav><span>Ne Globus · Alpine Media Group</span></footer>
+<script>(()=>{let l='ru';try{l=localStorage.getItem('nwLang')||'ru'}catch(e){}const b=document.querySelector('[data-l="'+l+'"]');if(!b)return;document.querySelectorAll('[data-l]').forEach(x=>x.hidden=x!==b);document.documentElement.lang=l;const h=b.querySelector('h1');if(h)document.title=h.textContent+' — Ne Globus';const N={"ru": ["О проекте", "Контакты", "Реклама в Ne Globus", "Конфиденциальность", "Импрессум", "Все страны"], "en": ["About", "Contact", "Advertise with Ne Globus", "Privacy", "Imprint", "All countries"], "de": ["Über uns", "Kontakt", "Werben auf Ne Globus", "Datenschutz", "Impressum", "Alle Länder"], "fr": ["À propos", "Contact", "Publicité sur Ne Globus", "Confidentialité", "Mentions légales", "Tous les pays"]};const n=N[l];document.querySelectorAll('.foot nav a').forEach((a,i)=>{a.textContent=n[i]});const al=document.querySelector('.pall');if(al)al.textContent=n[5]})()</script>
 </body>
 </html>
