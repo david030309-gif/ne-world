@@ -213,3 +213,7 @@
 
 
 - 30.11.2026 (David): no more placeholder boxes with the rubric name. A post without a photo is shown as a text-only row; Lazurka/Shabbat photos are also searched every 2 hours (the photo workflow had missed some pushes).
+
+## 30.11.2026 — боты снова включены, новости Лазурки и Израиля только «по команде»
+- Все 6 GitHub-ботов снова включены (Давид: «вы уже не должны быть на паузе»).
+- Новости Ne Lazurka и Ne Shabbat больше не публикуются сами. Claude дважды в день присылает в чат подборку, отдельно по каждой стране; Давид пишет «публикуй», и только тогда новости попадают на сайт. Порядок — в `docs/PUBLISH.md`.
