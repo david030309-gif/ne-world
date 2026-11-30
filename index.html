@@ -1435,7 +1435,7 @@ const globe=(()=>{
   nextF=Object.values(NEXT).map(n=>{const f=countries.features.find(f=>f.id===n.iso);if(!f)return null;f.next=n;
     if(f.geometry.type==='MultiPolygon')f.geometry={type:'MultiPolygon',coordinates:f.geometry.coordinates.filter(pl=>d3.geoDistance(d3.geoCentroid({type:'Polygon',coordinates:pl}),n.coord)<.2)};
     return f}).filter(Boolean);
-  const ISO={};for(const k in R)if(R[k].iso)ISO[R[k].iso]=k;   // live countries painted red: iso → region key
+  const ISO={};for(const k in R_)if(R_[k].iso)ISO[R_[k].iso]=k;   // R_ : inside the globe R is the radius   // live countries painted red: iso → region key
   for(const f of countries.features){f.reg=ISO[f.id]||null;f.soon=SOON[f.id]||null}
   landM=topojson.merge(w,gs.filter(g=>!SOON[g.id]&&!ISO[g.id]));
   soonM=topojson.merge(w,gs.filter(g=>SOON[g.id]));
