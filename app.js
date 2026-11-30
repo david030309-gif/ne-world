@@ -185,23 +185,26 @@ function dzList(){let ps=DATA.eho||[];
  if(dzf==='Видео')ps=ps.filter(p=>p.video);else if(dzf==='Фото')ps=ps.filter(p=>p.img&&!p.video);else if(dzf==='От подписчиков')ps=ps.filter(p=>p.sub);else if(dzf==='Срочно')ps=ps.filter(p=>p.urgent);
  if(query){const q=query.toLowerCase();ps=ps.filter(p=>(p.title+' '+p.paras.join(' ')).toLowerCase().includes(q))}return ps}
 function giveaway(){const days=Math.ceil((new Date(GIVE.date)-Date.now())/864e5);if(days<0)return '';
- return `<section class="feat" aria-labelledby="gvh"><a class="fimg" href="${GIVE.tg}" target="_blank" rel="noopener" aria-label="Пост о розыгрыше в Telegram"><img src="eho/giveaway.jpg" alt="Постер: Scally Milano, Цюрих, 14 декабря, Maison25" loading="lazy" decoding="async" width="1015" height="1280"></a>
-  <div class="ftx"><span class="kick">Розыгрыш · ${days?`до концерта ${days} ${pl(days,['день','дня','дней'])}`:'концерт сегодня'}</span>
-   <h2 class="lt" id="gvh">${T(GIVE.title)}</h2>
-   <p class="fmeta">14 декабря, ${GIVE.doors} · ${esc(GIVE.place)}</p>
-   <p>Разыгрываем ${esc(GIVE.prize)}. Чтобы участвовать:</p>
-   <ul class="plain">${GIVE.steps.map(([n,u],i)=>`<li>Подпишитесь на <a href="${u}" target="_blank" rel="noopener">${esc(n)}</a>${i<GIVE.steps.length-1?';':'.'}</li>`).join('')}</ul>
-   <p class="fmeta">Итоги — в канале ehoschweiz.</p>
-   <a class="btn" href="${GIVE.tg}" target="_blank" rel="noopener">Участвовать в Telegram ↗</a></div></section>`}
+ return `<section class="ticket" aria-labelledby="gvh"><a class="tpost" href="${GIVE.tg}" target="_blank" rel="noopener" aria-label="Пост о розыгрыше в Telegram"><img src="eho/giveaway.jpg" alt="Постер: Scally Milano, Цюрих, 14 декабря, Maison25" loading="lazy" decoding="async" width="1015" height="1280"></a>
+  <div class="tmain"><span class="tkick">Розыгрыш · ${esc(GIVE.prize)}</span>
+   <h2 id="gvh">${T(GIVE.title)}</h2>
+   <p class="tinfo"><b>14 декабря</b>, ${GIVE.doors} · ${esc(GIVE.place)}</p>
+   <ol class="tsteps">${GIVE.steps.map(([n,u])=>`<li>Подпишись на <a href="${u}" target="_blank" rel="noopener">${esc(n)}</a></li>`).join('')}</ol>
+   <a class="tjoin" href="${GIVE.tg}" target="_blank" rel="noopener">Участвовать в Telegram ↗</a></div>
+  <div class="tstub"><small>до концерта</small><b>${days}</b><small>${pl(days,['день','дня','дней'])}</small><span>Итоги — в канале</span></div></section>`}
+/* Движ: photo-first board for the young audience (same fonts and rules as the rest, its own violet) */
+function tile(p){const tz=R.ch.tz,m=`<span class="tm">${when(p.date,tz)}${p.views?' · '+views(p.views):''}</span>`;
+ if(!p.img)return `<a class="tile tnote" href="#${p.id}"><span class="tq" aria-hidden="true">«</span>${p.sub?'<span class="tkick">От подписчика</span>':''}<span class="tt">${T(p.sub?p.title.replace(/^От подписчика:\s*/,''):p.title)}</span>${m}</a>`;
+ const badge=p.urgent?'<span class="tb red">Срочно</span>':p.video?`<span class="tb">▶ ${esc(p.dur||'видео')}</span>`:'';
+ return `<a class="tile" href="#${p.id}"><span class="tim"><img src="${esc(p.img)}" alt="" loading="lazy" decoding="async" style="aspect-ratio:${p.ar||1.25}">${badge}</span><span class="tt">${T(p.title)}</span>${m}</a>`}
 function renderDvizh(){
  renderChips();
  const feed=$('#feed');if(!LOADED.ch){feed.innerHTML=`<p class="loading">Загружаем…</p>`;return}
- const ps=dzList(),tz=R.ch.tz;
- const groups=[];for(const p of ps){const d=dayLabel(p.date,tz);let g=groups[groups.length-1];if(!g||g.d!==d){g={d,ps:[]};groups.push(g)}g.ps.push(p)}
+ const ps=dzList();
  feed.innerHTML=`<h1 class="vh" tabindex="-1">Движ — ehoschweiz</h1>
-  <div class="dztop"><p>Видео, фото и истории от ehoschweiz — молодёжного канала Швейцарии. Есть своё видео?</p><a class="btn" href="https://t.me/ehochweiz?direct" target="_blank" rel="noopener">Прислать видео в Telegram ↗</a></div>
+  <div class="dztop"><p><b>ehoschweiz</b> — видео, фото и истории молодёжной Швейцарии. Есть своё видео?</p><a class="btn" href="https://t.me/ehochweiz?direct" target="_blank" rel="noopener">Прислать видео в Telegram ↗</a></div>
   ${dzf==='Всё'&&!query?giveaway():''}
-  ${ps.length?groups.map(g=>`<section class="grp"><h2 class="day">${g.d}</h2>${g.ps.map(row).join('')}</section>`).join(''):'<p class="empty">Здесь пока пусто.</p>'}`;
+  ${ps.length?`<div class="board">${ps.map(tile).join('')}</div>`:'<p class="empty">Здесь пока пусто.</p>'}`;
 }
 
 /* ---------- live maps ---------- */
@@ -734,7 +737,7 @@ function paint(v){v=v||parseHash(location.hash.slice(1));if(!v)return;
  $('#seg').hidden=tabs.length<2;
  $('#seg').innerHTML=tabs.map(([go,b,on])=>`<a href="#${go}" ${on?'aria-current="page" class="on"':''}>${b}</a>`).join('');
  const p=v.post&&(DATA[v.k]||[]).find(x=>x.id===location.hash.slice(1));
- $('#feed').hidden=!!p;$('#post').hidden=!p;$('#catw').hidden=!!p||v.map;document.documentElement.classList.toggle('onmap',!!v.map&&!p);
+ $('#feed').hidden=!!p;$('#post').hidden=!p;$('#catw').hidden=!!p||v.map;document.documentElement.classList.toggle('onmap',!!v.map&&!p);document.documentElement.classList.toggle('dz',v.dz||v.k==='eho');
  applyTheme();
  if(p){renderPost(p,v.k);return}
  setMeta(v.dz?'Движ — ehoschweiz · Ne Alpy':v.map?`${MAPS[region].title} — ${r.name}`:r.title,r.desc,BASE);
@@ -750,7 +753,7 @@ function show(v){
  $('#picker').classList.remove('flying');
  $('#picker').hidden=v!=='picker';$('#feedview').hidden=v!=='feed';
  if(from&&from!==v&&v==='feed'&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const el=$('#feedview');el.classList.remove('enter');void el.offsetWidth;el.classList.add('enter');setTimeout(()=>el.classList.remove('enter'),500)}
- if(v==='picker'){globe.start();document.documentElement.dataset.r='';document.documentElement.classList.remove('onmap')}else globe.stop();
+ if(v==='picker'){globe.start();document.documentElement.dataset.r='';document.documentElement.classList.remove('onmap','dz')}else globe.stop();
  applyTheme();
 }
 
