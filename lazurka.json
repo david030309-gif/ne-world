@@ -17,7 +17,7 @@
     "2 500 € в год",
     "Только легковые машины"
    ],
-   "img": null,
+   "img": "img/mc/mc-49.jpg",
    "src": {
     "name": "The Connexion",
     "url": "https://www.connexionfrance.com/driving/customised-number-plates-arrive-in-monaco/828993"
@@ -31,7 +31,13 @@
     43.7395,
     7.427
    ],
-   "place": "Монако"
+   "place": "Монако",
+   "credit": {
+    "by": "Jordiferrer",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ford_police_car_-_Casino_Montecarlo.jpg",
+    "file": "File:Ford police car - Casino Montecarlo.jpg"
+   }
   },
   {
    "id": "mc-50",
