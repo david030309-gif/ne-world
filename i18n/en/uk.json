@@ -283,5 +283,214 @@
    "Gov.uk also has a new section on how to challenge fines issued to you for offences you did not commit."
   ],
   "src": "Если ваши номера клонировали, теперь можно сразу сообщить в полицию онлайн"
+ },
+ "uk-193": {
+  "t": "UK and EU strike deal: young people will be able to live and work in Europe for up to three years",
+  "p": [
+   "Prime Minister Andy Burnham and Ursula von der Leyen agreed in Brussels on Friday the largest package of agreements with the EU since Brexit, the Prime Minister's office announced on gov.uk.",
+   "The headline for young people: Britons aged 18 to 31 will be able to live, work, study and travel in EU countries for up to three years. No job offer, language requirement or salary threshold is needed. The scheme is reciprocal, with a cap and a visa, no access to benefits and no right to bring family members.",
+   "The second part concerns food. Checks and certificates costing up to £200 on goods moving between Britain and the EU will be scrapped. The government promises this will ease pressure on supermarket prices, and British sausages, burgers and Scottish seed potatoes can be sold in the EU again. According to the BBC, this is due to be introduced from March 2028.",
+   "<b>No launch date or cap for the youth scheme has been announced yet. Negotiations on tuition fees for EU students are continuing.</b>"
+  ],
+  "b": [
+   "Prime Minister Andy Burnham and Ursula von der Leyen agreed in Brussels on Friday…",
+   "The Prime Minister's office announced this on gov.uk",
+   "Britons aged 18 to 31 will be able to live, work, study and travel in…"
+  ],
+  "src": "Британия и ЕС договорились. Молодёжь сможет жить и работать в Европе до трёх лет"
+ },
+ "uk-192": {
+  "t": "Britain was secretly protected from hackers targeting supermarket fridges",
+  "p": [
+   "A secret operation has been under way in the country in recent weeks. Tens of thousands of fridges and freezers in supermarkets, warehouses, restaurants, petrol stations and stadiums were urgently disconnected from the internet, the BBC reports.",
+   "At the end of October, ethical hackers found a flaw in Britain's most popular temperature controllers, made by the British firm RDM. Their weak passwords were almost the same as those of systems hacked in Europe this autumn, when tonnes of food spoiled in hundreds of shops in France, Belgium and Luxembourg.",
+   "The National Cyber Security Centre (NCSC), Defra and the FSA became involved. One large chain spent a week disconnecting hundreds of devices a day, while elsewhere staff simply pulled out cables and measured temperatures by hand.",
+   "<b>RDM believes the risk has been exaggerated but has already released updates. The company found no trace of actual attacks on these controllers.</b>"
+  ],
+  "b": [
+   "A secret operation has been under way in the country in recent weeks",
+   "Tens of thousands of fridges and freezers in supermarkets, warehouses…",
+   "At the end of October, ethical hackers found a flaw in Britain's most popular…"
+  ],
+  "src": "Британию тайно спасали от взлома холодильников в супермаркетах"
+ },
+ "uk-191": {
+  "t": "GTA VI is out. Britons take time off en masse, and the economy could lose £264m in two days",
+  "p": [
+   "GTA VI, the first new instalment in the series for 13 years, came out today. According to an estimate by GoHumanize based on ONS and YouGov data, almost 5.8 million working Britons will buy the game, and around 1.7 million of them will call in sick over the next two working days. That is roughly 864,000 absences a day, almost 2.5 times more than usual.",
+   "BrightHR data covering 1.2 million employees is more modest. GTA was mentioned in 4.6% of leave requests for 19 November, and 83,000 working days have already been booked off for the game until the end of December, costing employers around £12.4m. People take release day off twice as often as they do for a honeymoon. Millennials, who were 17 to 32 when GTA V came out, lead the way.",
+   "There is an upside too. According to Novuna, Britons will spend around £6.4bn on GTA VI, an average of £308 per person including a console and accessories, although the game itself costs £69.99.",
+   "<b>These are forecasts for now. How many people actually stayed off work will become clear later.</b>"
+  ],
+  "b": [
+   "GTA VI, the first new instalment in the series for 13 years, came out today",
+   "According to an estimate by GoHumanize based on ONS and YouGov data, almost 5.8m…",
+   "That is roughly 864,000 absences a day, almost 2.5 times more than usual"
+  ],
+  "src": "Вышла GTA VI. Британцы массово берут отгулы, экономика может потерять £264 млн за два дня"
+ },
+ "uk-190": {
+  "t": "The entire Piccadilly line will shut from midday tomorrow; take the Elizabeth line to Heathrow",
+  "p": [
+   "From 12:00 on Friday 20 November until Saturday evening there will be no Piccadilly line trains, and the Night Tube will not run overnight, TfL warns. Control centre staff from the TSSA union are striking in a dispute over the dismissal of a colleague.",
+   "Because of the shared depot at Ealing Common, part of the District line will also stop, with no trains from Earl's Court to Richmond and Ealing Broadway. TfL advises finishing Piccadilly line journeys by 10:30 on Friday.",
+   "For Heathrow, TfL suggests taking the Elizabeth line. Replacement buses will run, and the 24-hour PL7 will go from Hammersmith to Terminal 5 via Hounslow and Hatton Cross.",
+   "<b>This is not the last strike. Disruption across the whole Underground is expected on 26 and 27 November over a dispute about a four-day week for drivers.</b>"
+  ],
+  "b": [
+   "From 12:00 on Friday 20 November until Saturday evening there will be no Piccadilly…",
+   "Control centre staff from the TSSA union are striking in a dispute over…",
+   "Because of the shared depot at Ealing Common, part of the District line will also stop…"
+  ],
+  "src": "Завтра с полудня встанет вся линия Piccadilly, в Хитроу лучше ехать на Elizabeth line"
+ },
+ "uk-189": {
+  "t": "Britain begins abolishing leasehold, with ground rent capped at £250 a year",
+  "p": [
+   "Housing minister Matthew Pennycook is today introducing a bill in Parliament to reform leasehold in England and Wales. According to the BBC and the Guardian, new flats will almost no longer be sold as leasehold. Instead there will be commonhold, under which residents collectively own and run their building.",
+   "Ground rent for existing owners will be capped at £250 a year and will become a peppercorn after 40 years. The minister says the cap will come into force in 2028. Switching to commonhold will require the consent of half the residents of a building rather than all of them. Freeholders will also lose the right to take back a flat over small debts.",
+   "According to Pennycook, the ban on new leasehold flats will only take effect after the next election. Freeholders are threatening legal action and say investors will lose £18.7bn.",
+   "<b>If you own a leasehold flat, nothing changes immediately. But from 2028 you will not have to pay more than £250 a year in ground rent.</b>"
+  ],
+  "b": [
+   "Housing minister Matthew Pennycook is today introducing a bill in Parliament…",
+   "According to the BBC and the Guardian, new flats will almost no longer be sold as leasehold",
+   "Instead there will be commonhold, under which residents collectively own and…"
+  ],
+  "src": "Британия начинает отменять лизхолд, плату за землю ограничат £250 в год"
+ },
+ "uk-188": {
+  "t": "Britain will not be left without power tomorrow: the \"National Grid warning\" is fake",
+  "p": [
+   "An image supposedly from National Grid has been shared thousands of times on Facebook and Instagram. It claimed that on Thursday 19 November, from 4pm, most of the country would be without electricity because of a \"critical fault\" in the grid. People were advised to charge their phones, get out a torch and not open the fridge.",
+   "National Grid responded that the post is false and no power cuts are expected. The company asks people to ignore it and report such posts on social media. The fact-checking service Full Fact examined the image on 17 November and found it to be fake. The link in it leads to a page that does not exist.",
+   "<b>If your power does go off, call 105. It is the single number for power cuts in England, Scotland and Wales.</b>"
+  ],
+  "b": [
+   "An image supposedly from National Grid has been shared thousands of times on Facebook and Instagram",
+   "It claimed that on Thursday 19 November, from 4pm, most of the country…",
+   "People were advised to charge their phones, get out a torch and not open the fridge"
+  ],
+  "src": "Завтра Британия не останется без света, «предупреждение National Grid» оказалось фейком"
+ },
+ "uk-187": {
+  "t": "Vladimir Potanin's ex-wife seeks £600m in London for her \"reasonable needs\"",
+  "p": [
+   "A hearing begins at the High Court in London on Wednesday that Metro calls the biggest divorce case in British history. Natalia Potanina, 65, is suing her ex-husband, the owner of Nornickel. His fortune is estimated at £22bn, and Britain imposed sanctions on him in 2022.",
+   "The couple were together for 30 years and divorced in Russia in 2014. The Russian court divided their assets but left most of the fortune, the Nornickel stake and the trusts, out of the settlement. Potanina says she has received £30.9m since then; Potanin's lawyers say £63m.",
+   "If her claim to a share of his fortune fails, she is asking for a new home worth £150m and £441m in maintenance. The claim was filed back in 2018.",
+   "<b>The current British record is the £554m awarded in 2021 to Princess Haya in her dispute with the ruler of Dubai.</b>"
+  ],
+  "b": [
+   "A hearing begins at the High Court in London on Wednesday that Metro calls…",
+   "Natalia Potanina, 65, is suing her ex-husband, the owner of Nornickel",
+   "His fortune is estimated at £22bn, and Britain imposed sanctions on him in 2022…"
+  ],
+  "src": "Бывшая жена Владимира Потанина требует в Лондоне £600 млн на «разумные нужды»"
+ },
+ "uk-186": {
+  "t": "Ikea scraps new UK shops because of taxes",
+  "p": [
+   "The Swedish chain has cancelled some of its planned openings in the UK. Ikea UK boss David McCabe told the Guardian that the money will go to other European countries because it is too expensive and complicated here.",
+   "According to him, the British business pays the highest business taxes of all the European countries where Ikea operates; only the US and China are higher. The plans concerned small city-centre stores, and the company has not named the locations. McCabe called Chancellor John Healey's Budget a missed opportunity to support retail.",
+   "Ikea's UK sales grew by just 0.5% in the year to the end of August, to £2.26bn. Shoppers are cutting back and buying a few small items and textiles instead of a new bedroom.",
+   "<b>To win customers back, Ikea spent £54m and cut prices by an average of 20% on 425 products, including the Billy bookcase and the Poäng armchair.</b>"
+  ],
+  "b": [
+   "The Swedish chain has cancelled some of its planned openings in the UK",
+   "Ikea UK boss David McCabe told the Guardian that the money will go to other countries…",
+   "According to him, the British business pays the highest business taxes…"
+  ],
+  "src": "Ikea отказалась от новых магазинов в Британии из-за налогов"
+ },
+ "uk-185": {
+  "t": "Robert Pattinson is the new James Bond",
+  "p": [
+   "Amazon MGM Studios officially announced today that the next 007 will be 40-year-old Londoner Robert Pattinson. The official 007 account confirmed the news with the words \"Robert Pattinson is James Bond\".",
+   "Pattinson will be the seventh actor to play Bond in the official films, after Daniel Craig. Denis Villeneuve is directing, Steven Knight is writing the script, and Amy Pascal and David Heyman are producing. Heyman once produced \"Harry Potter and the Goblet of Fire\", in which a 19-year-old Pattinson played Cedric Diggory.",
+   "The film's title, release date and start of filming have not yet been announced. The actor called the role a dream come true.",
+   "<b>Who do you think is the best Bond ever?</b>"
+  ],
+  "b": [
+   "Amazon MGM Studios officially announced today that the next 007…",
+   "The official 007 account confirmed the news with the words \"Robert Pattinson is James…",
+   "Pattinson will be the seventh actor to play Bond in the official films after…"
+  ],
+  "src": "Роберт Паттинсон стал новым Джеймсом Бондом"
+ },
+ "uk-184": {
+  "t": "UK house prices fell more than usual in November",
+  "p": [
+   "The average asking price fell by 1.8%, or £6,745, over the month to £364,270. In November it usually drops by about 1.1%. These are the figures of the Rightmove index published on 16 November.",
+   "The picture varies across the country. In the south of England prices are lower than a year ago, with London down 1%. In Scotland, by contrast, they are up 3.8%, in Wales up 1.9% and in the north-west up 1.7%. There are 8% fewer buyers and 7% fewer sales, while the choice of homes is the largest since 2014.",
+   "The main reason is mortgages. The average two-year fixed rate is now 5.51%, compared with 4.25% before the war in Iran began. For a typical new mortgage that means just over £200 a month extra.",
+   "<b>Buyers now have room to negotiate: prices have already been cut on 34% of houses and 37% of flats for sale. Rightmove does not expect rates to fall noticeably any time soon.</b>"
+  ],
+  "b": [
+   "The average asking price fell by 1.8% over the month, or by…",
+   "In November it usually drops by about 1.1%",
+   "These are the figures of the Rightmove index published on 16 November"
+  ],
+  "src": "Цены на жильё в Британии в ноябре упали сильнее обычного"
+ },
+ "uk-183": {
+  "t": "Concrete falls in Thameslink tunnel in central London, trains halted",
+  "p": [
+   "On Sunday morning, 15 November, chunks of concrete fell from the roof of the Snow Hill tunnel between Farringdon and Blackfriars. The debris damaged the overhead lines. No injuries have been reported, and no cause has yet been given.",
+   "Both lines are closed until at least 18:30, ianVisits reports, citing Thameslink. Network Rail engineers are checking the vault for other loose pieces. Trains from Cambridge to Brighton are being turned back at King's Cross, only two trains an hour are running to Bedford, and the section between Luton and St Albans and the loop via Sutton and Wimbledon are suspended.",
+   "Thameslink tickets are being accepted on Great Northern, Southern and South Western Railway trains, on the Underground between stations and on buses.",
+   "<b>Thameslink advises allowing an extra hour for journeys, and an extra hour and a half to Gatwick and Luton airports.</b>"
+  ],
+  "b": [
+   "On Sunday morning, 15 November, chunks of concrete fell from the roof of the Snow Hill tunnel…",
+   "The debris damaged the overhead lines",
+   "No injuries have been reported, and no cause has yet been given"
+  ],
+  "src": "В тоннеле Thameslink в центре Лондона обрушился бетон, поезда стоят"
+ },
+ "uk-182": {
+  "t": "In Scotland, 11 police officers convicted of crimes are still being paid",
+  "p": [
+   "Police Scotland's chief constable Jo Farrell admitted this in a letter to the Scottish Parliament's justice committee, the BBC reports. Eight of the eleven were convicted of violence against women and girls.",
+   "Another 80 officers are currently suspended, at a cost of £4.5m a year. According to Farrell, slow disciplinary procedures and lengthy court cases are to blame. Even with irrefutable evidence, such an officer cannot be dismissed quickly under the current rules.",
+   "Several police officers in Scotland have already turned out to be rapists this year, and in October it emerged that 45 serving officers had been suspended over allegations of violence against women.",
+   "<b>Farrell called the situation unacceptable and is asking for the rules to be updated. The committee will discuss fast-track dismissal of convicted officers this week.</b>"
+  ],
+  "b": [
+   "Police Scotland's chief constable Jo Farrell admitted this in a letter to the justice committee…",
+   "Eight of the eleven were convicted of violence against women and girls",
+   "Another 80 officers are currently suspended, at a cost of £4.5…"
+  ],
+  "src": "В Шотландии 11 полицейских, осуждённых за преступления, до сих пор получают зарплату"
+ },
+ "uk-181": {
+  "t": "From 30 November students need to show more money in the bank for a UK visa",
+  "p": [
+   "The Home Office is raising the financial requirement for student visas. For London the amount will rise from £1,529 to £1,570 a month, and for the rest of the UK from £1,171 to £1,203. A maximum of 9 months is counted, which comes to £14,130 and £10,827.",
+   "The new amounts apply to applications made on or after 30 November, according to the rule changes in HC 584. Applications submitted earlier will be assessed under the old rules.",
+   "This does not affect those who have lived in Britain on a visa for 12 months or more. Nationals of a number of countries on the gov.uk list, including Kazakhstan, are also exempt.",
+   "<b>Those applying at the end of November will have to show £369 more for 9 months in London and £288 more in other cities.</b>"
+  ],
+  "b": [
+   "The Home Office is raising the financial requirement for student visas",
+   "For London the amount will rise from £1,529 to £1,570 a month, for the rest of the UK…",
+   "A maximum of 9 months is counted, which comes to £14,130 and £10,827"
+  ],
+  "src": "С 30 ноября студентам для британской визы нужно показать на счёте больше денег"
+ },
+ "uk-180": {
+  "t": "Eurotunnel travellers will give fingerprints without leaving their cars",
+  "p": [
+   "The European Commission has allowed Eurotunnel's owner Getlink to trial a new checking arrangement for the EU's Entry/Exit System (EES), the Guardian reports. Under its rules, Britons, like all non-EU nationals, give fingerprints and a facial photo when entering and leaving the Schengen area.",
+   "There are already 120 kiosks each at Folkestone and Calais. A car drives up to a kiosk, and passengers scan their passports, fingers and faces without getting out. Police monitor the kiosks via cameras, as with the e-gates at Rome and Paris airports.",
+   "The trial is planned for two years, after which the arrangement could become permanent. Without it, Getlink feared queues many kilometres long at the terminal.",
+   "<b>It is not yet known when the kiosks will start working. France has still not connected them to its EES system, and EES itself is still not fully operational in 9 of the 27 EU countries.</b>"
+  ],
+  "b": [
+   "The European Commission has allowed Eurotunnel's owner Getlink to trial a new…",
+   "Under its rules, Britons, like all non-EU nationals, give fingerprints…",
+   "There are already 120 kiosks each at Folkestone and Calais"
+  ],
+  "src": "На Eurotunnel будут сдавать отпечатки пальцев, не выходя из машины"
  }
 }

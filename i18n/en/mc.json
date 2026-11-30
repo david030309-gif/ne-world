@@ -707,5 +707,37 @@
   ],
   "pl": "Nice-Ville station",
   "src": "Ночной поезд Ницца — Париж не получит новых спальных вагонов"
+ },
+ "mc-2": {
+  "t": "Monaco go six Ligue 1 games without a win",
+  "p": [
+   "In the 11th round of Ligue 1 at the Stade Louis II, Filipe Luís's side drew 1–1 with Auxerre and have now gone six league games in a row without a win, the club's website asmfc.com reports.",
+   "The visitors took the lead in the first half when Romain Faivre struck from distance with his left foot. Substitute Edan Diop equalised in the 82nd minute from a Vanderson pass. The hosts were clearly stronger on shots: 15 to 6.",
+   "After the game Filipe Luís criticised the referees: in his view, the incident involving Paris Brunner in the box was an obvious penalty. The league's refereeing department later admitted the mistake, L'Équipe reports. In 11 rounds Monaco have not been awarded a single penalty.",
+   "The team are currently eighth with 17 points, one point behind Brest, who hold the last European place."
+  ],
+  "b": [
+   "Monaco 1–1 Auxerre, Diop scores in the 82nd minute",
+   "Six rounds in a row without a win",
+   "8th place, 17 points, one point off the European places"
+  ],
+  "pl": "Stade Louis II",
+  "src": "В Лиге 1 у «Монако» шесть матчей без побед"
+ },
+ "mc-8": {
+  "t": "Monaco begins preparing its pavilion for Expo 2030 in Riyadh",
+  "p": [
+   "Monaco has started work on its national pavilion for the Expo 2030 World Exhibition in Riyadh. The participation agreement was signed at the Ministry of State on 16 November, HelloMonaco reports.",
+   "It was signed for Monaco by the pavilion's commissioner general, Mireille Martini, and for the organisers by the head of Expo 2030 Riyadh, Talal Al-Marri. Monaco's ambassador to Saudi Arabia also attended the signing.",
+   "The exhibition will run from 1 October 2030 to 31 March 2031 under the theme \"Foresight for Tomorrow\". Monaco's pavilion will be located in the \"Humanity\" zone, which is devoted to how people live together and take responsibility for each other, for the planet and for future generations.",
+   "Work now begins on the design, the programme and what visitors will see. In the pavilion Monaco wants to showcase its experience in innovation and sustainable development. No dates have yet been given for the next stages."
+  ],
+  "b": [
+   "Expo 2030: 1 October 2030 – 31 March 2031",
+   "The pavilion is in the \"Humanity\" zone",
+   "Pavilion commissioner: Mireille Martini"
+  ],
+  "pl": "Monaco",
+  "src": "Монако начало готовить свой павильон для Expo 2030 в Эр-Рияде"
  }
 }

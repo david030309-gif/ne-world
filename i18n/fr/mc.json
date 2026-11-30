@@ -707,5 +707,37 @@
   ],
   "pl": "Gare de Nice-Ville",
   "src": "Ночной поезд Ницца — Париж не получит новых спальных вагонов"
+ },
+ "mc-2": {
+  "t": "En Ligue 1, l'AS Monaco enchaîne six matches sans victoire",
+  "p": [
+   "Lors de la 11e journée de Ligue 1 au Stade Louis-II, l'équipe de Filipe Luís a fait match nul 1-1 contre Auxerre et reste sur six matches de championnat sans victoire, indique le site asmfc.com.",
+   "Les visiteurs ont ouvert le score en première période sur une frappe lointaine du gauche de Romain Faivre. Entré en jeu, Edan Diop a égalisé à la 82e minute sur une passe de Vanderson. Aux tirs, les locaux ont nettement dominé : 15 contre 6.",
+   "Après la rencontre, Filipe Luís a critiqué l'arbitrage : selon lui, l'action impliquant Paris Brunner dans la surface était un penalty évident. La direction de l'arbitrage a ensuite reconnu l'erreur, écrit L'Équipe. En 11 journées, Monaco n'a obtenu aucun penalty.",
+   "L'équipe est actuellement huitième avec 17 points, à un point de Brest, qui occupe la dernière place européenne."
+  ],
+  "b": [
+   "Monaco – Auxerre 1-1, but de Diop à la 82e minute",
+   "Six journées de suite sans victoire",
+   "8e place, 17 points, à un point des places européennes"
+  ],
+  "pl": "Stade Louis-II",
+  "src": "В Лиге 1 у «Монако» шесть матчей без побед"
+ },
+ "mc-8": {
+  "t": "Monaco commence à préparer son pavillon pour l'Expo 2030 de Riyad",
+  "p": [
+   "Monaco a lancé les travaux de son pavillon national pour l'Exposition universelle Expo 2030 de Riyad. Le contrat de participation a été signé le 16 novembre au ministère d'État, rapporte HelloMonaco.",
+   "Il a été signé pour Monaco par la commissaire générale du pavillon, Mireille Martini, et pour les organisateurs par le directeur d'Expo 2030 Riyadh, Talal Al-Marri. L'ambassadeur de Monaco en Arabie saoudite assistait également à la signature.",
+   "L'exposition se tiendra du 1er octobre 2030 au 31 mars 2031 sur le thème « Regard vers demain ». Le pavillon monégasque sera situé dans la zone « Humanité », consacrée à la manière dont les gens vivent ensemble et prennent leurs responsabilités les uns envers les autres, envers la planète et les générations futures.",
+   "Commence maintenant le travail sur la conception, le programme et ce que verront les visiteurs. Dans son pavillon, Monaco veut présenter son expérience en matière d'innovation et de développement durable. Le calendrier des prochaines étapes n'a pas encore été annoncé."
+  ],
+  "b": [
+   "Expo 2030 : du 1er octobre 2030 au 31 mars 2031",
+   "Le pavillon se trouve dans la zone « Humanité »",
+   "Commissaire du pavillon : Mireille Martini"
+  ],
+  "pl": "Monaco",
+  "src": "Монако начало готовить свой павильон для Expo 2030 в Эр-Рияде"
  }
 }
