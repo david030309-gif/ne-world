@@ -878,7 +878,7 @@ Object.assign(R_,R);
 const globe=(()=>{
  const veil=$('#veil'),cv=$('#globe'),ctx=cv.getContext('2d'),tip=$('#tip'),slotEl=$('#gslot'),pk=$('#picker');
  let landM=null,soonM=null,active=[],W=0,H=0,dpr=1,countries=null,borders=null,hover=null,running=false,auto=true,t0=0,uz=1,raf=0,flying=false,fly0=null,nextF=[],spin=null,hl=null,dirty=true,lastSlot='';
- let cx=0,cy=0,R=100,labelA=1,C={},landLo=null,bordLo=null,soonLo=null,wasMv=false;
+ let cx=0,cy=0,R=100,labelA=1,C={},wasMv=false;
  const proj=d3.geoOrthographic().clipAngle(90),path=d3.geoPath(proj,ctx);
  const sphere={type:'Sphere'},grat=d3.geoGraticule().step([20,20])();   // a 20° grid: half the lines of geoGraticule10, same calm look
  let rot=[-4,-40,0];
@@ -894,18 +894,16 @@ const globe=(()=>{
   let lx=x+12,ly=y-12;if(lx+tw+14>W-6)lx=x-12-tw-12;
   ctx.fillStyle=strong?C.ink:C.mute;ctx.fillRect(lx-7,ly-15,tw+14,24);ctx.fillStyle=C.inv;ctx.fillText(txt,lx,ly+2)}
  function draw(){
-  // while the globe moves, resample the outlines coarser: same look, far fewer points to draw per frame
-  const moving=!!(down||pinch||tpin||flying||spin||uzT!=null||auto);
-  proj.precision(moving?3.5:.7).scale(R).translate([cx,cy]).rotate(rot).clipExtent([[-2,-2],[W+2,H+2]]);
+  proj.precision(.7).scale(R).translate([cx,cy]).rotate(rot).clipExtent([[-2,-2],[W+2,H+2]]);
   ctx.clearRect(0,0,W,H);
   ctx.beginPath();path(sphere);ctx.fillStyle=C.bg;ctx.fill();
   ctx.beginPath();path(grat);ctx.strokeStyle=C.grat;ctx.lineWidth=1;ctx.stroke();
   if(countries){
-   ctx.beginPath();path(moving&&landLo||landM);ctx.fillStyle=C.land;ctx.fill();
-   ctx.beginPath();path(moving&&soonLo||soonM);ctx.fillStyle=C.soon;ctx.fill();
+   ctx.beginPath();path(landM);ctx.fillStyle=C.land;ctx.fill();
+   ctx.beginPath();path(soonM);ctx.fillStyle=C.soon;ctx.fill();
    for(const f of nextF){ctx.beginPath();path(f);ctx.fillStyle=(hover===f||hl===f.next.id)?C.hover:C.soon;ctx.fill()}
    if(hover&&!hover.reg&&!hover.next&&hover.geometry){ctx.beginPath();path(hover);ctx.fillStyle=C.hover;ctx.fill()}
-   ctx.beginPath();path(moving&&bordLo||borders);ctx.strokeStyle=C.border;ctx.lineWidth=.6;ctx.stroke();
+   ctx.beginPath();path(borders);ctx.strokeStyle=C.border;ctx.lineWidth=.6;ctx.stroke();
    for(const f of active){ctx.beginPath();path(f);ctx.fillStyle=C.acc[f.reg]||C.ink;ctx.globalAlpha=(hover&&hover.reg===f.reg)||hl===f.reg?1:.85;ctx.fill();ctx.globalAlpha=1}
    if(labelA>0.01){ctx.save();ctx.globalAlpha=labelA;
     for(const n of Object.values(NEXT)){if(!vis(n.coord))continue;const [x,y]=proj(n.coord);ctx.beginPath();ctx.arc(x,y,4,0,7);ctx.strokeStyle=C.mute;ctx.lineWidth=1.5;ctx.stroke()}
@@ -1016,12 +1014,6 @@ const globe=(()=>{
   landM=topojson.merge(w,gs.filter(g=>!SOON[g.id]&&!ISO[g.id]));
   soonM=topojson.merge(w,gs.filter(g=>SOON[g.id]&&!NEXT[Object.keys(NEXT).find(k=>NEXT[k].iso===g.id)]));
   borders=topojson.mesh(w,o,(a,b)=>a!==b);
-  { // motion versions: no islands smaller than ~0.15° across, borders only between bigger countries
-   // every second point of each outline: half the work per frame, invisible while the globe turns
-   const thin=l=>l.length<12?l:l.filter((p,i)=>i%2===0||i===l.length-1);
-   const thinG=g=>g&&(g.type==='MultiPolygon'?{type:g.type,coordinates:g.coordinates.map(pl=>pl.map(thin))}:g.type==='Polygon'?{type:g.type,coordinates:g.coordinates.map(thin)}:
-     g.type==='MultiLineString'?{type:g.type,coordinates:g.coordinates.map(thin)}:g);
-   landLo=thinG(landM);soonLo=thinG(soonM);bordLo=thinG(borders)}
   active=countries.features.filter(f=>f.reg);dirty=true;
  }).catch(()=>{});
  const api={start(){if(running)return;running=true;hideSoon();uzT=null;veil.style.opacity='';size();colors();flying=false;fly0=null;hover=null;hl=null;uz=1;auto=false;t0=0;raf=requestAnimationFrame(loop)},
