@@ -10,7 +10,9 @@ export const CHANNELS = [
 
 const EMOJI = /[\p{Extended_Pictographic}\p{Regional_Indicator}\u{FE0F}\u{200D}\u{20E3}]/gu;
 export const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-export const clean = s => s.replace(EMOJI, '').replace(/[ \t ]+/g, ' ').replace(/^[\s|•·\-–—:]+|[\s|•·\-–—]+$/g, '').trim();
+// Russian typography: a hyphen with a space before it between words («тебя -переходи», «A1 - закрыта») becomes « — »
+export const typo = s => s.replace(/(\d) +[-–] +(\d)/g, '$1–$2').replace(/(\S) +[-–] *(?=[A-Za-zА-Яа-яЁё«"0-9])/g, '$1 — ');
+export const clean = s => typo(s.replace(EMOJI, '').replace(/[ \t ]+/g, ' ').replace(/^[\s|•·\-–—:]+|[\s|•·\-–—]+$/g, '').trim());
 export const sentences = t => t.replace(/<br>/g, ' ').match(/[^.!?…]+[.!?…]*/g)?.map(s => s.trim()).filter(Boolean) || [];
 export function cut(s, n = 78) {
   s = s.replace(/[.\s]+$/, '');
@@ -81,6 +83,7 @@ export function toPost(p, key, channel, img) {
   if (p.ad) return Object.assign(post, { ad: true, img: img || null, ar: p.ar || null });
   if (key === 'eho') return Object.assign(post, { video: p.video, dur: p.dur, urgent: p.urgent, sub: p.sub, ...(img ? { img, ar: p.ar || 1.25 } : {}) });
   const cat = catOf(text);
-  return Object.assign(post, { bullets: sentences(p.paras.join(' ')).slice(0, 3).map(s => cut(s)), cat, img, video: p.video,
+  return Object.assign(post, { bullets: sentences(p.paras.join(' ')).filter(s => s.length <= 110).slice(0, 3),   // whole sentences only, never cut with «…»
+    cat, img, video: p.video,
     digest: cat === 'Главное за ночь', london: key === 'uk' && /лондон|london|tfl|метро|темз|хитроу|heathrow/i.test(text), urgent: p.urgent });
 }
