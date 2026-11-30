@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:45:48.655Z",
+ "updated": "2026-11-30T10:00:08.521Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 3,
   "items": [
    {
     "id": "central",
@@ -21,18 +21,6 @@
     "cause": "погода",
     "text": "Небольшие задержки, погода",
     "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "происшествие с пассажиром",
-    "text": "Небольшие задержки, происшествие с пассажиром",
-    "reason": "Jubilee Line: Minor due to an earlier person ill on a train at London Bridge."
    },
    {
     "id": "northern",
@@ -62,7 +50,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 10,
   "items": [
    {
     "badge": "A102",
@@ -79,8 +67,8 @@
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
+    "severity": "Moderate",
+    "rank": 4,
     "ll": [
      -0.098252,
      51.593518
@@ -98,6 +86,17 @@
     ]
    },
    {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.15332,
+     51.504823
+    ]
+   },
+   {
     "badge": "A3220",
     "title": "West Cross Route (Hammersmith & Fulham,Kensington & Chelsea)",
     "text": "Задержки",
@@ -109,35 +108,24 @@
     ]
    },
    {
-    "badge": "A315",
-    "title": "Staines Road (Hounslow)",
-    "text": "Asset issues",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.41063,
-     51.457338
-    ]
-   },
-   {
-    "badge": "A4020",
-    "title": "Uxbridge Road (Ealing)",
+    "badge": "A1010",
+    "title": "High Road (Enfield,Haringey)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.31411,
-     51.511686
+     -0.068175,
+     51.605584
     ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 4,
+  "total": 3,
   "severe": 0,
   "warnings": 0,
-  "alerts": 4,
+  "alerts": 3,
   "items": [
    {
     "level": 3,
@@ -148,17 +136,6 @@
     "ll": [
      -2.05331,
      51.53083
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Lugg south of Leominster",
-    "county": "Herefordshire",
-    "river": "River Lugg",
-    "ll": [
-     -2.68563,
-     52.11056
     ]
    },
    {
