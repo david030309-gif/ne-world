@@ -136,5 +136,84 @@
   ],
   "pl": "Haifa",
   "src": "Хайфа на четвёртом месте по репатриантам: 1321 человек за год"
+ },
+ "il-10": {
+  "t": "Benzin wird ab 1. Dezember billiger: 7,61 Schekel, obwohl der Steuerrabatt ausläuft",
+  "p": [
+   "In der Nacht auf Dienstag, 1. Dezember, sinkt der Höchstpreis für einen Liter Benzin 95 an Selbstbedienungstankstellen um 24 Agorot: von 7,85 auf 7,61 Schekel inklusive Mehrwertsteuer. Der Zuschlag für das Tanken mit Bedienung bleibt unverändert bei 26 Agorot pro Liter.",
+   "Der Rückgang hätte deutlich grösser ausfallen können, etwa 74 Agorot: Die Weltmarktpreise für Benzin sind im Laufe des Monats stark gefallen. Doch in derselben Nacht läuft der befristete Rabatt von 50 Agorot auf die Verbrauchssteuer aus, und diese kehrt zum vollen Satz zurück. Zudem ist der Dollar im Laufe des Monats gestiegen: von etwa 3,13 auf 3,29 Schekel.",
+   "In Eilat, wo Benzin ohne Mehrwertsteuer verkauft wird, wird der Liter um 20 Agorot billiger und kostet dann 6,45 Schekel. Zum Vergleich: Der Jahresrekord lag am 1. Oktober bei 8,27 Schekel pro Liter; Anfang November war der Preis bereits auf 7,35 gesenkt worden, danach stieg er wieder auf 7,85.",
+   "Steuern, Verbrauchssteuer, Mehrwertsteuer und die Margen der Ketten machen zusammen mehr als die Hälfte des Literpreises aus. Deshalb kommen selbst starke Schwankungen beim Öl nur teilweise bei den Autofahrern an."
+  ],
+  "b": [
+   "Benzin 95: 7,61 ₪ statt 7,85.",
+   "Der Rabatt von 50 Agorot auf die Verbrauchssteuer entfällt.",
+   "Eilat: 6,45 ₪ pro Liter."
+  ],
+  "pl": "Ganzes Land",
+  "src": "Бензин с 1 декабря дешевеет до 7,61 шекеля, хотя налоговая скидка закончилась"
+ },
+ "il-11": {
+  "t": "Fahrzeugprüfung wird ab Januar teurer: die neuen Tarife",
+  "p": [
+   "Ab Anfang Januar steigen in Israel die Preise für die jährliche Fahrzeugprüfung (den «Test»). Die Prüfstellen dürfen ihre Tarife an den Konsumentenpreisindex anpassen, und die neuen Zahlen sind bereits veröffentlicht.",
+   "Die Prüfung eines gewöhnlichen Personenwagens kostet künftig 131,38 Schekel statt 126,19. Für ein Elektroauto sind es 110,69 Schekel statt 106,32. Eine Nachprüfung nach behobenen Mängeln kostet 31,09 Schekel für ein gewöhnliches Auto und 27,94 für ein elektrisches.",
+   "Auch kleinere Leistungen werden teurer: Der Ausdruck eines Dokuments an der Prüfstelle kostet 5,38 Schekel, die Genehmigung einer anderen Reifengrösse 46,29 Schekel.",
+   "Es geht dabei ausschliesslich um die Prüfgebühr, nicht um die jährliche Zulassungsgebühr für das Fahrzeug (Agra). Die Reform des Verkehrsministeriums, die einen Teil der Fahrer von der jährlichen Prüfung befreien soll, ist noch nicht in Kraft, und eine Überprüfung der Agra wird in den kommenden Monaten erwartet."
+  ],
+  "b": [
+   "Personenwagen: 131,38 ₪.",
+   "Elektroauto: 110,69 ₪.",
+   "Die Agra ist separat, auch sie wird überprüft."
+  ],
+  "pl": "Ganzes Land",
+  "src": "Техосмотр машины с января подорожает: новые тарифы"
+ },
+ "il-12": {
+  "t": "Amazon kauft die Technologie des israelischen Start-ups Decart für 7,5 Milliarden Dollar",
+  "p": [
+   "Amazon hat einen Deal im Wert von rund 7,5 Milliarden Dollar unterzeichnet: Der Konzern übernimmt die Technologie des israelischen KI-Start-ups Decart, die neuronale Netze auf Chips schneller macht, und mit ihr die drei Gründer – Dean und Orian Leitersdorf sowie Moshe Shalev – und das gesamte Forschungsteam. Das berichtete Calcalist am 23. November.",
+   "Decart wurde 2023 gegründet und hat rund 100 Mitarbeitende. Noch im Mai 2026 wurde es auf etwa 4 Milliarden Dollar bewertet, als das Start-up unter Beteiligung von Nvidia 300 Millionen einsammelte. Laut Amazon hilft Decart seit 2025 bei der Optimierung der hauseigenen Trainium-Chips.",
+   "Der Weg zum Deal war nicht einfach: Im August wurden Verkaufsgespräche bekannt, Verhandlungen mit Anthropic über rund 6 Milliarden Dollar scheiterten im September, und Nvidia kehrte nicht an den Tisch zurück. Bezahlt wird in bar und in Aktien, in mehreren Tranchen; der Abschluss steht noch unter dem Vorbehalt der Genehmigung durch die Aufsichtsbehörden.",
+   "Es ist einer der grössten israelischen Tech-Verkäufe des Jahres. Nach Angaben des Zentralen Statistikbüros verzeichneten israelische Firmen 2025 insgesamt 182 Exits im Gesamtwert von 19,5 Milliarden Dollar."
+  ],
+  "b": [
+   "Rund 7,5 Milliarden $ in bar und in Aktien.",
+   "Die Gründer und das Team wechseln zu Amazon.",
+   "Im Mai war das Start-up ~4 Milliarden $ wert."
+  ],
+  "pl": "Tel Aviv",
+  "src": "Amazon покупает технологию израильского стартапа Decart за 7,5 млрд долларов"
+ },
+ "il-13": {
+  "t": "Längster Flug der El Al: von Ben Gurion nonstop nach Buenos Aires",
+  "p": [
+   "Am Sonntag, 29. November, ist am Flughafen Ben Gurion der erste Direktflug der El Al nach Buenos Aires gestartet. Der Flug dauert rund 16 einhalb Stunden – die längste Strecke in der Geschichte der Airline; der bisherige Rekord, Los Angeles, liegt bei etwa 15 Stunden.",
+   "Geflogen wird zweimal pro Woche, sonntags und dienstags, mit einer Boeing 787 Dreamliner; beim Erstflug waren 236 Passagiere in drei Klassen an Bord. Ein Hin- und Rückflug in der Economy kostet ab 1349 Dollar. Weiter innerhalb Argentiniens und Südamerikas geht es mit dem Partner der El Al, Aerolíneas Argentinas.",
+   "Die Strecke wird vom Staat subventioniert und dient im ersten Jahr als Test der Nachfrage. Angekündigt wurde sie im April 2026 von Benjamin Netanyahu und dem argentinischen Präsidenten Javier Milei. El Al kehrt damit erstmals seit 2011 nach Südamerika zurück."
+  ],
+  "b": [
+   "Rund 16,5 Stunden unterwegs.",
+   "Zwei Flüge pro Woche: sonntags und dienstags.",
+   "Tickets hin und zurück ab 1349 $."
+  ],
+  "pl": "Flughafen Ben Gurion",
+  "src": "Самый длинный рейс El Al: из Бен-Гуриона в Буэнос-Айрес без пересадок"
+ },
+ "il-14": {
+  "t": "Bus für 8,40, Wasser und Arnona teurer: Was in den nächsten Monaten mehr kostet",
+  "p": [
+   "Auf die Israelis kommt eine Reihe von Preiserhöhungen bei grundlegenden Leistungen zu, schreibt Israel Hayom. Eine Fahrt im Stadtbus könnte bis zu 8,40 Schekel kosten: Das Verkehrsministerium beendet die Subvention, die die Tarife gedämpft hatte.",
+   "Strom wird bis Jahresende Schätzungen zufolge um rund 2% teurer, Wasser um 3–5%. Die Gemeindesteuer Arnona steigt gemäss Formel um mindestens 3%, für eine durchschnittliche Familie sind das 200 bis 400 Schekel mehr pro Jahr.",
+   "Der Rabatt von 50 Agorot auf die Verbrauchssteuer für Treibstoff wird nicht verlängert – er ist in der Nacht auf den 1. Dezember ausgelaufen, auch wenn Benzin wegen der gesunkenen Weltmarktpreise am Ende trotzdem billiger wird. Ein starker Dollar könnte zudem die Preise für importierte Lebensmittel nach oben treiben.",
+   "Als Gründe nennt die Zeitung die gestiegenen Militärausgaben und den Druck auf das Budget. Einen Teil der Erhöhungen kann die Übergangsregierung nur mit Zustimmung der Rechtsberatung der Regierung stoppen."
+  ],
+  "b": [
+   "Bus: bis zu 8,40 ₪.",
+   "Wasser +3–5%, Strom ~+2%.",
+   "Arnona: +200–400 ₪ pro Jahr."
+  ],
+  "pl": "Ganzes Land",
+  "src": "Автобус по 8,40, вода и арнона дороже: что подорожает в ближайшие месяцы"
  }
 }
