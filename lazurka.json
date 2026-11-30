@@ -17,7 +17,7 @@
     "2 500 € в год",
     "Только легковые машины"
    ],
-   "img": "img/mc/mc-49.jpg",
+   "img": null,
    "src": {
     "name": "The Connexion",
     "url": "https://www.connexionfrance.com/driving/customised-number-plates-arrive-in-monaco/828993"
@@ -26,18 +26,12 @@
    "digest": false,
    "london": false,
    "urgent": false,
-   "pic": "Monaco car Monte Carlo street",
+   "pic": "Place du Casino Monte-Carlo cars",
    "geo": [
     43.7395,
     7.427
    ],
-   "place": "Монако",
-   "credit": {
-    "by": "Interceptor73",
-    "lic": "CC BY 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:2005_Monaco_GP2,_Monaco_Grand_Prix_Support_Race,_Monte_Carlo,_21st_May.jpg",
-    "file": "File:2005 Monaco GP2, Monaco Grand Prix Support Race, Monte Carlo, 21st May.jpg"
-   }
+   "place": "Монако"
   },
   {
    "id": "mc-50",
