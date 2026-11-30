@@ -2,7 +2,7 @@
  "il": [
   {
    "views": 0,
-   "img": null,
+   "img": "img/il/il-1.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -32,11 +32,17 @@
     34.7895
    ],
    "place": "Кирья, Тель-Авив",
-   "tg": "https://www.timesofisrael.com/liveblog_entry/likud-yashar-say-netanyahu-eisenkot-talks-were-businesslike-no-breakthrough-reported-or-further-meetings-planned/"
+   "tg": "https://www.timesofisrael.com/liveblog_entry/likud-yashar-say-netanyahu-eisenkot-talks-were-businesslike-no-breakthrough-reported-or-further-meetings-planned/",
+   "credit": {
+    "by": "Nizzan Cohen",
+    "lic": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Goo_-_HaKirya_electrical_substation.jpg",
+    "file": "File:Goo - HaKirya electrical substation.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/il/il-2.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -65,11 +71,17 @@
     34.284
    ],
    "place": "Сектор Газа",
-   "tg": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html"
+   "tg": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html",
+   "credit": {
+    "by": "U.S. Embassy Jerusalem",
+    "lic": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kerem_Shalom_border_crossing_-_US_Shannon_visit_(29233312732).jpg",
+    "file": "File:Kerem Shalom border crossing - US Shannon visit (29233312732).jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/il/il-3.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -98,11 +110,17 @@
     34.7818
    ],
    "place": "Вся страна",
-   "tg": "https://www.newsru.co.il/israel/30nov2026/rain_107.html"
+   "tg": "https://www.newsru.co.il/israel/30nov2026/rain_107.html",
+   "credit": {
+    "by": "ליזי שאנן",
+    "lic": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:141839_tel_aviv_-_allenby_street_on_a_rainy_day_PikiWiki_Israel.jpg",
+    "file": "File:141839 tel aviv - allenby street on a rainy day PikiWiki Israel.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/il/il-4.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -131,11 +149,17 @@
     35.2054
    ],
    "place": "Верховный суд, Иерусалим",
-   "tg": "https://www.newsru.co.il/israel/29nov2026/bagaz_0019.html"
+   "tg": "https://www.newsru.co.il/israel/29nov2026/bagaz_0019.html",
+   "credit": {
+    "by": "israeltourism",
+    "lic": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Israel_Supreme_Court.jpg",
+    "file": "File:Israel Supreme Court.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/il/il-5.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -164,11 +188,17 @@
     34.7638
    ],
    "place": "Набережная Херберт Сэмюэл",
-   "tg": "https://en.globes.co.il/en/article-1001540297"
+   "tg": "https://en.globes.co.il/en/article-1001540297",
+   "credit": {
+    "by": "דוידי ורדי",
+    "lic": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:100202_tel_aviv_promenade_herbert_samuel_PikiWiki_Israel.jpg",
+    "file": "File:100202 tel aviv promenade herbert samuel PikiWiki Israel.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/il/il-6.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -198,11 +228,17 @@
     34.7867
    ],
    "place": "Израиль",
-   "tg": "https://www.timesofisrael.com/finance-ministry-eyes-new-taxes-as-ai-threatens-jobs-and-state-revenues/"
+   "tg": "https://www.timesofisrael.com/finance-ministry-eyes-new-taxes-as-ai-threatens-jobs-and-state-revenues/",
+   "credit": {
+    "by": "Mironit9",
+    "lic": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:AZRIELI_SARONA.jpg",
+    "file": "File:AZRIELI SARONA.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/il/il-7.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -231,11 +267,17 @@
     35.2033
    ],
    "place": "Центральная автостанция, Иерусалим",
-   "tg": "https://en.globes.co.il/en/article-jerusalem-light-rail-green-line-to-launch-friday-1001552733"
+   "tg": "https://en.globes.co.il/en/article-jerusalem-light-rail-green-line-to-launch-friday-1001552733",
+   "credit": {
+    "by": "MassDOT",
+    "lic": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Brush_clearing_for_Green_Line_Extension_(2),_May_2018.jpg",
+    "file": "File:Brush clearing for Green Line Extension (2), May 2018.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/il/il-8.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -264,11 +306,17 @@
     34.9892
    ],
    "place": "Хайфа",
-   "tg": "https://haipo.co.il/en/item/661962"
+   "tg": "https://haipo.co.il/en/item/661962",
+   "credit": {
+    "by": "Dani Lavi 0007",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bahai_Garden_in_Haifa_Israel.jpg",
+    "file": "File:Bahai Garden in Haifa Israel.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/il/il-9.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -300,7 +348,13 @@
    "start": "2026-12-04T16:00:00+02:00",
    "end": "2026-12-12T18:00:00+02:00",
    "when": "4–12 декабря",
-   "tg": "https://www.hebcal.com/holidays/chanukah-2026"
+   "tg": "https://www.hebcal.com/holidays/chanukah-2026",
+   "credit": {
+    "by": "שלמה רודד",
+    "lic": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:108765_hanukkah_in_nachalot_in_jerusalem_PikiWiki_Israel.jpg",
+    "file": "File:108765 hanukkah in nachalot in jerusalem PikiWiki Israel.jpg"
+   }
   }
  ]
 }
