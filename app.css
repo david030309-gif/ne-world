@@ -414,3 +414,41 @@ figure .cred,.cred{display:block;color:var(--mut);font-size:12px;margin-top:6px}
 #lmenu{position:absolute;top:calc(100% + 6px);z-index:40;background:var(--bg);border:1px solid var(--line);box-shadow:0 12px 32px rgba(0,0,0,.35)}
 #lmenu ul{list-style:none;margin:0;padding:6px 0}#lmenu a{display:flex;padding:10px 16px;min-height:44px;align-items:center;font-size:15px}#lmenu a:hover,#lmenu a[aria-current]{color:var(--acc)}
 @media(max-width:760px){.tools .ib{width:40px}}
+
+/* ---------- page transitions (View Transitions API) ---------- */
+#hd{view-transition-name:hd}
+::view-transition-group(root){animation-duration:.28s}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.28s;animation-timing-function:cubic-bezier(.22,.7,.2,1)}
+html.vt-fwd::view-transition-old(root){animation-name:vtOutL}
+html.vt-fwd::view-transition-new(root){animation-name:vtInR}
+html.vt-back::view-transition-old(root){animation-name:vtOutR}
+html.vt-back::view-transition-new(root){animation-name:vtInL}
+@keyframes vtInR{from{opacity:0;transform:translateX(32px)}}
+@keyframes vtOutL{to{opacity:0;transform:translateX(-24px)}}
+@keyframes vtInL{from{opacity:0;transform:translateX(-32px)}}
+@keyframes vtOutR{to{opacity:0;transform:translateX(24px)}}
+/* long feeds: rows far below the screen are not laid out or painted until they come near */
+.row{content-visibility:auto;contain-intrinsic-size:auto 140px}
+
+/* ---------- welcome screen ---------- */
+#intro{position:fixed;inset:0;z-index:200;display:grid;place-items:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#intro[hidden]{display:none}
+#intro .ibg{position:absolute;inset:0;background:radial-gradient(80% 60% at 50% 42%,color-mix(in srgb,var(--bg) 88%,var(--ink)) 0,var(--bg) 70%);transition:opacity .55s ease}
+#intro .ibox{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 24px}
+#intro .iorb{position:relative;display:block;width:min(44vw,180px);aspect-ratio:1;transform-origin:center;will-change:transform,opacity;animation:iOrb .9s cubic-bezier(.2,.85,.25,1.15) both}
+#intro .iorb img{display:block;width:100%;height:100%;border-radius:50%;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+#intro .iring{position:absolute;inset:-14px;border-radius:50%;border:1.5px solid #e4232f;opacity:0;animation:iRing 1.8s .7s ease-out infinite}
+#intro .iname{margin:26px 0 0;font:700 clamp(34px,9vw,48px)/1 var(--serif);letter-spacing:-.01em;color:var(--ink);opacity:0;animation:iUp .6s .35s cubic-bezier(.2,.7,.2,1) forwards}
+#intro .iname b{color:#e4232f;font-weight:700}
+#intro .itag{margin:14px 0 0;font:400 15px/1.45 var(--sans);color:var(--mut);max-width:20em;opacity:0;animation:iUp .6s .75s cubic-bezier(.2,.7,.2,1) forwards}
+#intro .iamg{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 28px);margin:0;text-align:center;font:600 11.5px var(--sans);letter-spacing:.3em;color:var(--mut);opacity:0;animation:iUp .6s 1.05s ease-out forwards}
+#intro .iamg span{letter-spacing:.04em;font-weight:400;text-transform:lowercase}
+#intro.out .itag,#intro.out .iname,#intro.out .iamg{transition:opacity .25s;opacity:0!important;animation:none}
+#intro.out .iring{display:none}
+#intro.out .ibg{opacity:0}
+#intro.out .iorb{animation:none;transition:transform .7s cubic-bezier(.65,0,.3,1),opacity .35s .4s ease}
+#intro.gone{opacity:0;transition:opacity .3s}
+@keyframes iOrb{from{opacity:0;transform:scale(.82) rotate(-12deg)}}
+@keyframes iRing{0%{opacity:.55;transform:scale(1)}100%{opacity:0;transform:scale(1.35)}}
+@keyframes iUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){#intro{display:none}}

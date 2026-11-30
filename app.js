@@ -56,14 +56,16 @@ function loadRegion(k){if(LOADED[k])return Promise.resolve();if(LOADING[k])retur
 /* ---------- dates ---------- */
 function when(iso,tz){
  const d=new Date(iso),now=new Date();
- const day=x=>x.toLocaleDateString('ru-RU',{timeZone:tz});
- const t=d.toLocaleTimeString('ru-RU',{timeZone:tz,hour:'2-digit',minute:'2-digit'});
+ const day=x=>DTF('ru-RU',{timeZone:tz}).format(x);
+ const t=DTF('ru-RU',{timeZone:tz,hour:'2-digit',minute:'2-digit'}).format(d);
  if(day(d)===day(now))return 'сегодня, '+t;
  if(day(d)===day(new Date(now-864e5)))return 'вчера, '+t;
- return d.toLocaleDateString('ru-RU',{timeZone:tz,day:'numeric',month:'long'})+', '+t;
+ return DTF('ru-RU',{timeZone:tz,day:'numeric',month:'long'}).format(d)+', '+t;
 }
+/* date formatters are expensive to build: make each (locale, options) once and reuse it */
+const _DTF=new Map();function DTF(loc,o){const k=loc+JSON.stringify(o);let f=_DTF.get(k);if(!f){f=new Intl.DateTimeFormat(loc,o);_DTF.set(k,f)}return f}
 const views=n=>n>=1000?(n/1000).toFixed(1).replace('.',',')+' тыс.':String(n);
-const hm=(iso,tz)=>new Date(iso).toLocaleTimeString('ru-RU',{timeZone:tz,hour:'2-digit',minute:'2-digit'});
+const hm=(iso,tz)=>DTF('ru-RU',{timeZone:tz,hour:'2-digit',minute:'2-digit'}).format(new Date(iso));
 const pl=(n,f)=>f[(n%10===1&&n%100!==11)?0:(n%10>=2&&n%10<=4&&(n%100<10||n%100>=20))?1:2];
 /* non-breaking spaces after short words and before units, so «в» or «°» never hang at a line end */
 const nb=s=>String(s).replace(/(^|[\s(«])([а-яёА-ЯЁA-Za-z]{1,2}|\d+)\s(?=\S)/g,'$1$2 ').replace(/(\d)\s(?=(°|%|€|₪|£|CHF|км|м|мм|млн|млрд|тыс\.?|шек|руб|фр\.?)(?![а-яё]))/g,'$1 ');
@@ -101,10 +103,10 @@ function row(p){const tz=R[region].tz,b=fullBullets(p)[0];
  return `<a class="row" href="${href(p)}"><span class="rx">${kick(p,tz)}<span class="rt">${T(p.title)}</span>${b?`<span class="rs">${T(b)}</span>`:''}</span>${pic(p,'rth',160,120)}</a>`}
 function side(p){const tz=R[region].tz;return `<a class="side" href="${href(p)}"><span class="sx">${kick(p,tz)}<span class="st">${T(p.title)}</span></span>${pic(p,'sth',96,72)}</a>`}
 const PAGE=24;let shown=PAGE;
-function dayLabel(iso,tz){const d=new Date(iso),k=x=>x.toLocaleDateString('ru-RU',{timeZone:tz});
- const dm=d.toLocaleDateString('ru-RU',{timeZone:tz,day:'numeric',month:'long'});
+function dayLabel(iso,tz){const d=new Date(iso),k=x=>DTF('ru-RU',{timeZone:tz}).format(x);
+ const dm=DTF('ru-RU',{timeZone:tz,day:'numeric',month:'long'}).format(d);
  if(k(d)===k(new Date()))return 'Сегодня, '+dm;if(k(d)===k(new Date(Date.now()-864e5)))return 'Вчера, '+dm;
- return d.toLocaleDateString('ru-RU',{timeZone:tz,weekday:'long'}).replace(/^./,c=>c.toUpperCase())+', '+dm}
+ return DTF('ru-RU',{timeZone:tz,weekday:'long'}).format(d).replace(/^./,c=>c.toUpperCase())+', '+dm}
 function others(){return `<section class="others"><h2 class="sec">Другие страны</h2><ul>${Object.values(R).filter(r=>r.id!==region).map(r=>`<li><a href="#${r.id}"><span class="oname">${esc(r.label)}</span><span class="otag">${esc(r.tag)}</span></a></li>`).join('')}<li><a href="#globe"><span class="oname">Все страны на глобусе</span><span class="otag">Германия и Франция скоро</span></a></li></ul></section>`}
 function renderFeed(){
  const r=R[region],tz=r.tz;
@@ -529,7 +531,7 @@ function mcWxTiles(){const t=[];
 function mcPaint(){document.querySelectorAll('.mcwx,[data-nw=mc]').forEach(e=>e.textContent=mcWxLine());document.querySelectorAll('.mcwt').forEach(e=>e.innerHTML=mcWxTiles())}
 const mcEvents=()=>DATA.mc.filter(p=>p.start&&new Date(p.end||p.start)>Date.now()).sort((a,b)=>new Date(a.start)-new Date(b.start));
 const mcNow=p=>p.start&&new Date(p.start)<=Date.now()&&Date.now()<new Date(p.end||p.start);
-function mcDate(p){const d=new Date(p.start),o=k=>d.toLocaleDateString('ru-RU',{timeZone:MCTZ,...k});return [o({day:'numeric'}),o({month:'short'}).replace('.','')]}
+function mcDate(p){const d=new Date(p.start),o=k=>DTF('ru-RU',{timeZone:MCTZ,...k}).format(d);return [o({day:'numeric'}),o({month:'short'}).replace('.','')]}
 function mcCard(p){const [d,m]=mcDate(p),now=mcNow(p);
  return `<a class="ev2" href="#${p.id}">${pic(p,'eth',240,180)}<span class="kick">${now?'Идёт сейчас':`${d} ${m}`} · ${esc(p.cat)}</span><span class="st">${T(p.title)}</span><span class="meta">${esc(p.place||p.city)}</span></a>`}
 function mcTop(){const ev=mcEvents(),n=ev.filter(mcNow).length;loadMCW().then(mcPaint);
@@ -566,14 +568,14 @@ function loadShabbat(){if(SHB.t&&Date.now()-SHB.t<36e5)return Promise.resolve();
   SHB.t=Date.now();SHB.d=a[0].daily.time;SHB.jer=a[0].daily.sunset.map(x=>new Date(off(x)));SHB.ta=a[1].daily.sunset.map(x=>new Date(off(x)))}).catch(()=>{})}
 const HANUKKAH=[['2026-12-04','2026-12-12'],['2027-12-24','2028-01-01']];
 const CANDLE='<path d="M9 21h6M10 21v-9h4v9"/><path d="M12 8.5c-1.4-1-1.4-2.8 0-4.5 1.4 1.7 1.4 3.5 0 4.5z"/>';
-function shabbatLine(){const now=Date.now(),il=d=>d.toLocaleTimeString('ru-RU',{timeZone:'Asia/Jerusalem',hour:'2-digit',minute:'2-digit'});let out='';
+function shabbatLine(){const now=Date.now(),il=d=>DTF('ru-RU',{timeZone:'Asia/Jerusalem',hour:'2-digit',minute:'2-digit'}).format(d);let out='';
  if(SHB.d){for(let i=0;i<SHB.d.length-1;i++){if(new Date(SHB.d[i]+'T12:00:00Z').getUTCDay()!==5)continue;
    const cj=new Date(SHB.jer[i]-40*6e4),ct=new Date(SHB.ta[i]-20*6e4),end=new Date(+SHB.jer[i+1]+40*6e4);if(end<now)continue;
    out=now>=+ct?`Сейчас шаббат, исход около ${il(end)}`:`Шаббат: свечи в пятницу ${il(cj)} Иерусалим, ${il(ct)} Тель-Авив · исход около ${il(end)}`;break}}
  if(!out)out='Время зажигания свечей загружается';
  for(const [a,b] of HANUKKAH){const s=new Date(a+'T16:00:00+02:00'),e=new Date(b+'T18:00:00+02:00');
   if(now>=+s&&now<=+e){out+=` · Ханука, ${Math.floor((now-s)/864e5)+1}-я свеча`;break}
-  const today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Jerusalem'}),dd=Math.round((Date.parse(a)-Date.parse(today))/864e5);
+  const today=DTF('en-CA',{timeZone:'Asia/Jerusalem'}).format(new Date()),dd=Math.round((Date.parse(a)-Date.parse(today))/864e5);
   if(dd===0){out+=' · Ханука начинается сегодня вечером';break}if(dd>0&&dd<=10){out+=` · Ханука через ${dd} ${pl(dd,['день','дня','дней'])}`;break}}
  return esc(out)}
 const HW={};let heroFound=[];
@@ -696,7 +698,7 @@ function mcTransit(){if(!mcMap)return;
    const vs=pbVehicles(buf),R2=(j&&j.routes)||{};if(ntLayer)ntLayer.remove();ntLayer=L.layerGroup().addTo(mcMap);
    vs.forEach(v=>{const rt=R2[v.r]||{n:v.r||'?',t:3,c:'#9a9aa1'},tram=rt.t===0;
     L.marker([v.lat,v.lng],{icon:L.divIcon({className:'lic',html:`<span class="lveh${tram?' tram':''}" style="--c:${rt.c||'#9a9aa1'}">${esc(rt.n)}</span>`,iconSize:null}),zIndexOffset:tram?300:100})
-     .bindPopup(`<div class="lpop"><small style="color:${rt.c}">${tram?'Трамвай':'Автобус'} ${esc(rt.n)}</small><b>${esc(rt.l||'')}</b><span>Lignes d'Azur · положение обновлено ${v.ts?new Date(v.ts*1000).toLocaleTimeString('ru-RU',{timeZone:MCTZ,hour:'2-digit',minute:'2-digit',second:'2-digit'}):'только что'}</span></div>`,{maxWidth:240}).addTo(ntLayer)});
+     .bindPopup(`<div class="lpop"><small style="color:${rt.c}">${tram?'Трамвай':'Автобус'} ${esc(rt.n)}</small><b>${esc(rt.l||'')}</b><span>Lignes d'Azur · положение обновлено ${v.ts?DTF('ru-RU',{timeZone:MCTZ,hour:'2-digit',minute:'2-digit',second:'2-digit'}).format(new Date(v.ts*1000)):'только что'}</span></div>`,{maxWidth:240}).addTo(ntLayer)});
    const n=$('#ltrn');if(n)n.textContent=vs.length?`· ${vs.length}`:''}).catch(()=>{const n=$('#ltrn');if(n)n.textContent='· нет данных'})};
  const bt=$('#ltr');if(bt)bt.onclick=()=>{ntOn=!ntOn;bt.classList.toggle('on',ntOn);if(!ntOn&&ntLayer){ntLayer.remove();ntLayer=null;$('#ltrn').textContent=''}else tick()};
  clearInterval(ntTimer);tick();ntTimer=setInterval(tick,2e4)}
@@ -734,7 +736,8 @@ function route(){
  if(region==='ch')loadCH().then(()=>{if(!v.post&&!v.dz)paintNow()});
  if(region==='uk')loadUK().then(()=>{if(!v.post&&!v.dz)paintNow()});
 }
-const focusH1=sel=>requestAnimationFrame(()=>{const e=document.querySelector(sel+' h1');if(e)e.focus({preventScroll:true})});
+// focus moves for screen readers after the page has settled, so it never costs a frame of the transition
+const focusH1=sel=>setTimeout(()=>{const e=document.querySelector(sel+' h1');if(e&&document.activeElement!==e)e.focus({preventScroll:true})},420);
 /* draw the current view from the current state (route, data arrival, live updates) */
 function paint(v){v=v||parseHash(location.hash.slice(1));if(!v)return;
  const r=R[region],tabs=[[region,'Новости',!v.dz&&!v.map&&!(v.post&&v.k==='eho')]];
@@ -768,9 +771,9 @@ Object.assign(R_,R);
 const globe=(()=>{
  const veil=$('#veil'),cv=$('#globe'),ctx=cv.getContext('2d'),tip=$('#tip'),slotEl=$('#gslot'),pk=$('#picker');
  let landM=null,soonM=null,active=[],W=0,H=0,dpr=1,countries=null,borders=null,hover=null,running=false,auto=true,t0=0,uz=1,raf=0,flying=false,fly0=null,nextF=[],spin=null,hl=null,dirty=true,lastSlot='';
- let cx=0,cy=0,R=100,labelA=1,C={};
+ let cx=0,cy=0,R=100,labelA=1,C={},landLo=null,bordLo=null,soonLo=null,wasMv=false;
  const proj=d3.geoOrthographic().clipAngle(90),path=d3.geoPath(proj,ctx);
- const sphere={type:'Sphere'},grat=d3.geoGraticule10();
+ const sphere={type:'Sphere'},grat=d3.geoGraticule().step([20,20])();   // a 20° grid: half the lines of geoGraticule10, same calm look
  let rot=[-4,-40,0];
  const ease=d3.easeCubicInOut,cl=x=>Math.max(0,Math.min(1,x));
  const ACC={dark:{ch:'#ff4d55',uk:'#7c9dff',mc:'#e3b75a',il:'#7cc0f2'},light:{ch:'#c8102e',uk:'#1f4fd1',mc:'#8a6110',il:'#1765a8'}};
@@ -784,16 +787,18 @@ const globe=(()=>{
   let lx=x+12,ly=y-12;if(lx+tw+14>W-6)lx=x-12-tw-12;
   ctx.fillStyle=strong?C.ink:C.mute;ctx.fillRect(lx-7,ly-15,tw+14,24);ctx.fillStyle=C.inv;ctx.fillText(txt,lx,ly+2)}
  function draw(){
-  proj.scale(R).translate([cx,cy]).rotate(rot).clipExtent([[-2,-2],[W+2,H+2]]);
+  // while the globe moves, resample the outlines coarser: same look, far fewer points to draw per frame
+  const moving=!!(down||pinch||tpin||flying||spin||uzT!=null||auto);
+  proj.precision(moving?3.5:.7).scale(R).translate([cx,cy]).rotate(rot).clipExtent([[-2,-2],[W+2,H+2]]);
   ctx.clearRect(0,0,W,H);
   ctx.beginPath();path(sphere);ctx.fillStyle=C.bg;ctx.fill();
   ctx.beginPath();path(grat);ctx.strokeStyle=C.grat;ctx.lineWidth=1;ctx.stroke();
   if(countries){
-   ctx.beginPath();path(landM);ctx.fillStyle=C.land;ctx.fill();
-   ctx.beginPath();path(soonM);ctx.fillStyle=C.soon;ctx.fill();
+   ctx.beginPath();path(moving&&landLo||landM);ctx.fillStyle=C.land;ctx.fill();
+   ctx.beginPath();path(moving&&soonLo||soonM);ctx.fillStyle=C.soon;ctx.fill();
    for(const f of nextF){ctx.beginPath();path(f);ctx.fillStyle=(hover===f||hl===f.next.id)?C.hover:C.soon;ctx.fill()}
    if(hover&&!hover.reg&&!hover.next&&hover.geometry){ctx.beginPath();path(hover);ctx.fillStyle=C.hover;ctx.fill()}
-   ctx.beginPath();path(borders);ctx.strokeStyle=C.border;ctx.lineWidth=.6;ctx.stroke();
+   ctx.beginPath();path(moving&&bordLo||borders);ctx.strokeStyle=C.border;ctx.lineWidth=.6;ctx.stroke();
    for(const f of active){ctx.beginPath();path(f);ctx.fillStyle=C.acc[f.reg]||C.ink;ctx.globalAlpha=(hover&&hover.reg===f.reg)||hl===f.reg?1:.85;ctx.fill();ctx.globalAlpha=1}
    if(labelA>0.01){ctx.save();ctx.globalAlpha=labelA;
     for(const n of Object.values(NEXT)){if(!vis(n.coord))continue;const [x,y]=proj(n.coord);ctx.beginPath();ctx.arc(x,y,4,0,7);ctx.strokeStyle=C.mute;ctx.lineWidth=1.5;ctx.stroke()}
@@ -820,6 +825,7 @@ const globe=(()=>{
   if(uzT!=null){uz+=(uzT-uz)*0.22;dirty=true;if(Math.abs(uzT-uz)<0.01){uz=uzT;uzT=null}}
   const [sx,sy,sr]=slot(),key=sx+','+sy+','+sr+','+uz;if(key!==lastSlot){lastSlot=key;dirty=true}
   cx=sx;cy=sy;R=sr*uz;labelA=1;
+  const mv=!!(down||pinch||tpin||spin||uzT!=null||auto);if(wasMv&&!mv)dirty=true;wasMv=mv;   // one sharp redraw once the globe stops
   if(dirty){dirty=false;draw()}
   raf=requestAnimationFrame(loop);
  }
@@ -903,11 +909,18 @@ const globe=(()=>{
   landM=topojson.merge(w,gs.filter(g=>!SOON[g.id]&&!ISO[g.id]));
   soonM=topojson.merge(w,gs.filter(g=>SOON[g.id]&&!NEXT[Object.keys(NEXT).find(k=>NEXT[k].iso===g.id)]));
   borders=topojson.mesh(w,o,(a,b)=>a!==b);
+  { // motion versions: no islands smaller than ~0.15° across, borders only between bigger countries
+   // every second point of each outline: half the work per frame, invisible while the globe turns
+   const thin=l=>l.length<12?l:l.filter((p,i)=>i%2===0||i===l.length-1);
+   const thinG=g=>g&&(g.type==='MultiPolygon'?{type:g.type,coordinates:g.coordinates.map(pl=>pl.map(thin))}:g.type==='Polygon'?{type:g.type,coordinates:g.coordinates.map(thin)}:
+     g.type==='MultiLineString'?{type:g.type,coordinates:g.coordinates.map(thin)}:g);
+   landLo=thinG(landM);soonLo=thinG(soonM);bordLo=thinG(borders)}
   active=countries.features.filter(f=>f.reg);dirty=true;
  }).catch(()=>{});
  const api={start(){if(running)return;running=true;hideSoon();uzT=null;veil.style.opacity='';size();colors();flying=false;fly0=null;hover=null;hl=null;uz=1;auto=false;t0=0;raf=requestAnimationFrame(loop)},
         stop(){running=false;cancelAnimationFrame(raf);flying=false;fly0=null},
         repaint(){colors()},
+        wake(){auto=true;t0=0;dirty=true},   // a short turn of the globe, used when the welcome screen hands over
         zoom(d){auto=false;uzT=Math.max(1,Math.min(6,(uzT||uz)*(d>0?1.4:1/1.4)))},
         hl(k){hl=k;dirty=true;syncList()},
         peek(k){const n=NEXT[k];if(!n||!countries)return;auto=false;uzT=n.zoom||2.5;hideSoon();hover=null;hl=k;tip.style.opacity=0;syncList();
@@ -916,6 +929,15 @@ const globe=(()=>{
  return api;
 })();
 window.nwGlobe=globe;
+/* welcome screen exit: the round logo flies into the real globe, the page shows through */
+{const IN=$('#intro');if(IN&&!IN.hidden){let done=false;const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const end=()=>{if(done)return;done=true;IN.classList.add('out');const orb=IN.querySelector('.iorb'),slotB=$('#gslot').getBoundingClientRect(),onGlobe=!$('#picker').hidden&&slotB.width>0;
+  if(onGlobe&&!reduce){const b=orb.getBoundingClientRect(),s=(slotB.width*0.96)/b.width;
+   orb.style.transform=`translate(${slotB.left+slotB.width/2-(b.left+b.width/2)}px,${slotB.top+slotB.height/2-(b.top+b.height/2)}px) scale(${s})`;orb.style.opacity='0';
+   globe.wake();setTimeout(()=>{IN.hidden=true},760)}
+  else{IN.classList.add('gone');setTimeout(()=>{IN.hidden=true},320)}};
+ IN.addEventListener('click',end);
+ const t0=window.__introT0||performance.now();setTimeout(end,Math.max(300,3200-(performance.now()-t0)))}}
 
 /* ---------- country list beside the globe (linked with the dots) ---------- */
 $('#choices').innerHTML=Object.keys(R).map(k=>`<li><a class="crow" href="#${k}" data-r="${k}"><img src="${R[k].logo}" alt="" width="56" height="42" decoding="async"><span class="cn"><b>${esc(R[k].label)}</b><span>${esc(R[k].name)} — ${esc(R[k].tag.replace(/^Новости /,'новости '))}</span></span></a></li>`).join('')+
@@ -977,7 +999,14 @@ document.addEventListener('click',e=>{
  const c=e.target.closest('button[data-id]');if(c){location.hash=c.dataset.id;return}
  const g=e.target.closest('button[data-go]');if(g){location.hash=g.dataset.go;return}
 });
-addEventListener('hashchange',route);
+/* page changes inside a country slide softly (View Transitions; browsers without it just switch).
+   Deeper page (article, map) comes in from the right, going back slides the other way. The globe keeps its own fly. */
+let lastH=location.hash.slice(1);
+const depth=h=>{const v=parseHash(h);return !v?0:v.post?3:(v.map||v.dz)?2:1};
+addEventListener('hashchange',()=>{const h=location.hash.slice(1),a=depth(lastH),b=depth(h);lastH=h;
+ if(!document.startViewTransition||!a||!b||a===b&&a!==1||matchMedia('(prefers-reduced-motion: reduce)').matches||document.hidden){route();return}
+ const cls=b>a?'vt-fwd':b<a?'vt-back':'vt-fade',de=document.documentElement;de.classList.add(cls);
+ try{const t=document.startViewTransition(()=>route());t.finished.finally(()=>de.classList.remove(cls))}catch(e){de.classList.remove(cls);route()}});
 addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenus();if($('#soon').classList.contains('on'))$('#soon').querySelector('.x')?.click()}});
 
 /* ---------- live posts: new Telegram posts within ~20-30 s, through the Cloudflare relay (worker/ne-live.js) ----------
@@ -1005,9 +1034,12 @@ setInterval(pollLive,25e3);setInterval(refreshPosts,12e4);
 setInterval(()=>{if(region==='ch'&&new Date().getMinutes()%5===1)loadCH().then(()=>{if(location.hash==='#ch-map')renderMap()})},6e4);
 setInterval(()=>{if(region==='uk')loadUK().then(()=>{if(location.hash==='#uk-map')renderMapUK()})},12e4);
 applyTheme();route();
+// warm up the date formatters (the first one per time zone is slow) while the reader looks at the globe
+(window.requestIdleCallback||(f=>setTimeout(f,800)))(()=>{for(const k in R){const tz=R[k].tz;if(!tz)continue;const d=new Date();
+ DTF('ru-RU',{timeZone:tz,hour:'2-digit',minute:'2-digit'}).format(d);DTF('ru-RU',{timeZone:tz,day:'numeric',month:'long'}).format(d);DTF('ru-RU',{timeZone:tz}).format(d);DTF('ru-RU',{timeZone:tz,weekday:'long'}).format(d)}});
 // back in the app after 10+ min away: reload so the news are fresh
 {const K='nwAway',MIN=10*60e3;document.addEventListener('visibilitychange',()=>{try{
   if(document.hidden){sessionStorage.setItem(K,String(Date.now()));return}
-  const t=+sessionStorage.getItem(K)||0;sessionStorage.removeItem(K);if(t&&Date.now()-t>MIN)location.reload()}catch(e){}})}
+  const t=+sessionStorage.getItem(K)||0;sessionStorage.removeItem(K);if(t&&Date.now()-t>MIN){sessionStorage.removeItem('nwIntro');location.replace(location.pathname)}}catch(e){}})}
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 }
