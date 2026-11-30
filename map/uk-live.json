@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:14:17.746Z",
+ "updated": "2026-11-30T23:24:04.566Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 6,
   "items": [
    {
     "id": "piccadilly",
@@ -20,7 +20,19 @@
     "status": "Не ходит на части линии",
     "cause": "погода",
     "text": "Не ходит на части линии, погода",
-    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge and MINOR DELAYS between Acton Town and Rayners Lane to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "windrush",
+    "name": "Windrush",
+    "bg": "#DC241F",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 5,
+    "status": "Частично закрыта",
+    "cause": "погода",
+    "text": "Частично закрыта, погода",
+    "reason": "WINDRUSH LINE: Monday 30 November, Tuesday 1, Wednesday 2 and Thursday 3 December, after 2215 each evening, no service between Sydenham and West Croydon. West Croydon trains will divert to and depart from Crystal Palace. Use local buses via any reasonable route or Southern Railway trains between Sydenham and Norwood Junction. Tickets will also be accepted on Southern Railway trains between Crystal Palace and East Croydon (via Norwood Junction), and on two Southern Railway rail replacement buses departing Norwood Junction at 2318 and 0013 for West Croydon via Selhurst (and onward to Sutton). Last through trains: Highbury & Islington to West Croydon 2147; West Croydon to Highbury & Islington 2246"
    },
    {
     "id": "jubilee",
@@ -47,6 +59,18 @@
     "reason": "Central Line: Minor delays due to train cancellations."
    },
    {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "District Line: Minor delays between Ealing Broadway and Turnham Green eastbound only due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
     "id": "mildmay",
     "name": "Mildmay",
     "bg": "#006FE6",
@@ -62,19 +86,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 10,
   "items": [
-   {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.098252,
-     51.593518
-    ]
-   },
    {
     "badge": "A315",
     "title": "Chiswick High Road (Hammersmith & Fulham,Hounslow)",
@@ -84,6 +97,17 @@
     "ll": [
      -0.250693,
      51.492916
+    ]
+   },
+   {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.098252,
+     51.593518
     ]
    },
    {
@@ -98,14 +122,14 @@
     ]
    },
    {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
+    "badge": "A1010",
+    "title": "High Road (Enfield,Haringey)",
+    "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.15332,
-     51.504823
+     -0.068175,
+     51.605584
     ]
    },
    {
