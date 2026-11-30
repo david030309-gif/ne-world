@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:52:03.074Z",
+ "updated": "2026-11-30T15:48:26.419Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 3,
   "items": [
-   {
-    "id": "victoria",
-    "name": "Victoria",
-    "bg": "#0098D4",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "неисправность поезда",
-    "text": "Сильные задержки, неисправность поезда",
-    "reason": "Victoria Line: Severe delays due to an earlier faulty train at Euston. London Buses, Weaver line, Suffragette line, Great Northern, Thameslink, Greater Anglia and South Western Railway are accepting valid tickets via any reasonable route."
-   },
    {
     "id": "central",
     "name": "Central",
@@ -33,6 +21,30 @@
     "cause": "погода",
     "text": "Небольшие задержки, погода",
     "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "District Line: Minor delays between Barking and Upminster due to a faulty train at Elm Park. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "victoria",
+    "name": "Victoria",
+    "bg": "#0098D4",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Victoria Line: Minor delays due to an earlier faulty train at Euston."
    }
   ]
  },
@@ -40,6 +52,28 @@
   "ok": true,
   "total": 8,
   "items": [
+   {
+    "badge": "A102",
+    "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     -0.004133,
+     51.506783
+    ]
+   },
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.15332,
+     51.504823
+    ]
+   },
    {
     "badge": "A4020",
     "title": "Uxbridge Road (Ealing)",
@@ -49,17 +83,6 @@
     "ll": [
      -0.31411,
      51.511686
-    ]
-   },
-   {
-    "badge": "A102",
-    "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.004133,
-     51.506783
     ]
    },
    {
@@ -85,17 +108,6 @@
     ]
    },
    {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.15332,
-     51.504823
-    ]
-   },
-   {
     "badge": "A1010",
     "title": "High Road (Enfield,Haringey)",
     "text": "Дорожные работы",
@@ -110,10 +122,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 9,
+  "total": 11,
   "severe": 0,
   "warnings": 0,
-  "alerts": 9,
+  "alerts": 11,
   "items": [
    {
     "level": 3,
@@ -184,6 +196,17 @@
    {
     "level": 3,
     "label": "Может подняться вода",
+    "area": "Rivers Lowther and Eamont",
+    "county": "Westmorland and Furness",
+    "river": "River Lowther, River Eamont",
+    "ll": [
+     -2.83228,
+     54.56817
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
     "area": "Lower River Lune and Conder",
     "county": "Lancashire, North Yorkshire, Westmorland and Furness",
     "river": "River Lune",
@@ -201,6 +224,17 @@
     "ll": [
      -2.54646,
      54.33743
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Rivers Ehen, Calder, Irt and Esk",
+    "county": "Cumberland",
+    "river": "River Ehen, Rive Calder, River Irt, River Esk",
+    "ll": [
+     -3.44839,
+     54.5053
     ]
    },
    {
