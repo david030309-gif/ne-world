@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:43:07.496Z",
+ "updated": "2026-11-30T14:52:03.074Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,20 @@
  },
  "lines": {
   "ok": true,
-  "total": 1,
+  "total": 2,
   "items": [
+   {
+    "id": "victoria",
+    "name": "Victoria",
+    "bg": "#0098D4",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "неисправность поезда",
+    "text": "Сильные задержки, неисправность поезда",
+    "reason": "Victoria Line: Severe delays due to an earlier faulty train at Euston. London Buses, Weaver line, Suffragette line, Great Northern, Thameslink, Greater Anglia and South Western Railway are accepting valid tickets via any reasonable route."
+   },
    {
     "id": "central",
     "name": "Central",
@@ -26,7 +38,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 9,
+  "total": 8,
   "items": [
    {
     "badge": "A4020",
@@ -98,10 +110,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 6,
+  "total": 9,
   "severe": 0,
   "warnings": 0,
-  "alerts": 6,
+  "alerts": 9,
   "items": [
    {
     "level": 3,
@@ -128,12 +140,34 @@
    {
     "level": 3,
     "label": "Может подняться вода",
+    "area": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
+    "county": "Cumberland",
+    "river": "Derwent, Stonethwaite Beck",
+    "ll": [
+     -3.1482,
+     54.55941
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
     "area": "Rivers Duddon, Crake and Mill Beck",
     "county": "Cumberland, Westmorland and Furness",
     "river": "River Duddon, River Crake, Mill Beck",
     "ll": [
      -3.21857,
      54.30575
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Rivers Kent and Bela",
+    "county": "Lancashire, Westmorland and Furness",
+    "river": "River Kent, River Bela",
+    "ll": [
+     -2.76589,
+     54.3691
     ]
    },
    {
@@ -167,6 +201,17 @@
     "ll": [
      -2.54646,
      54.33743
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Rivers Cocker, Marron and Derwent",
+    "county": "Cumberland",
+    "river": "River Cocker, River Marron, River Derwent",
+    "ll": [
+     -3.36361,
+     54.61875
     ]
    }
   ]
