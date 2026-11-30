@@ -17,7 +17,7 @@
     "2 500 € в год",
     "Только легковые машины"
    ],
-   "img": null,
+   "img": "img/mc/mc-49.jpg",
    "src": {
     "name": "The Connexion",
     "url": "https://www.connexionfrance.com/driving/customised-number-plates-arrive-in-monaco/828993"
@@ -31,7 +31,13 @@
     43.7395,
     7.427
    ],
-   "place": "Монако"
+   "place": "Монако",
+   "credit": {
+    "by": "Interceptor73",
+    "lic": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2005_Monaco_GP2,_Monaco_Grand_Prix_Support_Race,_Monte_Carlo,_21st_May.jpg",
+    "file": "File:2005 Monaco GP2, Monaco Grand Prix Support Race, Monte Carlo, 21st May.jpg"
+   }
   },
   {
    "id": "mc-50",
@@ -50,7 +56,7 @@
     "5 этажей, ~2 500 м²",
     "Дом Le Renzo, Мареттерра"
    ],
-   "img": null,
+   "img": "img/mc/mc-50.jpg",
    "src": {
     "name": "Euronews",
     "url": "https://www.euronews.com/business/2026/04/23/ukrainian-billionaire-rinat-akhmetov-buys-471m-monaco-apartment-in-record-deal"
@@ -64,7 +70,13 @@
     43.7449,
     7.4318
    ],
-   "place": "Мареттерра, дом Le Renzo"
+   "place": "Мареттерра, дом Le Renzo",
+   "credit": {
+    "by": "Mmferrero",
+    "lic": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Le_Renzo,_Mareterra,_Monaco_(cropped).jpg",
+    "file": "File:Le Renzo, Mareterra, Monaco (cropped).jpg"
+   }
   },
   {
    "id": "mc-51",
@@ -83,7 +95,7 @@
     "Ларвотто: больше 70 000 €/м²",
     "Перепродажи: рекордные 3,2 млрд €"
    ],
-   "img": null,
+   "img": "img/mc/mc-51.jpg",
    "src": {
     "name": "HelloMonaco",
     "url": "https://www.hellomonaco.com/how-to/real-estate-property/monacos-most-expensive-neighbourhood-reaches-70000-per-square-metre/"
@@ -97,7 +109,13 @@
     43.7457,
     7.4337
    ],
-   "place": "Ларвотто"
+   "place": "Ларвотто",
+   "credit": {
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Larvotto_Monaco_IMG_1138.jpg",
+    "file": "File:Larvotto Monaco IMG 1138.jpg"
+   }
   },
   {
    "id": "mc-52",
@@ -116,7 +134,7 @@
     "900 м², выход к морю",
     "Ремонт — Филипп Старк"
    ],
-   "img": null,
+   "img": "img/mc/mc-52.jpg",
    "src": {
     "name": "Riviera Radio",
     "url": "https://www.rivieraradio.mc/article/luxury-villa-alpha-on-the-french-riviera-sells-for-445m-5HjdYnW_2/"
@@ -130,7 +148,13 @@
     43.6866,
     7.3335
    ],
-   "place": "Сен-Жан-Кап-Ферра"
+   "place": "Сен-Жан-Кап-Ферра",
+   "credit": {
+    "by": "Matti Blume",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Marina,_Saint-Jean-Cap-Ferrat_(20260619-IMG_3741-Pano).jpg",
+    "file": "File:Marina, Saint-Jean-Cap-Ferrat (20260619-IMG 3741-Pano).jpg"
+   }
   },
   {
    "id": "mc-53",
@@ -149,7 +173,7 @@
     "Организаторам: до 6 месяцев и 7 500 €",
     "Задержаны 5 человек"
    ],
-   "img": null,
+   "img": "img/mc/mc-53.jpg",
    "src": {
     "name": "Riviera Radio",
     "url": "https://www.rivieraradio.mc/article/protests-banned-in-nice-city-centre-this-saturday-amid-christmas-festivities-5Hjdnf4_2/"
@@ -163,7 +187,13 @@
     43.6975,
     7.27
    ],
-   "place": "Площадь Массена"
+   "place": "Площадь Массена",
+   "credit": {
+    "by": "Ermell",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nizza-Place_Mass%C3%A9na_of_Nice-4070873.jpg",
+    "file": "File:Nizza-Place Masséna of Nice-4070873.jpg"
+   }
   },
   {
    "id": "mc-48",
