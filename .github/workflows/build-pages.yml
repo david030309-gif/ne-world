@@ -1,0 +1,33 @@
+name: Article pages and sitemap
+# One static page per article (ch/1116/ …) so shared links get a proper preview, plus sitemap.xml and robots.txt.
+# Only this workflow writes those files, so it never collides with the posts bot.
+on:
+  schedule:
+    - cron: "17,47 * * * *"
+  push:
+    branches: [main]
+    paths: ["lazurka.json", "shabbat.json", "scripts/build-pages.mjs"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: build-pages
+  cancel-in-progress: false
+jobs:
+  pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Build pages
+        run: node scripts/build-pages.mjs
+      - name: Commit
+        run: |
+          git config user.name "ne-world-bot"
+          git config user.email "ne-world-bot@users.noreply.github.com"
+          git add -A ch uk eho mc il sitemap.xml robots.txt
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Article pages and sitemap"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done; exit 1

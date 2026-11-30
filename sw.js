@@ -1,7 +1,7 @@
 // Ne World service worker: makes the site installable as an app.
 // Network first (news must always be fresh); the cached copy is only a fallback when offline.
-const CACHE = 'ne-world-v28';
-const SHELL = ['./', './index.html', './d3.min.js', './topojson-client.min.js', './world-110m.json', './manifest.webmanifest', './icons/icon-192.png'];
+const CACHE = 'ne-world-v29';
+const SHELL = ['./', './index.html', './app.js', './app.css', './d3.min.js', './topojson-client.min.js', './world-110m.json', './manifest.webmanifest', './icons/icon-192.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).catch(() => {})); self.skipWaiting(); });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));

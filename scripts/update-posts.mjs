@@ -90,4 +90,7 @@ for (const { key, channel, keep } of CHANNELS) {
   report[key] = `${posts.length} read, ${added} new`;
 }
 await writeFile(FILE, JSON.stringify(data));
+// the site loads one small file per country (data/ch.json …), only when that country is opened
+await mkdir('data', { recursive: true });
+for (const k of Object.keys(data)) await writeFile(`data/${k}.json`, JSON.stringify(data[k]));
 console.log(JSON.stringify(report));

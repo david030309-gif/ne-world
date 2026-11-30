@@ -39,7 +39,8 @@ export async function freshPosts(relay, data, hidden) {
     try {
       const r = await fetch(`${relay}?c=${channel}`, { cache: 'no-store' });
       if (!r.ok) return;
-      const have = new Set((data[key] || []).map(p => p.id));
+      if (!data[key]) return;   // only countries that are open in the app
+      const have = new Set(data[key].map(p => p.id));
       const posts = parse(await r.text(), channel)
         .map(p => toPost(p, key, channel, p.img))
         .filter(p => !have.has(p.id) && !hidden.has(p.id));
