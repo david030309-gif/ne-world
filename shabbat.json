@@ -2,7 +2,7 @@
  "il": [
   {
    "views": 0,
-   "img": null,
+   "img": "img/il/il-10.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -32,11 +32,17 @@
     34.7818
    ],
    "place": "Вся страна",
-   "tg": "https://en.globes.co.il/en/article-gasoline-prices-to-fall-monday-night-despite-end-of-excise-subsidy-1001565372"
+   "tg": "https://en.globes.co.il/en/article-gasoline-prices-to-fall-monday-night-despite-end-of-excise-subsidy-1001565372",
+   "credit": {
+    "by": "IDF Spokesperson's Unit photographer",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Eli_gas_station_shooting_attack_(2024)_05.jpg",
+    "file": "File:Eli gas station shooting attack (2024) 05.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/il/il-11.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -66,7 +72,13 @@
     34.7818
    ],
    "place": "Вся страна",
-   "tg": "https://www.isra.com/news/283126"
+   "tg": "https://www.isra.com/news/283126",
+   "credit": {
+    "by": "Superfast1111",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Karmali_Station_-_Inspection_Car_at_Karmali_Station.jpg",
+    "file": "File:Karmali Station - Inspection Car at Karmali Station.jpg"
+   }
   },
   {
    "views": 0,
@@ -109,7 +121,7 @@
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/il/il-12.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -139,7 +151,13 @@
     34.7818
    ],
    "place": "Тель-Авив",
-   "tg": "https://www.calcalistech.com/ctechnews/article/g0mtcg4mi"
+   "tg": "https://www.calcalistech.com/ctechnews/article/g0mtcg4mi",
+   "credit": {
+    "by": "Ynhockey",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Skyline_02.jpg",
+    "file": "File:Tel Aviv Skyline 02.jpg"
+   }
   },
   {
    "views": 0,
@@ -182,7 +200,7 @@
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/il/il-13.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -211,7 +229,13 @@
     34.8854
    ],
    "place": "Аэропорт Бен-Гурион",
-   "tg": "https://www.newsru.co.il/finance/25nov2026/argentina307.html"
+   "tg": "https://www.newsru.co.il/finance/25nov2026/argentina307.html",
+   "credit": {
+    "by": "Yair-haklai",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ben_Gurion_International_Airport_terminal_3_%22Boulevard%22.jpg",
+    "file": "File:Ben Gurion International Airport terminal 3 \"Boulevard\".jpg"
+   }
   },
   {
    "views": 0,
@@ -374,7 +398,7 @@
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/il/il-14.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -404,7 +428,13 @@
     35.2137
    ],
    "place": "Вся страна",
-   "tg": "https://www.israelhayom.com/2026/11/15/israel-braces-for-massive-price-hike-on-utilities-fuel-public-transit"
+   "tg": "https://www.israelhayom.com/2026/11/15/israel-braces-for-massive-price-hike-on-utilities-fuel-public-transit",
+   "credit": {
+    "by": "Effib",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Egged_Touring_Bus.jpg",
+    "file": "File:Egged Touring Bus.jpg"
+   }
   },
   {
    "views": 0,

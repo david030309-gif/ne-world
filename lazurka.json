@@ -17,7 +17,7 @@
     "Всего продано 71 лот, выручка 330 000 €+",
     "Под арестом активы на 434 млн €"
    ],
-   "img": null,
+   "img": "img/mc/mc-58.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/confiscated-bugatti-elephant-fetches-e87000-at-monacos-first-judicial-auction/"
@@ -31,7 +31,13 @@
     43.7306,
     7.4207
    ],
-   "place": "Дворец правосудия, Монако-Вилль"
+   "place": "Дворец правосудия, Монако-Вилль",
+   "credit": {
+    "by": "Uhooep",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Palais_de_justice_de_Monaco.jpg",
+    "file": "File:Palais de justice de Monaco.jpg"
+   }
   },
   {
    "id": "mc-57",
@@ -83,7 +89,7 @@
     "Поводы: Nice Climate Summit и эфиры France TV",
     "Дата суда пока неизвестна"
    ],
-   "img": null,
+   "img": "img/mc/mc-56.jpg",
    "src": {
     "name": "Nice Mag",
     "url": "https://www.nicemag.fr/article/8277/nice-les-elus-de-gauche-reagissent-au-renvoi-en-correctionnelle-des-epoux-estrosi"
@@ -97,7 +103,13 @@
     43.6968,
     7.2761
    ],
-   "place": "Дворец правосудия, Ницца"
+   "place": "Дворец правосудия, Ницца",
+   "credit": {
+    "by": "Mike is Michi",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Palais_de_Justice_Nice_facade_2026.JPG",
+    "file": "File:Palais de Justice Nice facade 2026.JPG"
+   }
   },
   {
    "id": "mc-55",
@@ -116,7 +128,7 @@
     "Сначала Вильнёв-Лубе — Антиб",
     "Сроки и цена пока не названы"
    ],
-   "img": null,
+   "img": "img/mc/mc-55.jpg",
    "src": {
     "name": "Nice Mag",
     "url": "https://www.nicemag.fr/article/8300/nice-une-voie-reservee-aux-bus-sur-l-a8-a-l-etude"
@@ -130,7 +142,13 @@
     43.638,
     7.13
    ],
-   "place": "A8, Вильнёв-Лубе"
+   "place": "A8, Вильнёв-Лубе",
+   "credit": {
+    "by": "Simon Pléau",
+    "lic": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Toll_of_Exit_n%C2%B047_(Villeneuve-Loubet).jpg",
+    "file": "File:Toll of Exit n°47 (Villeneuve-Loubet).jpg"
+   }
   },
   {
    "id": "mc-54",
@@ -149,7 +167,7 @@
     "Теракт 2016 года унёс 86 жизней",
     "Осуждены 45 из 47 французов"
    ],
-   "img": null,
+   "img": "img/mc/mc-54.jpg",
    "src": {
     "name": "Nice Mag",
     "url": "https://www.nicemag.fr/article/8301/attentat-du-14-juillet-a-nice-le-jihadiste-qui-avait-revendique-l-attaque-condamne-a-perpetuite-en-irak"
@@ -163,7 +181,13 @@
     43.695,
     7.262
    ],
-   "place": "Английская набережная"
+   "place": "Английская набережная",
+   "credit": {
+    "by": "Uhooep",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_(Nice),_France.jpg",
+    "file": "File:Promenade des Anglais (Nice), France.jpg"
+   }
   },
   {
    "id": "mc-49",
