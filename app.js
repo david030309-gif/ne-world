@@ -647,12 +647,18 @@ function renderMapMC(){const ev=mcEvents(),now=ev.filter(mcNow),next=ev.filter(p
   mcDistricts();mcTransit();
   mcDraw()}).catch(()=>{const el=$('#lmap');if(el)el.innerHTML='<p class="more2" style="padding:20px">Карта не загрузилась.</p>'})}
 function mcDraw(){if(!mcMap)return;if(mcLayer)mcLayer.remove();mcLayer=L.layerGroup().addTo(mcMap);mcMk={};const seen={};
- for(const p of mcPins()){const k=p.geo.join(),n=seen[k]=(seen[k]||0)+1,ll=[p.geo[0]+(n-1)*.0009,p.geo[1]+(n-1)*.0011];
-  const now=mcNow(p),c=mcCol(p.cat),[d,m]=p.start?mcDate(p):['',''];
-  const html=p.start?`<span class="lpin${now?' now':''}" style="--c:${c}">${now?'сейчас':`${d} ${m}`}</span>`:`<span class="ldot" style="--c:${c}"></span>`;
-  const mk=L.marker(ll,{icon:L.divIcon({className:'lic',html,iconSize:null}),title:p.title,zIndexOffset:p.start?500:0}).addTo(mcLayer);
-  mk.bindPopup(`<div class="lpop">${p.img?`<img src="${p.img}" alt="">`:''}<small style="color:${c}">${esc(p.cat)}${p.when?' · '+esc(p.when):''}</small><b>${esc(p.title)}</b><span>${esc(p.place||p.city)}</span><a href="#${p.id}">Читать</a></div>`,{maxWidth:260,minWidth:220});
-  mcMk[p.id]=mk}}
+ const pop=p=>`${p.img?`<img src="${p.img}" alt="">`:''}<small style="color:${mcCol(p.cat)}">${esc(p.cat)}${p.when?' · '+esc(p.when):''}</small><b>${esc(p.title)}</b><span>${esc(p.place||p.city)}</span><a href="#${p.id}">Читать</a>`;
+ const pins=mcPins(),evs=pins.filter(p=>p.start).sort((a,b)=>(mcNow(b)-mcNow(a))||new Date(a.start)-new Date(b.start)),groups=[];
+ // events close together (≈150 m) share one pin: the soonest date, «+2» for the rest, all of them in the popup
+ for(const p of evs){const g=groups.find(g=>Math.hypot(g.ll[0]-p.geo[0],(g.ll[1]-p.geo[1])*.72)<.0014);if(g)g.ps.push(p);else groups.push({ll:p.geo,ps:[p]})}
+ for(const g of groups){const p=g.ps[0],now=mcNow(p),c=mcCol(p.cat),[d,m]=mcDate(p),more=g.ps.length-1;
+  const html=`<span class="lpin${now?' now':''}" style="--c:${c}">${now?'сейчас':`${d} ${m}`}${more?` <i>+${more}</i>`:''}</span>`;
+  const mk=L.marker(g.ll,{icon:L.divIcon({className:'lic',html,iconSize:null}),title:g.ps.map(x=>x.title).join(' · '),zIndexOffset:now?600:500}).addTo(mcLayer);
+  mk.bindPopup(`<div class="lpop${more?' lmany':''}">${g.ps.map((x,i)=>i?`<hr>${pop({...x,img:null})}`:pop(x)).join('')}</div>`,{maxWidth:260,minWidth:220,maxHeight:360});
+  g.ps.forEach(x=>{mcMk[x.id]=mk})}
+ for(const p of pins.filter(p=>!p.start)){const k=p.geo.join(),n=seen[k]=(seen[k]||0)+1,ll=[p.geo[0]+(n-1)*.0009,p.geo[1]+(n-1)*.0011];
+  const mk=L.marker(ll,{icon:L.divIcon({className:'lic',html:`<span class="ldot" style="--c:${mcCol(p.cat)}"></span>`,iconSize:null}),title:p.title}).addTo(mcLayer);
+  mk.bindPopup(`<div class="lpop">${pop(p)}</div>`,{maxWidth:260,minWidth:220});mcMk[p.id]=mk}}
 
 const MCD=[['Монако-Вилль',43.7312,7.4205],['Ла-Кондамин',43.7362,7.4198],['Монте-Карло',43.7407,7.4282],['Фонвьей',43.7283,7.4152],['Ларвотто',43.7462,7.4338],['Монегетти',43.7368,7.4142],['Сен-Мишель',43.7428,7.4232],['Порт Эркюль',43.7348,7.4238],
  ['Старая Ницца',43.6968,7.2763],['Порт Лимпиа',43.6958,7.2862],['Английская наб.',43.6928,7.2545],['пл. Массена',43.6978,7.2705],['Симье',43.7195,7.2765],['Либерасьон',43.7135,7.2615],['Мон-Борон',43.6965,7.2985]];
@@ -733,6 +739,7 @@ function paint(v){v=v||parseHash(location.hash.slice(1));if(!v)return;
  if(p){renderPost(p,v.k);return}
  setMeta(v.dz?'Движ — ehoschweiz · Ne Alpy':v.map?`${MAPS[region].title} — ${r.name}`:r.title,r.desc,BASE);
  if(v.post&&LOADED[region]){document.title='Новость не найдена — '+r.name;$('#feed').innerHTML=`<h1 tabindex="-1" class="vh">Новость не найдена</h1><p class="empty">Этой новости больше нет на сайте. <a href="#${region}">Все новости ${esc(r.in)}</a></p>`;return}
+ if(v.map&&!LOADED[region]){$('#feed').innerHTML='<p class="loading">Загружаем…</p>';return}
  if(v.dz)renderDvizh();else if(v.map&&MAPS[region])renderMap();else renderFeed();
 }
 function paintNow(){const v=parseHash(location.hash.slice(1));if(v&&!v.post&&!v.dz&&!v.map&&LOADED[region]&&chip==='Главная'&&!query){const n=$('#feed .now');if(n){const t=document.createElement('div');t.innerHTML=mapStrip();const nn=t.querySelector('.now');if(nn){const ov=n.querySelector('.nmedia'),nv=nn.querySelector('.nmedia');if(ov&&nv)nv.replaceWith(ov);n.replaceWith(nn)}}}
