@@ -105,5 +105,36 @@
   ],
   "pl": "Kirya, Tel Aviv",
   "src": "Нетаньяху и Айзенкот встретились в Кирье: ротация на столе, но договорённости нет"
+ },
+ "il-6": {
+  "t": "Finanzministerium sucht Ersatz für Steuern, die künstliche Intelligenz «auffressen» könnte",
+  "p": [
+   "Der Chefökonom des Finanzministeriums, Samuel Abramzon, hat einen Zwischenbericht dazu verfasst, was mit dem Staatshaushalt geschieht, wenn KI in grossem Stil Arbeitskräfte ersetzt. Der Grossteil der Staatseinnahmen stammt aus Lohnsteuern und Sozialabgaben, und Beschäftigte der Hightech-Branche zahlen mehr als ein Drittel aller Steuern.",
+   "Der Anteil israelischer Unternehmen, die KI nutzen, ist innert eines Jahres von 28% auf 39% gestiegen. In der EU liegt dieser Wert bei rund 20%. Vor dem Hintergrund einer Entlassungswelle im Hightech-Sektor befürchtet das Ministerium, dass die Arbeit von Programmen und Diensten aus dem Ausland erledigt wird und in Israel niemand Steuern darauf zahlt.",
+   "Eine separate KI-Steuer lehnt der Bericht ab, da sie Investoren abschrecken könnte. Stattdessen wird vorgeschlagen, die Last von der Arbeit auf passive Einkommen zu verlagern: Steuern auf unbebautes Land, auf Optionen und Kapitalgewinne, eine höhere Abgabe auf bestimmte Luxusgüter sowie Mehrwertsteuer auf ausländische Digitaldienste, die sogenannte «Netflix-Steuer», die wohl die Abonnenten selbst bezahlen werden.",
+   "Der Arbeitsvermittlungsdienst meldet derweil, dass sich die Zahl der Arbeitslosen aus dem Hightech-Sektor in drei Jahren mehr als verdoppelt hat. Die Branche beschäftigt 435 000 Menschen und erwirtschaftet fast 20% des BIP."
+  ],
+  "b": [
+   "39% der Unternehmen nutzen KI",
+   "Eine separate KI-Steuer wird es nicht geben",
+   "Eine «Netflix-Steuer» ist möglich"
+  ],
+  "pl": "Israel",
+  "src": "Минфин ищет, чем заменить налоги, которые «съест» искусственный интеллект"
+ },
+ "il-8": {
+  "t": "Haifa auf Platz vier bei Neueinwanderern: 1321 Menschen in einem Jahr",
+  "p": [
+   "2026 haben sich 1321 Neueinwanderer für Haifa als Wohnort entschieden. Damit liegt die Stadt landesweit auf Platz vier.",
+   "Insgesamt sind seit dem 7. Oktober 2023 78 605 Neueinwanderer nach Israel gekommen. Mehr als ein Drittel derer, die dieses Jahr kamen, sind junge Menschen zwischen 18 und 35 Jahren.",
+   "Haifa hatte diesen Monat noch ein weiteres Ereignis: Am 20. November fand der erste Marathon in der Geschichte der Stadt statt, rund 10 000 Menschen gingen an den Start. Und seit dem 29. November werden Parkverstösse in der Stadt per Kamera erfasst."
+  ],
+  "b": [
+   "1321 Neueinwanderer im Jahr 2026",
+   "78 605 seit Oktober 2023",
+   "Parkbussen jetzt per Kamera"
+  ],
+  "pl": "Haifa",
+  "src": "Хайфа на четвёртом месте по репатриантам: 1321 человек за год"
  }
 }

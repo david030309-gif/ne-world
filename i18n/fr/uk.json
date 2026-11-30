@@ -45,5 +45,35 @@
    "uk"
   ],
   "src": "Иностранным студентам с понедельника нужно больше денег на счету для визы"
+ },
+ "uk-215": {
+  "t": "Les pharmacies pourront délivrer un autre dosage si celui prescrit n'est pas disponible",
+  "p": [
+   "Le gouvernement modifie les règles applicables aux pharmacies dans tout le Royaume-Uni. Si un médicament prescrit n'est pas disponible sous la bonne forme ou au bon dosage, le pharmacien pourra délivrer le même médicament autrement. Par exemple, deux comprimés de 5 mg au lieu d'un de 10 mg, une gélule au lieu d'un comprimé ou une crème au lieu d'une pommade.",
+   "Actuellement, en vertu d'une loi de 1968, la pharmacie doit délivrer exactement ce qui figure sur l'ordonnance. Si ce n'est pas en stock, le patient doit attendre une livraison, aller dans une autre pharmacie ou redemander à son médecin traitant (GP) de prescrire un remplacement.",
+   "Le pharmacien ne pourra toujours pas remplacer le médicament lui-même par un autre ou par un générique. Les règles entreront en vigueur après leur approbation par les parlements et assemblées des quatre nations ; il n'y a pas encore de date précise, indiquent gov.uk et la BBC.",
+   "Cela aidera surtout les personnes âgées et celles qui vivent loin de la pharmacie la plus proche."
+  ],
+  "b": [
+   "Le gouvernement modifie les règles applicables aux pharmacies dans tout le Royaume-Uni",
+   "Si un médicament prescrit n'est pas disponible sous la bonne forme ou au bon dosage, le pharmacien pourra délivrer le même médicament autrement",
+   "Par exemple, deux comprimés de 5 mg au lieu d'un de 10 mg, une gélule au lieu d'un comprimé ou une crème au lieu d'une pommade"
+  ],
+  "src": "Аптеки смогут выдать лекарство в другой дозировке, если нужного нет в наличии"
+ },
+ "uk-214": {
+  "t": "Grippe : les hospitalisations en Angleterre en hausse de près de 80 % en une semaine",
+  "p": [
+   "L’agence sanitaire UKHSA indique que le niveau des hospitalisations pour grippe est actuellement le plus élevé pour cette période de l’année depuis avant le Covid. Le directeur du NHS England, Sir Jim Mackey, a mis en garde contre un « pic effroyable » de grippe, et certains hôpitaux demandent de nouveau de porter le masque.",
+   "Pourtant, moins de 68 % des plus de 65 ans sont vaccinés, un taux inférieur à la normale. Sur les 9,5 millions de personnes de moins de 65 ans atteintes de maladies chroniques (diabète, maladies des poumons, des reins, du foie), seules 34 % se sont fait vacciner. Près de 7 millions restent sans protection.",
+   "Les enfants de 2 et 3 ans peuvent recevoir gratuitement le vaccin en spray nasal en pharmacie, mais seuls 37 % l’ont reçu jusqu’à présent. Les écoliers qui ont manqué la vaccination à l’école peuvent se faire vacciner en pharmacie jusqu’au 1er décembre.",
+   "Si vous faites partie d’un groupe à risque, prenez rendez-vous pour vous faire vacciner au plus vite. Selon les prévisions de l’UKHSA, la grippe progressera encore d’ici Noël."
+  ],
+  "b": [
+   "Selon l’UKHSA, les hospitalisations pour grippe sont au plus haut pour cette période de l’année depuis avant le Covid.",
+   "Le directeur du NHS England, Sir Jim Mackey, a mis en garde contre un « pic effroyable » de grippe ; certains hôpitaux redemandent le port du masque.",
+   "Moins de 68 % des plus de 65 ans sont vaccinés, moins que d’habitude."
+  ],
+  "src": "Госпитализации с гриппом в Англии за неделю выросли почти на 80%"
  }
 }

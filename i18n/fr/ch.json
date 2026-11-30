@@ -46,5 +46,79 @@
    "L'alimentation et les médicaments ne seront pas concernés ; la hausse devrait rapporter environ 1,4 milliard de francs par an"
   ],
   "src": "Сегодня Швейцария голосует сразу по четырём вопросам"
+ },
+ "ch-1112": {
+  "t": "Ce qui change en Suisse en décembre",
+  "p": [
+   "Début décembre, la 13e rente AVS sera versée pour la première fois. Environ 2,6 millions de retraités la recevront ; son montant équivaut à un douzième de la rente de vieillesse annuelle, écrit le Blick.",
+   "Le 13 décembre, l'horaire change et les transports publics augmentent en moyenne de 3,6%. L'AG 2e classe coûtera 4095 francs (+100), l'AG seniors 3260 (+220), l'AG 1re classe 6770 (+250). Le demi-tarif augmente de 5 francs, et les prix du ZVV de 2,7%.",
+   "Dès le 1er décembre, la vignette 2027 est en vente pour 40 francs. L'actuelle est valable jusqu'au 31 janvier.",
+   "Les employés de start-up pourront travailler avec des horaires plus souples. La journée de travail pourra s'étendre sur 17 heures au lieu de 14, et ils pourront travailler jusqu'à 6 dimanches et 10 nuits par an sans autorisation des autorités."
+  ],
+  "b": [
+   "Début décembre, la 13e rente AVS sera versée pour la première fois",
+   "Environ 2,6 millions de retraités la recevront ; son montant équivaut à un douzième de la rente de vieillesse annuelle",
+   "Le 13 décembre, l'horaire change et les transports publics augmentent en moyenne de 3,6%"
+  ],
+  "src": "Что меняется в Швейцарии в декабре"
+ },
+ "ch-1111": {
+  "t": "À Saint-Moritz, des cambrioleurs enfoncent en voiture la vitrine de Dior",
+  "p": [
+   "Samedi matin, des inconnus ont foncé avec une VW sombre dans la vitrine de la boutique Dior à Saint-Moritz, rapporte Blick. La vitre a été entièrement transpercée et la voiture est restée à l'intérieur du magasin.",
+   "Selon la police cantonale grisonne (Kantonspolizei Graubünden), il ne s'agit pas d'un accident mais d'un cambriolage. Les auteurs ont pris la fuite et la police les recherche. L'intervention sur place se poursuit.",
+   "Le magasin était fermé à ce moment-là, personne n'a été blessé. On ignore ce qui a été volé exactement et combien de cambrioleurs étaient impliqués"
+  ],
+  "b": [
+   "Samedi matin, des inconnus ont foncé avec une VW sombre dans la vitrine de la boutique Dior à Saint-Moritz",
+   "La vitre a été entièrement transpercée et la voiture est restée à l'intérieur du magasin",
+   "Selon la police cantonale grisonne, il ne s'agit pas d'un accident mais d'un cambriolage"
+  ],
+  "src": "В Санкт-Морице грабители протаранили на машине витрину Dior"
+ },
+ "ch-1109": {
+  "t": "Anthropic loue un bâtiment historique au centre de Zurich",
+  "p": [
+   "L’entreprise américaine Anthropic, qui développe l’assistant d’IA Claude, a loué environ 2500 m² dans le bâtiment historique de la Fraumünsterpost, au bord de la Limmat. C’est ce que rapporte le Tages-Anzeiger, citant…"
+  ],
+  "b": [
+   "L’entreprise américaine Anthropic, qui développe l’assistant d’IA Claude, a loué environ 2500 m².",
+   "Les locaux se trouvent dans le bâtiment historique de la Fraumünsterpost, au bord de la Limmat.",
+   "L’information est rapportée par le Tages-Anzeiger."
+  ],
+  "src": "Anthropic арендует историческое здание в центре Цюриха"
+ },
+ "ch-1107": {
+  "t": "Grave accident sur l’A1 près de Zurich, 10 blessés",
+  "p": [
+   "Vendredi matin, plusieurs véhicules sont entrés en collision sur l’autoroute A1 entre Effretikon et Winterthour-Töss. Selon des témoins et les médias, la chaussée était pratiquement comme un miroir et les voitures perdaient leur adhérence à cause du verglas.",
+   "Selon la police cantonale zurichoise, 10 personnes ont été blessées :",
+   "six légèrement<br>quatre moyennement.",
+   "La chaussée en direction de Saint-Gall est entièrement fermée. Les restrictions pourraient durer jusqu’en milieu d’après-midi.",
+   "Sur l’A1, un bouchon d’environ 9 kilomètres s’est formé à partir de la jonction de Brüttiseller Kreuz. Les itinéraires de délestage sont eux aussi très chargés. Le sens opposé est également touché.",
+   "Avant même l’accident, le TCS avait mis en garde contre le risque de verglas sur le tronçon entre Brüttiseller Kreuz et Ohringen, dans les deux sens.",
+   "Notre carte affiche en temps réel des informations actualisées sur la situation routière.<br>https://t.me/golosswiss/1094"
+  ],
+  "b": [
+   "Vendredi matin, plusieurs véhicules sont entrés en collision sur l’A1 entre Effretikon et Winterthour-Töss.",
+   "Selon des témoins et les médias, la chaussée était pratiquement comme un miroir à cause du verglas.",
+   "Selon la police cantonale zurichoise, 10 personnes ont été blessées : six légèrement et quatre moyennement."
+  ],
+  "src": "Крупная авария на A1 под Цюрихом, 10 человек пострадали"
+ },
+ "ch-1106": {
+  "t": "La Suisse a gelé 8,5 milliards de francs d’avoirs russes",
+  "p": [
+   "La valeur des avoirs financiers russes bloqués en Suisse a atteint 8,5 milliards de francs suisses.",
+   "Cette hausse s’explique à la fois par de nouveaux blocages et par l’augmentation de la valeur de marché de certains actifs, notamment l’or.",
+   "Outre les avoirs financiers, ont été gelés :<br>14 biens immobiliers ;<br>des voitures de sport et de luxe ;<br>des avions ;<br>des œuvres d’art ;<br>des meubles et des instruments de musique.",
+   "Ces biens appartiennent à des personnes, des entreprises et des organisations inscrites sur les listes de sanctions en lien avec la Russie."
+  ],
+  "b": [
+   "La valeur des avoirs financiers russes bloqués en Suisse a atteint 8,5 milliards de francs.",
+   "La hausse s’explique par de nouveaux blocages et par la hausse de la valeur de marché de certains actifs, notamment l’or.",
+   "Outre les avoirs financiers, 14 biens immobiliers, des voitures, des avions, des œuvres d’art, des meubles et des instruments de musique ont été gelés."
+  ],
+  "src": "Швейцария заморозила российские активы на 8,5 млрд франков"
  }
 }

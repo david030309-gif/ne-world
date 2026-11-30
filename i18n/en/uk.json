@@ -45,5 +45,35 @@
    "uk"
   ],
   "src": "Иностранным студентам с понедельника нужно больше денег на счету для визы"
+ },
+ "uk-215": {
+  "t": "Pharmacies will be able to dispense a different strength if the prescribed one is out of stock",
+  "p": [
+   "The government is changing the rules for pharmacies across Britain. If a prescribed medicine is not available in the right form or strength, the pharmacist will be able to dispense the same medicine in a different way. For example, two 5 mg tablets instead of one 10 mg tablet, a capsule instead of a tablet, or a cream instead of an ointment.",
+   "At present, under a 1968 law, a pharmacy must dispense exactly what is written on the prescription. If it is not in stock, the patient has to wait for a delivery, go to another pharmacy or ask their GP again to prescribe a substitute.",
+   "Pharmacists will still not be able to swap the medicine itself for a different one or for a generic. The rules will come into force once approved by the parliaments and assemblies of the four nations; there is no exact date yet, gov.uk and the BBC report.",
+   "It will particularly help older people and those who live far from the nearest pharmacy."
+  ],
+  "b": [
+   "The government is changing the rules for pharmacies across Britain",
+   "If a prescribed medicine is not available in the right form or strength, the pharmacist will be able to dispense the same medicine in a different way",
+   "For example, two 5 mg tablets instead of one 10 mg tablet, a capsule instead of a tablet, or a cream instead of an ointment"
+  ],
+  "src": "Аптеки смогут выдать лекарство в другой дозировке, если нужного нет в наличии"
+ },
+ "uk-214": {
+  "t": "Flu hospital admissions in England up almost 80% in a week",
+  "p": [
+   "The UK Health Security Agency (UKHSA) says flu hospital admissions are now at their highest level for this time of year since before the pandemic. NHS England chief Sir Jim Mackey has warned of a “horrible spike” in flu, and some hospitals are asking people to wear masks again.",
+   "Yet fewer than 68% of people over 65 have been vaccinated, which is lower than usual. Of the 9.5 million people under 65 with chronic conditions (diabetes, lung, kidney or liver disease), only 34% have had the jab. Almost 7 million remain unprotected.",
+   "Children aged 2 and 3 can get the nasal spray vaccine free at pharmacies, but only 37% have had it so far. Schoolchildren who missed their vaccination at school can get it at a pharmacy until 1 December.",
+   "If you are in an at-risk group, book your jab as soon as possible. UKHSA expects flu to rise further by Christmas."
+  ],
+  "b": [
+   "UKHSA says flu hospital admissions are at their highest for this time of year since before the pandemic.",
+   "NHS England chief Sir Jim Mackey has warned of a “horrible spike” in flu, and some hospitals are asking people to wear masks again.",
+   "Fewer than 68% of people over 65 have been vaccinated, lower than usual."
+  ],
+  "src": "Госпитализации с гриппом в Англии за неделю выросли почти на 80%"
  }
 }

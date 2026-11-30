@@ -45,5 +45,35 @@
    "uk"
   ],
   "src": "Иностранным студентам с понедельника нужно больше денег на счету для визы"
+ },
+ "uk-215": {
+  "t": "Apotheken dürfen künftig eine andere Dosierung abgeben, wenn die verschriebene nicht vorrätig ist",
+  "p": [
+   "Die Regierung ändert die Regeln für Apotheken in ganz Grossbritannien. Ist ein verschriebenes Medikament nicht in der richtigen Form oder Dosierung vorrätig, darf der Apotheker dasselbe Mittel in anderer Form abgeben. Zum Beispiel zwei Tabletten zu 5 mg statt einer zu 10 mg, eine Kapsel statt einer Tablette oder eine Creme statt einer Salbe.",
+   "Derzeit muss eine Apotheke nach einem Gesetz von 1968 genau das abgeben, was auf dem Rezept steht. Fehlt es, muss der Patient auf eine Lieferung warten, in eine andere Apotheke gehen oder den Hausarzt (GP) erneut um ein Ersatzrezept bitten.",
+   "Das Medikament selbst durch ein anderes oder durch ein Generikum ersetzen darf der Apotheker weiterhin nicht. Die Regeln treten in Kraft, sobald die Parlamente und Versammlungen der vier Landesteile zugestimmt haben; ein genaues Datum gibt es noch nicht, berichten gov.uk und die BBC.",
+   "Besonders helfen wird das älteren Menschen und allen, die weit von der nächsten Apotheke entfernt wohnen."
+  ],
+  "b": [
+   "Die Regierung ändert die Regeln für Apotheken in ganz Grossbritannien",
+   "Ist ein verschriebenes Medikament nicht in der richtigen Form oder Dosierung vorrätig, darf der Apotheker dasselbe Mittel in anderer Form abgeben",
+   "Zum Beispiel zwei Tabletten zu 5 mg statt einer zu 10 mg, eine Kapsel statt einer Tablette oder eine Creme statt einer Salbe"
+  ],
+  "src": "Аптеки смогут выдать лекарство в другой дозировке, если нужного нет в наличии"
+ },
+ "uk-214": {
+  "t": "Grippe-Spitaleinweisungen in England in einer Woche um fast 80% gestiegen",
+  "p": [
+   "Die Gesundheitsbehörde UKHSA meldet, dass die Zahl der Spitaleinweisungen wegen Grippe so hoch ist wie seit der Zeit vor Corona nicht mehr zu dieser Jahreszeit. NHS-England-Chef Sir Jim Mackey warnte vor einem «schrecklichen Anstieg» der Grippe; in einigen Spitälern wird wieder um das Tragen von Masken gebeten.",
+   "Dabei sind bei den über 65-Jährigen weniger als 68% geimpft, weniger als üblich. Von den 9,5 Millionen Menschen unter 65 mit chronischen Krankheiten (Diabetes, Lungen-, Nieren-, Lebererkrankungen) liessen sich nur 34% impfen. Fast 7 Millionen bleiben ungeschützt.",
+   "Kinder im Alter von 2 und 3 Jahren erhalten den Impfstoff als Nasenspray kostenlos in Apotheken, bisher haben ihn aber erst 37% bekommen. Schulkinder, die die Impfung in der Schule verpasst haben, können sie bis 1. Dezember in einer Apotheke nachholen.",
+   "Wer zu einer Risikogruppe gehört, sollte sich so schnell wie möglich einen Impftermin geben lassen. Laut Prognose der UKHSA wird die Grippe bis Weihnachten weiter zunehmen."
+  ],
+  "b": [
+   "Laut UKHSA sind die Grippe-Spitaleinweisungen so hoch wie seit der Zeit vor Corona nicht mehr zu dieser Jahreszeit.",
+   "NHS-England-Chef Sir Jim Mackey warnte vor einem «schrecklichen Anstieg» der Grippe, einige Spitäler bitten wieder um Masken.",
+   "Bei den über 65-Jährigen sind weniger als 68% geimpft, weniger als üblich."
+  ],
+  "src": "Госпитализации с гриппом в Англии за неделю выросли почти на 80%"
  }
 }

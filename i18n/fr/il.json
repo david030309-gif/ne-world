@@ -105,5 +105,36 @@
   ],
   "pl": "Kirya, Tel Aviv",
   "src": "Нетаньяху и Айзенкот встретились в Кирье: ротация на столе, но договорённости нет"
+ },
+ "il-6": {
+  "t": "Le ministère des Finances cherche à remplacer les impôts que l'intelligence artificielle risque de « manger »",
+  "p": [
+   "L'économiste en chef du ministère des Finances, Samuel Abramzon, a préparé un rapport intermédiaire sur ce qu'il adviendrait du budget si l'IA commençait à remplacer massivement les travailleurs. L'essentiel des recettes de l'État provient de l'impôt sur les salaires et des cotisations sociales, et les salariés de la high-tech paient plus d'un tiers de tous les impôts.",
+   "La part des entreprises israéliennes qui utilisent l'IA est passée de 28% à 39% en un an. Dans l'UE, ce chiffre tourne autour de 20%. Sur fond de vague de licenciements dans la high-tech, le ministère craint que le travail soit effectué par des logiciels et des services basés à l'étranger, sans que personne ne paie d'impôts dessus en Israël.",
+   "Le rapport écarte une taxe spécifique sur l'IA, qui pourrait faire fuir les investisseurs. Il propose plutôt de déplacer la charge du travail vers les revenus passifs : impôts sur les terrains non bâtis, sur les stock-options et les plus-values, taxe majorée sur certains produits de luxe et TVA sur les services numériques étrangers, la fameuse « taxe Netflix », que paieront très probablement les abonnés eux-mêmes.",
+   "Le service de l'emploi indique de son côté que le nombre de chômeurs issus de la high-tech a plus que doublé en trois ans. Le secteur emploie 435 000 personnes et représente près de 20% du PIB."
+  ],
+  "b": [
+   "39% des entreprises utilisent l'IA",
+   "Pas de taxe spécifique sur l'IA",
+   "Une « taxe Netflix » est possible"
+  ],
+  "pl": "Israël",
+  "src": "Минфин ищет, чем заменить налоги, которые «съест» искусственный интеллект"
+ },
+ "il-8": {
+  "t": "Haïfa quatrième pour les nouveaux immigrants : 1321 personnes en un an",
+  "p": [
+   "En 2026, 1321 nouveaux immigrants ont choisi de s’installer à Haïfa. La ville se classe ainsi quatrième du pays.",
+   "Au total, 78 605 nouveaux immigrants sont arrivés en Israël depuis le 7 octobre 2023. Plus d’un tiers des arrivants de cette année sont des jeunes de 18 à 35 ans.",
+   "Haïfa a connu un autre événement ce mois-ci : le 20 novembre s’est tenu le premier marathon de l’histoire de la ville, avec environ 10 000 personnes au départ. Et depuis le 29 novembre, les infractions de stationnement y sont relevées par caméras."
+  ],
+  "b": [
+   "1321 nouveaux immigrants en 2026",
+   "78 605 depuis octobre 2023",
+   "Le stationnement désormais verbalisé par caméra"
+  ],
+  "pl": "Haïfa",
+  "src": "Хайфа на четвёртом месте по репатриантам: 1321 человек за год"
  }
 }

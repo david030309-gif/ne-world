@@ -105,5 +105,36 @@
   ],
   "pl": "Kirya, Tel Aviv",
   "src": "Нетаньяху и Айзенкот встретились в Кирье: ротация на столе, но договорённости нет"
+ },
+ "il-6": {
+  "t": "Finance Ministry looks for ways to replace taxes that AI may \"eat up\"",
+  "p": [
+   "The Finance Ministry's chief economist, Samuel Abramzon, has prepared an interim report on what will happen to the budget if AI starts replacing workers on a large scale. Most state revenue comes from taxes on wages and social security contributions, and high-tech workers pay more than a third of all taxes.",
+   "The share of Israeli companies using AI rose from 28% to 39% in a year. In the EU the figure is about 20%. Amid a wave of layoffs in high-tech, the ministry fears that work will be done by software and services from abroad, with no one paying taxes on it in Israel.",
+   "The report rejects a separate AI tax, as it could deter investors. Instead, it proposes shifting the burden from labour to passive income: taxes on undeveloped land, on stock options and capital gains, a higher levy on certain luxury goods and VAT on foreign digital services, the so-called \"Netflix tax\", which subscribers themselves will most likely end up paying.",
+   "Meanwhile, the Employment Service reports that the number of unemployed high-tech workers has more than doubled in three years. The sector employs 435,000 people and accounts for almost 20% of GDP."
+  ],
+  "b": [
+   "39% of companies use AI",
+   "There will be no separate AI tax",
+   "A \"Netflix tax\" is possible"
+  ],
+  "pl": "Israel",
+  "src": "Минфин ищет, чем заменить налоги, которые «съест» искусственный интеллект"
+ },
+ "il-8": {
+  "t": "Haifa fourth for new immigrants: 1,321 people in a year",
+  "p": [
+   "In 2026, 1,321 new immigrants chose Haifa as their home. That puts the city fourth in the country.",
+   "In total, 78,605 new immigrants have come to Israel since 7 October 2023. More than a third of those who arrived this year are young people aged 18 to 35.",
+   "Haifa had another milestone this month: on 20 November the city held its first-ever marathon, with about 10,000 people at the start. And since 29 November, parking offences in the city have been recorded by cameras."
+  ],
+  "b": [
+   "1,321 new immigrants in 2026",
+   "78,605 since October 2023",
+   "Parking fines now issued by camera"
+  ],
+  "pl": "Haifa",
+  "src": "Хайфа на четвёртом месте по репатриантам: 1321 человек за год"
  }
 }

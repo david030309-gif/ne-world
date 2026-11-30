@@ -46,5 +46,79 @@
    "Food and medicines will not be affected; the increase is expected to bring in around 1.4 billion francs a year"
   ],
   "src": "Сегодня Швейцария голосует сразу по четырём вопросам"
+ },
+ "ch-1112": {
+  "t": "What changes in Switzerland in December",
+  "p": [
+   "At the beginning of December the 13th AHV pension will be paid for the first time. About 2.6 million pensioners will receive it; the amount equals one twelfth of the annual old-age pension, Blick reports.",
+   "On 13 December the timetable changes and fares rise by 3.6% on average. A second-class GA will cost 4,095 francs (up 100), a GA for pensioners 3,260 (up 220), and a first-class GA 6,770 (up 250). The Halbtax will go up by 5 francs, and ZVV prices will rise by 2.7%.",
+   "From 1 December the 2027 motorway vignette goes on sale for 40 francs. The current one is valid until 31 January.",
+   "Start-up employees will be allowed more flexible working hours. The working day can be stretched to 17 hours instead of 14, and they can work up to 6 Sundays and 10 nights a year without official permission."
+  ],
+  "b": [
+   "At the beginning of December the 13th AHV pension will be paid for the first time",
+   "About 2.6 million pensioners will receive it; the amount equals one twelfth of the annual old-age pension",
+   "On 13 December the timetable changes and fares rise by 3.6% on average"
+  ],
+  "src": "Что меняется в Швейцарии в декабре"
+ },
+ "ch-1111": {
+  "t": "Robbers ram car through Dior shop window in St. Moritz",
+  "p": [
+   "On Saturday morning, unknown persons drove a dark VW into the window of the Dior boutique in St. Moritz, Blick reports. The glass was smashed right through, and the car was left standing inside the shop.",
+   "According to the Kantonspolizei Graubünden, this was not an accident but a break-in. The perpetrators fled, and police are searching for them. The operation at the scene is ongoing.",
+   "The shop was closed at the time, and no one was injured. It is not known exactly what was stolen or how many robbers there were"
+  ],
+  "b": [
+   "On Saturday morning, unknown persons drove a dark VW into the window of the Dior boutique in St. Moritz",
+   "The glass was smashed right through, and the car was left standing inside the shop",
+   "According to the Kantonspolizei Graubünden, this was not an accident but a break-in"
+  ],
+  "src": "В Санкт-Морице грабители протаранили на машине витрину Dior"
+ },
+ "ch-1109": {
+  "t": "Anthropic rents a historic building in central Zurich",
+  "p": [
+   "The US company Anthropic, developer of the AI assistant Claude, has rented about 2,500 sq m in the historic Fraumünsterpost building on the banks of the Limmat. Tages-Anzeiger reports this, citing…"
+  ],
+  "b": [
+   "The US company Anthropic, developer of the AI assistant Claude, has rented about 2,500 sq m.",
+   "The space is in the historic Fraumünsterpost building on the banks of the Limmat.",
+   "Tages-Anzeiger reported the news."
+  ],
+  "src": "Anthropic арендует историческое здание в центре Цюриха"
+ },
+ "ch-1107": {
+  "t": "Major crash on the A1 near Zurich, 10 people injured",
+  "p": [
+   "On Friday morning, several vehicles collided on the A1 motorway between Effretikon and Winterthur-Töss. According to eyewitnesses and media reports, the road surface was practically like a mirror, and cars were losing grip because of black ice.",
+   "According to the Zurich cantonal police, 10 people were injured:",
+   "six suffered minor injuries<br>four suffered moderate injuries.",
+   "The carriageway towards St. Gallen is completely closed. Restrictions may last until the afternoon.",
+   "A traffic jam of about 9 kilometres has built up on the A1 from the Brüttiseller Kreuz interchange. Diversion routes are also heavily congested. The opposite direction is affected as well.",
+   "Even before the crash, the TCS had warned of black ice between the Brüttiseller Kreuz and Ohringen in both directions.",
+   "Our map shows up-to-date, real-time information on the road situation.<br>https://t.me/golosswiss/1094"
+  ],
+  "b": [
+   "On Friday morning, several vehicles collided on the A1 motorway between Effretikon and Winterthur-Töss.",
+   "According to eyewitnesses and media reports, the road surface was practically like a mirror because of black ice.",
+   "According to the Zurich cantonal police, 10 people were injured: six with minor injuries and four with moderate injuries."
+  ],
+  "src": "Крупная авария на A1 под Цюрихом, 10 человек пострадали"
+ },
+ "ch-1106": {
+  "t": "Switzerland has frozen Russian assets worth CHF 8.5 billion",
+  "p": [
+   "The value of Russian financial assets blocked in Switzerland has reached CHF 8.5 billion.",
+   "The increase is due both to new freezes and to a rise in the market value of certain assets, in particular gold.",
+   "In addition to financial assets, the following have been frozen:<br>14 properties;<br>sports and luxury cars;<br>aircraft;<br>works of art;<br>furniture and musical instruments.",
+   "The assets belong to individuals, companies and organisations on the sanctions lists in connection with Russia."
+  ],
+  "b": [
+   "The value of Russian financial assets blocked in Switzerland has reached CHF 8.5 billion.",
+   "The increase is due both to new freezes and to a rise in the market value of certain assets, in particular gold.",
+   "Besides financial assets, 14 properties, cars, aircraft, works of art, furniture and musical instruments have been frozen."
+  ],
+  "src": "Швейцария заморозила российские активы на 8,5 млрд франков"
  }
 }
