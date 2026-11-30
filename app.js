@@ -54,13 +54,15 @@ function loadRegion(k){if(LOADED[k])return Promise.resolve();if(LOADING[k])retur
   .then(()=>{LOADED[k]=true;DATA=mergeLive(DATA)}).finally(()=>{delete LOADING[k]})}
 
 /* ---------- dates ---------- */
-function when(iso,tz){
+/* David (30.11.2026): no publication times, only the date. A breaking (live) story from today
+   says when it was last updated instead. */
+const isToday=(iso,tz)=>{const k=x=>DTF('ru-RU',{timeZone:tz}).format(x);return k(new Date(iso))===k(new Date())};
+function when(iso,tz,live){
  const d=new Date(iso),now=new Date();
  const day=x=>DTF('ru-RU',{timeZone:tz}).format(x);
- const t=DTF('ru-RU',{timeZone:tz,hour:'2-digit',minute:'2-digit'}).format(d);
- if(day(d)===day(now))return 'сегодня, '+t;
- if(day(d)===day(new Date(now-864e5)))return 'вчера, '+t;
- return DTF('ru-RU',{timeZone:tz,day:'numeric',month:'long'}).format(d)+', '+t;
+ if(day(d)===day(now))return live?'сегодня, обновлено в '+hm(iso,tz):'сегодня';
+ if(day(d)===day(new Date(now-864e5)))return 'вчера';
+ return DTF('ru-RU',{timeZone:tz,day:'numeric',month:'long'}).format(d);
 }
 /* date formatters are expensive to build: make each (locale, options) once and reuse it */
 const _DTF=new Map();function DTF(loc,o){const k=loc+JSON.stringify(o);let f=_DTF.get(k);if(!f){f=new Intl.DateTimeFormat(loc,o);_DTF.set(k,f)}return f}
@@ -93,7 +95,7 @@ function filtered(){
 function score(p){const h=(Date.now()-new Date(p.date))/36e5;return (p.img?1:.35)*((p.views||0)+40)/Math.pow(h+6,0.9)}
 /* whole sentences only: a bullet the bot had to cut («…») is left out */
 const fullBullets=p=>(p.bullets||[]).filter(b=>b&&!/…$|\.\.\.$/.test(b.trim()));
-const kick=(p,tz)=>{const ru=p._ru?' · на русском':'';return p.urgent?`<span class="kick urg">Срочно · ${hm(p.date,tz)}${ru}</span>`:`<span class="kick">${esc(p.cat||'Движ')} · ${hm(p.date,tz)}${ru}</span>`};
+const kick=(p,tz)=>{const ru=p._ru?' · на русском':'';return p.urgent?`<span class="kick urg">Срочно${isToday(p.date,tz)?' · обновлено в '+hm(p.date,tz):''}${ru}</span>`:`<span class="kick">${esc(p.cat||'Движ')}${ru}</span>`};
 /* a list item shows the post's photo; a post without a photo is text only (no placeholder box) */
 function pic(p,cls,w,h,eager){
  if(p.img)return `<span class="${cls}"><img src="${esc(p.img)}" alt="" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async" width="${w}" height="${h}" onerror="this.parentNode.remove()"></span>`;
@@ -107,7 +109,10 @@ function dayLabel(iso,tz){const d=new Date(iso),k=x=>DTF('ru-RU',{timeZone:tz}).
  const dm=DTF('ru-RU',{timeZone:tz,day:'numeric',month:'long'}).format(d);
  if(k(d)===k(new Date()))return 'Сегодня, '+dm;if(k(d)===k(new Date(Date.now()-864e5)))return 'Вчера, '+dm;
  return DTF('ru-RU',{timeZone:tz,weekday:'long'}).format(d).replace(/^./,c=>c.toUpperCase())+', '+dm}
-function others(){return `<section class="others"><h2 class="sec">Другие страны</h2><ul>${Object.values(R).filter(r=>r.id!==region).map(r=>`<li><a href="#${r.id}"><span class="oname">${esc(r.label)}</span><span class="otag">${esc(r.tag)}</span></a></li>`).join('')}<li><a href="#globe"><span class="oname">Все страны на глобусе</span><span class="otag">Германия и Франция скоро</span></a></li></ul></section>`}
+/* country lists are alphabetical by the name shown in the reader's language (David, 01.12.2026) */
+const shownName=x=>{const L=window.NWI18N;return L&&L.lang!=='ru'?L.tr(x.label):x.label};
+const abc=list=>list.slice().sort((a,b)=>shownName(a).localeCompare(shownName(b),(window.NWI18N&&window.NWI18N.lang)||'ru'));
+function others(){return `<section class="others"><h2 class="sec">Другие страны</h2><ul>${abc(Object.values(R)).filter(r=>r.id!==region).map(r=>`<li><a href="#${r.id}"><span class="oname">${esc(r.label)}</span><span class="otag">${esc(r.tag)}</span></a></li>`).join('')}<li><a href="#globe"><span class="oname">Все страны на глобусе</span><span class="otag">Германия и Франция скоро</span></a></li></ul></section>`}
 function renderFeed(){
  const r=R[region],tz=r.tz;
  renderChips();
@@ -169,7 +174,7 @@ function renderPost(p,k){
  const src=p.src?`<a class="src" href="${esc(p.src.url)}" target="_blank" rel="noopener">Источник: ${esc(p.src.name)} ↗</a>`:`<a class="src" href="${esc(p.tg)}" target="_blank" rel="noopener">${p.video?'Смотреть видео в Telegram ↗':'Читать в Telegram ↗'}</a>`;
  $('#post').innerHTML=`<a class="backl" href="${backTo[0]}">← ${backTo[1]}</a>
   ${kick(p,tz)}<h1 class="ah" tabindex="-1">${T(p.title)}</h1>
-  <p class="ameta">${when(p.date,tz)} · ${p.src?esc(p.src.name):(k==='eho'?'ehoschweiz':esc(r.name))}${!p.src&&p.views?' · '+views(p.views)+' '+pl(p.views,['просмотр','просмотра','просмотров']):''}</p>
+  <p class="ameta">${when(p.date,tz,p.urgent)} · ${p.src?esc(p.src.name):(k==='eho'?'ehoschweiz':esc(r.name))}${!p.src&&p.views?' · '+views(p.views)+' '+pl(p.views,['просмотр','просмотра','просмотров']):''}</p>
   ${p.img?`<figure class="afig"><img src="${esc(p.img)}" alt="" fetchpriority="high" decoding="async" width="1200" height="800">${p.credit?`<figcaption class="cred">Фото: <a href="${esc(p.credit.url)}" target="_blank" rel="noopener">${esc(p.credit.by)}</a>, ${esc(p.credit.lic)} · Wikimedia Commons</figcaption>`:''}</figure>`:''}
   <div class="body">${p.paras.map(x=>`<p>${nb(x)}</p>`).join('')}</div>
   <p class="asrc">${src}</p>
@@ -1042,15 +1047,15 @@ window.nwGlobe=globe;
  const t0=window.__introT0||performance.now();setTimeout(end,Math.max(300,3200-(performance.now()-t0)))}}
 
 /* ---------- country list beside the globe (linked with the dots) ---------- */
-$('#choices').innerHTML=Object.keys(R).map(k=>`<li><a class="crow" href="#${k}" data-r="${k}"><img src="${R[k].logo}" alt="" width="56" height="42" decoding="async"><span class="cn"><b>${esc(R[k].label)}</b><span>${esc(R[k].name)} — ${esc(R[k].tag.replace(/^Новости /,'новости '))}</span></span></a></li>`).join('')+
- Object.values(NEXT).map(n=>`<li><button type="button" class="crow next" data-next="${n.id}"><img src="${n.logo}" alt="" width="56" height="42" decoding="async"><span class="cn"><b>${esc(n.label)}</b><span>${esc(n.name)} — ${esc(n.tag.replace(/^Новости /,'новости '))}</span></span><span class="soonl">скоро</span></button></li>`).join('');
+$('#choices').innerHTML=abc(Object.values(R)).map(x=>x.id).map(k=>`<li><a class="crow" href="#${k}" data-r="${k}"><img src="${R[k].logo}" alt="" width="56" height="42" decoding="async"><span class="cn"><b>${esc(R[k].label)}</b><span>${esc(R[k].name)} — ${esc(R[k].tag.replace(/^Новости /,'новости '))}</span></span></a></li>`).join('')+
+ abc(Object.values(NEXT)).map(n=>`<li><button type="button" class="crow next" data-next="${n.id}"><img src="${n.logo}" alt="" width="56" height="42" decoding="async"><span class="cn"><b>${esc(n.label)}</b><span>${esc(n.name)} — ${esc(n.tag.replace(/^Новости /,'новости '))}</span></span><span class="soonl">скоро</span></button></li>`).join('');
 document.querySelectorAll('.crow').forEach(c=>{const k=c.dataset.r||c.dataset.next;
  ['mouseenter','focus'].forEach(t=>c.addEventListener(t,()=>globe.hl(k)));['mouseleave','blur'].forEach(t=>c.addEventListener(t,()=>globe.hl(null)))});
 
 /* ---------- header: country menu, search, theme, rubric scroller, hide-on-scroll on phones ---------- */
 function closeMenus(){const lm=$('#lmenu');if(lm)lm.hidden=true;const m=$('#cmenu');if(m&&!m.hidden){m.hidden=true;$('#regionBtn').setAttribute('aria-expanded','false')}document.querySelector('.chmenu')?.remove()}
 function openCMenu(){const m=$('#cmenu');
- m.innerHTML=`<ul>${Object.values(R).map(r=>`<li><a href="#${r.id}" ${r.id===region?'aria-current="true"':''}>${flag(r.id)}<span>${esc(r.label)}</span></a></li>`).join('')}<li class="sep"><a href="#globe">Все страны на глобусе</a></li></ul>`;
+ m.innerHTML=`<ul>${abc(Object.values(R)).map(r=>`<li><a href="#${r.id}" ${r.id===region?'aria-current="true"':''}>${flag(r.id)}<span>${esc(r.label)}</span></a></li>`).join('')}<li class="sep"><a href="#globe">Все страны на глобусе</a></li></ul>`;
  m.hidden=false;$('#regionBtn').setAttribute('aria-expanded','true');m.querySelector('a')?.focus()}
 $('#regionBtn').onclick=e=>{e.stopPropagation();$('#cmenu').hidden?openCMenu():closeMenus()};
 $('#searchBtn').onclick=()=>{const s=$('#search'),open=s.hidden;s.hidden=!open;$('#searchBtn').setAttribute('aria-expanded',String(open));if(open)$('#q').focus();else if(query){query='';$('#q').value='';paint()}};

@@ -15,7 +15,7 @@ const AD_RE = /#?реклама|erid|партн[её]рск(ий|ая) мате�
 const isAd = p => !p.src && (p.ad || AD_RE.test(p.title + ' ' + (p.paras || []).join(' ')));
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const plain = s => String(s ?? '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-const date = (iso, tz) => new Date(iso).toLocaleString('ru-RU', { timeZone: tz, day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+const date = (iso, tz) => new Date(iso).toLocaleString('ru-RU', { timeZone: tz, day: 'numeric', month: 'long', year: 'numeric' });   // date only, no time (David, 30.11.2026)
 const hm = (iso, tz) => new Date(iso).toLocaleTimeString('ru-RU', { timeZone: tz, hour: '2-digit', minute: '2-digit' });
 const FOOT = `<footer class="foot"><nav aria-label="О сайте"><a href="../../about.html">О проекте</a><a href="../../contacts.html">Контакты</a><a href="../../ads.html">Реклама в Ne Globus</a><a href="../../privacy.html">Конфиденциальность</a><a href="../../impressum.html">Импрессум</a></nav><span>Ne Globus · Alpine Media Group</span></footer>`;
 const THEME = `<script>try{const t=localStorage.getItem('nwTheme');if(t?t==='light':matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.classList.add('lt')}catch(e){}</script>`;
@@ -53,7 +53,7 @@ ${THEME}
 <header class="phd"><a class="plogo" href="../../#${key === 'eho' ? 'ch' : key}"><img src="../../${m.logo}" alt="" width="40" height="30">${esc(key === 'eho' ? 'Ne Alpy' : m.name)}</a><a class="pall" href="../../#globe">Все страны</a></header>
 <main class="art" id="main">
 <a class="backl" href="../../#${back}">← ${esc(backText)}</a>
-<span class="kick">${p.urgent ? 'Срочно' : esc(p.cat || 'Движ')} · ${hm(p.date, m.tz)}</span>
+<span class="kick">${p.urgent ? 'Срочно' : esc(p.cat || 'Движ')}</span>
 <h1>${esc(p.title)}</h1>
 <p class="ameta">${date(p.date, m.tz)} · ${esc(p.src ? p.src.name : m.name)}</p>
 ${p.img && !String(p.img).startsWith('data:') ? `<figure class="afig"><img src="${/^https?:/.test(p.img) ? esc(p.img) : '../../' + esc(p.img)}" alt="" width="1200" height="800">${p.credit ? `<figcaption class="cred">Фото: <a href="${esc(p.credit.url)}">${esc(p.credit.by)}</a>, ${esc(p.credit.lic)} · Wikimedia Commons</figcaption>` : ''}</figure>` : ''}

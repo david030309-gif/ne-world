@@ -220,3 +220,8 @@
 - Ne Lazurka остаётся как есть: её задача работает на другом компьютере Давида («компьютер B»). Ne Shabbat — на этом.
 - 30.11.2026 (David): Israel got a map, «Израиль Live» (#il-map): news pins, weather in 6 cities, both seas, air/UV, Shabbat times, earthquakes (USGS), light rail lines (OSM). No sources that need registration.
 - 01.12.2026 (David: «без регистрации»): Israel map shows trains live from the Ministry of Transport data via Hasadna Open Bus (through our Cloudflare worker, ?t=iltrains, 30 s cache) plus the rail network from OSM. Official SIRI access (registration with the National Public Transport Authority) stays an option for later.
+
+### 01.12.2026 — без времени публикации, страны по алфавиту
+- Давид: время публикации показывать не нужно. В ленте над заголовком только рубрика, в статье только дата («сегодня», «вчера», «29 ноября»), на страницах статей для поиска тоже. Исключение — срочные новости за сегодня: «Срочно · обновлено в 12:48». Время обновления живых блоков и карт осталось.
+- Все списки стран (на глобусе, меню стран, «Другие страны») идут по алфавиту — по-русски или по-английски, смотря какой язык выбран. Работающие страны сначала, «скоро» — после.
+
