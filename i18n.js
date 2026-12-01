@@ -21,6 +21,7 @@ const W=`Главная|Top stories|Top|À la une
 Израиль|Israel|Israel|Israël
 Германия|Germany|Deutschland|Allemagne
 Франция|France|Frankreich|France
+ОАЭ|UAE|VAE|EAU
 Тель-Авив|Tel Aviv|Tel Aviv|Tel-Aviv
 Иерусалим|Jerusalem|Jerusalem|Jérusalem
 Хайфа|Haifa|Haifa|Haïfa
@@ -294,6 +295,9 @@ Ne Mayfair — новости Лондона и Британии на русск
 Ne Lazurka — новости Монако и Ниццы на русском|Ne Lazurka — news from Monaco and Nice|Ne Lazurka — News aus Monaco und Nizza|Ne Lazurka — l'actualité de Monaco et Nice
 Ne Shabbat — новости Израиля на русском|Ne Shabbat — news from Israel|Ne Shabbat — News aus Israel|Ne Shabbat — l'actualité d'Israël
 Ne Kaputt — новости Германии на русском|Ne Kaputt — news from Germany|Ne Kaputt — News aus Deutschland|Ne Kaputt — l'actualité de l'Allemagne
+Ne Habibi — новости Дубая и ОАЭ на русском|Ne Habibi — news from Dubai and the UAE|Ne Habibi — News aus Dubai und den VAE|Ne Habibi — l'actualité de Dubaï et des EAU
+Новости Дубая и ОАЭ на русском|News from Dubai and the UAE|News aus Dubai und den VAE|L'actualité de Dubaï et des EAU
+Дубай и ОАЭ на русском.|Dubai and the UAE in Russian.|Dubai und die VAE auf Russisch.|Dubaï et les EAU en russe.
 Ne Provence — новости Франции на русском|Ne Provence — news from France|Ne Provence — News aus Frankreich|Ne Provence — l'actualité de la France
 Новости Швейцарии на русском|News from Switzerland|News aus der Schweiz|L'actualité de la Suisse
 Новости Лондона и Британии на русском|News from London and Britain|News aus London und Grossbritannien|L'actualité de Londres et du Royaume-Uni

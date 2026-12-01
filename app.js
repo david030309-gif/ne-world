@@ -12,7 +12,9 @@ const R_={};
 const NEXT={de:{id:'de',iso:'276',name:'Ne Kaputt',label:'Германия',coord:[10.4,51.1],logo:'logo-de.webp',zoom:3.2,tag:'Новости Германии на русском',
    hook:'Германия на русском.',desc:'Главные события страны, важные изменения и повседневная жизнь — в одном русскоязычном приложении.'},
  fr:{id:'fr',iso:'250',name:'Ne Provence',label:'Франция',coord:[2.4,46.8],logo:'logo-fr.webp',zoom:2.9,tag:'Новости Франции на русском',
-   hook:'Франция на русском.',desc:'Главные события страны, важные изменения и повседневная жизнь — в одном русскоязычном приложении.'}};
+   hook:'Франция на русском.',desc:'Главные события страны, важные изменения и повседневная жизнь — в одном русскоязычном приложении.'},
+ ae:{id:'ae',iso:'784',name:'Ne Habibi',label:'ОАЭ',coord:[55.3,25.2],logo:'logo-ae.webp',zoom:4.2,tag:'Новости Дубая и ОАЭ на русском',
+   hook:'Дубай и ОАЭ на русском.',desc:'Главные события страны, важные изменения и повседневная жизнь — в одном русскоязычном приложении.'}};
 const SOON={'276':'Германия','380':'Италия','250':'Франция','724':'Испания','040':'Австрия','528':'Нидерланды','616':'Польша','203':'Чехия','196':'Кипр','840':'США','124':'Канада','792':'Турция','784':'ОАЭ','268':'Грузия','688':'Сербия','499':'Черногория','620':'Португалия','428':'Латвия','233':'Эстония','440':'Литва','246':'Финляндия'};
 /* live countries. files: where the posts are (loaded only when the country is opened). desc: meta description */
 const R={
@@ -940,7 +942,7 @@ const globe=(()=>{
  const soon=$('#soon');
  const hideSoon=()=>{soon.classList.remove('on');soon.innerHTML=''};
  const openSoon=n=>{tip.style.opacity=0;
-  soon.innerHTML=`<button type="button" class="x" aria-label="Закрыть">×</button><img src="video/${n.id}.jpg" alt="" width="640" height="360" loading="lazy"><div class="sx"><span class="kick">Скоро</span><h2>${esc(n.name)}</h2><p class="sl">${esc(n.label)}</p><p>${esc(n.desc)}</p></div>`;
+  soon.innerHTML=`<button type="button" class="x" aria-label="Закрыть">×</button><img src="video/${n.id}.jpg" alt="" width="640" height="360" loading="lazy" onerror="this.onerror=null;this.src='${n.logo}';this.classList.add('nologo')"><div class="sx"><span class="kick">Скоро</span><h2>${esc(n.name)}</h2><p class="sl">${esc(n.label)}</p><p>${esc(n.desc)}</p></div>`;
   soon.querySelector('.x').onclick=e=>{e.stopPropagation();hideSoon()};soon.classList.add('on')};
  const tipFor=f=>tr(f.next?`${f.next.label} · скоро`:R_[f.reg]?`${R_[f.reg].label} · открыть ленту`:`${esc(LANG==='ru'?(f.properties.ru||f.properties.name||''):(f.properties.name||''))}${f.soon?' · скоро':''}`);
  const showTip=(f,x,y)=>{if(f.reg||f.next){tip.style.opacity=0;return}tip.innerHTML=tipFor(f);const tw=tip.offsetWidth;x=Math.max(tw/2+8,Math.min(innerWidth-tw/2-8,x));tip.style.left=x+'px';tip.style.top=y+'px';tip.style.opacity=1};

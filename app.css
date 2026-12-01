@@ -496,3 +496,6 @@ html.vt-back::view-transition-new(root){animation-name:vtInL}
 .ldia{display:block;width:13px;height:13px;transform:translate(-50%,-50%) rotate(45deg);background:var(--c);border:1.5px solid #0c0d12;border-radius:2px;box-shadow:0 1px 4px rgba(0,0,0,.5);cursor:pointer}
 .ukl{margin:14px 0 8px}.ukleg2{margin-bottom:18px}
 @media(max-width:600px){.ljump{left:8px;right:8px;top:8px;overflow-x:auto;scrollbar-width:none}.ljump::-webkit-scrollbar{display:none}.ljump button{flex:0 0 auto}}
+
+/* coming-soon card without a clip yet: the logo on dark, not a broken image */
+#soon img.nologo{object-fit:contain;background:#0B0B0C;padding:28px;box-sizing:border-box}

@@ -16,6 +16,7 @@ The site is in Russian, and David writes in Russian and English.
 | `fr` | Ne Provence 🇫🇷 | — | coming soon |
 | `mc` | Ne Lazurka 🇲🇨 (Monaco + Nice) | — (site only) | live since 28.11.2026 |
 | `il` | Ne Shabbat 🇮🇱 (Israel) | — (site only) | live since 30.11.2026 |
+| `ae` | Ne Habibi 🇦🇪 (Dubai, UAE) | — | coming soon since 02.12.2026 (logo `brand/Ne_Habibi.svg`, generator `brand/src/dubai.py`, `logo-ae.webp`; no clip yet, the card shows the logo) |
 Planned later: Ne Zhabka 🇵🇱 (logo in `brand/`, not on the site yet). The Israel channel was Ne Shalom, then Ne Kosher; since 28.11.2026 it is **Ne Shabbat** (Ne Kosher could be read the wrong way).
 
 ## Files
