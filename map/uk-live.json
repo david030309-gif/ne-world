@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:39:20.351Z",
+ "updated": "2026-12-01T18:37:34.626Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 5,
   "items": [
    {
     "id": "piccadilly",
@@ -18,9 +18,21 @@
     "mode": "tube",
     "severity": 3,
     "status": "Не ходит на части линии",
-    "cause": "погода",
-    "text": "Не ходит на части линии, погода",
-    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+    "cause": "неисправность поезда",
+    "text": "Не ходит на части линии, неисправность поезда",
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, Weaver line and Great Northern services."
+   },
+   {
+    "id": "bakerloo",
+    "name": "Bakerloo",
+    "bg": "#B36305",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Bakerloo Line: Minor delays due to train cancellations."
    },
    {
     "id": "central",
@@ -35,6 +47,18 @@
     "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
    },
    {
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Jubilee Line: Minor delays due to train cancellations."
+   },
+   {
     "id": "northern",
     "name": "Northern",
     "bg": "#000000",
@@ -44,25 +68,14 @@
     "status": "Небольшие задержки",
     "cause": "проблема с путями",
     "text": "Небольшие задержки, проблема с путями",
-    "reason": "Northern Line: Minor delays between Camden Town and Kennington via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line."
+    "reason": "Northern Line: Minor delays due to a points failure at Kennington and an earlier obstruction on the track at Morden."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 12,
+  "total": 14,
   "items": [
-   {
-    "badge": "A406",
-    "title": "North Circular Road (Barnet)",
-    "text": "Emergency service incidents, дорога частично перекрыта",
-    "severity": "Severe",
-    "rank": 8,
-    "ll": [
-     -0.209617,
-     51.586237
-    ]
-   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -86,6 +99,28 @@
     ]
    },
    {
+    "badge": "A406",
+    "title": "North Circular Road (Barnet)",
+    "text": "Emergency service incidents, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.209617,
+     51.586237
+    ]
+   },
+   {
+    "badge": "A4020",
+    "title": "Uxbridge Road (Ealing)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.346825,
+     51.50883
+    ]
+   },
+   {
     "badge": "A40",
     "title": "Westway (Westminster)",
     "text": "Дорожные работы, сужение полос",
@@ -105,17 +140,6 @@
     "ll": [
      -0.15332,
      51.504823
-    ]
-   },
-   {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
     ]
    }
   ]
