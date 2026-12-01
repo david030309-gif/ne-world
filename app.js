@@ -942,7 +942,14 @@ const globe=(()=>{
  const soon=$('#soon');
  const hideSoon=()=>{soon.classList.remove('on');soon.innerHTML=''};
  const openSoon=n=>{tip.style.opacity=0;
-  soon.innerHTML=`<button type="button" class="x" aria-label="Закрыть">×</button><img src="video/${n.id}.jpg" alt="" width="640" height="360" loading="lazy" onerror="this.onerror=null;this.src='${n.logo}';this.classList.add('nologo')"><div class="sx"><span class="kick">Скоро</span><h2>${esc(n.name)}</h2><p class="sl">${esc(n.label)}</p><p>${esc(n.desc)}</p></div>`;
+  // the logo first, then the camera flies into it and the country clip plays (video/<id>.mp4); no clip = the logo stays
+  soon.innerHTML=`<button type="button" class="x" aria-label="Закрыть">×</button><div class="sm"><video muted loop playsinline preload="auto" poster="video/${n.id}.jpg" src="video/${n.id}.mp4"></video><img class="lg" src="logo-${n.id}.png" alt="${esc(n.name)}"></div><div class="sx"><span class="kick">Скоро</span><h2>${esc(n.name)}</h2><p class="sl">${esc(n.label)}</p><p>${esc(n.desc)}</p></div>`;
+  const sm=soon.querySelector('.sm'),v=sm.querySelector('video');
+  v.onerror=()=>sm.classList.add('nov');
+  const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  clearTimeout(soon._t);soon._t=setTimeout(()=>{if(sm.classList.contains('nov'))return;
+   const go=()=>{sm.classList.add('fly');if(!red)v.play().catch(()=>{})};
+   v.readyState>=2?go():v.addEventListener('loadeddata',go,{once:true})},red?0:1300);
   soon.querySelector('.x').onclick=e=>{e.stopPropagation();hideSoon()};soon.classList.add('on')};
  const tipFor=f=>tr(f.next?`${f.next.label} · скоро`:R_[f.reg]?`${R_[f.reg].label} · открыть ленту`:`${esc(LANG==='ru'?(f.properties.ru||f.properties.name||''):(f.properties.name||''))}${f.soon?' · скоро':''}`);
  const showTip=(f,x,y)=>{if(f.reg||f.next){tip.style.opacity=0;return}tip.innerHTML=tipFor(f);const tw=tip.offsetWidth;x=Math.max(tw/2+8,Math.min(innerWidth-tw/2-8,x));tip.style.left=x+'px';tip.style.top=y+'px';tip.style.opacity=1};

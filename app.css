@@ -497,5 +497,10 @@ html.vt-back::view-transition-new(root){animation-name:vtInL}
 .ukl{margin:14px 0 8px}.ukleg2{margin-bottom:18px}
 @media(max-width:600px){.ljump{left:8px;right:8px;top:8px;overflow-x:auto;scrollbar-width:none}.ljump::-webkit-scrollbar{display:none}.ljump button{flex:0 0 auto}}
 
-/* coming-soon card without a clip yet: the logo on dark, not a broken image */
-#soon img.nologo{object-fit:contain;background:#0B0B0C;padding:28px;box-sizing:border-box}
+/* coming-soon card: logo first, then fly into it and the clip plays */
+#soon .sm{position:relative;aspect-ratio:16/9;background:#0B0B0C;overflow:hidden}
+#soon .sm video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.12);transition:opacity .7s ease .25s,transform 2.4s cubic-bezier(.2,.7,.2,1) .2s}
+#soon .sm .lg{position:absolute;left:50%;top:50%;height:86%;width:auto;aspect-ratio:877/755;object-fit:contain;transform:translate(-50%,-50%);transform-origin:50% 62%;transition:transform 1s cubic-bezier(.55,0,.8,.3),opacity .6s ease .45s}
+#soon .sm.fly .lg{transform:translate(-50%,-50%) scale(7);opacity:0}
+#soon .sm.fly video{opacity:1;transform:scale(1)}
+@media (prefers-reduced-motion:reduce){#soon .sm *{transition:none!important}}
