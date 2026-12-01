@@ -77,6 +77,10 @@ const W=`Главная|Top stories|Top|À la une
 О проекте|About|Über uns|À propos
 Контакты|Contact|Kontakt|Contact
 Реклама в Ne Globus|Advertise with Ne Globus|Werben auf Ne Globus|Publicité sur Ne Globus
+Здесь могла быть ваша реклама|Your ad could be here|Hier könnte Ihre Werbung stehen|Votre publicité ici
+Русскоязычные читатели в Швейцарии, Британии, Монако, Ницце и Израиле. Пост, баннер или спецпроект — в одной стране или во всех.|Russian-speaking readers in Switzerland, Britain, Monaco, Nice and Israel. A post, a banner or a special project, in one country or in all of them.|Russischsprachige Leser in der Schweiz, in Grossbritannien, Monaco, Nizza und Israel. Beitrag, Banner oder Sonderprojekt, in einem Land oder in allen.|Des lecteurs russophones en Suisse, au Royaume-Uni, à Monaco, à Nice et en Israël. Publication, bannière ou opération spéciale, dans un pays ou dans tous.
+Купить рекламу|Buy an ad|Werbung buchen|Acheter une publicité
+Купить рекламу ↗|Buy an ad ↗|Werbung buchen ↗|Acheter une publicité ↗
 Конфиденциальность|Privacy|Datenschutz|Confidentialité
 Импрессум|Imprint|Impressum|Mentions légales
 К содержанию|Skip to content|Zum Inhalt|Aller au contenu

@@ -166,7 +166,9 @@ section.now .btn{background:#F2F1ED;color:#0B0B0C}
 .rt{display:block;font:700 clamp(18px,.5vw + 15px,21px)/1.27 var(--serif)}
 .rs{display:block;color:var(--ink2);font-size:15px;line-height:1.45;margin-top:6px}
 .rth{display:block;aspect-ratio:4/3;background:var(--soft);overflow:hidden}
-.adrow .rt{font-family:var(--sans);font-weight:600}
+.adslot{display:block;margin:8px 0 28px;padding:22px 22px 24px;border:1px dashed var(--line);border-radius:4px}
+.adslot .kick{margin-bottom:10px}.adh{font:700 clamp(22px,1vw + 18px,28px)/1.2 var(--serif);margin:0 0 8px;color:var(--ink)}
+.adx{color:var(--ink2);font-size:15px;line-height:1.5;margin:0 0 18px;max-width:36em}.adm{display:block;margin-top:12px;color:var(--mut);font-size:13px;letter-spacing:.02em}
 .more{margin:0 0 var(--s3)}
 .others ul{list-style:none;margin:0;padding:0}
 .others a{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}

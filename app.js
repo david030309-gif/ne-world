@@ -77,10 +77,11 @@ const T=s=>nb(esc(s));
    Same markers as scripts/tg-core.mjs (AD_RE): the bot flags ads with ad:true, the regex also catches older posts. */
 const AD_RE=/#?реклама|erid|партн[её]рск(ий|ая) материал|промокод|резервация стол|билеты уже ждут|переходи(те)? и забира|забирай(те)? сво[йи]|купить билеты|билеты по ссылке|karabas\.|ticketmaster\.|eventbrite\./i;
 const isAd=p=>!!p&&!p.src&&(p.ad||AD_RE.test(p.title+' '+(p.paras||[]).join(' ')));   // our own site posts (Lazurka, Israel, with src) are never ads
-function adRow(){if(region==='eho')return '';
- const ad=(DATA[region]||[]).filter(isAd).find(p=>Date.now()-new Date(p.date)<14*864e5);if(!ad)return '';
- const url=((ad.paras||[]).join(' ').match(/https?:\/\/[^\s<"]+/)||[ad.tg])[0].replace(/[).,]+$/,''),txt=(ad.paras||[]).map(x=>x.replace(/<br>/g,' ')).filter(x=>!/^https?:\/\/\S+$/.test(x)).join(' ');
- return `<a class="row adrow" href="${esc(url)}" target="_blank" rel="noopener sponsored"><span class="rx"><span class="kick kad">Реклама</span><span class="rt">${T(ad.title)}</span>${txt?`<span class="rs">${T(firstSentence(txt))}</span>`:''}</span>${ad.img?`<span class="rth"><img src="${esc(ad.img)}" alt="" loading="lazy" decoding="async" width="160" height="120"></span>`:''}</a>`}
+/* «Здесь могла быть ваша реклама» (David, 01.12.2026): channel ads are no longer shown; every country feed and article
+   has this slot instead. AMG_TG = Alpine Media Group's Telegram for buying ads; empty = the button opens ads.html. */
+const AMG_TG='';
+function adSlot(){const u=AMG_TG?'https://t.me/'+AMG_TG.replace(/^@/,''):'ads.html',ext=AMG_TG?' target="_blank" rel="noopener"':'';
+ return `<aside class="adslot" aria-label="Реклама"><span class="kick kad">Реклама</span><p class="adh">Здесь могла быть ваша реклама</p><p class="adx">Русскоязычные читатели в Швейцарии, Британии, Монако, Ницце и Израиле. Пост, баннер или спецпроект — в одной стране или во всех.</p><a class="btn" href="${u}"${ext}>Купить рекламу${AMG_TG?' ↗':''}</a><span class="adm">Alpine Media Group${AMG_TG?' · @'+esc(AMG_TG.replace(/^@/,'')):''}</span></aside>`}
 const firstSentence=t=>{const m=String(t).match(/^[^.!?…]{10,220}[.!?]/);return m?m[0]:''};
 function filtered(){
  const r=R[region];const seen=new Set(),mt=MAPS[region]&&MAPS[region].tg;
@@ -135,7 +136,7 @@ function renderFeed(){
   if(dig&&!sh.has(dig)){html+=`<section class="grp"><h2 class="sec">Главное за ночь</h2>${row(dig)}</section>`;sh.add(dig)}
   rest=ps.filter(p=>!sh.has(p));
   if(region==='mc')html+=mcEventsStrip();
-  const ad=adRow();if(ad)html+=`<section class="grp">${ad}</section>`;
+  html+=`<section class="grp">${adSlot()}</section>`;
  }
  const vis=rest.slice(0,shown);
  const groups=[];for(const p of vis){const d=dayLabel(p.date,tz);let g=groups[groups.length-1];if(!g||g.d!==d){g={d,ps:[]};groups.push(g)}g.ps.push(p)}
@@ -183,6 +184,7 @@ function renderPost(p,k){
    <a class="lnk" href="https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(txt)}" target="_blank" rel="noopener">Telegram</a>
    <a class="lnk" href="https://wa.me/?text=${encodeURIComponent(txt+' '+url)}" target="_blank" rel="noopener">WhatsApp</a>
    <button type="button" class="lnk" data-copy="${esc(url)}">Скопировать ссылку</button></div>
+  ${k==='eho'?'':adSlot()}
   ${rel.length?`<section class="grp"><h2 class="sec">Ещё по теме</h2>${rel.map(row).join('')}</section>`:''}
   ${next?`<section class="grp"><h2 class="sec">Следующая новость</h2>${row(next)}</section>`:''}`;
  setMeta(`${plain(p.title)} — ${k==='eho'?'ehoschweiz':r.name}`,plain(fullBullets(p)[0]||p.paras[0]||'').slice(0,180),url,p.img?BASE+p.img:null);
