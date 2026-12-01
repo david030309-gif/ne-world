@@ -873,5 +873,22 @@
   "w": "3–5 décembre",
   "pl": "One Monte-Carlo, place du Casino",
   "src": "MonacoPhil: 100 редчайших марок мира из коллекций князя Альбера и короля Карла III"
+ },
+ "mc-64": {
+  "t": "De Nice au ski en bus pour 14 € : liaisons vers Auron et Isola 2000 dès le 5 décembre",
+  "p": [
+   "Selon Nice Mag, les bus Lignes d'Azur au départ de Nice Vauban reprendront pour la saison 2026-2027 à partir du 5 décembre. Les horaires sont provisoires et l'ouverture des stations dépend de l'enneigement.",
+   "Le prix comprend un bagage à main et une paire de skis ou un snowboard avec l'équipement. Un sac supplémentaire coûte 7 € avec un billet séparé. Le forfait de ski n'est pas inclus.",
+   "Les billets aller-retour doivent être réservés sur le site de Lignes d'Azur avant midi la veille du départ. Le billet électronique nominatif arrive par e-mail et se présente au conducteur. Mieux vaut être à l'arrêt 10 minutes avant le départ pour laisser le temps de charger les bagages.",
+   "Des navettes gratuites circuleront à Auron et à Isola 2000, y compris jusqu'aux remontées mécaniques."
+  ],
+  "b": [
+   "Le billet aller simple coûte 10 €, l'aller-retour 14 €.",
+   "Auron tous les jours jusqu'au 11 avril, Isola 2000 jusqu'au 18 avril.",
+   "La Colmiane les week-ends et jours fériés jusqu'au 21 mars.",
+   "La réservation en ligne est obligatoire et ferme à midi la veille."
+  ],
+  "pl": "Nice",
+  "src": "Из Ниццы на лыжах на автобусе за 14 €. Рейсы на Орон и Изола 2000 с 5 декабря"
  }
 }

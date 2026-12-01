@@ -873,5 +873,22 @@
   "w": "3.–5. Dezember",
   "pl": "One Monte-Carlo, Place du Casino",
   "src": "MonacoPhil: 100 редчайших марок мира из коллекций князя Альбера и короля Карла III"
+ },
+ "mc-64": {
+  "t": "Von Nizza mit dem Bus zum Skifahren für 14 €: Fahrten nach Auron und Isola 2000 ab 5. Dezember",
+  "p": [
+   "Wie Nice Mag berichtet, fahren die Busse von Lignes d'Azur ab Nice Vauban in der Saison 2026-2027 ab dem 5. Dezember wieder. Der Fahrplan ist provisorisch, die Öffnung der Skigebiete hängt vom Schnee ab.",
+   "Im Preis inbegriffen sind Handgepäck und ein Paar Ski oder ein Snowboard samt Ausrüstung. Eine zusätzliche Tasche kostet 7 € mit separatem Ticket. Der Skipass ist nicht inbegriffen.",
+   "Tickets für Hin- und Rückfahrt müssen bis zum Mittag des Vortags auf der Website von Lignes d'Azur gebucht werden. Das personalisierte E-Ticket kommt per E-Mail und wird dem Fahrer vorgezeigt. Am besten ist man 10 Minuten vor der Abfahrt an der Haltestelle, damit das Gepäck verladen werden kann.",
+   "In Auron und Isola 2000 verkehren kostenlose Shuttles, auch zu den Liften."
+  ],
+  "b": [
+   "Die einfache Fahrt kostet 10 €, hin und zurück 14 €.",
+   "Auron täglich bis 11. April, Isola 2000 bis 18. April.",
+   "La Colmiane an Wochenenden und Feiertagen bis 21. März.",
+   "Die Online-Reservation ist Pflicht und schliesst am Mittag des Vortags."
+  ],
+  "pl": "Nizza",
+  "src": "Из Ниццы на лыжах на автобусе за 14 €. Рейсы на Орон и Изола 2000 с 5 декабря"
  }
 }
