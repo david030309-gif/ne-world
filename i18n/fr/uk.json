@@ -581,5 +581,20 @@
    "Selon le calcul de MoneySavingExpert, cela représente environ 15 livres par mois pour 100 000 livres de dette"
   ],
   "src": "Ипотека в Британии дорожает с 1 декабря у Barclays, Lloyds, Halifax и Nationwide"
+ },
+ "uk-220": {
+  "t": "Le Royaume-Uni veut interdire la revente de billets avec majoration",
+  "p": [
+   "Le Premier ministre Andy Burnham a annoncé le 1er décembre qu'un projet de loi contre le « touting » (la revente spéculative de billets) sera déposé au Parlement d'ici quelques semaines. Les règles concerneront les concerts, les spectacles d'humour, le théâtre et le sport.",
+   "Un billet ne pourra être revendu qu'à son prix initial, plus les frais inévitables, et les commissions des plateformes seront elles aussi plafonnées. Il sera interdit de vendre plus de billets que le nombre autorisé à l'achat. La règle s'appliquera à toutes les plateformes, y compris les groupes Facebook. Les entreprises en infraction risquent une amende de la CMA pouvant atteindre 10 % de leur chiffre d'affaires mondial.",
+   "Selon la CMA, la majoration sur le marché secondaire dépasse souvent 50 %. Des billets pour les concerts de Sam Fender, Dua Lipa et Olivia Dean se sont vendus cinq fois leur valeur faciale.",
+   "Le texte n'a pas encore été déposé. Selon l'organisateur Kilimanjaro Live, il pourrait entrer en vigueur d'ici la mi-2027."
+  ],
+  "b": [
+   "Les règles concerneront les concerts, l'humour, le théâtre et le sport.",
+   "Il sera interdit de vendre plus de billets que le nombre autorisé à l'achat.",
+   "La règle s'appliquera à toutes les plateformes, y compris les groupes Facebook."
+  ],
+  "src": "В Британии хотят запретить перепродажу билетов с наценкой"
  }
 }

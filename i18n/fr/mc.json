@@ -304,22 +304,6 @@
   "pl": "Station de tram Jean Médecin",
   "src": "Трамвай в Ницце: с 29 ноября по 3 декабря поздно вечером линии 2 и 3 доходят только до Маньяна"
  },
- "mc-29": {
-  "t": "BeKing : routes fermées autour du port de Monaco dimanche",
-  "p": [
-   "Le dimanche 29 novembre, le port Hercule accueille la sixième édition de l'événement cycliste BeKing : critériums professionnels, course Pro/Am et programme pour les familles. Le spectacle est gratuit, mais le quartier du port vit toute la journée sous un régime particulier, indique news.mc.",
-   "De 6h00 à 20h00, la circulation est interdite sur le quai des États-Unis, la route de la Piscine et la Darse Sud. Sur le boulevard Albert-Ier, les voies sont réservées à la course et aux services d'urgence de 6h00 à 18h30. Le quai Antoine-Ier est en sens unique.",
-   "Le stationnement est interdit sur le boulevard Albert-Ier dès samedi 23h00, et le long du quai des États-Unis et de la Darse Sud l'interdiction court jusqu'à lundi matin. Les piétons n'ont accès à la zone de l'événement que sur autorisation.",
-   "Le bus n° 1 de Monaco-Ville vers Saint-Roman sera dévié par l'avenue d'Ostende. Si vous passez par le port, prévoyez du temps en plus."
-  ],
-  "b": [
-   "Le bus 1 ne dessert pas Kennedy ni l'Auditorium Rainier III",
-   "Spélugues, Citronniers et Casino ne sont desservis que par les lignes 5 et 6",
-   "L'entrée au BeKing est libre"
-  ],
-  "pl": "Boulevard Albert-Ier",
-  "src": "BeKing: в воскресенье в порту Монако перекрывают дороги"
- },
  "mc-32": {
   "t": "Automobilistes de Monaco : renouvelez l'immatriculation avant le 31 décembre",
   "p": [
@@ -813,5 +797,81 @@
   ],
   "pl": "Promenade des Anglais",
   "src": "Голос, взявший на себя теракт 14 июля в Ницце, получил пожизненный срок в Ираке"
+ },
+ "mc-63": {
+  "t": "Grève du 1er décembre : rassemblement à Nice place Garibaldi à 10h",
+  "p": [
+   "Aujourd'hui, mardi 1er décembre, la France vit une journée de grèves et de manifestations. À Nice, le principal rassemblement est appelé par la CGT des Alpes-Maritimes à 10h place Garibaldi ; lundi matin, le parcours du cortège n'avait pas encore été annoncé.",
+   "Les revendications sont fortes : augmenter tous les salaires de 10 %, porter le SMIC à 2 200 € brut par mois, indexer les salaires sur l'inflation, revaloriser les pensions et augmenter les moyens des services publics. Huit syndicats ont appelé séparément les fonctionnaires à se mobiliser : ils veulent le dégel du point d'indice, sur lequel sont calculés leurs traitements.",
+   "Ce que cela change pour les habitants : selon les informations de lundi, aucune fermeture de rues ni perturbation des trams et bus Lignes d'Azur n'avait été annoncée, pas plus que des fermetures d'agences de la CPAM. Mais mieux vaut prévoir de la marge autour de Garibaldi et du Vieux-Nice dans la matinée."
+  ],
+  "b": [
+   "Rassemblement à 10h, place Garibaldi",
+   "La CGT réclame +10 % sur les salaires et un SMIC à 2 200 €",
+   "Aucune perturbation des transports annoncée"
+  ],
+  "pl": "Place Garibaldi, Nice",
+  "src": "Забастовка 1 декабря: в Ницце митинг на площади Гарибальди в 10:00"
+ },
+ "mc-62": {
+  "t": "51 logements pour les Monégasques près de la tour Odéon : chantier lancé, livraison seulement en 2031",
+  "p": [
+   "Monaco a lancé l'appel d'offres pour l'un de ses projets de logement les plus retardés — « Lirr-Natalie » dans le quartier de l'Annonciade, à côté de la tour Odéon. L'avis est paru au Journal de Monaco le 27 novembre, juste après que le Conseil national a désaffecté deux terrains du domaine public de l'État.",
+   "À la place de deux villas aux 19 et 49 avenue de l'Annonciade s'élèvera un immeuble de 15 étages comptant 60 logements, des commerces, des bureaux et six niveaux de parking souterrain de 112 places, reliés au parking de la tour Odéon. 51 logements iront à des familles monégasques dans le secteur domanial, et 9 autres aux anciens propriétaires de la villa Natalie. S'y ajouteront une place végétalisée et une liaison mécanique entre l'avenue de l'Annonciade et le boulevard du Ténao.",
+   "Le projet figure au plan national pour le logement depuis 2019 et devait initialement être livré en 2023. L'échéance est désormais fixée à fin 2031 : 50 mois sont prévus pour les travaux, et les premières offres des entreprises sont attendues pour le 30 mars 2027. Le coût n'a pas encore été communiqué, et les élus demandent déjà au gouvernement de tenir les délais."
+  ],
+  "b": [
+   "60 logements, dont 51 domaniaux pour les Monégasques",
+   "Huit ans de retard : livraison fin 2031",
+   "112 places de parking souterrain"
+  ],
+  "pl": "Avenue de l'Annonciade, Monaco",
+  "src": "51 квартира для монегасков у башни Одеон: стройку объявили, но сдадут только в 2031-м"
+ },
+ "mc-61": {
+  "t": "Pogačar revient de blessure, mais Michael Matthews le bat sur le port de Monaco",
+  "p": [
+   "Dimanche 29 novembre, lors de l'événement cycliste caritatif BeKing au port Hercule, l'Australien Michael Matthews a remporté la course principale. Il a attaqué dans le dernier des 30 tours et a tenu Tadej Pogačar derrière lui, le Norvégien Tobias Halland Johannessen terminant troisième.",
+   "Pour Pogačar, qui vit à Monaco, c'était la première course depuis sa chute d'août et son abandon sur la Vuelta. Matthews, d'ailleurs, n'a jamais manqué un BeKing. Chez les femmes, Demi Vollering s'est imposée — moins de 24 heures après avoir reçu son deuxième Vélo d'Or ; dans le final, la coureuse locale Tiffany Cromwell s'est échappée avec elle.",
+   "L'après-midi, plus de 150 enfants ont roulé sur le même parcours aux côtés des pros, parmi lesquels Mark Cavendish et Peter Sagan, tous deux avec leurs fils. C'était la sixième édition de BeKing : l'idée est née de Claudia Morandini et Matteo Trentin pendant le confinement de 2021."
+  ],
+  "b": [
+   "Vainqueur : Michael Matthews, Pogačar deuxième",
+   "Chez les femmes : Demi Vollering",
+   "Plus de 150 enfants ont roulé avec Cavendish et Sagan"
+  ],
+  "pl": "Port Hercule, Monaco",
+  "src": "Погачар вернулся после травмы, но в порту Монако его обыграл Майкл Мэтьюс"
+ },
+ "mc-60": {
+  "t": "Le Canada courtise les entreprises de Monaco et promet mille milliards de dollars d'investissements en cinq ans",
+  "p": [
+   "Le 18 novembre, au Novotel Monte-Carlo, l'ambassadrice du Canada en France et à Monaco, Nathalie Drouin, a expliqué aux entrepreneurs locaux qu'Ottawa veut attirer 1 000 milliards de dollars canadiens d'investissements au cours des cinq prochaines années. La rencontre était organisée par la Chambre de commerce de Monaco avec l'ambassade.",
+   "Le Canada se présente comme une porte d'entrée vers l'Amérique du Nord, avec de nouveaux avantages fiscaux. Quatre créneaux ont été cités pour les entreprises monégasques : l'économie bleue de l'océan, les technologies propres, l'intelligence artificielle et la gestion de fortune — précisément ce qui fait vivre la Principauté.",
+   "Les avocats de Dentons, des comptables et les banquiers de Desjardins ont donné des conseils pratiques : recruter tôt des avocats et des auditeurs locaux, choisir d'emblée la structure de la société, tenir compte des règles bancaires canadiennes et ne pas lésiner sur le capital de départ. Le Québec a été présenté comme l'entrée la plus commode pour les francophones — mais le droit y est déjà nord-américain."
+  ],
+  "b": [
+   "Objectif du Canada : 1 000 milliards de CAD d'investissements en 5 ans",
+   "Créneaux : océan, technologies propres, IA, gestion de fortune",
+   "Le Québec, porte d'entrée pour les francophones"
+  ],
+  "pl": "Novotel Monte-Carlo, Monaco",
+  "src": "Канада зовёт бизнес из Монако: обещает триллион долларов инвестиций за пять лет"
+ },
+ "mc-59": {
+  "t": "MonacoPhil : 100 des timbres les plus rares au monde, issus des collections du prince Albert et du roi Charles III",
+  "p": [
+   "Du 3 au 5 décembre, le One Monte-Carlo, place du Casino, accueille MonacoPhil, l'exposition philatélique internationale placée sous le haut patronage du prince Albert II. Entrée libre, de 10h à 18h, jusqu'à 17h le samedi. Cette fois, les trois expositions sont réunies sous un même toit.",
+   "Temps fort : cent des plus grandes raretés philatéliques du monde, issues des collections du prince Albert II, du roi britannique Charles III et de collectionneurs privés. S'y ajoutent près de 300 cadres consacrés à l'Afrique subsaharienne et une sélection pour les 70 ans du mariage de Rainier III et Grace Kelly en avril 1956, dont une feuille de huit timbres du mariage.",
+   "Monaco clôt ici la saison mondiale : c'est la cinquième et dernière exposition de 2026 avec un concours de l'Union postale universelle, après Dubaï, Boston, Macao et Londres. Au programme : stands de négociants, séances de dédicaces et démonstrations de gravure de timbres en direct."
+  ],
+  "b": [
+   "3–5 décembre, One Monte-Carlo, entrée libre",
+   "100 raretés des collections d'Albert II et de Charles III",
+   "Timbres pour les 70 ans du mariage de Rainier et Grace"
+  ],
+  "w": "3–5 décembre",
+  "pl": "One Monte-Carlo, place du Casino",
+  "src": "MonacoPhil: 100 редчайших марок мира из коллекций князя Альбера и короля Карла III"
  }
 }

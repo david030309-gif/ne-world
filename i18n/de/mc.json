@@ -304,22 +304,6 @@
   "pl": "Tramstation Jean Médecin",
   "src": "Трамвай в Ницце: с 29 ноября по 3 декабря поздно вечером линии 2 и 3 доходят только до Маньяна"
  },
- "mc-29": {
-  "t": "BeKing: Am Sonntag sind am Hafen von Monaco Strassen gesperrt",
-  "p": [
-   "Am Sonntag, 29. November, findet im Port Hercule zum sechsten Mal der Velo-Anlass BeKing statt: Profi-Kriterien, ein Pro/Am-Rennen und ein Familienprogramm. Zuschauen ist gratis, doch im Hafengebiet gelten den ganzen Tag besondere Regeln, berichtet news.mc.",
-   "Von 6:00 bis 20:00 Uhr sind der Quai des États-Unis, die Route de la Piscine und die Darse Sud für den Verkehr gesperrt. Auf dem Boulevard Albert I sind die Fahrspuren von 6:00 bis 18:30 Uhr dem Rennen und den Rettungsdiensten vorbehalten. Der Quai Antoine I ist nur in einer Richtung befahrbar.",
-   "Auf dem Boulevard Albert I gilt bereits ab Samstag, 23:00 Uhr, Parkverbot, am Quai des États-Unis und an der Darse Sud bis Montagmorgen. Fussgänger werden nur mit Zutrittsberechtigung in das Veranstaltungsgelände gelassen.",
-   "Der Bus Nr. 1 von Monaco-Ville Richtung Saint-Roman fährt eine Umleitung über die Avenue d'Ostende. Wer durch den Hafen fährt, sollte mehr Zeit einplanen."
-  ],
-  "b": [
-   "Bus 1 hält nicht bei Kennedy und Auditorium Rainier III",
-   "Spélugues, Citronniers und Casino werden nur von den Linien 5 und 6 bedient",
-   "Der Eintritt zu BeKing ist frei"
-  ],
-  "pl": "Boulevard Albert I",
-  "src": "BeKing: в воскресенье в порту Монако перекрывают дороги"
- },
  "mc-32": {
   "t": "Autobesitzer in Monaco: Die Fahrzeugzulassung muss bis 31. Dezember erneuert werden",
   "p": [
@@ -813,5 +797,81 @@
   ],
   "pl": "Promenade des Anglais",
   "src": "Голос, взявший на себя теракт 14 июля в Ницце, получил пожизненный срок в Ираке"
+ },
+ "mc-63": {
+  "t": "Streik am 1. Dezember: Kundgebung in Nizza auf der Place Garibaldi um 10 Uhr",
+  "p": [
+   "Heute, Dienstag, 1. Dezember, ist in Frankreich ein Tag der Streiks und Demonstrationen. In Nizza hat die Gewerkschaft CGT des Departements Alpes-Maritimes für 10:00 Uhr zur Hauptkundgebung auf der Place Garibaldi aufgerufen; die Route des Demonstrationszugs war bis Montagmorgen noch nicht bekannt.",
+   "Die Forderungen sind laut: alle Löhne um 10% erhöhen, den Mindestlohn SMIC auf 2200 € brutto im Monat anheben, die Löhne an die Inflation koppeln, mehr Geld für Renten und den Service public. Acht Gewerkschaften haben zudem die Staatsangestellten aufgerufen — sie wollen, dass der Grundwert, nach dem ihre Gehälter berechnet werden, nicht länger eingefroren bleibt.",
+   "Was das für die Bewohner bedeutet: Stand Montag waren weder Strassensperren noch Störungen bei Trams und Bussen von Lignes d'Azur angekündigt, auch keine Schliessungen der Krankenkassenbüros der CPAM. Rund um Garibaldi und die Altstadt sollte man am Vormittag aber mehr Zeit einplanen."
+  ],
+  "b": [
+   "Treffpunkt um 10:00 Uhr, Place Garibaldi",
+   "CGT fordert +10% Lohn und SMIC von 2200 €",
+   "Keine Verkehrsstörungen angekündigt"
+  ],
+  "pl": "Place Garibaldi, Nizza",
+  "src": "Забастовка 1 декабря: в Ницце митинг на площади Гарибальди в 10:00"
+ },
+ "mc-62": {
+  "t": "51 Wohnungen für Monegassen beim Odéon-Turm: Bau angekündigt, fertig aber erst 2031",
+  "p": [
+   "Monaco hat die Ausschreibung für eines seiner am längsten verzögerten Wohnprojekte gestartet — «Lirr-Natalie» im Quartier Annonciade, neben dem Wolkenkratzer Tour Odéon. Die Bekanntmachung erschien am 27. November im Journal de Monaco, unmittelbar nachdem der Nationalrat zwei Grundstücke aus dem Staatseigentum entlassen hatte.",
+   "Anstelle zweier Villen an der Avenue de l'Annonciade 19 und 49 entsteht ein 15-stöckiges Haus mit 60 Wohnungen, Läden, Büros und sechs unterirdischen Parkebenen mit 112 Plätzen, die mit dem Parking des Odéon-Turms verbunden sind. 51 Wohnungen gehen an monegassische Familien im staatlichen Wohnungsbau, weitere 9 erhalten die früheren Eigentümer der Villa Natalie. Dazu kommen ein begrünter Platz und ein mechanischer Aufzug zwischen der Avenue de l'Annonciade und dem Boulevard du Ténao.",
+   "Das Projekt steht seit 2019 im nationalen Wohnungsplan und hätte ursprünglich 2023 fertig sein sollen. Neuer Termin ist Ende 2031: Für die Arbeiten sind 50 Monate vorgesehen, die ersten Angebote der Bauunternehmen werden bis 30. März 2027 erwartet. Die Kosten sind noch nicht bekannt, und die Abgeordneten verlangen von der Regierung bereits, den Zeitplan einzuhalten."
+  ],
+  "b": [
+   "60 Wohnungen, davon 51 staatlich für Monegassen",
+   "Acht Jahre Verspätung: Fertigstellung Ende 2031",
+   "112 Plätze in der Tiefgarage"
+  ],
+  "pl": "Avenue de l'Annonciade, Monaco",
+  "src": "51 квартира для монегасков у башни Одеон: стройку объявили, но сдадут только в 2031-м"
+ },
+ "mc-61": {
+  "t": "Pogačar ist nach Verletzung zurück, doch im Hafen von Monaco schlägt ihn Michael Matthews",
+  "p": [
+   "Am Sonntag, 29. November, gewann der Australier Michael Matthews das Hauptrennen beim Benefiz-Radevent BeKing im Port Hercule. Er griff in der letzten von 30 Runden an und hielt Tadej Pogačar hinter sich, Dritter wurde der Norweger Tobias Halland Johannessen.",
+   "Für Pogačar, der in Monaco lebt, war es der erste Start nach seinem Sturz im August und der Aufgabe an der Vuelta. Matthews hat übrigens noch kein BeKing verpasst. Bei den Frauen siegte Demi Vollering — weniger als einen Tag, nachdem sie ihr zweites Goldenes Velo (Vélo d'Or) erhalten hatte; im Finale fuhr die Lokalmatadorin Tiffany Cromwell mit ihr davon.",
+   "Am Nachmittag fuhren über 150 Kinder zusammen mit den Profis dieselbe Strecke — darunter Mark Cavendish und Peter Sagan, beide mit ihren Söhnen. BeKing fand zum sechsten Mal statt: Die Idee hatten Claudia Morandini und Matteo Trentin während des Lockdowns 2021."
+  ],
+  "b": [
+   "Sieger ist Michael Matthews, Zweiter Pogačar",
+   "Bei den Frauen gewinnt Demi Vollering",
+   "Über 150 Kinder fuhren mit Cavendish und Sagan"
+  ],
+  "pl": "Port Hercule, Monaco",
+  "src": "Погачар вернулся после травмы, но в порту Монако его обыграл Майкл Мэтьюс"
+ },
+ "mc-60": {
+  "t": "Kanada wirbt um Monacos Wirtschaft: eine Billion Dollar Investitionen in fünf Jahren",
+  "p": [
+   "Am 18. November erklärte die kanadische Botschafterin in Frankreich und Monaco, Nathalie Drouin, im Hotel Novotel Monte-Carlo lokalen Unternehmern, dass Ottawa in den nächsten fünf Jahren Investitionen von 1 Billion kanadischen Dollar anziehen will. Organisiert hatte das Treffen die Handelskammer Monaco zusammen mit der Botschaft.",
+   "Kanada wird als Tor nach Nordamerika mit neuen Steuervorteilen präsentiert. Für Firmen aus Monaco wurden vier passende Nischen genannt: die «blaue» Meereswirtschaft, saubere Technologien, künstliche Intelligenz und Vermögensverwaltung — also genau das, wovon das Fürstentum lebt.",
+   "Anwälte von Dentons, Buchhalter und Banker von Desjardins gaben praktische Tipps: frühzeitig lokale Anwälte und Revisoren engagieren, gleich die passende Gesellschaftsform wählen, die kanadischen Bankvorschriften beachten und nicht am Startkapital sparen. Quebec gilt als bequemster Einstieg für Französischsprachige — das Recht dort ist aber bereits nordamerikanisch."
+  ],
+  "b": [
+   "Kanadas Ziel: 1 Billion CAD Investitionen in 5 Jahren",
+   "Nischen: Meer, Cleantech, KI, Vermögensverwaltung",
+   "Quebec als Tor für Französischsprachige"
+  ],
+  "pl": "Novotel Monte-Carlo, Monaco",
+  "src": "Канада зовёт бизнес из Монако: обещает триллион долларов инвестиций за пять лет"
+ },
+ "mc-59": {
+  "t": "MonacoPhil: 100 der seltensten Briefmarken der Welt aus den Sammlungen von Fürst Albert und König Charles III.",
+  "p": [
+   "Vom 3. bis 5. Dezember findet im One Monte-Carlo an der Place du Casino die MonacoPhil statt — die internationale Briefmarkenausstellung unter dem Patronat von Fürst Albert II. Der Eintritt ist frei, geöffnet von 10:00 bis 18:00 Uhr, am Samstag bis 17:00 Uhr. Diesmal sind alle drei Ausstellungen unter einem Dach.",
+   "Herzstück sind hundert der grössten philatelistischen Raritäten der Welt aus den Sammlungen von Fürst Albert II., dem britischen König Charles III. und privaten Sammlern. Dazu kommen fast 300 Rahmen zu Afrika südlich der Sahara und eine Auswahl zum 70. Hochzeitstag von Rainier III. und Grace Kelly im April 1956, darunter ein Bogen mit acht Hochzeitsmarken.",
+   "Monaco schliesst hier die Weltsaison ab: Es ist nach Dubai, Boston, Macau und London die fünfte und letzte Ausstellung 2026 mit einem Wettbewerb des Weltpostvereins. Geboten werden Händlerstände, Autogrammstunden und Live-Vorführungen des Markenstichs."
+  ],
+  "b": [
+   "3.–5. Dezember, One Monte-Carlo, Eintritt frei",
+   "100 Raritäten aus den Sammlungen von Albert II. und Charles III.",
+   "Marken zum 70. Hochzeitstag von Rainier und Grace"
+  ],
+  "w": "3.–5. Dezember",
+  "pl": "One Monte-Carlo, Place du Casino",
+  "src": "MonacoPhil: 100 редчайших марок мира из коллекций князя Альбера и короля Карла III"
  }
 }

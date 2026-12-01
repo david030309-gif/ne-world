@@ -304,22 +304,6 @@
   "pl": "Jean Médecin tram stop",
   "src": "Трамвай в Ницце: с 29 ноября по 3 декабря поздно вечером линии 2 и 3 доходят только до Маньяна"
  },
- "mc-29": {
-  "t": "BeKing: roads closed around the port of Monaco on Sunday",
-  "p": [
-   "On Sunday, 29 November, the Port Hercule hosts the sixth edition of the BeKing cycling event: professional criteriums, a Pro/Am race and a family programme. Watching is free, but the port area operates under special rules all day, news.mc reports.",
-   "From 6:00 to 20:00 the Quai des États-Unis, the Route de la Piscine and the Darse Sud are closed to traffic. On Boulevard Albert I the lanes are reserved for the race and emergency services from 6:00 to 18:30. The Quai Antoine I is one-way.",
-   "Parking on Boulevard Albert I is banned from 23:00 on Saturday, and along the Quai des États-Unis and the Darse Sud the ban lasts until Monday morning. Pedestrians are allowed into the event area only with authorisation.",
-   "Bus No. 1 from Monaco-Ville towards Saint-Roman will be diverted via Avenue d'Ostende. If you are travelling through the port, allow extra time."
-  ],
-  "b": [
-   "Bus 1 does not serve Kennedy and Auditorium Rainier III",
-   "Spélugues, Citronniers and Casino are served only by lines 5 and 6",
-   "Entry to BeKing is free"
-  ],
-  "pl": "Boulevard Albert I",
-  "src": "BeKing: в воскресенье в порту Монако перекрывают дороги"
- },
  "mc-32": {
   "t": "Monaco car owners: vehicle registration must be renewed by 31 December",
   "p": [
@@ -813,5 +797,81 @@
   ],
   "pl": "Promenade des Anglais",
   "src": "Голос, взявший на себя теракт 14 июля в Ницце, получил пожизненный срок в Ираке"
+ },
+ "mc-63": {
+  "t": "1 December strike: rally in Nice on Place Garibaldi at 10:00",
+  "p": [
+   "Today, Tuesday 1 December, France is holding a day of strikes and demonstrations. In Nice, the main gathering has been called by the CGT union of the Alpes-Maritimes for 10:00 on Place Garibaldi; as of Monday morning, the route of the march had not yet been announced.",
+   "The demands are bold: a 10% rise in all wages, an increase in the SMIC minimum wage to €2,200 gross a month, wages indexed to inflation, and more money for pensions and public services. Eight unions have separately called on civil servants to join — they want the base index, from which their salaries are calculated, to be unfrozen.",
+   "What it means for residents: as of Monday, no road closures and no disruption to Lignes d'Azur trams and buses had been announced in advance, nor any closures of CPAM health insurance offices. But it is worth allowing extra time around Garibaldi and the old town in the morning."
+  ],
+  "b": [
+   "Gathering at 10:00, Place Garibaldi",
+   "CGT demands +10% on wages and a €2,200 SMIC",
+   "No transport disruption announced in advance"
+  ],
+  "pl": "Place Garibaldi, Nice",
+  "src": "Забастовка 1 декабря: в Ницце митинг на площади Гарибальди в 10:00"
+ },
+ "mc-62": {
+  "t": "51 flats for Monegasques by the Odéon tower: construction announced, but completion only in 2031",
+  "p": [
+   "Monaco has launched the tender for one of its most delayed housing projects — Lirr-Natalie in the Annonciade district, next to the Tour Odéon skyscraper. The notice appeared in the Journal de Monaco on 27 November, right after the National Council removed two plots of land from the state's public domain.",
+   "On the site of two villas at 19 and 49 avenue de l'Annonciade, a 15-storey building will rise with 60 flats, shops, offices and six underground parking levels with 112 spaces, linked to the Odéon tower car park. 51 flats will go to Monegasque families in public housing, and 9 more to the former owners of Villa Natalie. A landscaped square and a mechanical lift between avenue de l'Annonciade and boulevard du Ténao will be added.",
+   "The project has been part of the national housing plan since 2019 and was originally due to be finished in 2023. The deadline is now the end of 2031: 50 months are set aside for the works, and the first contractor bids are expected by 30 March 2027. The cost has not yet been disclosed, and National Council members are already pressing the government not to miss the deadline."
+  ],
+  "b": [
+   "60 flats, 51 of them public housing for Monegasques",
+   "Eight years late: completion at the end of 2031",
+   "112 underground parking spaces"
+  ],
+  "pl": "Avenue de l'Annonciade, Monaco",
+  "src": "51 квартира для монегасков у башни Одеон: стройку объявили, но сдадут только в 2031-м"
+ },
+ "mc-61": {
+  "t": "Pogačar returns from injury, but Michael Matthews beats him in Monaco's port",
+  "p": [
+   "On Sunday 29 November, Australian Michael Matthews won the main race at the BeKing charity cycling event in Port Hercule. He attacked on the last of 30 laps and held off Tadej Pogačar, with Norway's Tobias Halland Johannessen third.",
+   "For Pogačar, who lives in Monaco, it was his first race since his crash in August and his withdrawal from the Vuelta. Matthews, incidentally, has never missed a BeKing. The women's race was won by Demi Vollering — less than a day after she received her second Vélo d'Or; local rider Tiffany Cromwell went clear with her in the finale.",
+   "In the afternoon, more than 150 children rode the same course alongside the pros — among them Mark Cavendish and Peter Sagan, both with their sons. This was the sixth BeKing: the idea came from Claudia Morandini and Matteo Trentin during the 2021 lockdown."
+  ],
+  "b": [
+   "Winner: Michael Matthews, Pogačar second",
+   "Women's race: Demi Vollering",
+   "150+ children rode with Cavendish and Sagan"
+  ],
+  "pl": "Port Hercule, Monaco",
+  "src": "Погачар вернулся после травмы, но в порту Монако его обыграл Майкл Мэтьюс"
+ },
+ "mc-60": {
+  "t": "Canada woos Monaco business, promising a trillion dollars of investment over five years",
+  "p": [
+   "On 18 November at the Novotel Monte-Carlo, Canada's ambassador to France and Monaco, Nathalie Drouin, told local entrepreneurs that Ottawa aims to attract CAD 1 trillion in investment over the next five years. The meeting was organised by the Monaco Chamber of Commerce together with the embassy.",
+   "Canada is being pitched as a gateway to North America with new tax incentives. Four suitable niches were named for Monaco companies: the ocean's blue economy, clean technology, artificial intelligence and wealth management — exactly what the Principality lives on.",
+   "Lawyers from Dentons, accountants and bankers from Desjardins gave practical advice: hire local lawyers and auditors early, choose the company structure from the outset, take Canadian banking rules into account and don't skimp on start-up capital. Quebec was named the easiest entry point for French speakers — though the law there is already North American."
+  ],
+  "b": [
+   "Canada's goal: CAD 1 trillion of investment in 5 years",
+   "Niches: ocean, clean tech, AI, wealth management",
+   "Quebec as the gateway for French speakers"
+  ],
+  "pl": "Novotel Monte-Carlo, Monaco",
+  "src": "Канада зовёт бизнес из Монако: обещает триллион долларов инвестиций за пять лет"
+ },
+ "mc-59": {
+  "t": "MonacoPhil: 100 of the world's rarest stamps from the collections of Prince Albert and King Charles III",
+  "p": [
+   "From 3 to 5 December, One Monte-Carlo on Place du Casino hosts MonacoPhil, the international stamp exhibition under the patronage of Prince Albert II. Admission is free, open from 10:00 to 18:00, until 17:00 on Saturday. This time all three exhibitions are under one roof.",
+   "The highlight is a hundred of the world's greatest philatelic rarities from the collections of Prince Albert II, Britain's King Charles III and private collectors. Separately, there are almost 300 frames on sub-Saharan Africa and a selection marking the 70th anniversary of the wedding of Rainier III and Grace Kelly in April 1956, including a sheet of eight wedding stamps.",
+   "Monaco closes the world season here: this is the fifth and last exhibition of 2026 with a Universal Postal Union competition, after Dubai, Boston, Macau and London. There will be dealers' stands, signing sessions and live stamp engraving."
+  ],
+  "b": [
+   "3–5 December, One Monte-Carlo, free admission",
+   "100 rarities from the collections of Albert II and Charles III",
+   "Stamps for the 70th anniversary of Rainier and Grace's wedding"
+  ],
+  "w": "3–5 December",
+  "pl": "One Monte-Carlo, Place du Casino",
+  "src": "MonacoPhil: 100 редчайших марок мира из коллекций князя Альбера и короля Карла III"
  }
 }
