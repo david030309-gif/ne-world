@@ -19,11 +19,11 @@ const R={
  ch:{id:'ch',name:'Ne Alpy',label:'Швейцария',iso:'756',coord:[8.23,46.8],tz:'Europe/Zurich',channel:'golosswiss',logo:'logo-ch.webp',
      home:'Швейцария',chips:['Главная','Швейцария','Транспорт','Экономика','Происшествия','Политика','Общество','Здоровье','Спорт','Мир','Афиша'],
      tag:'Новости Швейцарии на русском',in:'Швейцарии',title:'Ne Alpy — новости Швейцарии на русском',files:[['data/ch.json','ch'],['data/eho.json','eho']],
-     desc:'Новости Швейцарии на русском: транспорт, экономика, политика и жизнь в стране. Ne Alpy, t.me/golosswiss.'},
+     desc:'Новости Швейцарии на русском: транспорт, экономика, политика и жизнь в стране. Ne Alpy.'},
  uk:{id:'uk',name:'Ne Mayfair',label:'Лондон и Британия',iso:'826',coord:[-2.2,53.6],tz:'Europe/London',channel:'NeMyfair',logo:'logo-uk.webp',
      home:'Британия',chips:['Главная','Британия','Лондон','Главное за ночь','Транспорт','Экономика','Происшествия','Политика','Общество','Здоровье','Спорт','Мир','Афиша'],
      tag:'Новости Лондона и Британии на русском',in:'Британии',title:'Ne Mayfair — новости Лондона и Британии на русском',files:[['data/uk.json','uk']],
-     desc:'Новости Лондона и Британии на русском: метро, дороги, экономика и жизнь в стране. Ne Mayfair, t.me/NeMyfair.'},
+     desc:'Новости Лондона и Британии на русском: метро, дороги, экономика и жизнь в стране. Ne Mayfair.'},
  // Ne Lazurka: a site-only region (no Telegram channel). Its posts live in lazurka.json, written in Russian from local sources.
  mc:{id:'mc',name:'Ne Lazurka',label:'Монако и Ницца',iso:null,coord:[7.42,43.74],tz:'Europe/Monaco',channel:null,site:true,logo:'logo-mc-head.webp',
      about:'Монако и Ниццы',home:null,cities:['Монако','Ницца'],chips:['Главная','Монако','Ницца','Тусовки','Нетворкинг','Афиша','Спорт','Экономика','Общество','Транспорт','Происшествия'],
@@ -155,7 +155,7 @@ function applyRegion(){
  $('#logo').innerHTML=`<img src="${r.logo}" alt="" width="40" height="30"><span>${esc(r.name)}</span>`;
  $('#logo').href='#'+region;$('#logo').setAttribute('aria-label',r.name+' — главная');
  {let ic=document.querySelector('link[rel=icon]');if(ic)ic.href=r.logo}
- $('#foot').innerHTML=r.channel?`${esc(r.name)}: <a href="https://t.me/${r.channel}" target="_blank" rel="noopener">t.me/${r.channel}</a>`:`${esc(r.name)}: пишем своими словами, со ссылкой на источник`;
+ $('#foot').innerHTML=r.channel?`${esc(r.name)} · Alpine Media Group`:`${esc(r.name)}: пишем своими словами, со ссылкой на источник`;
 }
 /* tab title, description, canonical and share preview for the current view */
 function setMeta(title,desc,url,img){title=tr(title);desc=tr(desc);document.title=title;const m=(sel,attr,v)=>{const e=document.querySelector(sel);if(e&&v)e.setAttribute(attr,v)};
@@ -171,10 +171,10 @@ function renderPost(p,k){
  const rel=list.filter(x=>x!==p&&x.cat&&x.cat===p.cat).slice(0,3);
  const next=list[i+1]||list[0]!==p&&list[0];
  const url=pageURL(p),txt=p.title;
- const src=p.src?`<a class="src" href="${esc(p.src.url)}" target="_blank" rel="noopener">Источник: ${esc(p.src.name)} ↗</a>`:(p.tg?`<a class="src" href="${esc(p.tg)}" target="_blank" rel="noopener">${p.video?'Смотреть видео в Telegram ↗':'Читать в Telegram ↗'}</a>`:'');
+ const src=p.src?`<a class="src" href="${esc(p.src.url)}" target="_blank" rel="noopener">Источник: ${esc(p.src.name)} ↗</a>`:(p.tg&&k==='eho'?`<a class="src" href="${esc(p.tg)}" target="_blank" rel="noopener">${p.video?'Смотреть видео в Telegram ↗':'Читать в Telegram ↗'}</a>`:'');
  $('#post').innerHTML=`<a class="backl" href="${backTo[0]}">← ${backTo[1]}</a>
   ${kick(p,tz)}<h1 class="ah" tabindex="-1">${T(p.title)}</h1>
-  <p class="ameta">${when(p.date,tz,p.urgent)} · ${p.src?esc(p.src.name):(k==='eho'?'ehoschweiz':esc(r.name))}${!p.src&&p.views?' · '+views(p.views)+' '+pl(p.views,['просмотр','просмотра','просмотров']):''}</p>
+  <p class="ameta">${when(p.date,tz,p.urgent)} · ${p.src?esc(p.src.name):(k==='eho'?'ehoschweiz':esc(r.name))}${!p.src&&k==='eho'&&p.views?' · '+views(p.views)+' '+pl(p.views,['просмотр','просмотра','просмотров']):''}</p>
   ${p.img?`<figure class="afig"><img src="${esc(p.img)}" alt="" fetchpriority="high" decoding="async" width="1200" height="800">${p.credit?`<figcaption class="cred">Фото: <a href="${esc(p.credit.url)}" target="_blank" rel="noopener">${esc(p.credit.by)}</a>, ${esc(p.credit.lic)} · Wikimedia Commons</figcaption>`:''}</figure>`:''}
   <div class="body">${p.paras.map(x=>`<p>${nb(x)}</p>`).join('')}</div>
   <p class="asrc">${src}</p>
@@ -292,7 +292,6 @@ function renderMap(){if(region==='uk')return renderMapUK();if(region==='mc')retu
    ${M.groups.map(([k,name,items,more])=>`<h3>${name}</h3><div class="evl">${items.map(it=>`<button class="ev" ${it.ll?`data-ev="${it.i}"`:''}><span class="bd k-${k}">${esc(it.b)}</span><span><b>${esc(it.t)}</b><small>${esc(it.x)}</small></span>${it.u?`<em>${esc(it.u)}</em>`:''}</button>`).join('')}${more?`<p class="more2">${more} — <a href="${M.tg}">в Telegram</a></p>`:''}</div>`).join('')}
    <h3>Важно</h3><p>${M.note}</p>
    <p class="msrc">Источники: ${M.src}</p>
-   <a class="tg" href="${M.tg}">Открыть пост в Telegram ↗</a>
   </div></section>`;
  chLeaflet(M,evs);
 }
@@ -395,7 +394,7 @@ function renderMapUK(){
     ${F&&F.items.length?`<details class="fl"><summary>Где может подняться вода</summary>${F.items.map(x=>`<p><b>${esc(x.area)}</b> · ${esc(x.county)} · ${esc(x.label)}</p>`).join('')}</details>`:''}
    </section>
   </div>
-  <footer class="ukfoot"><b>ALPINE MEDIA GROUP</b><span>TfL · National Highways · Environment Agency · Met Office · обновляется каждые 5 минут</span><a href="https://t.me/NeMyfair">t.me/NeMyfair</a></footer>
+  <footer class="ukfoot"><b>ALPINE MEDIA GROUP</b><span>TfL · National Highways · Environment Agency · Met Office · обновляется каждые 5 минут</span></footer>
  </section>`;
  ukLeaflet(U);
  if(!U&&!renderMapUK.tried){renderMapUK.tried=1;loadUK().then(()=>{if(location.hash==='#uk-map')renderMapUK()})}
