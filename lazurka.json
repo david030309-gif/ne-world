@@ -17,7 +17,7 @@
     "CGT требует +10% к зарплатам и SMIC 2200 €",
     "Сбоев транспорта заранее не объявлено"
    ],
-   "img": null,
+   "img": "img/mc/mc-63.jpg",
    "src": {
     "name": "Nice Mag",
     "url": "https://www.nicemag.fr/article/8305/greve-du-1er-decembre-une-manifestation-prevue-a-nice"
@@ -31,7 +31,13 @@
     43.7008,
     7.2806
    ],
-   "place": "Площадь Гарибальди, Ницца"
+   "place": "Площадь Гарибальди, Ницца",
+   "credit": {
+    "by": "Myrabella",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nice_tramway_place_Garibaldi.jpg",
+    "file": "File:Nice tramway place Garibaldi.jpg"
+   }
   },
   {
    "id": "mc-62",
@@ -50,7 +56,7 @@
     "Опоздание на 8 лет: сдача в конце 2031",
     "112 мест в подземной парковке"
    ],
-   "img": null,
+   "img": "img/mc/mc-62.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/monaco-advances-major-housing-project-beside-the-tour-odeon-after-years-of-delays/"
@@ -64,7 +70,13 @@
     43.7456,
     7.4302
    ],
-   "place": "Авеню де л'Аннонсьяд, Монако"
+   "place": "Авеню де л'Аннонсьяд, Монако",
+   "credit": {
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vista_de_M%C3%B3naco,_2016-06-23,_DD_13.jpg",
+    "file": "File:Vista de Mónaco, 2016-06-23, DD 13.jpg"
+   }
   },
   {
    "id": "mc-61",
@@ -83,7 +95,7 @@
     "У женщин — Деми Воллеринг",
     "150+ детей проехали с Кавендишем и Саганом"
    ],
-   "img": null,
+   "img": "img/mc/mc-61.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/matthews-spoils-pogacars-comeback-at-beking-in-monaco/"
@@ -97,7 +109,13 @@
     43.7347,
     7.4222
    ],
-   "place": "Порт Эркюль, Монако"
+   "place": "Порт Эркюль, Монако",
+   "credit": {
+    "by": "Uhooep",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Port_Hercules,_Monaco.jpg",
+    "file": "File:Port Hercules, Monaco.jpg"
+   }
   },
   {
    "id": "mc-60",
@@ -116,7 +134,7 @@
     "Ниши: океан, чистые технологии, ИИ, управление капиталом",
     "Квебек — вход для франкоязычных"
    ],
-   "img": null,
+   "img": "img/mc/mc-60.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/canada-courts-monaco-businesses-with-cad-1-trillion-investment-push/"
@@ -130,7 +148,13 @@
     43.7395,
     7.423
    ],
-   "place": "Novotel Monte-Carlo, Монако"
+   "place": "Novotel Monte-Carlo, Монако",
+   "credit": {
+    "by": "Charles from Port Chester, New York",
+    "lic": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Residential_tower_on_Boulevard_Princesse_Charlotte,_Monaco_(53969354174).jpg",
+    "file": "File:Residential tower on Boulevard Princesse Charlotte, Monaco (53969354174).jpg"
+   }
   },
   {
    "id": "mc-59",
@@ -149,7 +173,7 @@
     "100 редкостей из коллекций Альбера II и Карла III",
     "Марки к 70-летию свадьбы Ренье и Грейс"
    ],
-   "img": null,
+   "img": "img/mc/mc-59.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/monacophil-brings-the-worlds-rarest-stamps-under-one-roof/"
@@ -166,7 +190,13 @@
    "place": "One Monte-Carlo, площадь Казино",
    "start": "2026-12-03T10:00:00+01:00",
    "end": "2026-12-05T17:00:00+01:00",
-   "when": "3–5 декабря"
+   "when": "3–5 декабря",
+   "credit": {
+    "by": "Matti Blume",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rallye_Monte_Carlo_Historique_2025,_Bad_Homburg_(P1032898).jpg",
+    "file": "File:Rallye Monte Carlo Historique 2025, Bad Homburg (P1032898).jpg"
+   }
   },
   {
    "id": "mc-58",
