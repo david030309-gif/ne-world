@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:12:29.882Z",
+ "updated": "2026-12-01T01:53:09.174Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,73 +8,13 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
-  "items": [
-   {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "погода",
-    "text": "Не ходит на части линии, погода",
-    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "windrush",
-    "name": "Windrush",
-    "bg": "#DC241F",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 5,
-    "status": "Частично закрыта",
-    "cause": "погода",
-    "text": "Частично закрыта, погода",
-    "reason": "WINDRUSH LINE: Monday 30 November, Tuesday 1, Wednesday 2 and Thursday 3 December, after 2215 each evening, no service between Sydenham and West Croydon. West Croydon trains will divert to and depart from Crystal Palace. Use local buses via any reasonable route or Southern Railway trains between Sydenham and Norwood Junction. Tickets will also be accepted on Southern Railway trains between Crystal Palace and East Croydon (via Norwood Junction), and on two Southern Railway rail replacement buses departing Norwood Junction at 2318 and 0013 for West Croydon via Selhurst (and onward to Sutton). Last through trains: Highbury & Islington to West Croydon 2147; West Croydon to Highbury & Islington 2246"
-   },
-   {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "сбой сигнализации",
-    "text": "Сильные задержки, сбой сигнализации",
-    "reason": "Jubilee Line: Severe delays due to an earlier signal failure at Southwark. London Buses, DLR, Southeastern, Elizabeth line, Mildmay line, C2C and Thameslink are accepting valid tickets."
-   },
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Central Line: Minor delays due to train cancellations."
-   }
-  ]
+  "total": 0,
+  "items": []
  },
  "roads": {
   "ok": true,
-  "total": 7,
+  "total": 6,
   "items": [
-   {
-    "badge": "A315",
-    "title": "Chiswick High Road (Hammersmith & Fulham,Hounslow)",
-    "text": "Авария, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.250693,
-     51.492916
-    ]
-   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -84,6 +24,17 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "A315",
+    "title": "Chiswick High Road (Hammersmith & Fulham,Hounslow)",
+    "text": "Авария, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.250693,
+     51.492916
     ]
    },
    {
