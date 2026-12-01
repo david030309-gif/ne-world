@@ -1,4 +1,19 @@
 {
+ "uk-221": {
+  "t": "Lebensmittel in Grossbritannien werden so schnell teurer wie seit acht Monaten nicht mehr",
+  "p": [
+   "Die Ladenpreise lagen im November 2,2% über dem Vorjahr, wie der britische Detailhandelsverband BRC mitteilte. Das ist der höchste Wert seit Februar 2024, im Oktober waren es 2,1%.",
+   "Am stärksten verteuerten sich Lebensmittel. Die Teuerung bei Nahrungsmitteln stieg von 2,9% auf 3,3%, frische Lebensmittel kosten 3,6% mehr. Grund sind eine schwache Ernte im Inland und teure Lieferungen, vor allem Obst und Gemüse werden teurer. Milch, Milchprodukte und Eier wurden dagegen billiger.",
+   "Non-Food-Artikel verteuern sich langsamer, nur um 1,6%, vor allem wegen Black-Friday-Rabatten auf Elektronik und Schmuck.",
+   "BRC-Chefin Helen Dickinson warnte, der Preisdruck nehme wieder zu und 2027 werde ein schwieriges Jahr für die Haushaltsbudgets."
+  ],
+  "b": [
+   "Die Ladenpreise lagen im November 2,2% über dem Vorjahr, wie der britische Detailhandelsverband BRC mitteilte.",
+   "Das ist der höchste Wert seit Februar 2024, im Oktober waren es 2,1%.",
+   "Am stärksten verteuerten sich Lebensmittel."
+  ],
+  "src": "Продукты в Британии дорожают быстрее всего за восемь месяцев"
+ },
  "uk-218": {
   "t": "Grossbritannien über Nacht, 30. November",
   "p": [
@@ -566,21 +581,6 @@
    "Zweiter Hauptinvestor ist Valor Equity Partners, in den Verwaltungsrat…"
   ],
   "src": "Британский производитель военных дронов, основанный украинцами, стоит уже £4,5 млрд"
- },
- "uk-174": {
-  "t": "Hypotheken in Grossbritannien werden ab 1. Dezember bei Barclays, Lloyds, Halifax und Nationwide teurer",
-  "p": [
-   "Die Banken geben den Entscheid der Bank of England vom 5. November an die Hypotheken weiter, als der Leitzins von 3,75% auf 4% stieg. Fast alle erhöhen ihre Zinsen um dieselben 0,25 Punkte. Laut Berechnung von MoneySavingExpert sind das rund 15 Pfund pro Monat je 100'000 Pfund Schulden.",
-   "Teurer werden Tracker und SVR, der Zins nach Ablauf der Festhypothek. Bei Barclays steigt der SVR von 5,74% auf 5,99%, bei Lloyds von 5,75% auf 6%, bei Halifax von 7,24% auf 7,49%, bei Nationwide von 6,49% auf 6,74%. Santander erhöht am 3. Dezember, Clydesdale am 16. November.",
-   "Wer einen festen Zins hat, ist bis zum Ende der Laufzeit nicht betroffen. NatWest und RBS haben ihren Entscheid noch nicht bekanntgegeben.",
-   "<b>Laut MSE liegen SVR derzeit meist bei 6 bis 7%, die besten Festhypotheken bei rund 5%, und neue Festhypotheken könnten sogar günstiger werden.</b>"
-  ],
-  "b": [
-   "Die Banken geben den Entscheid der Bank of England vom 5. November an die Hypotheken weiter, als der Leitzins…",
-   "Fast alle erhöhen ihre Zinsen um dieselben 0,25 Punkte",
-   "Laut Berechnung von MoneySavingExpert sind das rund 15 Pfund pro Monat je 100'000 Pfund Schulden"
-  ],
-  "src": "Ипотека в Британии дорожает с 1 декабря у Barclays, Lloyds, Halifax и Nationwide"
  },
  "uk-220": {
   "t": "Grossbritannien will Weiterverkauf von Tickets mit Aufschlag verbieten",

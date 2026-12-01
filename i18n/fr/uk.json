@@ -1,4 +1,19 @@
 {
+ "uk-221": {
+  "t": "Au Royaume-Uni, l'alimentation augmente au rythme le plus rapide depuis huit mois",
+  "p": [
+   "Les prix en magasin ont augmenté de 2,2% sur un an en novembre, selon la fédération britannique du commerce de détail BRC. C'est le niveau le plus élevé depuis février 2024 ; en octobre, la hausse était de 2,1%.",
+   "Ce sont les produits alimentaires qui ont le plus augmenté. L'inflation alimentaire est passée de 2,9% à 3,3%, et les produits frais renchérissent de 3,6%. En cause, une mauvaise récolte dans le pays et le coût élevé de la livraison ; les fruits et légumes sont les premiers concernés. Le lait, les produits laitiers et les œufs ont en revanche baissé.",
+   "Les produits non alimentaires augmentent plus lentement, de 1,6% seulement, surtout grâce aux remises du Black Friday sur l'électronique et les bijoux.",
+   "La directrice générale du BRC, Helen Dickinson, a averti que la pression sur les prix repart à la hausse et que 2027 sera une année difficile pour les budgets des ménages."
+  ],
+  "b": [
+   "Les prix en magasin ont augmenté de 2,2% sur un an en novembre, selon la fédération britannique du commerce de détail BRC.",
+   "C'est le niveau le plus élevé depuis février 2024 ; en octobre, la hausse était de 2,1%.",
+   "Ce sont les produits alimentaires qui ont le plus augmenté."
+  ],
+  "src": "Продукты в Британии дорожают быстрее всего за восемь месяцев"
+ },
  "uk-218": {
   "t": "La Grande-Bretagne cette nuit, 30 novembre",
   "p": [
@@ -566,21 +581,6 @@
    "Le deuxième investisseur principal est Valor Equity Partners, au conseil d'administration…"
   ],
   "src": "Британский производитель военных дронов, основанный украинцами, стоит уже £4,5 млрд"
- },
- "uk-174": {
-  "t": "Les prêts immobiliers renchérissent au Royaume-Uni dès le 1er décembre chez Barclays, Lloyds, Halifax et Nationwide",
-  "p": [
-   "Les banques répercutent sur les prêts immobiliers la décision de la Banque d'Angleterre du 5 novembre, qui a relevé son taux de 3,75% à 4%. Presque toutes augmentent leurs taux des mêmes 0,25 point. Selon le calcul de MoneySavingExpert, cela représente environ 15 livres par mois pour 100 000 livres de dette.",
-   "Les trackers et le SVR, le taux appliqué à la fin d'une période fixe, augmentent. Chez Barclays, le SVR passera de 5,74% à 5,99%, chez Lloyds de 5,75% à 6%, chez Halifax de 7,24% à 7,49%, chez Nationwide de 6,49% à 6,74%. Santander augmentera le 3 décembre, Clydesdale le 16 novembre.",
-   "Ceux qui ont un taux fixe ne sont pas concernés avant la fin de leur période fixe. NatWest et RBS n'ont pas encore annoncé leur décision.",
-   "<b>Selon MSE, les SVR se situent aujourd'hui généralement entre 6 et 7%, les meilleurs taux fixes autour de 5%, et les nouveaux taux fixes pourraient même baisser.</b>"
-  ],
-  "b": [
-   "Les banques répercutent sur les prêts immobiliers la décision de la Banque d'Angleterre du 5 novembre, qui a relevé…",
-   "Presque toutes augmentent leurs taux des mêmes 0,25 point",
-   "Selon le calcul de MoneySavingExpert, cela représente environ 15 livres par mois pour 100 000 livres de dette"
-  ],
-  "src": "Ипотека в Британии дорожает с 1 декабря у Barclays, Lloyds, Halifax и Nationwide"
  },
  "uk-220": {
   "t": "Le Royaume-Uni veut interdire la revente de billets avec majoration",

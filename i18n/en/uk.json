@@ -1,4 +1,19 @@
 {
+ "uk-221": {
+  "t": "Food prices in Britain rise at the fastest pace in eight months",
+  "p": [
+   "Shop prices in November were 2.2% higher than a year earlier, the British Retail Consortium (BRC) reported. That is the highest figure since February 2024; in October it was 2.1%.",
+   "Food rose the most. Food inflation climbed from 2.9% to 3.3%, and fresh food is up 3.6%. The causes are a weak domestic harvest and expensive delivery, with fruit and vegetables rising first. Milk, dairy products and eggs, by contrast, got cheaper.",
+   "Non-food goods are rising more slowly, by just 1.6%, mainly thanks to Black Friday discounts on electronics and jewellery.",
+   "BRC chief executive Helen Dickinson warned that price pressure is building again and that 2027 will be a difficult year for household budgets."
+  ],
+  "b": [
+   "Shop prices in November were 2.2% higher than a year earlier, the British Retail Consortium (BRC) reported.",
+   "That is the highest figure since February 2024; in October it was 2.1%.",
+   "Food rose the most."
+  ],
+  "src": "Продукты в Британии дорожают быстрее всего за восемь месяцев"
+ },
  "uk-218": {
   "t": "Britain overnight, 30 November",
   "p": [
@@ -566,21 +581,6 @@
    "The second lead investor is Valor Equity Partners, and to the board…"
   ],
   "src": "Британский производитель военных дронов, основанный украинцами, стоит уже £4,5 млрд"
- },
- "uk-174": {
-  "t": "Mortgages in Britain get dearer from 1 December at Barclays, Lloyds, Halifax and Nationwide",
-  "p": [
-   "Banks are passing on to mortgages the Bank of England's 5 November decision, when the rate rose from 3.75% to 4%. Almost all are raising their rates by the same 0.25 points. By MoneySavingExpert's calculation, that is about £15 a month for every £100,000 of debt.",
-   "Trackers and SVR, the rate after a fix ends, are going up. Barclays' SVR will rise from 5.74% to 5.99%, Lloyds' from 5.75% to 6%, Halifax's from 7.24% to 7.49%, Nationwide's from 6.49% to 6.74%. Santander will raise on 3 December, Clydesdale on 16 November.",
-   "Those on a fixed rate are not affected until their fix ends. NatWest and RBS have not yet announced a decision.",
-   "<b>According to MSE, SVRs are now usually 6 to 7%, the best fixes are around 5%, and new fixes may even get cheaper.</b>"
-  ],
-  "b": [
-   "Banks are passing on to mortgages the Bank of England's 5 November decision, when the rate…",
-   "Almost all are raising their rates by the same 0.25 points",
-   "By MoneySavingExpert's calculation, that is about £15 a month for every £100,000 of debt"
-  ],
-  "src": "Ипотека в Британии дорожает с 1 декабря у Barclays, Lloyds, Halifax и Nationwide"
  },
  "uk-220": {
   "t": "Britain moves to ban ticket resale at a mark-up",
