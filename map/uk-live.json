@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:24:04.566Z",
+ "updated": "2026-12-01T00:12:29.882Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 6,
+  "total": 4,
   "items": [
    {
     "id": "piccadilly",
@@ -57,36 +57,12 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "District Line: Minor delays between Ealing Broadway and Turnham Green eastbound only due to train cancellations. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Mildmay Line: Minor delays between Willesden Junction and Clapham Junction due to an earlier faulty train at Shepherd's Bush. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 7,
   "items": [
    {
     "badge": "A315",
