@@ -19,7 +19,7 @@
     "Ла-Колмиан по выходным и праздникам до 21 марта",
     "Бронь онлайн обязательна, закрывается в полдень накануне"
    ],
-   "img": null,
+   "img": "img/mc/mc-64.jpg",
    "src": {
     "name": "Nice Mag",
     "url": "https://www.nicemag.fr/article/8308/depuis-nice-il-sera-bientot-possible-d-aller-skier-en-bus-pour-14-euros"
@@ -35,7 +35,13 @@
     7.262
    ],
    "place": "Ницца",
-   "pic": "Ницца"
+   "pic": "Ницца",
+   "credit": {
+    "by": "Cayambe",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_Nice_Dec_2008_a.jpg",
+    "file": "File:Ferris wheel Nice Dec 2008 a.jpg"
+   }
   },
   {
    "id": "mc-63",
