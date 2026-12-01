@@ -171,7 +171,7 @@ function renderPost(p,k){
  const rel=list.filter(x=>x!==p&&x.cat&&x.cat===p.cat).slice(0,3);
  const next=list[i+1]||list[0]!==p&&list[0];
  const url=pageURL(p),txt=p.title;
- const src=p.src?`<a class="src" href="${esc(p.src.url)}" target="_blank" rel="noopener">Источник: ${esc(p.src.name)} ↗</a>`:`<a class="src" href="${esc(p.tg)}" target="_blank" rel="noopener">${p.video?'Смотреть видео в Telegram ↗':'Читать в Telegram ↗'}</a>`;
+ const src=p.src?`<a class="src" href="${esc(p.src.url)}" target="_blank" rel="noopener">Источник: ${esc(p.src.name)} ↗</a>`:(p.tg?`<a class="src" href="${esc(p.tg)}" target="_blank" rel="noopener">${p.video?'Смотреть видео в Telegram ↗':'Читать в Telegram ↗'}</a>`:'');
  $('#post').innerHTML=`<a class="backl" href="${backTo[0]}">← ${backTo[1]}</a>
   ${kick(p,tz)}<h1 class="ah" tabindex="-1">${T(p.title)}</h1>
   <p class="ameta">${when(p.date,tz,p.urgent)} · ${p.src?esc(p.src.name):(k==='eho'?'ehoschweiz':esc(r.name))}${!p.src&&p.views?' · '+views(p.views)+' '+pl(p.views,['просмотр','просмотра','просмотров']):''}</p>

@@ -25,7 +25,7 @@ function page(key, p, m) {
   const title = plain(p.title), desc = plain((p.bullets || []).find(b => !/…$/.test(b)) || p.paras?.[0] || '').slice(0, 180);
   const img = p.img && !String(p.img).startsWith('data:') && !/^https?:/.test(p.img) ? BASE + p.img : p.img && /^https?:/.test(p.img) ? p.img : BASE + 'og.jpg';
   const back = m.back || key, backText = m.backText || `Все новости ${m.in}`;
-  const src = p.src ? `<a class="src" href="${esc(p.src.url)}" rel="noopener">Источник: ${esc(p.src.name)} ↗</a>` : `<a class="src" href="${esc(p.tg)}" rel="noopener">Читать в Telegram ↗</a>`;
+  const src = p.src ? `<a class="src" href="${esc(p.src.url)}" rel="noopener">Источник: ${esc(p.src.name)} ↗</a>` : (p.tg ? `<a class="src" href="${esc(p.tg)}" rel="noopener">Читать в Telegram ↗</a>` : '');
   return `<!DOCTYPE html>
 <html lang="ru" data-r="${m.acc || key}">
 <head>

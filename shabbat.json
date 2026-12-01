@@ -184,7 +184,7 @@
   },
   {
    "views": 0,
-   "img": "img/il/il-10.jpg",
+   "img": null,
    "digest": false,
    "london": false,
    "urgent": false,
@@ -208,23 +208,16 @@
     "name": "Globes",
     "url": "https://en.globes.co.il/en/article-gasoline-prices-to-fall-monday-night-despite-end-of-excise-subsidy-1001565372"
    },
-   "pic": "Israel gas station",
    "geo": [
     32.0853,
     34.7818
    ],
    "place": "Вся страна",
-   "tg": "https://en.globes.co.il/en/article-gasoline-prices-to-fall-monday-night-despite-end-of-excise-subsidy-1001565372",
-   "credit": {
-    "by": "IDF Spokesperson's Unit photographer",
-    "lic": "CC BY-SA 3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Eli_gas_station_shooting_attack_(2024)_05.jpg",
-    "file": "File:Eli gas station shooting attack (2024) 05.jpg"
-   }
+   "tg": "https://en.globes.co.il/en/article-gasoline-prices-to-fall-monday-night-despite-end-of-excise-subsidy-1001565372"
   },
   {
    "views": 0,
-   "img": "img/il/il-11.jpg",
+   "img": null,
    "digest": false,
    "london": false,
    "urgent": false,
@@ -248,19 +241,12 @@
     "name": "ISRAland",
     "url": "https://www.isra.com/news/283126"
    },
-   "pic": "car inspection station",
    "geo": [
     32.0853,
     34.7818
    ],
    "place": "Вся страна",
-   "tg": "https://www.isra.com/news/283126",
-   "credit": {
-    "by": "Superfast1111",
-    "lic": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Karmali_Station_-_Inspection_Car_at_Karmali_Station.jpg",
-    "file": "File:Karmali Station - Inspection Car at Karmali Station.jpg"
-   }
+   "tg": "https://www.isra.com/news/283126"
   },
   {
    "views": 0,
