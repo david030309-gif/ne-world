@@ -1,4 +1,48 @@
 {
+ "il-21": {
+  "t": "Des averses mercredi font craindre des inondations sur la côte et des crues près de la mer Morte",
+  "p": [
+   "Mercredi, des pluies intermittentes, des orages et des vents forts sont attendus sur la majeure partie du pays. Les villes côtières et les contreforts de Judée risquent des inondations, rapportent Ynet et le Times of Israel, citant le service météorologique.",
+   "Le risque de débordement est particulièrement élevé pour les rivières Alexander, Yarkon, Ayalon, Sorek, Lakhish et Shikma. Jeudi, la pluie continuera dans le nord et le centre, avec de la neige sur le mont Hermon. Vendredi, la pluie et les orages atteindront le nord du Néguev.",
+   "Selon les prévisions de la société Meteo-Tech, il pourrait tomber de 100 à 150 mm à Tel-Aviv et à Haïfa, et de 60 à 100 mm à Jérusalem. Les intempéries pourraient se prolonger jusqu'au week-end et au-delà, mais les prévisions pour la semaine prochaine restent très incertaines."
+  ],
+  "b": [
+   "Des inondations sont possibles dans la plaine côtière dès le petit matin mercredi",
+   "Des crues menacent les lits des oueds dans le désert de Judée et près de la mer Morte",
+   "D'ici samedi, de nombreuses régions pourraient recevoir de 150 à 200 mm de pluie"
+  ],
+  "src": "Ливни в среду грозят подтоплениями на побережье и паводками у Мёртвого моря"
+ },
+ "il-20": {
+  "t": "Le gel des tranches d'impôt réduira encore les salaires nets en 2027",
+  "p": [
+   "Normalement, les tranches d'impôt et les points de crédit d'impôt (nekoudot zikouy) sont relevés en fonction de l'indice des prix à la consommation. Sans cela, une augmentation qui ne fait que compenser l'inflation est plus lourdement imposée. Globes parle d'un impôt caché.",
+   "Selon les calculs de l'avocat fiscaliste Itaï Bracha, en tenant compte de la hausse des cotisations d'assurance maladie, le coût annuel va de 910 ₪ pour un salaire de 10 000 ₪ par mois à environ 11 800 ₪ pour un salaire de 100 000 ₪.",
+   "Sur les trois années, d'après les calculs du même article, une personne gagnant 15 000 ₪ perd environ 4860 ₪, et une personne gagnant 20 000 ₪ environ 8530 ₪. L'élargissement des tranches à 20% et 31% adopté pour 2026 n'annule pas le gel de l'indexation."
+  ],
+  "b": [
+   "Le gel prévu par le budget 2025 couvre 2025, 2026 et 2027",
+   "Pour un salaire de 15 000 ₪ par mois, la perte en 2027 est d'environ 1560 ₪",
+   "Pour un salaire de 20 000 ₪ par mois, la perte en 2027 est d'environ 2980 ₪",
+   "L'indexation reviendra en 2028, mais le manque à gagner ne sera pas compensé"
+  ],
+  "src": "Заморозка налоговых ступеней в 2027 году снова уменьшит зарплаты на руки"
+ },
+ "il-19": {
+  "t": "Air Canada revient en Israël : des vols directs relient à nouveau Ben Gourion à Toronto",
+  "p": [
+   "La compagnie avait suspendu ses vols en mars en raison du conflit avec l'Iran. En août, elle parlait d'un retour pas avant janvier 2027, mais en septembre elle a avancé la date à fin novembre, écrit CTech.",
+   "Les avions décollent de Toronto la nuit et d'Israël en journée. À bord : classe économique, économique premium et classe affaires.",
+   "Le prix moyen d'un billet aller-retour en classe économique pour décembre est environ 30% plus élevé que l'an dernier. Ce calcul du site lastminute.co.il a été publié début novembre, les prix actuels peuvent être différents."
+  ],
+  "b": [
+   "Quatre vols par semaine toute l'année en Boeing 787-9",
+   "C'est la seule compagnie aérienne proposant des vols directs entre Israël et le Canada",
+   "Un billet aller-retour en décembre coûte en moyenne 1155 dollars, contre 890 il y a un an"
+  ],
+  "pl": "Aéroport Ben Gourion",
+  "src": "Air Canada вернулась в Израиль, из Бен-Гуриона снова летают прямо в Торонто"
+ },
  "il-7": {
   "t": "Ligne verte du tramway : le tronçon jusqu'à Gilo pourrait ouvrir en décembre",
   "p": [

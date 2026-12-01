@@ -1,4 +1,48 @@
 {
+ "il-21": {
+  "t": "Wednesday downpours threaten flooding on the coast and flash floods near the Dead Sea",
+  "p": [
+   "On-and-off rain, thunderstorms and strong winds are expected across most of the country on Wednesday. Coastal cities and the Judean foothills are at risk of flooding, Ynet and the Times of Israel report, citing the Meteorological Service.",
+   "The risk is especially high that the Alexander, Yarkon, Ayalon, Sorek, Lachish and Shikma streams will overflow. On Thursday the rain will continue in the north and centre, with snow on Mount Hermon. On Friday rain and thunderstorms will reach the northern Negev.",
+   "According to a forecast by Meteo-Tech, Tel Aviv and Haifa could get 100 to 150 mm of rain and Jerusalem 60 to 100 mm. The bad weather may drag on into the weekend and beyond, but the forecast for next week is still highly uncertain."
+  ],
+  "b": [
+   "Flooding is possible on the coastal plain by early Wednesday morning",
+   "Flash floods threaten streambeds in the Judean Desert and near the Dead Sea",
+   "By Saturday many areas could see 150 to 200 mm of rain"
+  ],
+  "src": "Ливни в среду грозят подтоплениями на побережье и паводками у Мёртвого моря"
+ },
+ "il-20": {
+  "t": "Frozen tax brackets will cut take-home pay again in 2027",
+  "p": [
+   "Tax brackets and tax credit points (nekudot zikui) are normally raised in line with the consumer price index. Without that, a raise that merely covers inflation is taxed more heavily. Globes calls this a hidden tax.",
+   "Tax lawyer Itai Bracha calculated that, together with higher health insurance contributions, the annual hit ranges from ₪910 on a salary of ₪10,000 a month to about ₪11,800 on a salary of ₪100,000.",
+   "Over all three years, according to calculations in the same article, someone earning ₪15,000 loses about ₪4,860, and someone earning ₪20,000 about ₪8,530. The widening of the 20% and 31% brackets adopted for 2026 does not cancel the indexation freeze."
+  ],
+  "b": [
+   "The freeze under the 2025 budget covers 2025, 2026 and 2027",
+   "On a salary of ₪15,000 a month the loss in 2027 is about ₪1,560",
+   "On a salary of ₪20,000 a month the loss in 2027 is about ₪2,980",
+   "Indexation returns in 2028, but what was missed will not be compensated"
+  ],
+  "src": "Заморозка налоговых ступеней в 2027 году снова уменьшит зарплаты на руки"
+ },
+ "il-19": {
+  "t": "Air Canada is back in Israel, with direct flights from Ben Gurion to Toronto again",
+  "p": [
+   "The airline suspended flights in March amid the conflict with Iran. In August it said it would not return before January 2027, but in September it brought the date forward to the end of November, CTech reports.",
+   "Planes leave Toronto at night and Israel during the day. On board there are economy, premium economy and business class.",
+   "The average price of a return economy ticket for December is about 30% higher than last year. That figure comes from lastminute.co.il and was published in early November, so current prices may differ."
+  ],
+  "b": [
+   "Four flights a week all year round on the Boeing 787-9",
+   "It is the only airline flying direct between Israel and Canada",
+   "A return ticket in December costs 1155 dollars on average, compared with 890 a year ago"
+  ],
+  "pl": "Ben Gurion Airport",
+  "src": "Air Canada вернулась в Израиль, из Бен-Гуриона снова летают прямо в Торонто"
+ },
  "il-7": {
   "t": "Green Line light rail: the section to Gilo may open in December",
   "p": [

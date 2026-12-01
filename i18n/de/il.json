@@ -1,4 +1,48 @@
 {
+ "il-21": {
+  "t": "Starkregen am Mittwoch: Überschwemmungen an der Küste und Sturzfluten am Toten Meer drohen",
+  "p": [
+   "Für Mittwoch werden im grössten Teil des Landes zeitweise Regen, Gewitter und starker Wind erwartet. Küstenstädten und den judäischen Vorbergen drohen Überschwemmungen. Das berichten Ynet und die Times of Israel unter Berufung auf den Wetterdienst.",
+   "Besonders hoch ist die Gefahr, dass die Flüsse Alexander, Jarkon, Ajalon, Sorek, Lachisch und Schikma über die Ufer treten. Am Donnerstag regnet es im Norden und im Zentrum weiter, auf dem Hermon fällt Schnee. Am Freitag erreichen Regen und Gewitter den nördlichen Negev.",
+   "Laut einer Prognose der Firma Meteo-Tech könnten in Tel Aviv und Haifa 100 bis 150 mm fallen, in Jerusalem 60 bis 100 mm. Das Unwetter kann sich bis ins Wochenende und darüber hinaus hinziehen, die Prognose für nächste Woche ist aber noch sehr unsicher."
+  ],
+  "b": [
+   "Bis zum frühen Mittwochmorgen sind Überschwemmungen in der Küstenebene möglich",
+   "Sturzfluten bedrohen die Wadis in der Judäischen Wüste und am Toten Meer",
+   "Bis Samstag könnten in vielen Gegenden 150 bis 200 mm Niederschlag zusammenkommen"
+  ],
+  "src": "Ливни в среду грозят подтоплениями на побережье и паводками у Мёртвого моря"
+ },
+ "il-20": {
+  "t": "Eingefrorene Steuerstufen schmälern 2027 erneut den Nettolohn",
+  "p": [
+   "Normalerweise werden die Steuerstufen und die Steuergutschriftpunkte (Nekudot Sikui) dem Konsumentenpreisindex angepasst. Ohne diese Anpassung wird eine Lohnerhöhung, die nur die Teuerung ausgleicht, stärker besteuert. Globes nennt das eine versteckte Steuer.",
+   "Der Steueranwalt Itai Bracha hat berechnet, dass die jährliche Mehrbelastung zusammen mit den steigenden Krankenversicherungsbeiträgen zwischen 910 ₪ bei einem Monatslohn von 10 000 ₪ und rund 11 800 ₪ bei einem Lohn von 100 000 ₪ liegt.",
+   "Über alle drei Jahre verliert laut den Berechnungen im selben Artikel jemand mit einem Lohn von 15 000 ₪ etwa 4860 ₪, mit 20 000 ₪ etwa 8530 ₪. Die für 2026 beschlossene Ausweitung der Stufen von 20% und 31% hebt das Einfrieren der Indexierung nicht auf."
+  ],
+  "b": [
+   "Das Einfrieren gemäss Budget 2025 gilt für die Jahre 2025, 2026 und 2027",
+   "Bei einem Monatslohn von 15 000 ₪ beträgt der Verlust 2027 etwa 1560 ₪",
+   "Bei einem Monatslohn von 20 000 ₪ beträgt der Verlust 2027 etwa 2980 ₪",
+   "Die Indexierung kehrt 2028 zurück, das Versäumte wird aber nicht ausgeglichen"
+  ],
+  "src": "Заморозка налоговых ступеней в 2027 году снова уменьшит зарплаты на руки"
+ },
+ "il-19": {
+  "t": "Air Canada ist zurück in Israel: Ab Ben Gurion gibt es wieder Direktflüge nach Toronto",
+  "p": [
+   "Die Airline hatte die Flüge im März wegen des Konflikts mit Iran ausgesetzt. Im August hiess es noch, sie kehre nicht vor Januar 2027 zurück, im September zog sie den Termin auf Ende November vor, schreibt CTech.",
+   "Ab Toronto starten die Maschinen nachts, ab Israel tagsüber. An Bord gibt es Economy, Premium Economy und Business Class.",
+   "Der Durchschnittspreis für ein Economy-Ticket hin und zurück im Dezember liegt rund 30% über dem Vorjahr. Diese Berechnung der Website lastminute.co.il wurde Anfang November veröffentlicht, die aktuellen Preise können abweichen."
+  ],
+  "b": [
+   "Vier Flüge pro Woche ganzjährig mit der Boeing 787-9",
+   "Es ist die einzige Airline mit Direktflügen zwischen Israel und Kanada",
+   "Ein Ticket hin und zurück kostet im Dezember im Schnitt 1155 Dollar, vor einem Jahr 890"
+  ],
+  "pl": "Flughafen Ben Gurion",
+  "src": "Air Canada вернулась в Израиль, из Бен-Гуриона снова летают прямо в Торонто"
+ },
  "il-7": {
   "t": "Grüne Tramlinie: Abschnitt bis Gilo könnte im Dezember öffnen",
   "p": [
