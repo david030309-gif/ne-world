@@ -567,21 +567,6 @@
   ],
   "src": "Ваучеры Tesco Clubcard на 15 миллионов фунтов сгорят 30 ноября"
  },
- "uk-175": {
-  "t": "Von Ukrainern gegründeter britischer Hersteller von Militärdrohnen ist bereits 4,5 Mrd. Pfund wert",
-  "p": [
-   "Das Londoner Unternehmen UForce hat über 500 Mio. Pfund an Investitionen eingeworben und wird nun mit 4,5 Mrd. Pfund bewertet, schreibt der Guardian. Es baut Drohnen für Land, Luft und Wasser, die im Krieg in der Ukraine breit eingesetzt werden.",
-   "113 Mio. Pfund investierte der staatliche National Wealth Fund. Zweiter Hauptinvestor ist Valor Equity Partners, in den Verwaltungsrat zieht der ehemalige NATO-Oberbefehlshaber in Europa Christopher Cavoli ein. Dort sitzt bereits der frühere Verteidigungsminister Ben Wallace.",
-   "Gründer und Chef des Unternehmens Oleg Roginsky ist in Dnipro aufgewachsen. Laut Vereinbarung werden über 70% jedes in Grossbritannien gebauten Bootes von britischen Zulieferern hergestellt.",
-   "<b>Verteidigungsminister Wes Streeting sagte, Grossbritannien sei vom Ausbilden der Ukraine dazu übergegangen, von ihr zu lernen. Am Donnerstag steuerte er selbst aus der Ferne eine MV7-Seedrohne vor der Küste Portugals, 1500 Meilen entfernt.</b>"
-  ],
-  "b": [
-   "Das Londoner Unternehmen UForce hat über 500 Mio. Pfund an Investitionen eingeworben und wird nun…",
-   "Es baut Drohnen für Land, Luft und Wasser, die im Krieg in der Ukraine breit…",
-   "Zweiter Hauptinvestor ist Valor Equity Partners, in den Verwaltungsrat…"
-  ],
-  "src": "Британский производитель военных дронов, основанный украинцами, стоит уже £4,5 млрд"
- },
  "uk-220": {
   "t": "Grossbritannien will Weiterverkauf von Tickets mit Aufschlag verbieten",
   "p": [
@@ -596,5 +581,20 @@
    "Die Regel gilt für alle Plattformen, auch für Facebook-Gruppen."
   ],
   "src": "В Британии хотят запретить перепродажу билетов с наценкой"
+ },
+ "uk-222": {
+  "t": "Michael Caine, zweifacher Oscar-Preisträger und unvergesslicher Butler Alfred aus der Batman-Trilogie, ist mit 93 Jahren gestorben",
+  "p": [
+   "Sir Michael Caine ist heute Morgen zu Hause im Kreis seiner Familie gestorben. «Mit grosser Trauer teilen wir mit, dass Sir Michael Caine heute Morgen friedlich von uns gegangen ist – so, wie er es sich gewünscht hatte», heisst es in einer Erklärung der Angehörigen gegenüber Deadline. Die Todesursache wurde nicht genannt.",
+   "In seiner Karriere gewann er zweimal den Oscar als bester Nebendarsteller – für «Hannah und ihre Schwestern» und «Gottes Werk und Teufels Beitrag» –, und im Jahr 2000 schlug ihn Königin Elizabeth II. zum Ritter. In Erinnerung bleibt er als Butler Alfred in Christopher Nolans Batman-Trilogie sowie mit «Inception», «Interstellar» und den Klassikern der 1960er-Jahre «Charlie staubt Millionen ab» und «Zulu».",
+   "Nolan erinnert sich an seine Gelassenheit und Konzentration am Set; seine letzte Arbeit war die Sprecherrolle in einem Kurzfilm über Dünkirchen, der im August erschien. Eine Rolle in «Oppenheimer» lehnte er ab – er sagte Nolan, er habe «genug».",
+   "«Er wird für immer mein Alfred bleiben», schrieb ein Fan kurz nach der Nachricht in den sozialen Medien."
+  ],
+  "b": [
+   "Sir Michael Caine ist heute Morgen zu Hause im Kreis seiner Familie gestorben.",
+   "Die Todesursache wurde nicht genannt.",
+   "Eine Rolle in «Oppenheimer» lehnte er ab – er sagte Nolan, er habe «genug»."
+  ],
+  "src": "Актёр Майкл Кейн, дважды оскароносный и бессменный дворецкий Альфред из трилогии о Бэтмене, умер в 93 года"
  }
 }

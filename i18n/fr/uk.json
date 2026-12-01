@@ -567,21 +567,6 @@
   ],
   "src": "Ваучеры Tesco Clubcard на 15 миллионов фунтов сгорят 30 ноября"
  },
- "uk-175": {
-  "t": "Un fabricant britannique de drones militaires fondé par des Ukrainiens vaut déjà 4,5 milliards de livres",
-  "p": [
-   "L'entreprise londonienne UForce a levé plus de 500 millions de livres et est désormais valorisée à 4,5 milliards, écrit le Guardian. Elle fabrique des drones terrestres, aériens et maritimes, largement utilisés dans la guerre en Ukraine.",
-   "Le fonds public National Wealth Fund a investi 113 millions de livres. Le deuxième investisseur principal est Valor Equity Partners, et l'ancien commandant suprême des forces alliées de l'OTAN en Europe Christopher Cavoli rejoindra le conseil d'administration. L'ancien ministre de la Défense Ben Wallace y siège déjà.",
-   "Le fondateur et dirigeant de l'entreprise, Oleg Roginsky, a grandi à Dnipro. Selon les termes de l'accord, plus de 70% de chaque bateau assemblé au Royaume-Uni seront produits par des fournisseurs britanniques.",
-   "<b>Le ministre de la Défense Wes Streeting a déclaré que le Royaume-Uni était passé de la formation de l'Ukraine à l'apprentissage auprès d'elle. Jeudi, il a lui-même piloté à distance un drone maritime MV7 au large du Portugal, à 1500 miles.</b>"
-  ],
-  "b": [
-   "L'entreprise londonienne UForce a levé plus de 500 millions de livres et est désormais…",
-   "Elle fabrique des drones terrestres, aériens et maritimes, largement utilisés dans la guerre en…",
-   "Le deuxième investisseur principal est Valor Equity Partners, au conseil d'administration…"
-  ],
-  "src": "Британский производитель военных дронов, основанный украинцами, стоит уже £4,5 млрд"
- },
  "uk-220": {
   "t": "Le Royaume-Uni veut interdire la revente de billets avec majoration",
   "p": [
@@ -596,5 +581,20 @@
    "La règle s'appliquera à toutes les plateformes, y compris les groupes Facebook."
   ],
   "src": "В Британии хотят запретить перепродажу билетов с наценкой"
+ },
+ "uk-222": {
+  "t": "Michael Caine, double lauréat de l’Oscar et inoubliable majordome Alfred de la trilogie Batman, est mort à 93 ans",
+  "p": [
+   "Sir Michael Caine est décédé ce matin chez lui, entouré de sa famille. « C’est avec une profonde tristesse que nous annonçons que Sir Michael Caine s’est éteint paisiblement ce matin, comme il le souhaitait », indique un communiqué de ses proches transmis à Deadline. La cause du décès n’a pas été précisée.",
+   "Au cours de sa carrière, il a remporté à deux reprises l’Oscar du meilleur acteur dans un second rôle, pour « Hannah et ses sœurs » et « L’Œuvre de Dieu, la part du Diable », et en 2000 la reine Elizabeth II l’a fait chevalier. On se souvient de lui dans le rôle du majordome Alfred dans la trilogie Batman de Christopher Nolan, ainsi que dans « Inception », « Interstellar » et les classiques des années 1960 « L’or se barre » et « Zoulou ».",
+   "Nolan se souvient de son calme et de sa concentration sur le plateau ; son dernier travail a été la narration d’un court métrage sur Dunkerque, sorti en août. Il avait refusé un rôle dans « Oppenheimer », expliquant à Nolan qu’il en avait « assez ».",
+   "« Il restera pour toujours mon Alfred », a écrit un fan sur les réseaux sociaux peu après l’annonce."
+  ],
+  "b": [
+   "Sir Michael Caine est décédé ce matin chez lui, entouré de sa famille.",
+   "La cause du décès n’a pas été précisée.",
+   "Il avait refusé un rôle dans « Oppenheimer », expliquant à Nolan qu’il en avait « assez »."
+  ],
+  "src": "Актёр Майкл Кейн, дважды оскароносный и бессменный дворецкий Альфред из трилогии о Бэтмене, умер в 93 года"
  }
 }
