@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:37:47.823Z",
+ "updated": "2026-12-01T14:49:25.775Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -11,6 +11,18 @@
   "total": 3,
   "items": [
    {
+    "id": "lioness",
+    "name": "Lioness",
+    "bg": "#FAA61A",
+    "fg": "#111",
+    "mode": "overground",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "погода",
+    "text": "Не ходит на части линии, погода",
+    "reason": "Lioness Line: No service between Watford Junction and Harrow & Wealdstone due to a vehicle hitting a bridge in the Bushey area. GOOD SERVICE on the rest of the line."
+   },
+   {
     "id": "piccadilly",
     "name": "Piccadilly",
     "bg": "#003688",
@@ -21,18 +33,6 @@
     "cause": "погода",
     "text": "Не ходит на части линии, погода",
     "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "circle",
-    "name": "Circle",
-    "bg": "#FFD300",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "Circle Line: Minor delays to an earlier trespasser on the track in the Westbourne Park area."
    },
    {
     "id": "northern",
@@ -50,50 +50,39 @@
  },
  "roads": {
   "ok": true,
-  "total": 11,
+  "total": 13,
   "items": [
    {
-    "badge": "A40",
-    "title": "Western Avenue (Hillingdon)",
-    "text": "Повреждение покрытия, дорога частично перекрыта",
+    "badge": "A406",
+    "title": "North Circular Road (Barnet)",
+    "text": "Emergency service incidents, дорога частично перекрыта",
     "severity": "Serious",
     "rank": 6,
     "ll": [
-     -0.42061,
-     51.548741
-    ]
-   },
-   {
-    "badge": "A217",
-    "title": "Wandsworth Bridge (Hammersmith & Fulham,Wandsworth)",
-    "text": "Авария",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.186879,
-     51.46376
-    ]
-   },
-   {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.214323,
-     51.465613
+     -0.205319,
+     51.588711
     ]
    },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
+    "severity": "Serious",
+    "rank": 6,
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "A10",
+    "title": "High Road (Haringey)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.069846,
+     51.592598
     ]
    },
    {
@@ -117,15 +106,26 @@
      -0.15332,
      51.504823
     ]
+   },
+   {
+    "badge": "A1010",
+    "title": "High Road (Enfield,Haringey)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.068175,
+     51.605584
+    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 34,
+  "total": 35,
   "severe": 0,
   "warnings": 3,
-  "alerts": 31,
+  "alerts": 32,
   "items": [
    {
     "level": 2,
@@ -367,6 +367,17 @@
     "ll": [
      -3.81669,
      50.36763
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Somerset Frome area",
+    "county": "Bath and North East Somerset, Somerset, Wiltshire",
+    "river": "Somerset Frome, River Mells, Whatley Brook, Nunney Brook",
+    "ll": [
+     -2.3479,
+     51.24009
     ]
    },
    {
