@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:49:25.775Z",
+ "updated": "2026-12-01T16:39:20.351Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -11,18 +11,6 @@
   "total": 3,
   "items": [
    {
-    "id": "lioness",
-    "name": "Lioness",
-    "bg": "#FAA61A",
-    "fg": "#111",
-    "mode": "overground",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "погода",
-    "text": "Не ходит на части линии, погода",
-    "reason": "Lioness Line: No service between Watford Junction and Harrow & Wealdstone due to a vehicle hitting a bridge in the Bushey area. GOOD SERVICE on the rest of the line."
-   },
-   {
     "id": "piccadilly",
     "name": "Piccadilly",
     "bg": "#003688",
@@ -33,6 +21,18 @@
     "cause": "погода",
     "text": "Не ходит на части линии, погода",
     "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "northern",
@@ -50,17 +50,17 @@
  },
  "roads": {
   "ok": true,
-  "total": 13,
+  "total": 12,
   "items": [
    {
     "badge": "A406",
     "title": "North Circular Road (Barnet)",
     "text": "Emergency service incidents, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
+    "severity": "Severe",
+    "rank": 8,
     "ll": [
-     -0.205319,
-     51.588711
+     -0.209617,
+     51.586237
     ]
    },
    {
@@ -108,14 +108,14 @@
     ]
    },
    {
-    "badge": "A1010",
-    "title": "High Road (Enfield,Haringey)",
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.068175,
-     51.605584
+     -0.214323,
+     51.465613
     ]
    }
   ]
