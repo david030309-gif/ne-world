@@ -17,7 +17,7 @@
     "Сначала внутренний конкурс для монегасков, потом открытая вакансия",
     "Новая комиссия по трудоустройству соберётся в начале 2027-го"
    ],
-   "img": null,
+   "img": "img/mc/mc-68.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/monaco-to-advertise-senior-civil-service-posts-to-monegasques-first/"
@@ -33,7 +33,13 @@
    ],
    "place": "Монако-Вилль",
    "pic": "Ministère d'État Monaco",
-   "for_you": "Если вы француз или итальянец на госслужбе Монако и метите на повышение, учтите: первыми эти места теперь видят монегаски."
+   "for_you": "Если вы француз или итальянец на госслужбе Монако и метите на повышение, учтите: первыми эти места теперь видят монегаски.",
+   "credit": {
+    "by": "Aimelaime",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monaco_minist%C3%A8re_d%27%C3%A9tat.jpg",
+    "file": "File:Monaco ministère d'état.jpg"
+   }
   },
   {
    "id": "mc-67",
@@ -52,7 +58,7 @@
     "4 лота без резерва, эстимейт 15–20 тыс. $ каждый",
     "Рекорд прошлого года — 190 500 $"
    ],
-   "img": null,
+   "img": "img/mc/mc-67.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/monaco-based-cycling-star-tadej-pogacars-rare-colnago-bikes-head-to-auction/"
@@ -67,7 +73,13 @@
     7.4206
    ],
    "place": "Монако",
-   "pic": "Port Hercule Monaco"
+   "pic": "Port Hercule Monaco",
+   "credit": {
+    "by": "Ismael zniber",
+    "lic": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Port_de_Monaco_f%C3%A9vrier_2022.jpg",
+    "file": "File:Port de Monaco février 2022.jpg"
+   }
   },
   {
    "id": "mc-66",
@@ -120,7 +132,7 @@
     "9 голов: Ваи делит первое место среди бомбардиров",
     "Дальше выезд в Марсель"
    ],
-   "img": null,
+   "img": "img/mc/mc-65.jpg",
    "src": {
     "name": "Nice Mag",
     "url": "https://www.nicemag.fr/article/8294/nice-troyes-trois-buts-et-une-place-au-sommet-des-buteurs-elye-wahi-porte-le-gym-vers-la-victoire"
@@ -135,7 +147,13 @@
     7.1926
    ],
    "place": "Альянц Ривьера",
-   "pic": "Allianz Riviera"
+   "pic": "Allianz Riviera",
+   "credit": {
+    "by": "Supporterhéninois",
+    "lic": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Allianz_Riviera_Juillet_2013.jpg",
+    "file": "File:Allianz Riviera Juillet 2013.jpg"
+   }
   },
   {
    "id": "mc-64",
