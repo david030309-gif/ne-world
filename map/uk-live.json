@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:37:34.626Z",
+ "updated": "2026-12-01T20:49:04.754Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,20 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 6,
   "items": [
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "сбой сигнализации",
+    "text": "Не ходит на части линии, сбой сигнализации",
+    "reason": "Metropolitan Line: No service between Rickmansworth and Amersham/Chesham while we fix a signal failure at Chorleywood and remove a tree from the track. Tickets will be accepted on Chiltern Railways services. GOOD SERVICE on the rest of the line."
+   },
    {
     "id": "piccadilly",
     "name": "Piccadilly",
@@ -20,7 +32,19 @@
     "status": "Не ходит на части линии",
     "cause": "неисправность поезда",
     "text": "Не ходит на части линии, неисправность поезда",
-    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, Weaver line and Great Northern services."
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services."
+   },
+   {
+    "id": "windrush",
+    "name": "Windrush",
+    "bg": "#DC241F",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "неисправность поезда",
+    "text": "Сильные задержки, неисправность поезда",
+    "reason": "Windrush Line: Severe delays between Surrey Quays and West Croydon / Crystal Palace while we fix a faulty train at Forest Hill. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "bakerloo",
@@ -33,18 +57,6 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Bakerloo Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "jubilee",
@@ -74,39 +86,28 @@
  },
  "roads": {
   "ok": true,
-  "total": 14,
+  "total": 11,
   "items": [
+   {
+    "badge": "A40",
+    "title": "Western Avenue (Hillingdon)",
+    "text": "Авария, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     -0.418254,
+     51.54839
+    ]
+   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.098252,
-     51.593518
-    ]
-   },
-   {
-    "badge": "A10",
-    "title": "High Road (Haringey)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.069846,
-     51.592598
-    ]
-   },
-   {
-    "badge": "A406",
-    "title": "North Circular Road (Barnet)",
-    "text": "Emergency service incidents, дорога частично перекрыта",
     "severity": "Moderate",
     "rank": 4,
     "ll": [
-     -0.209617,
-     51.586237
+     -0.098252,
+     51.593518
     ]
    },
    {
@@ -118,6 +119,17 @@
     "ll": [
      -0.346825,
      51.50883
+    ]
+   },
+   {
+    "badge": "A10",
+    "title": "High Road (Haringey)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.069846,
+     51.592598
     ]
    },
    {
@@ -146,9 +158,9 @@
  },
  "floods": {
   "ok": true,
-  "total": 35,
+  "total": 34,
   "severe": 0,
-  "warnings": 3,
+  "warnings": 2,
   "alerts": 32,
   "items": [
    {
@@ -160,17 +172,6 @@
     "ll": [
      -3.15139,
      54.60049
-    ]
-   },
-   {
-    "level": 2,
-    "label": "Наводнение ожидается",
-    "area": "River Avon from Didworthy to Aveton Gifford",
-    "county": "Devon",
-    "river": "River Avon",
-    "ll": [
-     -3.79156,
-     50.3655
     ]
    },
    {
@@ -540,7 +541,7 @@
  },
  "weather": {
   "ok": true,
-  "total": 12,
+  "total": 7,
   "items": [
    {
     "color": "Yellow",
@@ -555,27 +556,7 @@
    {
     "color": "Yellow",
     "text": "Жёлтое предупреждение: дождь",
-    "title": "Yellow warning of rain affecting Dumfries, Galloway, Lothian &amp; Borders"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: дождь",
-    "title": "Yellow warning of rain affecting Grampian"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: дождь",
-    "title": "Yellow warning of rain affecting Highlands &amp; Eilean Siar"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: дождь",
     "title": "Yellow warning of rain affecting North West England"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: дождь",
-    "title": "Yellow warning of rain affecting Central, Tayside &amp; Fife"
    },
    {
     "color": "Amber",
@@ -596,11 +577,6 @@
     "color": "Yellow",
     "text": "Жёлтое предупреждение: дождь",
     "title": "Yellow warning of rain affecting Yorkshire &amp; Humber"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: дождь",
-    "title": "Yellow warning of rain affecting Strathclyde"
    }
   ]
  },
