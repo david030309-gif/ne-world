@@ -552,21 +552,6 @@
   ],
   "src": "Сбой Microsoft продолжается, в Британии задеты NHS, аптеки и полиция"
  },
- "uk-176": {
-  "t": "£15 million of Tesco Clubcard vouchers expire on 30 November",
-  "p": [
-   "Tesco told MoneySavingExpert that at 23:59 on Monday 30 November customers' Clubcard vouchers (Tesco's loyalty card) worth £15 million will expire. Vouchers are valid for two years from the date of issue.",
-   "You can check yours in the Tesco app under Clubcard and then Vouchers, or in your account on the Clubcard website. Paper vouchers have the date printed on them.",
-   "<b>💷</b> You can spend them in store, while with the Reward Partners a voucher is worth twice as much, and three times as much at restaurants such as Pizza Express and Zizzi. Another option is to extend them. To do this, make a small purchase on the Clubcard Rewards page; the balance comes back as points and turns into new vouchers valid for another two years.",
-   "<b>MSE warns about scammers. Emails saying \"your vouchers expire tomorrow\" with links are best ignored; go to your Tesco account directly.</b>"
-  ],
-  "b": [
-   "Tesco told MoneySavingExpert that at 23:59 on Monday 30 November…",
-   "Vouchers are valid for two years from the date of issue",
-   "You can check yours in the Tesco app under Clubcard and then Vouchers…"
-  ],
-  "src": "Ваучеры Tesco Clubcard на 15 миллионов фунтов сгорят 30 ноября"
- },
  "uk-220": {
   "t": "Britain moves to ban ticket resale at a mark-up",
   "p": [
@@ -596,5 +581,19 @@
    "He turned down a part in “Oppenheimer”, telling Nolan he had “had enough”."
   ],
   "src": "Актёр Майкл Кейн, дважды оскароносный и бессменный дворецкий Альфред из трилогии о Бэтмене, умер в 93 года"
+ },
+ "uk-223": {
+  "t": "Britain warns of terror risk at Christmas markets, including in Switzerland",
+  "p": [
+   "The British Foreign Office added the warning for its travellers on Tuesday.<br>It covers 20 countries, among them Germany, Italy, Belgium, the Netherlands, Poland and Switzerland.",
+   "London believes that markets, festive events and other large gatherings could be targeted. Tourists are advised to stay vigilant and follow the instructions of local authorities.",
+   "The Swiss intelligence service NDB is not issuing any specific warning about the markets. According to its spokesperson, the threat level remains elevated, as in previous years. The service sees the main danger in lone actors or small groups inspired by jihadist propaganda."
+  ],
+  "b": [
+   "The British Foreign Office added the warning for its travellers on Tuesday.",
+   "It covers 20 countries, among them Germany, Italy, Belgium, the Netherlands, Poland and Switzerland.",
+   "London believes that markets, festive events and other large gatherings could be targeted."
+  ],
+  "src": "Британия предупредила о риске терактов на рождественских ярмарках, в том числе в Швейцарии"
  }
 }

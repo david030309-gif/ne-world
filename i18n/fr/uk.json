@@ -552,21 +552,6 @@
   ],
   "src": "Сбой Microsoft продолжается, в Британии задеты NHS, аптеки и полиция"
  },
- "uk-176": {
-  "t": "15 millions de livres de bons Tesco Clubcard expirent le 30 novembre",
-  "p": [
-   "Tesco a indiqué à MoneySavingExpert que le lundi 30 novembre à 23h59, des bons Clubcard (la carte de fidélité de Tesco) d'une valeur de 15 millions de livres expireront. Les bons sont valables deux ans à compter de leur émission.",
-   "Vous pouvez vérifier les vôtres dans l'application Tesco, rubrique Clubcard puis Vouchers, ou dans votre compte sur le site Clubcard. Sur les bons papier, la date est imprimée.",
-   "<b>💷</b> On peut les dépenser en magasin, et chez les Reward Partners un bon vaut le double, dans des restaurants comme Pizza Express et Zizzi le triple. Autre option : les prolonger. Pour cela, on effectue un petit achat sur la page Clubcard Rewards, le solde revient sous forme de points et se transforme en nouveaux bons valables deux ans de plus.",
-   "<b>MSE met en garde contre les escrocs. Mieux vaut ignorer les e-mails « vos bons expirent demain » contenant des liens et se connecter directement à son compte Tesco.</b>"
-  ],
-  "b": [
-   "Tesco a indiqué à MoneySavingExpert que le lundi 30 novembre à 23h59…",
-   "Les bons sont valables deux ans à compter de leur émission",
-   "Vous pouvez vérifier les vôtres dans l'application Tesco, rubrique Clubcard puis Vouchers…"
-  ],
-  "src": "Ваучеры Tesco Clubcard на 15 миллионов фунтов сгорят 30 ноября"
- },
  "uk-220": {
   "t": "Le Royaume-Uni veut interdire la revente de billets avec majoration",
   "p": [
@@ -596,5 +581,19 @@
    "Il avait refusé un rôle dans « Oppenheimer », expliquant à Nolan qu’il en avait « assez »."
   ],
   "src": "Актёр Майкл Кейн, дважды оскароносный и бессменный дворецкий Альфред из трилогии о Бэтмене, умер в 93 года"
+ },
+ "uk-223": {
+  "t": "Le Royaume-Uni met en garde contre un risque d'attentat sur les marchés de Noël, y compris en Suisse",
+  "p": [
+   "Le ministère britannique des Affaires étrangères a ajouté mardi cet avertissement à l'intention de ses voyageurs.<br>Il concerne 20 pays, dont l'Allemagne, l'Italie, la Belgique, les Pays-Bas, la Pologne et la Suisse.",
+   "Londres estime que les marchés, les festivités et autres grands rassemblements pourraient être visés. Il est conseillé aux touristes de redoubler de vigilance et de suivre les consignes des autorités locales.",
+   "Le Service de renseignement de la Confédération (SRC/NDB) n'émet aucun avertissement particulier concernant les marchés. Selon son porte-parole, le niveau de menace reste élevé, comme les années précédentes. Le service voit le principal danger dans des individus isolés ou de petits groupes inspirés par la propagande djihadiste."
+  ],
+  "b": [
+   "Le ministère britannique des Affaires étrangères a ajouté mardi cet avertissement à l'intention de ses voyageurs.",
+   "Il concerne 20 pays, dont l'Allemagne, l'Italie, la Belgique, les Pays-Bas, la Pologne et la Suisse.",
+   "Londres estime que les marchés, les festivités et autres grands rassemblements pourraient être visés."
+  ],
+  "src": "Британия предупредила о риске терактов на рождественских ярмарках, в том числе в Швейцарии"
  }
 }

@@ -454,22 +454,6 @@
   "pl": "Grimaldi Forum / IUM",
   "src": "Где заводить полезные знакомства в Монако"
  },
- "mc-18": {
-  "t": "Wohin am Abend in Monaco diesen Winter",
-  "p": [
-   "Im Winterprogramm von Monte-Carlo SBM gibt es einige feste Abendadressen, die man auch ohne besonderen Anlass besuchen kann. In der Bar Américain im Hôtel de Paris spielt bis Jahresende jeden Abend Livemusik.",
-   "Im Marlow an der Place de la Princesse Gabrielle im neuen Quartier Mareterra werden grosse Fussball-, Rugby- und Tennisspiele gezeigt. An Wochenenden gibt es dort von 11:30 bis 15:00 Uhr Brunch, zur Wahl stehen zwei Varianten: Morning Glory und Marlow Brunch.",
-   "Sonntags wird im Le Pavyllon von Yannick Alléno, Square Beaumarchais 1, Brunch serviert. Wer gern spielt: Im Casino Café de Paris gibt es jeden Monat eine eigene Challenge. Preise und Zeiten sind im Programm nicht überall angegeben, man sollte sie bei der Reservierung erfragen.",
-   "Zu den Feiertagen bereiten das Hôtel de Paris und das Monte-Carlo Bay Weihnachtsdinners am 24. und 25. Dezember vor, Tische können bereits reserviert werden."
-  ],
-  "b": [
-   "Livemusik jeden Abend — Bar Américain",
-   "Brunch im Marlow — Samstag und Sonntag, 11:30–15:00 Uhr",
-   "Sonntagsbrunch — Le Pavyllon, Square Beaumarchais 1"
-  ],
-  "pl": "Monte-Carlo",
-  "src": "Куда пойти вечером в Монако этой зимой"
- },
  "mc-17": {
   "t": "Silvester im Jimmy'z: die grosse Nacht in Monte-Carlo",
   "p": [
@@ -890,5 +874,65 @@
   ],
   "pl": "Nizza",
   "src": "Из Ниццы на лыжах на автобусе за 14 €. Рейсы на Орон и Изола 2000 с 5 декабря"
+ },
+ "mc-68": {
+  "t": "Führungsposten im Staatsdienst Monacos gehen jetzt zuerst an Monegassen",
+  "p": [
+   "Fürst Albert II. unterzeichnete am 20. November zwei souveräne Verordnungen, am 27. November veröffentlichte sie das Journal de Monaco, am Tag darauf traten sie in Kraft. Die Regel gilt für Stellen, die ab diesem Datum frei werden.",
+   "Betroffen sind Abteilungsleiter und ihre Stellvertreter, stellvertretende Direktoren, Berater, Projektleiter, Inspektoren, Polizeikommissare und der Schatzmeister. Eine solche Stelle wird zunächst verwaltungsintern Staatsangestellten mit monegassischer Staatsangehörigkeit angeboten, und nur wenn niemand ausgewählt wird, wird sie öffentlich ausgeschrieben. Die oberste Ebene — Generalsekretär der Regierung, Direktoren, Diplomaten — fällt nicht unter die Regel.",
+   "Die zweite Verordnung schafft eine Kommission, die Monegassen bei der Stellensuche und beim Berufswechsel helfen soll, auch jenen, die eine Absage erhalten haben. Den Vorsitz übernimmt der Staatsminister, das Sekretariat führt der ehemalige Generalsekretär der Regierung Marc Vassallo. Über Einstellungen entscheidet die Kommission nicht, die erste Sitzung ist für Anfang 2027 geplant. Laut IMSEE war 2024 nur jeder vierte Staatsangestellte Monegasse, rund 70 % waren französische Staatsangehörige."
+  ],
+  "b": [
+   "Gilt seit dem 28. November 2026",
+   "Zuerst interne Ausschreibung für Monegassen, dann öffentliche Stelle",
+   "Neue Beschäftigungskommission tagt Anfang 2027"
+  ],
+  "pl": "Monaco-Ville",
+  "src": "Руководящие должности на госслужбе Монако теперь сначала предлагают монегаскам"
+ },
+ "mc-67": {
+  "t": "Vier Velos von Pogačar kommen in Abu Dhabi unter den Hammer. Vor einem Jahr ging eines für 190 500 $ weg",
+  "p": [
+   "Alle vier Lose werden ohne Mindestpreis angeboten, der Schätzwert liegt jeweils bei 15 000–20 000 Dollar. Massgeblich dürfte der Schätzwert allerdings kaum sein: Im vergangenen Dezember wurde Pogačars schwarzes Colnago Y1Rs für 190 500 $ versteigert, fast das Zehnfache der oberen Schätzung.",
+   "Das Hauptlos ist das Y1Rs «Hautacam» in den Regenbogenfarben des Weltmeisters, mit dem der Slowene drei Etappen der Tour de France 2025 gewann. Dazu kommen ein geheimer V5Rs-Prototyp in Silberfolie, auf dem er einen Monat lang trainierte, und ein V5Rs, das für die Weltmeisterschaft in Ruanda gebaut, aber nie gefahren wurde.",
+   "Das vierte Velo, ein signiertes C68, wurde zu den 97 Siegen von UAE Team Emirates XRG im Jahr 2025 aufgelegt. Der gesamte Erlös geht auf Wunsch Pogačars an die Gedenkstiftung für Finlay Tarling, den 19-jährigen walisischen Fahrer, der im August an der Volta a Portugal ums Leben kam."
+  ],
+  "b": [
+   "Sotheby's-Auktion in Abu Dhabi am 9. Dezember",
+   "4 Lose ohne Mindestpreis, Schätzwert je 15 000–20 000 $",
+   "Rekord vom Vorjahr: 190 500 $"
+  ],
+  "pl": "Monaco",
+  "src": "Четыре велосипеда Погачара уйдут с молотка в Абу-Даби. Год назад один такой продали за 190 500 $"
+ },
+ "mc-66": {
+  "t": "In Nizza fiel im November das Anderthalbfache der üblichen Monatsmenge Regen, und ein Rekord-El-Niño steht bevor",
+  "p": [
+   "Der nasseste Tag war der 12. November mit 74,4 mm innerhalb von 24 Stunden. In Èze wurden bis zum 25. November 187,2 mm gemessen — 68 % über der Norm. Der Kontrast zum Rest des Jahres ist gross: Im April fiel in Nizza weniger als ein Millimeter, und im September regnete es am Flughafen kein einziges Mal.",
+   "Gleichzeitig gewinnt im Pazifik El Niño an Stärke. Die NOAA schätzt die Wahrscheinlichkeit, dass er die Rekorde seit 1950 bricht, auf rund 60 %, der Höhepunkt wird gegen Ende 2026 erwartet. Einen direkten Zusammenhang mit den Regenfällen an der Riviera stellen die Meteorologen bisher nicht her.",
+   "Météo-France gibt für November bis Januar eine Wahrscheinlichkeit von 70 % für überdurchschnittlich warmes Wetter an, eine Niederschlagsprognose für den Südosten gibt es nicht. 2027 könnte nach Einschätzung des französischen Wetterdienstes das heisseste Jahr seit Beginn der Messungen werden."
+  ],
+  "b": [
+   "183,3 mm Regen in Nizza vom 1. bis 26. November bei einer Norm von 119,9 mm",
+   "14 Regentage statt 8",
+   "Der Winter wird höchstwahrscheinlich wärmer als üblich"
+  ],
+  "pl": "Nizza, Flughafen",
+  "src": "В Ницце за ноябрь выпало полторы месячные нормы дождя, а впереди рекордный Эль-Ниньо"
+ },
+ "mc-65": {
+  "t": "Hattrick von Elye Wahi: Nizza fertigt Troyes mit 4:1 ab und bereitet sich auf das Derby in Marseille vor",
+  "p": [
+   "Youssouf Ndayishimiye traf in der 8. Minute per Kopf nach einem Eckball von Jonathan Clauss zur Führung, in der 24. glich Mouhamed Diop aus. Danach spielte nur noch Wahi: ein Tor in der 36. Minute nach einem Konter, dann in der 65. und per Kopf in der 69.",
+   "Der Stürmer hat nun neun Tore in der Ligue 1 und teilt sich die Spitze der Torschützenliste mit Lassine Sinayoko vom Paris FC. Wichtig ist der Sieg auch für Trainer Olivier Pantaloni: Eine Woche zuvor hatte Nizza zu Hause 2:3 gegen PSG verloren.",
+   "Die Mannschaft liegt auf Platz sechs. Als Nächstes steht am Sonntag das Auswärtsderby gegen Marseille an."
+  ],
+  "b": [
+   "Nizza – Troyes 4:1, Hattrick von Wahi",
+   "9 Tore: Wahi teilt sich Platz eins der Torschützenliste",
+   "Als Nächstes auswärts in Marseille"
+  ],
+  "pl": "Allianz Riviera",
+  "src": "Хет-трик Элье Ваи: «Ницца» разгромила «Труа» 4:1 и готовится к дерби в Марселе"
  }
 }

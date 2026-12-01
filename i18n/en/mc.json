@@ -454,22 +454,6 @@
   "pl": "Grimaldi Forum / IUM",
   "src": "Где заводить полезные знакомства в Монако"
  },
- "mc-18": {
-  "t": "Where to go out in the evening in Monaco this winter",
-  "p": [
-   "Monte-Carlo SBM's winter programme includes several regular evening spots you can visit without any special occasion. At the Bar Américain in the Hôtel de Paris, there is live music every evening until the end of the year.",
-   "Marlow on Place de la Princesse Gabrielle, in the new Mareterra district, screens big football, rugby and tennis matches. At weekends it serves brunch from 11:30 to 15:00, with a choice of two options: Morning Glory and Marlow Brunch.",
-   "On Sundays, brunch is served at Yannick Alléno's Le Pavyllon, 1 Square Beaumarchais. For those who like a flutter, the Casino Café de Paris runs its own challenge every month. Prices and times are not listed everywhere in the programme, so it is best to check when booking.",
-   "Closer to the holidays, the Hôtel de Paris and the Monte-Carlo Bay are preparing Christmas dinners on 24 and 25 December, and tables can already be booked."
-  ],
-  "b": [
-   "Live music every evening — Bar Américain",
-   "Brunch at Marlow — Saturday and Sunday, 11:30–15:00",
-   "Sunday brunch — Le Pavyllon, 1 Square Beaumarchais"
-  ],
-  "pl": "Monte-Carlo",
-  "src": "Куда пойти вечером в Монако этой зимой"
- },
  "mc-17": {
   "t": "New Year's Eve at Jimmy'z: the big night in Monte-Carlo",
   "p": [
@@ -890,5 +874,65 @@
   ],
   "pl": "Nice",
   "src": "Из Ниццы на лыжах на автобусе за 14 €. Рейсы на Орон и Изола 2000 с 5 декабря"
+ },
+ "mc-68": {
+  "t": "Senior civil service posts in Monaco are now offered to Monegasques first",
+  "p": [
+   "Prince Albert II signed two sovereign ordinances on 20 November; the Journal de Monaco published them on 27 November and they came into force the next day. The rule applies to vacancies arising from that date.",
+   "It covers heads of division and their deputies, deputy directors, advisers, project managers, inspectors, police superintendents and the treasurer. Such a post is first offered within the administration to civil servants with Monegasque nationality, and only if no one is selected is the vacancy advertised openly. The very top — the Secretary General of the Government, directors, diplomats — is not covered by the rule.",
+   "The second ordinance creates a commission to help Monegasques find work and change careers, including those who were turned down. It will be chaired by the Minister of State, with former Secretary General of the Government Marc Vassallo running its secretariat. The commission will not decide who is hired; its first meeting is scheduled for early 2027. According to IMSEE, only one in four civil servants was Monegasque in 2024, and around 70% were French nationals."
+  ],
+  "b": [
+   "In force since 28 November 2026",
+   "Internal competition for Monegasques first, then an open vacancy",
+   "New employment commission to meet in early 2027"
+  ],
+  "pl": "Monaco-Ville",
+  "src": "Руководящие должности на госслужбе Монако теперь сначала предлагают монегаскам"
+ },
+ "mc-67": {
+  "t": "Four of Pogačar's bikes go under the hammer in Abu Dhabi. A year ago one sold for $190,500",
+  "p": [
+   "All four lots are offered with no reserve, each with an estimate of $15,000–20,000. But the estimate is unlikely to be the benchmark: last December Pogačar's black Colnago Y1Rs sold for $190,500, almost ten times the top estimate.",
+   "The headline lot is the Y1Rs \"Hautacam\" in world champion rainbow colours, on which the Slovenian won three stages of the 2025 Tour de France. There is also a secret V5Rs prototype in silver foil that he trained on for a month, and a V5Rs built for the World Championships in Rwanda that no one ever rode.",
+   "The fourth bike, a signed C68, was made to mark UAE Team Emirates XRG's 97 wins in 2025. At Pogačar's request, all proceeds from it will go to the memorial foundation of Finlay Tarling, the 19-year-old Welsh rider who died in August at the Volta a Portugal."
+  ],
+  "b": [
+   "Sotheby's auction in Abu Dhabi on 9 December",
+   "4 lots with no reserve, estimate $15,000–20,000 each",
+   "Last year's record: $190,500"
+  ],
+  "pl": "Monaco",
+  "src": "Четыре велосипеда Погачара уйдут с молотка в Абу-Даби. Год назад один такой продали за 190 500 $"
+ },
+ "mc-66": {
+  "t": "Nice got one and a half months' worth of rain in November, and a record El Niño lies ahead",
+  "p": [
+   "The wettest day was 12 November, with 74.4 mm in 24 hours. In Èze, 187.2 mm had been measured by 25 November — 68% above normal. The contrast with the rest of the year is stark: in April Nice had less than a millimetre of rain, and in September the airport saw no rain at all.",
+   "Meanwhile, El Niño is gathering strength in the Pacific. NOAA puts the chance that it will break records going back to 1950 at about 60%, with the peak expected by the end of 2026. Forecasters do not yet draw a direct link between it and the downpours on the Riviera.",
+   "For November to January, Météo-France gives a 70% probability of warmer-than-usual weather, but has no rainfall forecast for the south-east. The French weather service estimates that 2027 could be the hottest year on record."
+  ],
+  "b": [
+   "183.3 mm of rain in Nice from 1 to 26 November, against a normal of 119.9 mm",
+   "14 rainy days instead of 8",
+   "Winter will most likely be warmer than usual"
+  ],
+  "pl": "Nice, airport",
+  "src": "В Ницце за ноябрь выпало полторы месячные нормы дождя, а впереди рекордный Эль-Ниньо"
+ },
+ "mc-65": {
+  "t": "Elye Wahi hat-trick: Nice thrash Troyes 4-1 ahead of the Marseille derby",
+  "p": [
+   "Youssouf Ndayishimiye opened the scoring in the 8th minute with a header from a Jonathan Clauss corner; Mouhamed Diop equalised in the 24th. From then on it was the Wahi show: a goal in the 36th minute after a counter-attack, then in the 65th and with a header in the 69th.",
+   "The striker now has nine Ligue 1 goals and shares top spot in the scoring race with Lassine Sinayoko of Paris FC. The win also matters for coach Olivier Pantaloni: a week earlier Nice lost 2-3 at home to PSG.",
+   "The team are sixth. Next up is the away derby against Marseille on Sunday."
+  ],
+  "b": [
+   "Nice 4-1 Troyes, Wahi hat-trick",
+   "9 goals: Wahi shares top spot among scorers",
+   "Next: away at Marseille"
+  ],
+  "pl": "Allianz Riviera",
+  "src": "Хет-трик Элье Ваи: «Ницца» разгромила «Труа» 4:1 и готовится к дерби в Марселе"
  }
 }

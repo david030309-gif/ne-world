@@ -454,22 +454,6 @@
   "pl": "Grimaldi Forum / IUM",
   "src": "Где заводить полезные знакомства в Монако"
  },
- "mc-18": {
-  "t": "Où sortir le soir à Monaco cet hiver",
-  "p": [
-   "Le programme d'hiver de Monte-Carlo SBM compte plusieurs adresses régulières où sortir le soir sans occasion particulière. Au Bar Américain de l'Hôtel de Paris, il y a de la musique live tous les soirs jusqu'à la fin de l'année.",
-   "Le Marlow, place de la Princesse-Gabrielle, dans le nouveau quartier de Mareterra, diffuse les grands matchs de football, de rugby et de tennis. Le week-end, on y sert un brunch de 11h30 à 15h00, avec deux formules au choix : Morning Glory et Marlow Brunch.",
-   "Le dimanche, le brunch est servi au Pavyllon de Yannick Alléno, 1 square Beaumarchais. Pour les amateurs de jeu, le Casino Café de Paris organise chaque mois son propre challenge. Les prix et horaires ne figurent pas partout dans le programme, mieux vaut les vérifier à la réservation.",
-   "À l'approche des fêtes, l'Hôtel de Paris et le Monte-Carlo Bay préparent des dîners de Noël les 24 et 25 décembre, et les tables sont déjà réservables."
-  ],
-  "b": [
-   "Musique live tous les soirs — Bar Américain",
-   "Brunch au Marlow — samedi et dimanche, 11h30–15h00",
-   "Brunch du dimanche — Le Pavyllon, 1 square Beaumarchais"
-  ],
-  "pl": "Monte-Carlo",
-  "src": "Куда пойти вечером в Монако этой зимой"
- },
  "mc-17": {
   "t": "Réveillon au Jimmy'z : la grande nuit de Monte-Carlo",
   "p": [
@@ -890,5 +874,65 @@
   ],
   "pl": "Nice",
   "src": "Из Ниццы на лыжах на автобусе за 14 €. Рейсы на Орон и Изола 2000 с 5 декабря"
+ },
+ "mc-68": {
+  "t": "À Monaco, les postes d'encadrement de la fonction publique sont désormais proposés d'abord aux Monégasques",
+  "p": [
+   "Le prince Albert II a signé deux ordonnances souveraines le 20 novembre ; le Journal de Monaco les a publiées le 27 novembre et elles sont entrées en vigueur le lendemain. La règle s'applique aux postes vacants à partir de cette date.",
+   "Sont concernés les chefs de division et leurs adjoints, les directeurs adjoints, les conseillers, les chefs de projet, les inspecteurs, les commissaires de police et le trésorier. Un tel poste est d'abord proposé, au sein de l'administration, aux fonctionnaires de nationalité monégasque, et ce n'est que si personne n'est retenu que la vacance est publiée ouvertement. Le sommet de la hiérarchie — secrétaire général du gouvernement, directeurs, diplomates — n'est pas concerné.",
+   "La seconde ordonnance crée une commission chargée d'aider les Monégasques à trouver un emploi et à se reconvertir, y compris ceux dont la candidature a été refusée. Elle sera présidée par le ministre d'État, et son secrétariat sera assuré par l'ancien secrétaire général du gouvernement Marc Vassallo. La commission ne décidera pas des recrutements ; sa première réunion est prévue début 2027. Selon l'IMSEE, en 2024, seul un fonctionnaire sur quatre était monégasque, et environ 70 % étaient de nationalité française."
+  ],
+  "b": [
+   "En vigueur depuis le 28 novembre 2026",
+   "D'abord un concours interne pour les Monégasques, puis une vacance ouverte",
+   "La nouvelle commission pour l'emploi se réunira début 2027"
+  ],
+  "pl": "Monaco-Ville",
+  "src": "Руководящие должности на госслужбе Монако теперь сначала предлагают монегаскам"
+ },
+ "mc-67": {
+  "t": "Quatre vélos de Pogačar mis aux enchères à Abou Dhabi. Il y a un an, l'un d'eux s'est vendu 190 500 $",
+  "p": [
+   "Les quatre lots sont proposés sans prix de réserve, avec une estimation de 15 000 à 20 000 dollars chacun. Mais l'estimation ne servira sans doute guère de repère : en décembre dernier, le Colnago Y1Rs noir de Pogačar est parti à 190 500 $, près de dix fois l'estimation haute.",
+   "Le lot phare est le Y1Rs « Hautacam » aux couleurs arc-en-ciel de champion du monde, avec lequel le Slovène a remporté trois étapes du Tour de France 2025. S'y ajoutent un prototype secret V5Rs habillé de film argenté, sur lequel il s'est entraîné pendant un mois, et un V5Rs construit pour les championnats du monde au Rwanda, que personne n'a jamais roulé.",
+   "Le quatrième vélo, un C68 dédicacé, a été produit pour célébrer les 97 victoires d'UAE Team Emirates XRG en 2025. À la demande de Pogačar, la totalité de son produit ira à la fondation à la mémoire de Finlay Tarling, coureur gallois de 19 ans mort en août sur le Tour du Portugal."
+  ],
+  "b": [
+   "Vente Sotheby's à Abou Dhabi le 9 décembre",
+   "4 lots sans réserve, estimés 15 000 à 20 000 $ chacun",
+   "Record de l'an dernier : 190 500 $"
+  ],
+  "pl": "Monaco",
+  "src": "Четыре велосипеда Погачара уйдут с молотка в Абу-Даби. Год назад один такой продали за 190 500 $"
+ },
+ "mc-66": {
+  "t": "Nice a reçu une fois et demie la normale de pluie en novembre, et un El Niño record se profile",
+  "p": [
+   "Le jour le plus pluvieux a été le 12 novembre, avec 74,4 mm en 24 heures. À Èze, on avait relevé 187,2 mm au 25 novembre, soit 68 % de plus que la normale. Le contraste avec le reste de l'année est saisissant : en avril, il est tombé moins d'un millimètre à Nice, et en septembre, l'aéroport n'a connu aucune pluie.",
+   "Parallèlement, El Niño gagne en puissance dans le Pacifique. La NOAA estime à environ 60 % la probabilité qu'il batte les records depuis 1950, avec un pic attendu fin 2026. Les prévisionnistes n'établissent pas pour l'instant de lien direct entre ce phénomène et les averses sur la Riviera.",
+   "Pour novembre à janvier, Météo-France donne 70 % de probabilité d'un temps plus doux que la normale, sans prévision de précipitations pour le Sud-Est. Selon le service météorologique français, 2027 pourrait être l'année la plus chaude jamais enregistrée."
+  ],
+  "b": [
+   "183,3 mm de pluie à Nice du 1er au 26 novembre, pour une normale de 119,9 mm",
+   "14 jours de pluie au lieu de 8",
+   "L'hiver sera très probablement plus doux que d'habitude"
+  ],
+  "pl": "Nice, aéroport",
+  "src": "В Ницце за ноябрь выпало полторы месячные нормы дождя, а впереди рекордный Эль-Ниньо"
+ },
+ "mc-65": {
+  "t": "Triplé d'Elye Wahi : Nice écrase Troyes 4-1 et prépare le derby à Marseille",
+  "p": [
+   "Youssouf Ndayishimiye a ouvert le score à la 8e minute de la tête sur un corner de Jonathan Clauss, Mouhamed Diop a égalisé à la 24e. Ensuite, Wahi a fait le spectacle à lui seul : un but à la 36e minute sur contre-attaque, puis à la 65e et de la tête à la 69e.",
+   "L'attaquant compte désormais neuf buts en Ligue 1 et partage la tête du classement des buteurs avec Lassine Sinayoko du Paris FC. La victoire compte aussi pour l'entraîneur Olivier Pantaloni : une semaine plus tôt, Nice s'était inclinée 2-3 à domicile face au PSG.",
+   "L'équipe est sixième. Prochain rendez-vous : le derby à Marseille dimanche."
+  ],
+  "b": [
+   "Nice – Troyes 4-1, triplé de Wahi",
+   "9 buts : Wahi partage la première place des buteurs",
+   "Prochain match : déplacement à Marseille"
+  ],
+  "pl": "Allianz Riviera",
+  "src": "Хет-трик Элье Ваи: «Ницца» разгромила «Труа» 4:1 и готовится к дерби в Марселе"
  }
 }
