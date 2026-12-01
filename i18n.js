@@ -76,6 +76,9 @@ const W=`Главная|Top stories|Top|À la une
 Русскоязычные новости там, где вы живёте. Выберите страну на глобусе или в списке — лента подстроится под неё.|News where you live. Pick a country on the globe or in the list and the feed adapts to it.|News dort, wo Sie leben. Wählen Sie ein Land auf dem Globus oder in der Liste, der Feed passt sich an.|L'actualité là où vous vivez. Choisissez un pays sur le globe ou dans la liste : le fil s'adapte.
 О проекте|About|Über uns|À propos
 Контакты|Contact|Kontakt|Contact
+Все|All|Alle|Tout
+Все новости|All news|Alle Nachrichten|Toutes les actualités
+Читать брифинг|Read the briefing|Briefing lesen|Lire le briefing
 Реклама в Ne Globus|Advertise with Ne Globus|Werben auf Ne Globus|Publicité sur Ne Globus
 Здесь могла быть ваша реклама|Your ad could be here|Hier könnte Ihre Werbung stehen|Votre publicité ici
 Русскоязычные читатели в Швейцарии, Британии, Монако, Ницце и Израиле. Пост, баннер или спецпроект — в одной стране или во всех.|Russian-speaking readers in Switzerland, Britain, Monaco, Nice and Israel. A post, a banner or a special project, in one country or in all of them.|Russischsprachige Leser in der Schweiz, in Grossbritannien, Monaco, Nizza und Israel. Beitrag, Banner oder Sonderprojekt, in einem Land oder in allen.|Des lecteurs russophones en Suisse, au Royaume-Uni, à Monaco, à Nice et en Israël. Publication, bannière ou opération spéciale, dans un pays ou dans tous.

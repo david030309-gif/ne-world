@@ -95,7 +95,7 @@ function filtered(){
 }
 function score(p){const h=(Date.now()-new Date(p.date))/36e5;return (p.img?1:.35)*((p.views||0)+40)/Math.pow(h+6,0.9)}
 /* whole sentences only: a bullet the bot had to cut («…») is left out */
-const fullBullets=p=>(p.bullets||[]).filter(b=>b&&!/…$|\.\.\.$/.test(b.trim()));
+const fullBullets=p=>(p.bullets||[]).filter(b=>b&&b.trim().length>=15&&!/…$|\.\.\.$/.test(b.trim()));
 const kick=(p,tz)=>{const ru=p._ru?' · на русском':'';return p.urgent?`<span class="kick urg">Срочно${isToday(p.date,tz)?' · обновлено в '+hm(p.date,tz):''}${ru}</span>`:`<span class="kick">${esc(p.cat||'Движ')}${ru}</span>`};
 /* a list item shows the post's photo; a post without a photo is text only (no placeholder box) */
 function pic(p,cls,w,h,eager){
@@ -105,6 +105,15 @@ const href=p=>'#'+p.id;
 function row(p){const tz=R[region].tz,b=fullBullets(p)[0];
  return `<a class="row${p.img?'':' np'}" href="${href(p)}"><span class="rx">${kick(p,tz)}<span class="rt">${T(p.title)}</span>${b?`<span class="rs">${T(b)}</span>`:''}</span>${pic(p,'rth',160,120)}</a>`}
 function side(p){const tz=R[region].tz;return `<a class="side${p.img?'':' np'}" href="${href(p)}"><span class="sx">${kick(p,tz)}<span class="st">${T(p.title)}</span></span>${pic(p,'sth',96,72)}</a>`}
+/* home blocks: a rubric block (big story + short list), a swipe carousel, the night briefing */
+const secHead=c=>`<div class="th"><h2 class="sec">${esc(c)}</h2><a class="tall" href="#${region}" data-chip="${esc(c)}">Все<span aria-hidden="true"> →</span></a></div>`;
+function topic(c,items){const tz=R[region].tz,f=items[0],b=fullBullets(f)[0];
+ return `<section class="tsec">${secHead(c)}<div class="tgrid"><a class="tfeat${f.img?'':' np'}" href="${href(f)}">${pic(f,'tfth',720,480)}<span class="tft">${T(f.title)}</span>${b?`<span class="rs">${T(b)}</span>`:''}<span class="meta">${when(f.date,tz)}</span></a>
+  <div class="tlist">${items.slice(1).map(p=>`<a class="tli" href="${href(p)}"><span class="tlt">${T(p.title)}</span><span class="meta">${when(p.date,tz)}</span></a>`).join('')}</div></div></section>`}
+function carousel(c,items){const tz=R[region].tz;
+ return `<section class="tsec">${secHead(c)}<div class="crs">${items.map(p=>`<a class="ctile${p.img?'':' np'}" href="${href(p)}">${pic(p,'cth',480,360)}<span class="ctt">${T(p.title)}</span><span class="meta">${when(p.date,tz)}</span></a>`).join('')}</div></section>`}
+function brief(p){const tz=R[region].tz,bl=(p.paras||[]).map(x=>plain(x).replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&amp;/g,'&')).map(x=>x.length<=150?x:firstSentence(x)).filter(x=>x&&x.length>=15).slice(0,4);
+ return `<a class="brief" href="${href(p)}"><span class="kick">Брифинг · ${when(p.date,tz)}</span><span class="bt">${T(p.title)}</span>${bl.length?`<ol class="bl">${bl.map(x=>`<li>${T(x)}</li>`).join('')}</ol>`:''}<span class="bmore">Читать брифинг<span aria-hidden="true"> →</span></span></a>`}
 const PAGE=24;let shown=PAGE;
 function dayLabel(iso,tz){const d=new Date(iso),k=x=>DTF('ru-RU',{timeZone:tz}).format(x);
  const dm=DTF('ru-RU',{timeZone:tz,day:'numeric',month:'long'}).format(d);
@@ -124,19 +133,30 @@ function renderFeed(){
  if(!ps.length){feed.innerHTML=h1+mapStrip()+`<p class="empty">${query?'По запросу «'+esc(query)+'» ничего не нашли.':'В этой рубрике пока нет новостей.'} <a href="#${region}" data-chip="Главная">Все новости ${esc(r.in)}</a></p>`;return}
  let html=h1+mapStrip(),rest=ps;
  if(chip==='Главная'&&!query){
-  const pool=ps.filter(p=>!p.digest&&Date.now()-new Date(p.date)<3*864e5);
-  const lead=[...(pool.length?pool:ps)].filter(p=>p.img).sort((a,b)=>score(b)-score(a))[0]||ps[0];
-  const also=[...(pool.length>4?pool:ps)].filter(p=>p!==lead).sort((a,b)=>score(b)-score(a)).slice(0,4);
-  const dig=ps.find(p=>p.digest);
+  /* home (David, 02.12.2026, after Blick / 20 Minuten / BBC): lead + «Также важно», the night briefing as its own block
+     (older briefings only under their chip), then one block per rubric (newest rubric first, every second one a swipe
+     carousel), then the rest by day. */
+  const main=ps.filter(p=>!p.digest),dig=ps.find(p=>p.digest);
+  const pool=main.filter(p=>Date.now()-new Date(p.date)<3*864e5);
+  const lead=[...(pool.length?pool:main)].filter(p=>p.img).sort((a,b)=>score(b)-score(a))[0]||main[0]||ps[0];
+  const also=[...(pool.length>4?pool:main)].filter(p=>p!==lead).sort((a,b)=>score(b)-score(a)).slice(0,4);
   const bl=fullBullets(lead).slice(0,3);
   html+=`<section class="top"><a class="lead" href="${href(lead)}">${pic(lead,'lth',1200,800,true)}
      ${kick(lead,tz)}<h2 class="ltt">${T(lead.title)}</h2>${bl.length?`<ul class="lb">${bl.map(x=>`<li>${T(x)}</li>`).join('')}</ul>`:''}<span class="meta">${when(lead.date,tz)}${lead.src?' · '+esc(lead.src.name):''}</span></a>
     <aside class="also" aria-labelledby="alsoh"><h2 class="sec" id="alsoh">Также важно</h2>${also.map(side).join('')}</aside></section>`;
   const sh=new Set([lead,...also]);
-  if(dig&&!sh.has(dig)){html+=`<section class="grp"><h2 class="sec">Главное за ночь</h2>${row(dig)}</section>`;sh.add(dig)}
-  rest=ps.filter(p=>!sh.has(p));
+  if(dig&&Date.now()-new Date(dig.date)<2*864e5)html+=brief(dig);
   if(region==='mc')html+=mcEventsStrip();
-  html+=`<section class="grp">${adSlot()}</section>`;
+  const skip=new Set(['Главная',r.home,'Лондон','Главное за ночь',...(r.cities||[])]);
+  const secs=[];
+  for(const c of r.chips){if(skip.has(c))continue;
+   const items=main.filter(p=>p.cat===c&&!sh.has(p)&&Date.now()-new Date(p.date)<10*864e5).slice(0,4);
+   if(items.length>=2){secs.push([c,items]);items.forEach(p=>sh.add(p))}}
+  secs.sort((a,b)=>new Date(b[1][0].date)-new Date(a[1][0].date));
+  if(secs.length<2)html+=`<section class="grp">${adSlot()}</section>`;
+  secs.forEach(([c,items],i)=>{html+=i%2?carousel(c,items):topic(c,items);if(i===1)html+=`<section class="grp">${adSlot()}</section>`});
+  rest=main.filter(p=>!sh.has(p));
+  if(rest.length)html+=`<h2 class="feedh">Все новости</h2>`;
  }
  const vis=rest.slice(0,shown);
  const groups=[];for(const p of vis){const d=dayLabel(p.date,tz);let g=groups[groups.length-1];if(!g||g.d!==d){g={d,ps:[]};groups.push(g)}g.ps.push(p)}
