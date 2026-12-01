@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:50:14.061Z",
+ "updated": "2026-12-01T07:56:36.491Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 4,
   "items": [
    {
     "id": "piccadilly",
@@ -23,22 +23,46 @@
     "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
     "cause": "погода",
     "text": "Небольшие задержки, погода",
-    "reason": "Jubilee Line: Minor delays southbound only due to train cancellations. GOOD SERVICE on the rest of the line."
+    "reason": "District Line: Minor delays between High Street Kensington and Edgware Road due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "dlr",
+    "name": "DLR",
+    "bg": "#00A4A7",
+    "fg": "#fff",
+    "mode": "dlr",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Docklands Light Railway: Minor delays between Canning town and Beckton while we fix a faulty train at Royal Victoria. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "northern",
+    "name": "Northern",
+    "bg": "#000000",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Northern Line: Minor delays between Kennington and Camden Town via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "items": [
    {
     "badge": "A1080",
@@ -83,15 +107,26 @@
      0.058788,
      51.554479
     ]
+   },
+   {
+    "badge": "A217",
+    "title": "Wandsworth Bridge (Hammersmith & Fulham,Wandsworth)",
+    "text": "Авария, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.186879,
+     51.46376
+    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 33,
+  "total": 34,
   "severe": 0,
   "warnings": 3,
-  "alerts": 30,
+  "alerts": 31,
   "items": [
    {
     "level": 2,
@@ -300,6 +335,17 @@
     "ll": [
      -2.9956,
      52.7687
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Cober",
+    "county": "Cornwall",
+    "river": "River Cober",
+    "ll": [
+     -5.26557,
+     50.11707
     ]
    },
    {
