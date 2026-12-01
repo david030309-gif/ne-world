@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:26:07.859Z",
+ "updated": "2026-12-01T12:37:47.823Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 3,
   "items": [
    {
     "id": "piccadilly",
@@ -23,28 +23,16 @@
     "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
+    "id": "circle",
+    "name": "Circle",
+    "bg": "#FFD300",
+    "fg": "#111",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "неисправность поезда",
-    "text": "Сильные задержки, неисправность поезда",
-    "reason": "District Line: Severe delays between Barking and Upminster and MINOR DELAYS between Earl's Court and Ealing Broadway / Richmond and between Earl's Court and Wimbledon westbound only due to an earlier faulty train at Stamford Brook. Tickets are being accepted on C2C. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "погода",
-    "text": "Сильные задержки, погода",
-    "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction due to an earlier late running freight train. London Buses are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line."
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Circle Line: Minor delays to an earlier trespasser on the track in the Westbourne Park area."
    },
    {
     "id": "northern",
@@ -52,29 +40,17 @@
     "bg": "#000000",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Northern Line: Severe delays between Camden Town and High Barnet while we conduct a safety inspection of the track and MINOR DELAYS between Kennington and Camden Town via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Central Line: Minor delays between White City and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Northern Line: Minor delays between Camden Town and Kennington via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 12,
+  "total": 11,
   "items": [
    {
     "badge": "A40",
@@ -88,36 +64,14 @@
     ]
    },
    {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.098252,
-     51.593518
-    ]
-   },
-   {
     "badge": "A217",
     "title": "Wandsworth Bridge (Hammersmith & Fulham,Wandsworth)",
-    "text": "Авария, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.186879,
-     51.46376
-    ]
-   },
-   {
-    "badge": "A200",
-    "title": "Jamaica Road (Southwark)",
-    "text": "Сломанная машина",
+    "text": "Авария",
     "severity": "Serious",
     "rank": 5,
     "ll": [
-     -0.058634,
-     51.498872
+     -0.186879,
+     51.46376
     ]
    },
    {
@@ -132,6 +86,17 @@
     ]
    },
    {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.098252,
+     51.593518
+    ]
+   },
+   {
     "badge": "A40",
     "title": "Westway (Westminster)",
     "text": "Дорожные работы, сужение полос",
@@ -141,15 +106,26 @@
      -0.174278,
      51.520091
     ]
+   },
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.15332,
+     51.504823
+    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 35,
+  "total": 34,
   "severe": 0,
   "warnings": 3,
-  "alerts": 32,
+  "alerts": 31,
   "items": [
    {
     "level": 2,
@@ -215,17 +191,6 @@
     "ll": [
      -3.18402,
      50.82516
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "West Dorset Rivers and Streams",
-    "county": "Devon, Dorset Council",
-    "river": "River Asker, River Brit, River Bride, River Char, River Lim",
-    "ll": [
-     -2.74036,
-     50.75397
     ]
    },
    {
