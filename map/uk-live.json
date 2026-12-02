@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:00:18.223Z",
+ "updated": "2026-12-02T06:05:33.297Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,22 +8,47 @@
  },
  "lines": {
   "ok": true,
-  "total": 0,
-  "items": []
+  "total": 2,
+  "items": [
+   {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "погода",
+    "text": "Не ходит на части линии, погода",
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "northern",
+    "name": "Northern",
+    "bg": "#000000",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Northern Line: Minor delays between Camden Town and Kennington via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line."
+   }
+  ]
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 7,
   "items": [
    {
-    "badge": "A3211",
-    "title": "Upper Thames Street (City of London)",
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
     "severity": "Moderate",
     "rank": 4,
     "ll": [
-     -0.100438,
-     51.511324
+     -0.098252,
+     51.593518
     ]
    },
    {
@@ -35,17 +60,6 @@
     "ll": [
      -0.346825,
      51.50883
-    ]
-   },
-   {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.098252,
-     51.593518
     ]
    },
    {
@@ -68,6 +82,17 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "A1010",
+    "title": "High Road (Enfield,Haringey)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.068175,
+     51.605584
     ]
    },
    {
