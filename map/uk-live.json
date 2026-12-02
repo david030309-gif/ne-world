@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:05:33.297Z",
+ "updated": "2026-12-02T10:51:29.148Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 3,
   "items": [
    {
     "id": "piccadilly",
@@ -21,6 +21,18 @@
     "cause": "погода",
     "text": "Не ходит на части линии, погода",
     "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to an earlier track inspection at Bethnal Green. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "northern",
@@ -38,8 +50,19 @@
  },
  "roads": {
   "ok": true,
-  "total": 7,
+  "total": 10,
   "items": [
+   {
+    "badge": "!",
+    "title": "the Mall (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.138844,
+     51.502582
+    ]
+   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -63,17 +86,6 @@
     ]
    },
    {
-    "badge": "A10",
-    "title": "High Road (Haringey)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.069846,
-     51.592598
-    ]
-   },
-   {
     "badge": "A40",
     "title": "Westway (Westminster)",
     "text": "Дорожные работы, сужение полос",
@@ -85,35 +97,35 @@
     ]
    },
    {
-    "badge": "A1010",
-    "title": "High Road (Enfield,Haringey)",
-    "text": "Дорожные работы",
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.068175,
-     51.605584
+     -0.15332,
+     51.504823
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     0.058788,
-     51.554479
+     -0.214323,
+     51.465613
     ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 35,
+  "total": 32,
   "severe": 0,
   "warnings": 2,
-  "alerts": 33,
+  "alerts": 30,
   "items": [
    {
     "level": 2,
@@ -184,12 +196,34 @@
    {
     "level": 3,
     "label": "Может подняться вода",
+    "area": "Lower Frome and tributaries",
+    "county": "Dorset Council",
+    "river": "River Frome",
+    "ll": [
+     -2.26258,
+     50.69446
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
     "area": "River Teign area",
     "county": "Devon, Torbay",
     "river": "River Teign, River Bovey, River Lemon, River Kenn",
     "ll": [
      -3.68379,
      50.61404
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Middle Stour and tributaries",
+    "county": "Dorset Council",
+    "river": "River Stour, River Lodden",
+    "ll": [
+     -2.12433,
+     50.81799
     ]
    },
    {
@@ -404,78 +438,12 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "Rivers Kent and Bela",
-    "county": "Lancashire, Westmorland and Furness",
-    "river": "River Kent, River Bela",
-    "ll": [
-     -2.76589,
-     54.3691
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "Rivers Brathay, Rothay and Winster",
     "county": "Westmorland and Furness",
     "river": "River Brathay, River Rothay, River Winster",
     "ll": [
      -2.97249,
      54.38244
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Lowther and Eamont",
-    "county": "Westmorland and Furness",
-    "river": "River Lowther, River Eamont",
-    "ll": [
-     -2.83228,
-     54.56817
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Esk and Irthing",
-    "county": "Cumberland, Northumberland, Westmorland and Furness",
-    "river": "River Esk, River Irthing",
-    "ll": [
-     -2.68082,
-     54.97236
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Lower River Eden",
-    "county": "Cumberland, Westmorland and Furness",
-    "river": "River Eden",
-    "ll": [
-     -2.92479,
-     54.91623
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Lower River Lune and Conder",
-    "county": "Lancashire, North Yorkshire, Westmorland and Furness",
-    "river": "River Lune",
-    "ll": [
-     -2.6651,
-     54.09382
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper River Lune",
-    "county": "Lancashire, Westmorland and Furness",
-    "river": "River Lune",
-    "ll": [
-     -2.54646,
-     54.33743
     ]
    },
    {
@@ -498,6 +466,17 @@
     "ll": [
      -3.36361,
      54.61875
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Barnstaple, Braunton, Ilfracombe and Combe Martin area",
+    "county": "Devon",
+    "river": "River Caen, Bradiford Water, River Yeo",
+    "ll": [
+     -4.00927,
+     51.10529
     ]
    }
   ]
