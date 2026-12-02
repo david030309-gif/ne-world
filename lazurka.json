@@ -18,7 +18,7 @@
     "В 2025 году государство потратило на защиту больше 2,7 млн €",
     "По числу нападений департамент остаётся самым пострадавшим во Франции"
    ],
-   "img": null,
+   "img": "img/mc/mc-73.jpg",
    "src": {
     "name": "France 3 Provence-Alpes-Côte d'Azur",
     "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/ils-sont-tres-importants-dans-la-chaine-alimentaire-les-attaques-de-loups-ont-baisse-de-20-en-2026-dans-les-alpes-maritimes-3459257.html"
@@ -30,11 +30,17 @@
    "lead": "Префектура Приморских Альп сообщила, что в 2026 году заявлено 577 нападений волков на скот против 765 годом ранее.",
    "for_you": "В горах рядом со стадами идите спокойно, без криков и палок, охранные собаки реагируют на резкие движения.",
    "geo": [
-    44.0,
+    44,
     7.2
    ],
    "place": "Приморские Альпы",
-   "pic": "Приморские Альпы"
+   "pic": "Приморские Альпы",
+   "credit": {
+    "by": "Perconte, производная работа - Иван Володин. Original upload",
+    "lic": "CC BY-SA 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Alps_-_Maritime.JPG",
+    "file": "File:Alps - Maritime.JPG"
+   }
   },
   {
    "id": "mc-69",
