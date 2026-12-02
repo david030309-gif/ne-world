@@ -17,7 +17,7 @@
     "Заявления там начнут принимать с сентября 2027-го, тогда же закроется комиссариат Фош",
     "Центр видеонаблюдения переедет с декабря 2027 по февраль 2028 года"
    ],
-   "img": null,
+   "img": "img/mc/mc-77.jpg",
    "src": {
     "name": "Presse Agence",
     "url": "https://presseagence.fr/nice-hotel-des-polices-fin-des-travaux-le-14-decembre-et-ouverture-prevue-en-juin-2027/"
@@ -33,7 +33,13 @@
    ],
    "place": "Бывшая больница Сен-Рок",
    "pic": "Hôpital Saint-Roch Nice",
-   "for_you": "Пока заявления в Ницце по-прежнему подают в комиссариате на улице Фош: он работает до сентября 2027 года."
+   "for_you": "Пока заявления в Ницце по-прежнему подают в комиссариате на улице Фош: он работает до сентября 2027 года.",
+   "credit": {
+    "by": "Jesmar",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:H%C3%B4pital_Saint-Roch_P1010213.JPG",
+    "file": "File:Hôpital Saint-Roch P1010213.JPG"
+   }
   },
   {
    "id": "mc-76",
@@ -52,7 +58,7 @@
     "Само агентство получило условный запрет на 12 месяцев",
     "В Монако за риэлторами в этой сфере следит AMSF"
    ],
-   "img": null,
+   "img": "img/mc/mc-76.jpg",
    "src": {
     "name": "News.mc",
     "url": "https://news.mc/2026/12/01/zingraf-agency-and-executives-fined-e510000-over-anti-money-laundering-breaches-president-banned-for-a-year/"
@@ -67,7 +73,13 @@
     7.0128
    ],
    "place": "Канны",
-   "pic": "Boulevard de la Croisette Cannes"
+   "pic": "Boulevard de la Croisette Cannes",
+   "credit": {
+    "by": "Txllxt TxllxT",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cannes_-_Boulevard_de_la_Croisette_-_View_SSW.jpg",
+    "file": "File:Cannes - Boulevard de la Croisette - View SSW.jpg"
+   }
   },
   {
    "id": "mc-75",
