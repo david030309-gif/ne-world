@@ -1,6 +1,42 @@
 {
  "mc": [
   {
+   "id": "mc-74",
+   "date": "2026-12-02T14:29:14+01:00",
+   "views": 0,
+   "city": "Ницца",
+   "cat": "Происшествия",
+   "title": "Бывший санитар больницы Пастера в Ницце получил 12 лет за два изнасилования пациенток",
+   "paras": [
+    "Как пишет France 3, приговор огласили в среду около часа дня в Палате правосудия Ниццы. Суд начался 30 ноября.",
+    "Обвиняемый признал изнасилование 2023 года, оно было записано на девятиминутное видео, которое описали в зале, но не показывали. Эпизод 2021 года он отрицает и говорит, что пациентка неверно поняла его жест при поправке катетера.",
+    "Одна из двух потерпевших с тех пор умерла. Адвокат женщин назвал осуждённого серийным насильником и считает, что у него могут быть другие жертвы."
+   ],
+   "bullets": [
+    "Преступления совершены в 2021 и 2023 годах в реанимации больницы Пастера",
+    "Запись второго случая сделала медсестра, с неё началось расследование",
+    "Осуждённому пожизненно запретили медицинские профессии, пять лет надзора",
+    "Прокурор просил от 10 до 12 лет, суд назначил максимум"
+   ],
+   "img": null,
+   "src": {
+    "name": "France 3 Provence-Alpes-Côte d'Azur",
+    "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/j-assumerai-la-peine-que-vous-me-donnerez-de-10-a-12-ans-de-reclusion-criminelle-requis-contre-l-ancien-aide-soignant-juge-pour-viols-a-l-hopital-de-nice-3459398.html"
+   },
+   "tg": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/j-assumerai-la-peine-que-vous-me-donnerez-de-10-a-12-ans-de-reclusion-criminelle-requis-contre-l-ancien-aide-soignant-juge-pour-viols-a-l-hopital-de-nice-3459398.html",
+   "digest": false,
+   "london": false,
+   "urgent": false,
+   "lead": "Уголовный суд Приморских Альп 2 декабря приговорил 56-летнего бывшего санитара к 12 годам заключения за изнасилование двух пациенток реанимации.",
+   "for_you": "Если вы или близкие лежали в реанимации больницы Пастера в 2021 и 2023 годах и вам что-то кажется странным, можно обратиться в полицию.",
+   "geo": [
+    43.7017,
+    7.2744
+   ],
+   "place": "Ницца",
+   "pic": "Ницца"
+  },
+  {
    "id": "mc-73",
    "date": "2026-12-02T11:10:36+01:00",
    "views": 0,
@@ -2349,46 +2385,6 @@
     "lic": "CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Nice-Ville_railway_station.jpg",
     "file": "File:Nice-Ville railway station.jpg"
-   }
-  },
-  {
-   "id": "mc-8",
-   "date": "2026-11-21T10:00:00+01:00",
-   "views": 0,
-   "city": "Монако",
-   "cat": "Экономика",
-   "title": "Монако начало готовить свой павильон для Expo 2030 в Эр-Рияде",
-   "paras": [
-    "Монако начало работу над своим национальным павильоном для Всемирной выставки Expo 2030 в Эр-Рияде. 16 ноября в Министерстве государства подписали договор об участии, сообщает HelloMonaco.",
-    "Подпись со стороны Монако поставила генеральный комиссар павильона Мирей Мартини, со стороны организаторов — глава Expo 2030 Riyadh Талал аль-Марри. На подписании был и посол Монако в Саудовской Аравии.",
-    "Выставка пройдёт с 1 октября 2030 года по 31 марта 2031 года под девизом «Взгляд в завтра». Павильон Монако разместят в зоне «Человечество». Она посвящена тому, как люди живут вместе и отвечают друг за друга, за планету и за будущие поколения.",
-    "Теперь начинается работа над дизайном, программой и тем, что увидят посетители. В павильоне Монако хочет показать свой опыт в инновациях и устойчивом развитии. Сроки следующих этапов пока не названы."
-   ],
-   "bullets": [
-    "Expo 2030: 1 октября 2030 — 31 марта 2031",
-    "Павильон — в зоне «Человечество»",
-    "Комиссар павильона — Мирей Мартини"
-   ],
-   "img": "img/mc/mc-8.jpg",
-   "src": {
-    "name": "HelloMonaco",
-    "url": "https://www.hellomonaco.com/news/latest-news/from-the-riviera-to-riyadh-monaco-begins-work-on-its-expo-2030-pavilion/"
-   },
-   "tg": "https://www.hellomonaco.com/news/latest-news/from-the-riviera-to-riyadh-monaco-begins-work-on-its-expo-2030-pavilion/",
-   "digest": false,
-   "london": false,
-   "urgent": false,
-   "pic": "Monte-Carlo at night harbour",
-   "geo": [
-    43.7408,
-    7.429
-   ],
-   "place": "Монако",
-   "credit": {
-    "by": "FromMorningToMidnight",
-    "lic": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Monte-Carlo_harbour_at_night.jpg",
-    "file": "File:Monte-Carlo harbour at night.jpg"
    }
   }
  ]
