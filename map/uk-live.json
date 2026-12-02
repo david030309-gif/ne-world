@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:51:29.148Z",
+ "updated": "2026-12-02T12:51:18.239Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,20 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 6,
   "items": [
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "сбой сигнализации",
+    "text": "Не ходит на части линии, сбой сигнализации",
+    "reason": "District Line: No service between High Street Kensington and Edgware Road while we fix a signal failure at Edgware Road. GOOD SERVICE on the rest of the line."
+   },
    {
     "id": "piccadilly",
     "name": "Piccadilly",
@@ -23,6 +35,18 @@
     "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
    },
    {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "сбой сигнализации",
+    "text": "Сильные задержки, сбой сигнализации",
+    "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction due to an earlier signal failure. GOOD SERVIEC on the rest of the line."
+   },
+   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
@@ -32,7 +56,19 @@
     "status": "Небольшие задержки",
     "cause": "проблема с путями",
     "text": "Небольшие задержки, проблема с путями",
-    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to an earlier track inspection at Bethnal Green. GOOD SERVICE on the rest of the line."
+    "reason": "Central Line: Minor delays while we fix a track fault at Bethnal Green."
+   },
+   {
+    "id": "circle",
+    "name": "Circle",
+    "bg": "#FFD300",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "сбой сигнализации",
+    "text": "Небольшие задержки, сбой сигнализации",
+    "reason": "Circle Line: Minor delays while we fix a signal failure at Edgware Road."
    },
    {
     "id": "northern",
@@ -53,14 +89,14 @@
   "total": 10,
   "items": [
    {
-    "badge": "!",
-    "title": "the Mall (Westminster)",
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
     "text": "Мероприятие",
     "severity": "Serious",
     "rank": 5,
     "ll": [
-     -0.138844,
-     51.502582
+     -0.15332,
+     51.504823
     ]
    },
    {
@@ -97,25 +133,25 @@
     ]
    },
    {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.15332,
-     51.504823
-    ]
-   },
-   {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
+    "badge": "A1010",
+    "title": "High Road (Enfield,Haringey)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     -0.068175,
+     51.605584
+    ]
+   },
+   {
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.058788,
+     51.554479
     ]
    }
   ]
@@ -185,17 +221,6 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "North Somerset area",
-    "county": "Bath and North East Somerset, North Somerset, Somerset",
-    "river": "Congresbury Yeo, Cheddar Yeo, River Axe, River Banwell",
-    "ll": [
-     -2.82904,
-     51.26
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "Lower Frome and tributaries",
     "county": "Dorset Council",
     "river": "River Frome",
@@ -246,6 +271,17 @@
     "ll": [
      -2.82658,
      51.19369
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Western Rother",
+    "county": "Hampshire, West Sussex",
+    "river": "Western Rother",
+    "ll": [
+     -0.72489,
+     50.98655
     ]
    },
    {
@@ -483,29 +519,8 @@
  },
  "weather": {
   "ok": true,
-  "total": 4,
-  "items": [
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: дождь",
-    "title": "Yellow warning of rain affecting South West England"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: дождь",
-    "title": "Yellow warning of rain affecting South West England"
-   },
-   {
-    "color": "Amber",
-    "text": "Оранжевое предупреждение: дождь",
-    "title": "Amber warning of rain affecting Wales"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: дождь",
-    "title": "Yellow warning of rain affecting Wales"
-   }
-  ]
+  "total": 0,
+  "items": []
  },
  "motorways": {
   "ok": false,
