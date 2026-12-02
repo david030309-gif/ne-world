@@ -536,20 +536,6 @@
   ],
   "src": "На британской авиабазе с американскими военными объявили тревогу из-за предполагаемого беспилотника"
  },
- "uk-178": {
-  "t": "Un ancien garde du corps d'un chef du Hamas, titulaire d'un passeport britannique, reconnu coupable d'une attaque au couteau à Birmingham",
-  "p": [
-   "L'an dernier, Mohammed Alfatih, 40 ans, alias Mohammed Naim, s'est précipité avec deux couteaux de cuisine sur un huissier devant son domicile, dans le quartier de Kings Heath. L'huissier était venu pour les dettes de sa femme et avait immobilisé sa voiture avec un sabot. Le jury a reconnu Alfatih coupable de blessures, de port de couteaux et de dégradations, mais l'a acquitté du chef d'accusation le plus grave.",
-   "Selon la BBC, cet homme né en Allemagne avait autrefois assuré la protection de l'ancien chef du Hamas Ismaïl Haniyeh. Il a obtenu l'asile au Royaume-Uni en 2015, puis la nationalité en 2020. Au moment de l'attaque, il était déjà surveillé par la police antiterroriste, mais le jury n'en a pas été informé.",
-   "<b>Pendant sa détention, l'Allemagne l'a inculpé de préparation d'attentats contre des cibles israéliennes en Europe. Après avoir purgé sa peine au Royaume-Uni, il doit être extradé vers l'Allemagne.</b>"
-  ],
-  "b": [
-   "L'an dernier, Mohammed Alfatih, 40 ans, alias Mohammed Naim, s'est précipité avec…",
-   "L'huissier était venu pour les dettes de sa femme et avait immobilisé sa voiture",
-   "Le jury a reconnu Alfatih coupable de blessures, de port de couteaux et…"
-  ],
-  "src": "Бывшего телохранителя лидера Хамас с британским паспортом признали виновным в нападении с ножами в Бирмингеме"
- },
  "uk-220": {
   "t": "Le Royaume-Uni veut interdire la revente de billets avec majoration",
   "p": [
@@ -593,5 +579,20 @@
    "Londres estime que les marchés, les festivités et autres grands rassemblements pourraient être visés."
   ],
   "src": "Британия предупредила о риске терактов на рождественских ярмарках, в том числе в Швейцарии"
+ },
+ "uk-225": {
+  "t": "Londres s’attend à deux nouvelles grèves des conducteurs du métro avant Noël",
+  "p": [
+   "Les prochaines grèves de 24 heures du RMT sont prévues le jeudi 17 décembre et le samedi 19 décembre, à partir de midi. Au total, le syndicat a programmé huit mouvements de ce type. Le premier a eu lieu la semaine dernière : les lignes Metropolitan, Bakerloo et Piccadilly ont été partiellement à l’arrêt, et la Circle line n’a pas circulé du tout en journée.",
+   "Le conflit porte sur une semaine de quatre jours facultative pour les conducteurs. TfL assure que la semaine sera plus courte sans perte de salaire. Le RMT affirme que les conditions vont se dégrader, que les services seront plus longs et que les plannings seront modifiés au dernier moment. Le syndicat concurrent ASLEF soutient la réforme.",
+   "TfL a rencontré le RMT aujourd’hui pour tenter d’éviter les prochaines grèves, mais aucune avancée pour l’instant, selon l’Evening Standard.",
+   "Si vous prévoyez des trajets ou des rendez-vous ces jours-là, prévoyez un itinéraire de secours."
+  ],
+  "b": [
+   "Les prochaines grèves de 24 heures du RMT sont prévues le jeudi 17 décembre et le samedi 19 décembre, à partir de midi.",
+   "Le conflit porte sur une semaine de quatre jours facultative pour les conducteurs.",
+   "TfL assure que la semaine sera plus courte sans perte de salaire."
+  ],
+  "src": "В Лондоне ждут ещё две забастовки машинистов метро перед Рождеством"
  }
 }

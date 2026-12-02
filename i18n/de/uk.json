@@ -536,20 +536,6 @@
   ],
   "src": "На британской авиабазе с американскими военными объявили тревогу из-за предполагаемого беспилотника"
  },
- "uk-178": {
-  "t": "Ehemaliger Leibwächter eines Hamas-Chefs mit britischem Pass wegen Messerangriffs in Birmingham schuldig gesprochen",
-  "p": [
-   "Der 40-jährige Mohammed Alfatih, auch bekannt als Mohammed Naim, stürmte letztes Jahr vor seinem Haus im Stadtteil Kings Heath mit zwei Küchenmessern auf einen Gerichtsvollzieher los. Dieser war wegen der Schulden seiner Frau gekommen und hatte ihr Auto mit einer Parkkralle blockiert. Die Geschworenen sprachen Alfatih der Körperverletzung, des Messerbesitzes und der Sachbeschädigung schuldig, vom schwereren Anklagepunkt aber frei.",
-   "Laut BBC war der in Deutschland geborene Mann früher Leibwächter des ehemaligen Hamas-Chefs Ismail Haniyeh. 2015 erhielt er in Grossbritannien Asyl, 2020 die Staatsbürgerschaft. Zum Zeitpunkt des Angriffs wurde er bereits von der Anti-Terror-Polizei überwacht, doch die Geschworenen erfuhren davon nichts.",
-   "<b>Während er in Haft sass, klagte Deutschland ihn an, Anschläge auf israelische Ziele in Europa vorbereitet zu haben. Nach Verbüssung seiner Strafe in Grossbritannien soll er an Deutschland ausgeliefert werden.</b>"
-  ],
-  "b": [
-   "Der 40-jährige Mohammed Alfatih, auch bekannt als Mohammed Naim, stürmte letztes Jahr mit…",
-   "Der Gerichtsvollzieher war wegen der Schulden seiner Frau gekommen und hatte ihr Auto blockiert",
-   "Die Geschworenen sprachen Alfatih der Körperverletzung, des Messerbesitzes und…"
-  ],
-  "src": "Бывшего телохранителя лидера Хамас с британским паспортом признали виновным в нападении с ножами в Бирмингеме"
- },
  "uk-220": {
   "t": "Grossbritannien will Weiterverkauf von Tickets mit Aufschlag verbieten",
   "p": [
@@ -593,5 +579,20 @@
    "London geht davon aus, dass Märkte, Festveranstaltungen und andere grosse Menschenansammlungen Ziel von Anschlägen werden könnten."
   ],
   "src": "Британия предупредила о риске терактов на рождественских ярмарках, в том числе в Швейцарии"
+ },
+ "uk-225": {
+  "t": "London drohen vor Weihnachten zwei weitere Streiks der U-Bahn-Fahrer",
+  "p": [
+   "Die nächsten 24-stündigen Streiks der RMT sind für Donnerstag, 17. Dezember, und Samstag, 19. Dezember, angesetzt, Beginn jeweils am Mittag. Insgesamt hat die Gewerkschaft acht solche Arbeitsniederlegungen geplant. Die erste fand vergangene Woche statt: Damals standen die Linien Metropolitan, Bakerloo und Piccadilly teilweise still, die Circle Line fuhr tagsüber gar nicht.",
+   "Gestritten wird über eine freiwillige Viertagewoche für die Fahrer. TfL versichert, die Woche werde ohne Lohneinbusse kürzer. Die RMT sagt, die Bedingungen würden sich verschlechtern, die Schichten länger und die Dienstpläne kurzfristig geändert. Die konkurrierende Gewerkschaft ASLEF unterstützt die Reform.",
+   "Heute traf sich TfL mit der RMT, um die nächsten Streiks abzuwenden, ein Durchbruch blieb laut Evening Standard bisher aus.",
+   "Wer an diesen Tagen Fahrten oder Termine plant, sollte eine Ausweichroute einplanen."
+  ],
+  "b": [
+   "Die nächsten 24-stündigen Streiks der RMT sind für Donnerstag, 17. Dezember, und Samstag, 19. Dezember, angesetzt, Beginn jeweils am Mittag.",
+   "Gestritten wird über eine freiwillige Viertagewoche für die Fahrer.",
+   "TfL versichert, die Woche werde ohne Lohneinbusse kürzer."
+  ],
+  "src": "В Лондоне ждут ещё две забастовки машинистов метро перед Рождеством"
  }
 }

@@ -536,20 +536,6 @@
   ],
   "src": "На британской авиабазе с американскими военными объявили тревогу из-за предполагаемого беспилотника"
  },
- "uk-178": {
-  "t": "Former Hamas leader's bodyguard with a British passport found guilty of Birmingham knife attack",
-  "p": [
-   "Last year 40-year-old Mohammed Alfatih, also known as Mohammed Naim, ran out of his house in Kings Heath with two kitchen knives at an enforcement agent. The agent had come over his wife's debts and clamped her car. The jury found Alfatih guilty of wounding, possessing knives and criminal damage, but acquitted him of a more serious charge.",
-   "According to the BBC, the German-born man had previously guarded former Hamas leader Ismail Haniyeh. He was granted asylum in Britain in 2015 and citizenship in 2020. At the time of the attack he was already being watched by counter-terrorism police, but the jury was not told this.",
-   "<b>While he was in custody, Germany charged him with plotting attacks on Israeli targets in Europe. After serving his sentence in Britain he is to be extradited to Germany.</b>"
-  ],
-  "b": [
-   "Last year 40-year-old Mohammed Alfatih, also known as Mohammed Naim, ran out with…",
-   "The agent had come over his wife's debts and clamped her car",
-   "The jury found Alfatih guilty of wounding, possessing knives and…"
-  ],
-  "src": "Бывшего телохранителя лидера Хамас с британским паспортом признали виновным в нападении с ножами в Бирмингеме"
- },
  "uk-220": {
   "t": "Britain moves to ban ticket resale at a mark-up",
   "p": [
@@ -593,5 +579,20 @@
    "London believes that markets, festive events and other large gatherings could be targeted."
   ],
   "src": "Британия предупредила о риске терактов на рождественских ярмарках, в том числе в Швейцарии"
+ },
+ "uk-225": {
+  "t": "London faces two more Tube driver strikes before Christmas",
+  "p": [
+   "The next 24-hour RMT strikes are set for Thursday 17 December and Saturday 19 December, starting at noon. In total the union has planned eight such walkouts. The first took place last week, partly shutting down the Metropolitan, Bakerloo and Piccadilly lines, while the Circle line did not run at all during the day.",
+   "The dispute is over a voluntary four-day working week for drivers. TfL insists the week will be shorter with no loss of pay. The RMT says conditions will get worse, shifts will be longer and rosters will be changed at the last minute. The rival ASLEF union supports the reform.",
+   "TfL met the RMT today in an effort to call off the next strikes, but there has been no breakthrough so far, according to the Evening Standard.",
+   "If you are planning journeys or meetings on those days, have a backup route ready."
+  ],
+  "b": [
+   "The next 24-hour RMT strikes are set for Thursday 17 December and Saturday 19 December, starting at noon.",
+   "The dispute is over a voluntary four-day working week for drivers.",
+   "TfL insists the week will be shorter with no loss of pay."
+  ],
+  "src": "В Лондоне ждут ещё две забастовки машинистов метро перед Рождеством"
  }
 }
