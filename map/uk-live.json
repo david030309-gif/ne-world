@@ -1,27 +1,15 @@
 {
- "updated": "2026-12-02T12:51:18.239Z",
+ "updated": "2026-12-02T15:03:44.266Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
-  "floods": "ok",
+  "floods": "error: HTTP 503",
   "weather": "ok"
  },
  "lines": {
   "ok": true,
-  "total": 6,
+  "total": 3,
   "items": [
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "сбой сигнализации",
-    "text": "Не ходит на части линии, сбой сигнализации",
-    "reason": "District Line: No service between High Street Kensington and Edgware Road while we fix a signal failure at Edgware Road. GOOD SERVICE on the rest of the line."
-   },
    {
     "id": "piccadilly",
     "name": "Piccadilly",
@@ -35,40 +23,16 @@
     "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "сбой сигнализации",
-    "text": "Сильные задержки, сбой сигнализации",
-    "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction due to an earlier signal failure. GOOD SERVIEC on the rest of the line."
-   },
-   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "Central Line: Minor delays while we fix a track fault at Bethnal Green."
-   },
-   {
-    "id": "circle",
-    "name": "Circle",
-    "bg": "#FFD300",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "сбой сигнализации",
-    "text": "Небольшие задержки, сбой сигнализации",
-    "reason": "Circle Line: Minor delays while we fix a signal failure at Edgware Road."
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "погода",
+    "text": "Сильные задержки, погода",
+    "reason": "Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Elizabeth line, Chiltern Railways, Greater Anglia and Great Western Railway services via any reasonable route."
    },
    {
     "id": "northern",
@@ -86,8 +50,19 @@
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 8,
   "items": [
+   {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     -0.098252,
+     51.593518
+    ]
+   },
    {
     "badge": "A4202",
     "title": "Park Lane (Westminster)",
@@ -97,17 +72,6 @@
     "ll": [
      -0.15332,
      51.504823
-    ]
-   },
-   {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.098252,
-     51.593518
     ]
    },
    {
@@ -157,365 +121,7 @@
   ]
  },
  "floods": {
-  "ok": true,
-  "total": 32,
-  "severe": 0,
-  "warnings": 2,
-  "alerts": 30,
-  "items": [
-   {
-    "level": 2,
-    "label": "Наводнение ожидается",
-    "area": "Keswick Campsite",
-    "county": "Cumberland",
-    "river": "Derwentwater",
-    "ll": [
-     -3.15139,
-     54.60049
-    ]
-   },
-   {
-    "level": 2,
-    "label": "Наводнение ожидается",
-    "area": "River Harbourne at Crowdy Mill, Beenleigh, Bow and Tuckenhay",
-    "county": "Devon",
-    "river": "River Harbourne",
-    "ll": [
-     -3.68329,
-     50.39606
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper Bristol Avon area",
-    "county": "Gloucestershire, South Gloucestershire, Wiltshire",
-    "river": "Bristol River Avon",
-    "ll": [
-     -2.05331,
-     51.53083
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Axe area",
-    "county": "Devon, Dorset Council, Somerset",
-    "river": "River Coly, River Yarty, Umborne Brook",
-    "ll": [
-     -3.01594,
-     50.78851
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Otter and Sid, and Exmouth area",
-    "county": "Devon, Somerset",
-    "river": "River Otter, River Sid",
-    "ll": [
-     -3.18402,
-     50.82516
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Lower Frome and tributaries",
-    "county": "Dorset Council",
-    "river": "River Frome",
-    "ll": [
-     -2.26258,
-     50.69446
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Teign area",
-    "county": "Devon, Torbay",
-    "river": "River Teign, River Bovey, River Lemon, River Kenn",
-    "ll": [
-     -3.68379,
-     50.61404
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Middle Stour and tributaries",
-    "county": "Dorset Council",
-    "river": "River Stour, River Lodden",
-    "ll": [
-     -2.12433,
-     50.81799
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "South Somerset Rivers, Upper Reaches",
-    "county": "Dorset Council, Somerset",
-    "river": "River Parrett, River Isle",
-    "ll": [
-     -2.85611,
-     50.96685
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "East Somerset Rivers",
-    "county": "Somerset",
-    "river": "River Brue, River Sheppey, North Drain, South Drain",
-    "ll": [
-     -2.82658,
-     51.19369
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Western Rother",
-    "county": "Hampshire, West Sussex",
-    "river": "Western Rother",
-    "ll": [
-     -0.72489,
-     50.98655
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "South East Somerset Rivers, Upper Reaches",
-    "county": "Dorset Council, Somerset",
-    "river": "River Yeo, River Cam, River Wriggle, Barwick Stream, West Coker Stream",
-    "ll": [
-     -2.59811,
-     50.90841
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper River Tamar",
-    "county": "Cornwall, Devon",
-    "river": "River Tamar, River Strat, River Neet, River Ottery, River Kensey",
-    "ll": [
-     -4.39732,
-     50.72813
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Chertsey Bourne",
-    "county": "Bracknell Forest, Surrey, Windsor and Maidenhead",
-    "river": "Chertsey Bourne, The Moat, Moat",
-    "ll": [
-     -0.54411,
-     51.40163
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Lynher",
-    "county": "Cornwall",
-    "river": "River Lynher",
-    "ll": [
-     -4.37839,
-     50.50719
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Mid Bristol Avon area",
-    "county": "Bath and North East Somerset, Wiltshire",
-    "river": "Bristol River Avon",
-    "ll": [
-     -2.13772,
-     51.34434
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Clanfield Brook for Clanfield Village and the Shill Brook for Bampton",
-    "county": "Oxfordshire",
-    "river": "Clanfield Brook, Shill Brook",
-    "ll": [
-     -1.5665,
-     51.73606
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
-    "county": "Cumberland",
-    "river": "Derwent, Stonethwaite Beck",
-    "ll": [
-     -3.1482,
-     54.55941
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "West Somerset Streams",
-    "county": "Somerset",
-    "river": "Horner Water, River Aller, Washford River, Hawkcombe Stream, Monksilver Stream, Doniford Stream",
-    "ll": [
-     -3.3772,
-     51.15203
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Severn Vyrnwy confluence",
-    "county": "Shropshire",
-    "river": "River Severn, River Vyrnwy",
-    "ll": [
-     -2.9956,
-     52.7687
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Cober",
-    "county": "Cornwall",
-    "river": "River Cober",
-    "ll": [
-     -5.26557,
-     50.11707
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Dart area",
-    "county": "Devon, Torbay",
-    "river": "River Dart",
-    "ll": [
-     -3.80442,
-     50.50858
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "West Cornwall Rivers",
-    "county": "Cornwall",
-    "river": "River Hayle, Perrancoombe Stream, Bolingey Stream, Portreath Stream, Newlyn Coombe River",
-    "ll": [
-     -5.40613,
-     50.15847
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "South Devon Rivers",
-    "county": "Devon",
-    "river": "River Avon, River Erme, River Harbourne",
-    "ll": [
-     -3.81669,
-     50.36763
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Somerset Frome area",
-    "county": "Bath and North East Somerset, Somerset, Wiltshire",
-    "river": "Somerset Frome, River Mells, Whatley Brook, Nunney Brook",
-    "ll": [
-     -2.3479,
-     51.24009
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Yealm",
-    "county": "Devon, Plymouth",
-    "river": "River Yealm",
-    "ll": [
-     -3.973,
-     50.38712
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Purbeck Rivers and Streams",
-    "county": "Dorset Council",
-    "river": "Swan Brook, Corfe Stream",
-    "ll": [
-     -2.05996,
-     50.64501
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Duddon, Crake and Mill Beck",
-    "county": "Cumberland, Westmorland and Furness",
-    "river": "River Duddon, River Crake, Mill Beck",
-    "ll": [
-     -3.21857,
-     54.30575
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Brathay, Rothay and Winster",
-    "county": "Westmorland and Furness",
-    "river": "River Brathay, River Rothay, River Winster",
-    "ll": [
-     -2.97249,
-     54.38244
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Ehen, Calder, Irt and Esk",
-    "county": "Cumberland",
-    "river": "River Ehen, Rive Calder, River Irt, River Esk",
-    "ll": [
-     -3.44839,
-     54.5053
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Cocker, Marron and Derwent",
-    "county": "Cumberland",
-    "river": "River Cocker, River Marron, River Derwent",
-    "ll": [
-     -3.36361,
-     54.61875
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Barnstaple, Braunton, Ilfracombe and Combe Martin area",
-    "county": "Devon",
-    "river": "River Caen, Bradiford Water, River Yeo",
-    "ll": [
-     -4.00927,
-     51.10529
-    ]
-   }
-  ]
+  "ok": false
  },
  "weather": {
   "ok": true,
