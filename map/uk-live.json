@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:24:39.543Z",
+ "updated": "2026-12-02T00:00:32.891Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 7,
+  "total": 6,
   "items": [
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "сбой сигнализации",
-    "text": "Не ходит на части линии, сбой сигнализации",
-    "reason": "Metropolitan Line: No service between Rickmansworth and Amersham/Chesham and SEVERE DELAYS between Harrow-on-the-Hill and Watford while we fix a signal failure and remove a tree from the track at Chorleywood. Tickets will be accepted on London Buses, Lioness line, London Northwestern and Chiltern Railways services. GOOD SERVICE on the rest of the line."
-   },
    {
     "id": "piccadilly",
     "name": "Piccadilly",
@@ -59,18 +47,6 @@
     "reason": "Bakerloo Line: Severe delays while we fix a signal failure at Piccadilly Circus. Tickets are being accepted on London Buses, Lioness line and Thameslink."
    },
    {
-    "id": "elizabeth",
-    "name": "Elizabeth",
-    "bg": "#6950A1",
-    "fg": "#fff",
-    "mode": "elizabeth-line",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "Minor delays between Maidenhead and Reading while we fix a points failure at Twyford. GOOD SERVICE on the rest of the line."
-   },
-   {
     "id": "jubilee",
     "name": "Jubilee",
     "bg": "#A0A5A9",
@@ -81,6 +57,18 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Jubilee Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "сбой сигнализации",
+    "text": "Небольшие задержки, сбой сигнализации",
+    "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Amersham/Chesham/ Watford while we fix a signal failure and due to a tree on the track earlier at Chorleywood. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "northern",
@@ -98,7 +86,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 9,
   "items": [
    {
     "badge": "A3211",
@@ -112,17 +100,6 @@
     ]
    },
    {
-    "badge": "A4020",
-    "title": "Uxbridge Road (Ealing)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.346825,
-     51.50883
-    ]
-   },
-   {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -131,6 +108,17 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "A4020",
+    "title": "Uxbridge Road (Ealing)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.346825,
+     51.50883
     ]
    },
    {
@@ -146,17 +134,6 @@
    },
    {
     "badge": "A40",
-    "title": "Westway (Westminster)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.174278,
-     51.520091
-    ]
-   },
-   {
-    "badge": "A40",
     "title": "Western Avenue (Hillingdon)",
     "text": "Авария",
     "severity": "Moderate",
@@ -164,6 +141,17 @@
     "ll": [
      -0.418254,
      51.54839
+    ]
+   },
+   {
+    "badge": "A40",
+    "title": "Westway (Westminster)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.174278,
+     51.520091
     ]
    }
   ]
