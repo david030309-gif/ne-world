@@ -1,4 +1,19 @@
 {
+ "uk-224": {
+  "t": "Le gouvernement britannique exige des réseaux sociaux qu'ils retirent les publicités frauduleuses",
+  "p": [
+   "Le 1er décembre, le ministère des Finances et le ministère de l'Intérieur ont appelé les entreprises technologiques à en faire davantage contre les fausses annonces dans les fils d'actualité et les messages privés. En cause : le Cyber Monday et les soldes de Noël, période où des escrocs vendent des produits qui n'existent pas.",
+   "Le régulateur Ofcom a proposé près de 40 mesures, dont un accès plus difficile aux comptes publicitaires, l'exclusion définitive des fraudeurs pris sur le fait et un contrôle plus strict des publicités pour les produits financiers. Il ne s'agit pour l'instant que de propositions. À partir de l'an prochain, Ofcom pourra imposer aux plus grandes plateformes un code contre la publicité frauduleuse, avec des amendes prévues par la loi sur la sécurité en ligne allant jusqu'à 18 millions de livres ou 10 % du chiffre d'affaires mondial.",
+   "250 millions de livres sont consacrés à la lutte contre la fraude sur trois ans.",
+   "En attendant que les règles s'appliquent, vérifiez les vendeurs sur des sites d'avis indépendants et signalez les fraudes sur reportfraud.police.uk ou au 0300 123 2040. Si l'on vous a volé de l'argent, appelez immédiatement votre banque."
+  ],
+  "b": [
+   "En cause : le Cyber Monday et les soldes de Noël, période où des escrocs vendent des produits qui n'existent pas.",
+   "Le régulateur Ofcom a proposé près de 40 mesures.",
+   "Il ne s'agit pour l'instant que de propositions."
+  ],
+  "src": "Правительство Британии требует от соцсетей убрать мошенническую рекламу"
+ },
  "uk-221": {
   "t": "Au Royaume-Uni, l'alimentation augmente au rythme le plus rapide depuis huit mois",
   "p": [
@@ -534,23 +549,6 @@
    "Le jury a reconnu Alfatih coupable de blessures, de port de couteaux et…"
   ],
   "src": "Бывшего телохранителя лидера Хамас с британским паспортом признали виновным в нападении с ножами в Бирмингеме"
- },
- "uk-177": {
-  "t": "La panne Microsoft se poursuit, le NHS, les pharmacies et la police touchés au Royaume-Uni",
-  "p": [
-   "Outlook, Teams et d'autres services Microsoft 365 sont en panne depuis jeudi soir. Au Royaume-Uni, on a compté au plus fort près de 130 000 signalements pour Outlook seul, et des problèmes ont été relevés dans 74 pays.",
-   "En raison de la panne de messagerie, le NHS pourrait connaître <b>des retards dans les ordonnances</b>, a averti la National Pharmacy Association. Dans certains cabinets de GP, les patients ne peuvent pas prendre rendez-vous.",
-   "La police est également touchée, notamment la Met, Greater Manchester, Hertfordshire et Dorset, et les signalements en ligne ne fonctionnent pas partout. Le gouvernement dit travailler avec Microsoft et avoir activé des plans de secours.",
-   "Microsoft assure qu'il ne s'agit pas d'une cyberattaque. Des signes de stabilisation apparaissent, mais tout ne fonctionne pas encore. L'entreprise promet de continuer à acheminer les e-mails bloqués pendant encore 48 heures.",
-   "Pour signaler un incident, composez le 101, ou le 999 en cas d'urgence. Aujourd'hui, mieux vaut doubler les e-mails importants d'un appel.",
-   "<b>Avez-vous ressenti la panne au travail ou dans vos études ? </b><br><b>Oui 👍</b><br><b>Non 👎 </b>"
-  ],
-  "b": [
-   "Outlook, Teams et d'autres services Microsoft 365 sont en panne depuis jeudi soir",
-   "Au Royaume-Uni, on a compté au plus fort près de 130 000 signalements pour Outlook seul, des problèmes…",
-   "En raison de la panne de messagerie, le NHS pourrait connaître des retards dans les ordonnances, a averti la National…"
-  ],
-  "src": "Сбой Microsoft продолжается, в Британии задеты NHS, аптеки и полиция"
  },
  "uk-220": {
   "t": "Le Royaume-Uni veut interdire la revente de billets avec majoration",

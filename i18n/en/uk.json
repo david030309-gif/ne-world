@@ -1,4 +1,19 @@
 {
+ "uk-224": {
+  "t": "UK government demands social media remove scam adverts",
+  "p": [
+   "On 1 December the Treasury and the Home Office urged tech companies to do more against fake adverts in feeds and private messages. The trigger was Cyber Monday and the Christmas sales, when fraudsters sell goods that do not exist.",
+   "The regulator Ofcom has proposed almost 40 measures. They include making it harder to obtain advertising accounts, keeping caught offenders from returning and checking adverts for financial products more strictly. For now these are only proposals. From next year Ofcom will be able to enforce a code against fraudulent advertising on the largest platforms, with fines under the Online Safety Act of up to £18 million or 10% of global turnover.",
+   "£250 million has been allocated to fighting fraud over three years.",
+   "Until the rules take effect, check sellers on independent review sites and report fraud at reportfraud.police.uk or on 0300 123 2040. If money has been stolen, call your bank immediately."
+  ],
+  "b": [
+   "The trigger was Cyber Monday and the Christmas sales, when fraudsters sell goods that do not exist.",
+   "The regulator Ofcom has proposed almost 40 measures.",
+   "For now these are only proposals."
+  ],
+  "src": "Правительство Британии требует от соцсетей убрать мошенническую рекламу"
+ },
  "uk-221": {
   "t": "Food prices in Britain rise at the fastest pace in eight months",
   "p": [
@@ -534,23 +549,6 @@
    "The jury found Alfatih guilty of wounding, possessing knives and…"
   ],
   "src": "Бывшего телохранителя лидера Хамас с британским паспортом признали виновным в нападении с ножами в Бирмингеме"
- },
- "uk-177": {
-  "t": "Microsoft outage continues, hitting the NHS, pharmacies and police in Britain",
-  "p": [
-   "Outlook, Teams and other Microsoft 365 services have been failing since Thursday evening. At the peak there were almost 130,000 reports in Britain for Outlook alone, and problems were recorded in 74 countries.",
-   "Because of the email outage, the NHS may see <b>delays with prescriptions</b>, the National Pharmacy Association warned. At some GP practices patients cannot book appointments.",
-   "Police forces are affected too, including the Met, Greater Manchester, Hertfordshire and Dorset, and online reporting is not working everywhere. The government says it is working with Microsoft and has activated contingency plans.",
-   "Microsoft insists it is not a cyberattack. There are now signs of stabilisation, but not everything is working yet. The company promises to keep delivering stuck emails for another 48 hours.",
-   "You can report an incident on 101, or 999 in an emergency. Today it is best to follow up important emails with a phone call.",
-   "<b>Did you feel the outage at work or at school? </b><br><b>Yes 👍</b><br><b>No 👎 </b>"
-  ],
-  "b": [
-   "Outlook, Teams and other Microsoft 365 services have been failing since Thursday evening",
-   "At the peak there were almost 130,000 reports in Britain for Outlook alone, problems…",
-   "Because of the email outage, the NHS may see delays with prescriptions, warned the National…"
-  ],
-  "src": "Сбой Microsoft продолжается, в Британии задеты NHS, аптеки и полиция"
  },
  "uk-220": {
   "t": "Britain moves to ban ticket resale at a mark-up",

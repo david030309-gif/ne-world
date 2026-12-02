@@ -1,4 +1,19 @@
 {
+ "uk-224": {
+  "t": "Britische Regierung fordert von sozialen Netzwerken, betrügerische Werbung zu entfernen",
+  "p": [
+   "Das Finanz- und das Innenministerium haben die Tech-Konzerne am 1. Dezember aufgerufen, mehr gegen gefälschte Anzeigen in Feeds und privaten Nachrichten zu tun. Anlass sind der Cyber Monday und die Weihnachtsverkäufe, bei denen Betrüger Waren verkaufen, die es gar nicht gibt.",
+   "Die Regulierungsbehörde Ofcom hat fast 40 Massnahmen vorgeschlagen. Dazu gehört, den Zugang zu Werbekonten zu erschweren, ertappte Täter nicht wieder zuzulassen und Werbung für Finanzprodukte strenger zu prüfen. Vorerst sind das nur Vorschläge. Ab dem kommenden Jahr kann Ofcom bei den grössten Plattformen einen Kodex gegen betrügerische Werbung durchsetzen; das Gesetz über Online-Sicherheit sieht Bussen von bis zu £18 Mio. oder 10% des weltweiten Umsatzes vor.",
+   "Für die Bekämpfung von Betrug stehen über drei Jahre £250 Mio. bereit.",
+   "Solange die Regeln nicht greifen: Prüfen Sie Verkäufer auf unabhängigen Bewertungsportalen und melden Sie Betrug auf reportfraud.police.uk oder unter 0300 123 2040. Wurde Ihnen Geld gestohlen, rufen Sie sofort Ihre Bank an."
+  ],
+  "b": [
+   "Anlass sind der Cyber Monday und die Weihnachtsverkäufe, bei denen Betrüger Waren verkaufen, die es gar nicht gibt.",
+   "Die Regulierungsbehörde Ofcom hat fast 40 Massnahmen vorgeschlagen.",
+   "Vorerst sind das nur Vorschläge."
+  ],
+  "src": "Правительство Британии требует от соцсетей убрать мошенническую рекламу"
+ },
  "uk-221": {
   "t": "Lebensmittel in Grossbritannien werden so schnell teurer wie seit acht Monaten nicht mehr",
   "p": [
@@ -534,23 +549,6 @@
    "Die Geschworenen sprachen Alfatih der Körperverletzung, des Messerbesitzes und…"
   ],
   "src": "Бывшего телохранителя лидера Хамас с британским паспортом признали виновным в нападении с ножами в Бирмингеме"
- },
- "uk-177": {
-  "t": "Microsoft-Störung dauert an, in Grossbritannien sind NHS, Apotheken und Polizei betroffen",
-  "p": [
-   "Outlook, Teams und weitere Microsoft-365-Dienste fallen seit Donnerstagabend aus. In Grossbritannien gab es auf dem Höhepunkt fast 130'000 Meldungen allein zu Outlook, Probleme wurden in 74 Ländern registriert.",
-   "Wegen des E-Mail-Ausfalls im NHS sind <b>Verzögerungen bei Rezepten</b> möglich, warnte die National Pharmacy Association. In einigen GP-Praxen können Patienten keine Termine buchen.",
-   "Betroffen ist auch die Polizei, darunter Met, Greater Manchester, Hertfordshire und Dorset; Online-Anzeigen funktionieren nicht überall. Die Regierung sagt, sie arbeite mit Microsoft zusammen und habe Notfallpläne aktiviert.",
-   "Microsoft versichert, es handle sich nicht um einen Cyberangriff. Es gibt nun Anzeichen einer Stabilisierung, aber noch funktioniert nicht alles. Steckengebliebene E-Mails will das Unternehmen noch 48 Stunden lang zustellen.",
-   "Einen Vorfall kann man unter 101 melden, im Notfall unter 999. Wichtige E-Mails sollte man heute besser zusätzlich mit einem Anruf bestätigen.",
-   "<b>Haben Sie die Störung bei der Arbeit oder im Studium gespürt? </b><br><b>Ja 👍</b><br><b>Nein 👎 </b>"
-  ],
-  "b": [
-   "Outlook, Teams und weitere Microsoft-365-Dienste fallen seit Donnerstagabend aus",
-   "In Grossbritannien gab es auf dem Höhepunkt fast 130'000 Meldungen allein zu Outlook, Probleme…",
-   "Wegen des E-Mail-Ausfalls im NHS sind Verzögerungen bei Rezepten möglich, warnte die National…"
-  ],
-  "src": "Сбой Microsoft продолжается, в Британии задеты NHS, аптеки и полиция"
  },
  "uk-220": {
   "t": "Grossbritannien will Weiterverkauf von Tickets mit Aufschlag verbieten",
