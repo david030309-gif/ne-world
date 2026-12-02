@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:54:13.379Z",
+ "updated": "2026-12-02T04:00:18.223Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -71,14 +71,14 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     0.058788,
+     51.554479
     ]
    }
   ]
@@ -479,7 +479,7 @@
  },
  "weather": {
   "ok": true,
-  "total": 7,
+  "total": 4,
   "items": [
    {
     "color": "Yellow",
@@ -492,11 +492,6 @@
     "title": "Yellow warning of rain affecting South West England"
    },
    {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: дождь",
-    "title": "Yellow warning of rain affecting North West England"
-   },
-   {
     "color": "Amber",
     "text": "Оранжевое предупреждение: дождь",
     "title": "Amber warning of rain affecting Wales"
@@ -505,16 +500,6 @@
     "color": "Yellow",
     "text": "Жёлтое предупреждение: дождь",
     "title": "Yellow warning of rain affecting Wales"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: дождь",
-    "title": "Yellow warning of rain affecting Wales"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: дождь",
-    "title": "Yellow warning of rain affecting Yorkshire &amp; Humber"
    }
   ]
  },
