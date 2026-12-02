@@ -413,5 +413,19 @@
   ],
   "pl": "Tel Aviv",
   "src": "Израильская Eon привлекла 250 млн долларов при оценке в 7 млрд"
+ },
+ "il-29": {
+  "t": "Israeli startups raised more than $900 million in November",
+  "p": [
+   "Globes tallied the deals from company announcements and press releases. In the first eleven months of 2026, Israeli private tech companies raised $12.8 billion.",
+   "According to IVC-LeumiTech, the figure was $11 billion for nine months and $10.7 billion for the whole of 2025. In 2024 startups received $9.58 billion, and in 2023 $6.9 billion. The 2021 record of $25.6 billion remains out of reach.",
+   "November's largest round was raised by Sentra, an AI-based data protection company, which received $150 million. It was followed by Corma with $125 million, Ramon Space with $124 million, Altair with $100 million and Daylight with $80 million."
+  ],
+  "b": [
+   "From January to November, startups raised $12.8 billion.",
+   "November's largest round went to Sentra, at $150 million.",
+   "The total may be higher, as some companies do not disclose their deals."
+  ],
+  "src": "Израильские стартапы в ноябре привлекли больше 900 млн долларов"
  }
 }

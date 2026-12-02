@@ -487,39 +487,6 @@
   "pl": "Jimmy'z, Sporting Monte-Carlo",
   "src": "Новый год в Jimmy'z: главная ночь в Монте-Карло"
  },
- "mc-16": {
-  "t": "Village de Noël au port Hercule : dès le 4 décembre",
-  "p": [
-   "Du 4 décembre 2026 au 3 janvier 2027, un village de Noël est installé sur le quai Albert Ier, au port Hercule. Le thème de cette année est «La Forêt enchantée» : chalets de cadeaux, gourmandises et manèges.",
-   "Le premier jour, ouverture à 16h00. Ensuite, du dimanche au jeudi de 11h00 à 22h30, le vendredi et le samedi jusqu'à 23h00, le 24 décembre jusqu'à 19h30 et le soir du réveillon jusqu'à 2h30. Les sacs sont contrôlés aux entrées, prévoyez du temps.",
-   "Une patinoire fonctionne à côté : jusqu'au 7 mars, 8 € patins compris, gratuit pour les moins de 5 ans ; elle est fermée les 18 et 19 décembre en raison d'un spectacle. Le 8 décembre est férié à Monaco, il y aura plus de monde.",
-   "Le plus simple est de venir en train jusqu'à Monaco-Monte-Carlo ou en bus ZOU! 600, écrit Holafly en citant la mairie de Monaco."
-  ],
-  "b": [
-   "4 décembre – 3 janvier, quai Albert Ier",
-   "Patinoire : 8 € avec patins, jusqu'au 7 mars",
-   "Ouvert jusqu'à 2h30 le 31 décembre"
-  ],
-  "w": "4 décembre – 3 janvier",
-  "pl": "Quai Albert Ier",
-  "src": "Рождественская деревня в порту Эркюль: с 4 декабря"
- },
- "mc-1": {
-  "t": "L’AS Monaco gagne pour la quatrième fois d’affilée en Ligue Conférence",
-  "p": [
-   "Monaco s’est imposé 3-2 sur la pelouse des Écossais de Hearts à Édimbourg et a signé sa quatrième victoire consécutive en Ligue Conférence. Folarin Balogun a marqué le but de la victoire à la 94e minute, indique le site du club.",
-   "Le match à Tynecastle a été tendu. Hearts a ouvert le score grâce à Altena à la 15e minute, Balogun a égalisé sur penalty, puis Edan Diop a donné l’avantage aux Monégasques. Juste avant la pause, les Écossais sont revenus à 2-2.",
-   "En seconde période, Balogun a d’abord touché le poteau, puis, dans le temps additionnel, il s’est retrouvé seul face au gardien et a inscrit son deuxième but. Après la quatrième journée, l’équipe de Filipe Luís est montée à la première place du classement, provisoirement.",
-   "Après le match, Zakaria et Teze ont salué Balogun, tout en reconnaissant que l’équipe avait trop souvent perdu le ballon en seconde période. Le prochain match de Monaco aura lieu en Ligue 1, dimanche à Lyon."
-  ],
-  "b": [
-   "Hearts – Monaco 2-3, Édimbourg",
-   "Doublé de Balogun, but de la victoire à la 90e+4",
-   "Prochain match dimanche à Lyon"
-  ],
-  "pl": "Tynecastle, Édimbourg",
-  "src": "АС Монако выиграл в Лиге конференций четвёртый раз подряд"
- },
  "mc-13": {
   "t": "La police de Nice mène un vaste contrôle sur la promenade des Anglais",
   "p": [
@@ -566,22 +533,6 @@
   ],
   "pl": "Gouvernement de Monaco",
   "src": "Монако доплатит до 20 000 € тем, кто переедет из госквартиры в меньшую"
- },
- "mc-3": {
-  "t": "Les basketteuses de Monaco écrasent le Cavigal dans le derby et enchaînent une huitième victoire",
-  "p": [
-   "L'équipe féminine de Monaco Basket a battu le Cavigal de Nice 81-61 en deuxième division féminine et signé sa huitième victoire consécutive. Le derby s'est joué à la salle Gaston-Médecin, rapporte HelloMonaco.",
-   "Le début a été à l'avantage des visiteuses : Nice a remporté le premier quart-temps 24-23. Mais Monaco a gagné le deuxième 28-4 et menait 51-28 à la pause, soit +23. Après la pause, les deux équipes ont fait presque jeu égal.",
-   "La meilleure a été Maud Stervinou : 23 points, dont six tirs à trois points sur dix tentatives. Ilona Attab a inscrit 14 points et pris 8 rebonds. L'entraîneur de l'équipe est Emmanuel Body.",
-   "Samedi 28 novembre, Monaco affronte Feytiat et tentera de décrocher une neuvième victoire d'affilée."
-  ],
-  "b": [
-   "Monaco – Cavigal 81-61",
-   "Deuxième quart-temps 28-4, +23 à la pause",
-   "Prochain match : le 28 novembre contre Feytiat"
-  ],
-  "pl": "Salle Gaston-Médecin",
-  "src": "Женский «Монако Баскет» разгромил «Кавигаль» в дерби и выиграл восьмой раз подряд"
  },
  "mc-5": {
   "t": "Sorti de la « liste grise », Monaco réunit ses consuls honoraires",
@@ -932,5 +883,50 @@
   ],
   "pl": "Alpes-Maritimes",
   "src": "Нападений волков на скот в Приморских Альпах стало на 20% меньше"
+ },
+ "mc-77": {
+  "t": "Le nouvel hôtel des polices de Nice, sur le site de l'hôpital Saint-Roch, a coûté 309 M€ et ouvrira en juin 2027",
+  "p": [
+   "Sur l'ancien site de l'hôpital Saint-Roch, un immense bâtiment destiné à réunir la police nationale et la police municipale de Nice est presque achevé. Il compte 60 000 mètres carrés, 900 bureaux et jusqu'à 2 000 agents : environ 1 200 de la police nationale et 800 de la police municipale.",
+   "On y trouvera un centre de supervision urbain et de commandement de 3 900 m², deux stands de tir, 48 cellules de garde à vue, deux aires pour drones, un amphithéâtre de 200 places et un parking de service de 600 places. L'ensemble du projet coûte 309,4 M€ TTC, dont 73 % à la charge de l'État et le reste à celle de la Ville.",
+   "Les travaux eux-mêmes ont coûté 256 M€ au lieu des 232 M€ prévus. Le surcoût s'explique par un sol fragile et la présence d'amiante, des modifications demandées par les maîtres d'ouvrage et l'inflation. Après le 14 décembre, deux mois seront consacrés à la réception, puis les réseaux et le mobilier seront installés au printemps 2027."
+  ],
+  "b": [
+   "Le complexe ouvrira au public à la mi-juin 2027.",
+   "Les plaintes y seront reçues à partir de septembre 2027, date de fermeture du commissariat Foch.",
+   "Le centre de vidéosurveillance déménagera entre décembre 2027 et février 2028."
+  ],
+  "pl": "Ancien hôpital Saint-Roch",
+  "src": "Новый полицейский комплекс Ниццы на месте больницы Сен-Рок обошёлся в 309 млн € и откроется в июне 2027-го"
+ },
+ "mc-76": {
+  "t": "L'agence immobilière de luxe Zingraf condamnée à 510 000 € d'amende pour des failles dans la lutte anti-blanchiment",
+  "p": [
+   "Michaël Zingraf Real Estate est l'une des agences immobilières de prestige les plus connues de la Riviera ; depuis 2012, elle représente Christie's International Real Estate dans tout le sud de la France. La décision de la commission est datée du 1er octobre et a été rendue publique le 1er décembre.",
+   "L'agence paiera elle-même 350 000 €, son président Heinz Michael Zingraf 100 000 €, assortis d'une interdiction ferme d'un an d'exercer les activités de vente et de location de logements. Le directeur général et le directeur France s'en tirent avec des amendes de 50 000 et 10 000 € et des interdictions avec sursis.",
+   "Le contrôle a relevé une évaluation des risques insuffisante, une vigilance faible sur les clients et les bénéficiaires effectifs des transactions, ainsi qu'un personnel mal formé. Les cinq manquements pour lesquels l'agence avait déjà été sanctionnée en 2015 se sont tous répétés. Selon news.mc, Monaco avait refusé il y a quelques années à Zingraf l'ouverture d'une agence en Principauté."
+  ],
+  "b": [
+   "Le montant total des amendes s'élève à 510 000 €.",
+   "L'agence elle-même a écopé d'une interdiction de 12 mois avec sursis.",
+   "À Monaco, les agents immobiliers sont contrôlés dans ce domaine par l'AMSF."
+  ],
+  "pl": "Cannes",
+  "src": "Агентство элитной недвижимости Zingraf оштрафовали на 510 000 € за слабую защиту от отмывания денег"
+ },
+ "mc-75": {
+  "t": "Trois tonnes de déchets et jusqu'à 100 km de fil de pêche retirés sous la digue Rainier III du port de Monaco",
+  "p": [
+   "Sous la digue Rainier III, qui protège le port Hercule du large, des engins de pêche perdus s'accumulaient depuis des années. Un sondage auprès des pêcheurs locaux a montré qu'il y avait énormément de fil, et la Direction des Affaires Maritimes a entrepris le nettoyage avec la police maritime, les Carabiniers du Prince et les sapeurs-pompiers.",
+   "En 16 plongées, 51 personnes ont remonté environ trois tonnes : cannes, hameçons, plombs, filets, chaînes, cordages, barrières et même des chariots de supermarché. Le fil de pêche à lui seul est estimé entre 80 et 100 kilomètres.",
+   "Les travaux reprendront au printemps à la jonction de la digue côté Solarium. Depuis mars 2025, la pêche depuis le rivage à Monaco n'est autorisée qu'après inscription, et près de 950 demandes ont déjà été déposées."
+  ],
+  "b": [
+   "16 plongées jusqu'à 40 mètres de profondeur.",
+   "Environ 3 tonnes de déchets, surtout des engins de pêche.",
+   "La prochaine étape aura lieu au printemps, côté Solarium."
+  ],
+  "pl": "Digue Rainier III",
+  "src": "Из-под дамбы Ренье III в порту Монако подняли три тонны мусора и до 100 км лески"
  }
 }

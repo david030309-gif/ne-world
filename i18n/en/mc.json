@@ -487,39 +487,6 @@
   "pl": "Jimmy'z, Sporting Monte-Carlo",
   "src": "Новый год в Jimmy'z: главная ночь в Монте-Карло"
  },
- "mc-16": {
-  "t": "Christmas village at Port Hercule: from 4 December",
-  "p": [
-   "From 4 December 2026 to 3 January 2027, a Christmas village is open on Quai Albert Ier at Port Hercule. This year's theme is «Enchanted Forest»: chalets with gifts, treats and rides.",
-   "On the first day it opens at 16:00. After that, Sunday to Thursday from 11:00 to 22:30, Friday and Saturday until 23:00, 24 December until 19:30, and on New Year's Eve until 2:30. Bags are checked at the entrances, so allow time for this.",
-   "An ice rink is open nearby: until 7 March, €8 including skates, free for children under 5; it is closed on 18 and 19 December because of a show. 8 December is a public holiday in Monaco, so expect bigger crowds.",
-   "It is easiest to come by train to Monaco-Monte-Carlo or by the ZOU! 600 bus, Holafly writes, citing Monaco town hall."
-  ],
-  "b": [
-   "4 December – 3 January, Quai Albert Ier",
-   "Ice rink: €8 with skates, until 7 March",
-   "Open until 2:30 on 31 December"
-  ],
-  "w": "4 December – 3 January",
-  "pl": "Quai Albert Ier",
-  "src": "Рождественская деревня в порту Эркюль: с 4 декабря"
- },
- "mc-1": {
-  "t": "AS Monaco win for the fourth time in a row in the Conference League",
-  "p": [
-   "Monaco beat Scottish side Hearts 3–2 in Edinburgh for their fourth straight win in the Conference League. Folarin Balogun scored the winner in the 94th minute, the club’s website reports.",
-   "The match at Tynecastle was a nervy one. Hearts took the lead through Altena’s goal in the 15th minute, Balogun equalised from the penalty spot, and Edan Diop put the Monegasques ahead. Just before half-time the Scots levelled at 2–2.",
-   "In the second half Balogun first hit the post, then in stoppage time went through one-on-one and scored his second. After the fourth round, Filipe Luís’s side moved up to first place in the table, provisionally.",
-   "After the game, Zakaria and Teze praised Balogun but admitted the team gave the ball away too often in the second half. Monaco’s next match is in Ligue 1, on Sunday in Lyon."
-  ],
-  "b": [
-   "Hearts 2–3 Monaco, Edinburgh",
-   "Balogun scored twice, the winner in the 90+4th minute",
-   "Next match on Sunday in Lyon"
-  ],
-  "pl": "Tynecastle, Edinburgh",
-  "src": "АС Монако выиграл в Лиге конференций четвёртый раз подряд"
- },
  "mc-13": {
   "t": "Nice police carry out a major check on the Promenade des Anglais",
   "p": [
@@ -566,22 +533,6 @@
   ],
   "pl": "Government of Monaco",
   "src": "Монако доплатит до 20 000 € тем, кто переедет из госквартиры в меньшую"
- },
- "mc-3": {
-  "t": "Monaco Basket women crush Cavigal in the derby for an eighth straight win",
-  "p": [
-   "Monaco Basket's women's team beat Cavigal of Nice 81–61 in the second women's league for their eighth win in a row. The derby was played at the Salle Gaston Médecin, HelloMonaco reports.",
-   "The visitors had the better start: Nice won the first quarter 24–23. But Monaco took the second 28–4 and led 51–28 at half-time, a margin of 23. After the break the teams played almost evenly.",
-   "Maud Stervinou was the standout with 23 points, including six three-pointers from ten attempts. Ilona Attab had 14 points and 8 rebounds. The team's coach is Emmanuel Body.",
-   "On Saturday 28 November Monaco play Feytiat and will try for a ninth straight win."
-  ],
-  "b": [
-   "Monaco v Cavigal 81–61",
-   "Second quarter 28–4, +23 at half-time",
-   "Next game: 28 November against Feytiat"
-  ],
-  "pl": "Salle Gaston Médecin",
-  "src": "Женский «Монако Баскет» разгромил «Кавигаль» в дерби и выиграл восьмой раз подряд"
  },
  "mc-5": {
   "t": "Off the grey list, Monaco gathers its honorary consuls",
@@ -932,5 +883,50 @@
   ],
   "pl": "Alpes-Maritimes",
   "src": "Нападений волков на скот в Приморских Альпах стало на 20% меньше"
+ },
+ "mc-77": {
+  "t": "Nice's new police complex on the former Saint-Roch hospital site cost €309 million and will open in June 2027",
+  "p": [
+   "On the former grounds of the Saint-Roch hospital, a huge building that will bring together Nice's national and municipal police is almost finished. It covers 60,000 square metres, with 900 offices and up to 2,000 staff: about 1,200 from the national police and 800 from the city police.",
+   "Inside there will be a 3,900 m² city CCTV and command centre, two shooting ranges, 48 holding cells, two drone pads, a 200-seat amphitheatre and a 600-space staff car park. The whole project costs €309.4 million including VAT, of which the state pays 73% and the city the rest.",
+   "The construction work itself cost €256 million instead of the planned €232 million. It became more expensive because of weak ground and asbestos, changes requested by the clients and inflation. After 14 December, two months will go on acceptance checks, and in spring 2027 the networks and furniture will be installed."
+  ],
+  "b": [
+   "The complex will open to the public in mid-June 2027.",
+   "Complaints will be taken there from September 2027, when the Foch police station will close.",
+   "The CCTV centre will move between December 2027 and February 2028."
+  ],
+  "pl": "Former Saint-Roch hospital",
+  "src": "Новый полицейский комплекс Ниццы на месте больницы Сен-Рок обошёлся в 309 млн € и откроется в июне 2027-го"
+ },
+ "mc-76": {
+  "t": "Luxury real estate agency Zingraf fined €510,000 for weak anti-money laundering safeguards",
+  "p": [
+   "Michaël Zingraf Real Estate is one of the best-known luxury property agencies on the Riviera; since 2012 it has represented Christie's International Real Estate across the whole of southern France. The commission's decision is dated 1 October and was reported on 1 December.",
+   "The agency itself will pay €350,000, while its president Heinz Michael Zingraf will pay €100,000 and has received a one-year ban, not suspended, on selling and letting property. The CEO and the France director got off with fines of €50,000 and €10,000 and suspended bans.",
+   "The inspection found poor risk assessment, weak checks on clients and on the real owners behind deals, and insufficiently trained staff. All five breaches for which the agency had already been penalised in 2015 were repeated. According to news.mc, Monaco refused Zingraf permission to open a branch in the Principality several years ago."
+  ],
+  "b": [
+   "The fines total €510,000.",
+   "The agency itself received a 12-month suspended ban.",
+   "In Monaco, estate agents in this area are supervised by AMSF."
+  ],
+  "pl": "Cannes",
+  "src": "Агентство элитной недвижимости Zingraf оштрафовали на 510 000 € за слабую защиту от отмывания денег"
+ },
+ "mc-75": {
+  "t": "Three tonnes of waste and up to 100 km of fishing line pulled from beneath the Rainier III breakwater in Monaco's port",
+  "p": [
+   "Lost fishing gear had been piling up for years beneath the Rainier III breakwater, which shelters Port Hercule from the sea. A survey of local anglers showed there was a great deal of line down there, and the Maritime Affairs Department took on the clean-up together with the maritime police, the Prince's Carabiniers and the fire brigade.",
+   "Over 16 dives, 51 people brought up about three tonnes: rods, hooks, weights, nets, chains, ropes, barriers and even supermarket trolleys. Fishing line alone is estimated at 80 to 100 kilometres.",
+   "Work will continue in spring at the joint of the breakwater on the Solarium side. Since March 2025, fishing from the shore in Monaco has only been allowed with registration, and almost 950 applications have already been made."
+  ],
+  "b": [
+   "16 dives to depths of up to 40 metres.",
+   "About 3 tonnes of waste, mostly fishing gear.",
+   "The next stage is in spring, on the Solarium side."
+  ],
+  "pl": "Rainier III breakwater",
+  "src": "Из-под дамбы Ренье III в порту Монако подняли три тонны мусора и до 100 км лески"
  }
 }

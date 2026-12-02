@@ -487,39 +487,6 @@
   "pl": "Jimmy'z, Sporting Monte-Carlo",
   "src": "Новый год в Jimmy'z: главная ночь в Монте-Карло"
  },
- "mc-16": {
-  "t": "Weihnachtsdorf im Port Hercule: ab 4. Dezember",
-  "p": [
-   "Vom 4. Dezember 2026 bis 3. Januar 2027 ist am Quai Albert Ier im Port Hercule ein Weihnachtsdorf geöffnet. Das Thema in diesem Jahr: «Verzauberter Wald» — Hütten mit Geschenken, Leckereien und Fahrgeschäfte.",
-   "Am ersten Tag wird um 16:00 Uhr eröffnet. Danach von Sonntag bis Donnerstag von 11:00 bis 22:30 Uhr, Freitag und Samstag bis 23:00 Uhr, am 24. Dezember bis 19:30 Uhr und in der Silvesternacht bis 2:30 Uhr. An den Eingängen werden Taschen kontrolliert, dafür sollte man Zeit einplanen.",
-   "Daneben ist eine Eisbahn in Betrieb: bis 7. März, 8 € inklusive Schlittschuhe, Kinder unter 5 Jahren gratis; am 18. und 19. Dezember ist sie wegen einer Show geschlossen. Der 8. Dezember ist in Monaco Feiertag, dann wird es voller.",
-   "Am bequemsten reist man mit dem Zug bis Monaco-Monte-Carlo oder mit dem Bus ZOU! 600 an, schreibt Holafly unter Berufung auf das Rathaus von Monaco."
-  ],
-  "b": [
-   "4. Dezember – 3. Januar, Quai Albert Ier",
-   "Eisbahn: 8 € mit Schlittschuhen, bis 7. März",
-   "Am 31. Dezember bis 2:30 Uhr geöffnet"
-  ],
-  "w": "4. Dezember – 3. Januar",
-  "pl": "Quai Albert Ier",
-  "src": "Рождественская деревня в порту Эркюль: с 4 декабря"
- },
- "mc-1": {
-  "t": "AS Monaco gewinnt zum vierten Mal in Folge in der Conference League",
-  "p": [
-   "Monaco hat beim schottischen Klub Hearts in Edinburgh mit 3:2 gewonnen und den vierten Sieg in Folge in der Conference League eingefahren. Das Siegtor erzielte Folarin Balogun in der 94. Minute, meldet die Website des Klubs.",
-   "Das Spiel im Tynecastle verlief nervenaufreibend. Hearts ging durch ein Tor von Altena in der 15. Minute in Führung, Balogun glich per Penalty aus, und Edan Diop brachte die Monegassen in Führung. Kurz vor der Pause glichen die Schotten zum 2:2 aus.",
-   "In der zweiten Halbzeit traf Balogun zunächst den Pfosten, in der Nachspielzeit lief er dann allein aufs Tor und erzielte seinen zweiten Treffer. Nach dem vierten Spieltag ist das Team von Filipe Luís vorläufig an die Tabellenspitze geklettert.",
-   "Zakaria und Teze lobten Balogun nach dem Spiel, räumten aber ein, dass die Mannschaft in der zweiten Halbzeit zu oft den Ball verlor. Monacos nächstes Spiel ist in der Ligue 1, am Sonntag in Lyon."
-  ],
-  "b": [
-   "Hearts – Monaco 2:3, Edinburgh",
-   "Balogun traf doppelt, das Siegtor in der 90.+4 Minute",
-   "Nächstes Spiel am Sonntag in Lyon"
-  ],
-  "pl": "Tynecastle, Edinburgh",
-  "src": "АС Монако выиграл в Лиге конференций четвёртый раз подряд"
- },
  "mc-13": {
   "t": "Polizei in Nizza führt grosse Kontrolle auf der Promenade des Anglais durch",
   "p": [
@@ -566,22 +533,6 @@
   ],
   "pl": "Regierung von Monaco",
   "src": "Монако доплатит до 20 000 € тем, кто переедет из госквартиры в меньшую"
- },
- "mc-3": {
-  "t": "Monacos Basketballerinnen deklassieren Cavigal im Derby und siegen zum achten Mal in Folge",
-  "p": [
-   "Das Frauenteam von Monaco Basket hat Cavigal aus Nizza in der zweiten Frauenliga mit 81:61 geschlagen und den achten Sieg in Folge gefeiert. Das Derby fand in der Salle Gaston Médecin statt, berichtet HelloMonaco.",
-   "Der Start gehörte den Gästen: Das erste Viertel gewann Nizza 24:23. Das zweite holte Monaco dafür mit 28:4 und führte zur Pause 51:28, also mit 23 Punkten. Nach der Pause spielten die Teams fast ausgeglichen.",
-   "Beste Spielerin war Maud Stervinou mit 23 Punkten, darunter sechs Dreier aus zehn Versuchen. Ilona Attab kam auf 14 Punkte und 8 Rebounds. Trainer des Teams ist Emmanuel Body.",
-   "Am Samstag, 28. November, spielt Monaco gegen Feytiat und will den neunten Sieg in Folge holen."
-  ],
-  "b": [
-   "Monaco – Cavigal 81:61",
-   "Zweites Viertel 28:4, zur Pause +23",
-   "Nächstes Spiel: 28. November gegen Feytiat"
-  ],
-  "pl": "Salle Gaston Médecin",
-  "src": "Женский «Монако Баскет» разгромил «Кавигаль» в дерби и выиграл восьмой раз подряд"
  },
  "mc-5": {
   "t": "Nach dem Ende der «grauen Liste» versammelt Monaco seine Honorarkonsuln",
@@ -932,5 +883,50 @@
   ],
   "pl": "Alpes-Maritimes",
   "src": "Нападений волков на скот в Приморских Альпах стало на 20% меньше"
+ },
+ "mc-77": {
+  "t": "Neuer Polizeikomplex in Nizza auf dem Gelände des Spitals Saint-Roch kostet 309 Mio. € und öffnet im Juni 2027",
+  "p": [
+   "Auf dem ehemaligen Gelände des Spitals Saint-Roch ist ein riesiges Gebäude fast fertig, in das die nationale und die städtische Polizei von Nizza einziehen. Es umfasst 60 000 Quadratmeter, 900 Büros und bis zu 2000 Mitarbeitende: rund 1200 von der staatlichen und 800 von der städtischen Polizei.",
+   "Darin entstehen ein städtisches Videoüberwachungs- und Leitzentrum von 3900 m², zwei Schiessstände, 48 Arrestzellen, zwei Drohnenlandeplätze, ein Amphitheater mit 200 Plätzen und ein Dienstparkplatz für 600 Fahrzeuge. Das gesamte Projekt kostet 309,4 Mio. € inklusive Mehrwertsteuer, davon trägt der Staat 73 Prozent, den Rest die Stadt.",
+   "Die Bauarbeiten selbst kosteten 256 Mio. € statt der geplanten 232 Mio. Teurer wurde es wegen des schwachen Baugrunds und Asbest, Nachbesserungen auf Wunsch der Bauherren und der Inflation. Nach dem 14. Dezember dauert die Abnahme zwei Monate, im Frühling 2027 werden Netze und Möbel installiert."
+  ],
+  "b": [
+   "Für Besucher öffnet der Komplex Mitte Juni 2027.",
+   "Anzeigen werden dort ab September 2027 entgegengenommen, dann schliesst auch das Kommissariat an der Rue Foch.",
+   "Das Videoüberwachungszentrum zieht zwischen Dezember 2027 und Februar 2028 um."
+  ],
+  "pl": "Ehemaliges Spital Saint-Roch",
+  "src": "Новый полицейский комплекс Ниццы на месте больницы Сен-Рок обошёлся в 309 млн € и откроется в июне 2027-го"
+ },
+ "mc-76": {
+  "t": "Luxusimmobilien-Agentur Zingraf wegen mangelhafter Geldwäschereiprävention mit 510 000 € gebüsst",
+  "p": [
+   "Michaël Zingraf Real Estate ist eine der bekanntesten Agenturen für teure Immobilien an der Riviera und vertritt seit 2012 Christie's International Real Estate in ganz Südfrankreich. Der Entscheid der Kommission datiert vom 1. Oktober, bekannt wurde er am 1. Dezember.",
+   "Die Agentur selbst zahlt 350 000 €, Präsident Heinz Michael Zingraf 100 000 €; zudem erhielt er ein unbedingtes einjähriges Verbot, Wohnungen zu verkaufen und zu vermieten. Der CEO und der Frankreich-Direktor kamen mit Bussen von 50 000 und 10 000 € sowie bedingten Verboten davon.",
+   "Die Prüfung stellte eine mangelhafte Risikobewertung, ungenügende Kontrollen der Kunden und der wirtschaftlich Berechtigten sowie ungenügend geschultes Personal fest. Alle fünf Verstösse, für die die Agentur bereits 2015 bestraft worden war, wiederholten sich. Laut news.mc hatte Monaco Zingraf vor einigen Jahren die Eröffnung einer Filiale im Fürstentum verweigert."
+  ],
+  "b": [
+   "Die Bussen belaufen sich insgesamt auf 510 000 €.",
+   "Die Agentur selbst erhielt ein bedingtes Verbot von 12 Monaten.",
+   "In Monaco überwacht die AMSF die Immobilienmakler in diesem Bereich."
+  ],
+  "pl": "Cannes",
+  "src": "Агентство элитной недвижимости Zingraf оштрафовали на 510 000 € за слабую защиту от отмывания денег"
+ },
+ "mc-75": {
+  "t": "Unter dem Wellenbrecher Rainier III im Hafen von Monaco drei Tonnen Abfall und bis zu 100 km Angelschnur geborgen",
+  "p": [
+   "Unter dem Wellenbrecher Rainier III, der den Port Hercule gegen das Meer abschirmt, hatte sich jahrelang verlorenes Fischereigerät angesammelt. Eine Umfrage unter einheimischen Fischern zeigte, dass dort sehr viel Schnur liegt, und das Departement für Meeresangelegenheiten nahm die Säuberung gemeinsam mit der Seepolizei, den Karabinieri des Fürsten und der Feuerwehr in Angriff.",
+   "Bei 16 Tauchgängen holten 51 Personen rund drei Tonnen herauf: Angelruten, Haken, Bleigewichte, Netze, Ketten, Seile, Absperrungen und sogar Einkaufswagen. Allein die Angelschnur wird auf 80 bis 100 Kilometer geschätzt.",
+   "Im Frühling gehen die Arbeiten an der Verbindungsstelle des Wellenbrechers auf der Seite des Solariums weiter. Seit März 2025 darf in Monaco vom Ufer aus nur noch mit Registrierung gefischt werden, fast 950 Anmeldungen liegen bereits vor."
+  ],
+  "b": [
+   "16 Tauchgänge in bis zu 40 Meter Tiefe.",
+   "Rund 3 Tonnen Abfall, hauptsächlich Fischereigerät.",
+   "Die nächste Etappe folgt im Frühling auf der Seite des Solariums."
+  ],
+  "pl": "Wellenbrecher Rainier III",
+  "src": "Из-под дамбы Ренье III в порту Монако подняли три тонны мусора и до 100 км лески"
  }
 }
