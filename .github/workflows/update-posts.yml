@@ -21,6 +21,10 @@ jobs:
         run: npm i --no-save --silent cheerio@1
       - name: Read the public channel pages (t.me/s/...)
         run: node scripts/update-posts.mjs
+      - name: Smaller copies of the photos (img/t, img/m)
+        run: |
+          python3 -c "import PIL" 2>/dev/null || python3 -m pip install --quiet --break-system-packages pillow || python3 -m pip install --quiet pillow
+          python3 scripts/thumbs.py
       - name: Commit
         run: |
           git config user.name "ne-world-bot"

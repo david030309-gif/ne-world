@@ -21,11 +21,15 @@ jobs:
         with: { node-version: 20 }
       - name: Find free-licensed photos on Wikimedia Commons
         run: node scripts/lazurka-photos.mjs
+      - name: Smaller copies of the photos (img/t, img/m)
+        run: |
+          python3 -c "import PIL" 2>/dev/null || python3 -m pip install --quiet --break-system-packages pillow || python3 -m pip install --quiet pillow
+          python3 scripts/thumbs.py
       - name: Commit
         run: |
           git config user.name "ne-world-bot"
           git config user.email "ne-world-bot@users.noreply.github.com"
-          git add -A lazurka.json shabbat.json img/mc img/il 2>/dev/null || git add -A lazurka.json shabbat.json img
+          git add -A lazurka.json shabbat.json img
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Site photos (Ne Lazurka, Ne Shabbat) from Wikimedia Commons"
           for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done; exit 1
