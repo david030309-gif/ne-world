@@ -17,7 +17,7 @@
     "Два бакалавриата: кухня и гостиничный бизнес",
     "Позже — больше 400 студентов в здании The Crown"
    ],
-   "img": null,
+   "img": "img/mc/mc-69.jpg",
    "src": {
     "name": "Nice Premium",
     "url": "https://www.nicepremium.fr/actualites/nice/education-ferrandi-paris-va-ouvrir-un-campus-dedie-a-lhotellerie-et-a-la-gastronomie-a-nice-en-2027/"
@@ -32,7 +32,13 @@
     7.2135
    ],
    "place": "Ницца-Меридиа",
-   "pic": "Nice Méridia"
+   "pic": "Nice Méridia",
+   "credit": {
+    "by": "FlorianGrein",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Joia_M%C3%A9ridia.jpg",
+    "file": "File:Joia Méridia.jpg"
+   }
   },
   {
    "id": "mc-70",
@@ -51,7 +57,7 @@
     "Себестоимость поездки — 54 €",
     "Решения и сроков пока нет"
    ],
-   "img": null,
+   "img": "img/mc/mc-70.jpg",
    "src": {
     "name": "Nice Mag",
     "url": "https://www.nicemag.fr/article/8310/nice-le-transport-des-personnes-handicapees-bientot-entierement-sous-traite"
@@ -66,7 +72,13 @@
     7.2663
    ],
    "place": "Ницца",
-   "pic": "Lignes d'Azur bus Nice"
+   "pic": "Lignes d'Azur bus Nice",
+   "credit": {
+    "by": "Kevin.B",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lignes_d%27Azur_Nice_-_Heuliez_GX_217_ligne_8.JPG",
+    "file": "File:Lignes d'Azur Nice - Heuliez GX 217 ligne 8.JPG"
+   }
   },
   {
    "id": "mc-71",
@@ -85,7 +97,7 @@
     "Почти 30 000 туристических квартир, в ряде кварталов квоты",
     "Лето — 37 % активности, зима — 15 %"
    ],
-   "img": null,
+   "img": "img/mc/mc-71.jpg",
    "src": {
     "name": "Nice Mag",
     "url": "https://www.nicemag.fr/article/8314/quel-avenir-pour-le-tourisme-sur-la-cote-d-azur"
@@ -100,7 +112,13 @@
     7.265
    ],
    "place": "Английская набережная",
-   "pic": "Promenade des Anglais Nice"
+   "pic": "Promenade des Anglais Nice",
+   "credit": {
+    "by": "Chaisebleue",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Projet_de_Chaise_bleue_pour_la_promenade_des_anglais_de_Nice_f%C3%A9v_2024.jpg",
+    "file": "File:Projet de Chaise bleue pour la promenade des anglais de Nice fév 2024.jpg"
+   }
   },
   {
    "id": "mc-72",
@@ -119,7 +137,7 @@
     "Дома, 18–20 декабря, дату назовут на неделе",
     "Трансляция beIN SPORTS"
    ],
-   "img": null,
+   "img": "img/mc/mc-72.jpg",
    "src": {
     "name": "Nice Premium",
     "url": "https://www.nicepremium.fr/actualites/nice/coupe-de-france-logc-nice-connait-son-adversaire-en-32es-de-finale/"
@@ -134,7 +152,13 @@
     7.1926
    ],
    "place": "Альянц Ривьера",
-   "pic": "Allianz Riviera"
+   "pic": "Allianz Riviera",
+   "credit": {
+    "by": "Reenatoo06",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Allianz_riviera.jpg",
+    "file": "File:Allianz riviera.jpg"
+   }
   },
   {
    "id": "mc-68",
