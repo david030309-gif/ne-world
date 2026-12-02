@@ -18,7 +18,7 @@
     "Осуждённому пожизненно запретили медицинские профессии, пять лет надзора",
     "Прокурор просил от 10 до 12 лет, суд назначил максимум"
    ],
-   "img": null,
+   "img": "img/mc/mc-74.jpg",
    "src": {
     "name": "France 3 Provence-Alpes-Côte d'Azur",
     "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/j-assumerai-la-peine-que-vous-me-donnerez-de-10-a-12-ans-de-reclusion-criminelle-requis-contre-l-ancien-aide-soignant-juge-pour-viols-a-l-hopital-de-nice-3459398.html"
@@ -34,7 +34,13 @@
     7.2744
    ],
    "place": "Ницца",
-   "pic": "Ницца"
+   "pic": "Ницца",
+   "credit": {
+    "by": "W. M. Connolley",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nice-night-view-with-blurred-cars_1200x900.jpg",
+    "file": "File:Nice-night-view-with-blurred-cars 1200x900.jpg"
+   }
   },
   {
    "id": "mc-73",
