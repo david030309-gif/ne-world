@@ -100,6 +100,11 @@ const W=`Главная|Top stories|Top|À la une
 Разделы|Sections|Bereiche|Rubriques
 Рубрики|Topics|Rubriken|Thèmes
 Язык|Language|Sprache|Langue
+Приблизить|Zoom in|Hineinzoomen|Zoomer
+Отдалить|Zoom out|Herauszoomen|Dézoomer
+Не удалось загрузить новости|Could not load the news|Nachrichten konnten nicht geladen werden|Impossible de charger les actualités
+Не удалось загрузить новости. Проверьте интернет и попробуйте ещё раз.|Could not load the news. Check your connection and try again.|Nachrichten konnten nicht geladen werden. Prüfen Sie die Verbindung und versuchen Sie es erneut.|Impossible de charger les actualités. Vérifiez votre connexion et réessayez.
+Повторить|Try again|Erneut versuchen|Réessayer
 Приблизить глобус|Zoom in|Hineinzoomen|Zoomer
 Отдалить глобус|Zoom out|Herauszoomen|Dézoomer
 Глобус: выберите страну|Globe: choose a country|Globus: Land wählen|Globe : choisissez un pays

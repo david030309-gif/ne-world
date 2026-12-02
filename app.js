@@ -45,14 +45,17 @@ const store={get(){try{return localStorage.getItem('region')}catch(e){return nul
 const LOADED={},LOADING={};
 let HIDDEN=new Set();
 const byDate=(a,b)=>new Date(b.date)-new Date(a.date);
-function fetchJSON(u){const p=window.__pre&&window.__pre[u];if(p){delete window.__pre[u];return p}return fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null)}
+/* a failed download is an error, not an empty list: the feed then says so and offers «Повторить» */
+function fetchJSON(u){const get=()=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),10000);
+  return fetch(u,{cache:'no-cache',signal:c.signal}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).finally(()=>clearTimeout(t))};
+ const p=window.__pre&&window.__pre[u];if(p){delete window.__pre[u];return p.then(j=>j==null?get():j)}return get()}
 const LANG=(window.NWI18N&&NWI18N.lang)||'ru',tr=s=>window.NWI18N?NWI18N.tr(s):s;
 /* other languages: the news texts come from i18n/<lang>/<key>.json ({id:{t,p,b,w,pl}}), written by a scheduled task.
    A story without a translation yet stays in Russian and says so in its kicker */
 function translate(list,T){if(!T)return list.map(p=>Object.assign({},p,{_ru:1}));return list.map(p=>{const x=T[p.id];if(!x)return Object.assign({},p,{_ru:1});
  return Object.assign({},p,{title:x.t||p.title,paras:x.p||p.paras,bullets:x.b||p.bullets,when:x.w||p.when,place:x.pl||p.place})})}
 function loadRegion(k){if(LOADED[k])return Promise.resolve();if(LOADING[k])return LOADING[k];
- return LOADING[k]=Promise.all(R[k].files.map(([u,key,wrapped])=>Promise.all([fetchJSON(u),LANG==='ru'?null:fetch(`i18n/${LANG}/${key}.json`,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([j,T])=>{let list=wrapped?(j&&j[key]):j;if(Array.isArray(list)){list=list.filter(p=>!HIDDEN.has(p.id)).sort(byDate);DATA[key]=LANG==='ru'?list:translate(list,T)}})))
+ return LOADING[k]=Promise.all(R[k].files.map(([u,key,wrapped])=>Promise.all([fetchJSON(u),LANG==='ru'?null:fetch(`i18n/${LANG}/${key}.json`,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([j,T])=>{let list=wrapped?(j&&j[key]):j;if(Array.isArray(list)){list=list.filter(p=>!HIDDEN.has(p.id)).sort(byDate);DATA[key]=(LANG==='ru'?list:translate(list,T)).map(tidyPost)}})))
   .then(()=>{LOADED[k]=true;DATA=mergeLive(DATA)}).finally(()=>{delete LOADING[k]})}
 
 /* ---------- dates ---------- */
@@ -74,6 +77,22 @@ const pl=(n,f)=>f[(n%10===1&&n%100!==11)?0:(n%10>=2&&n%10<=4&&(n%100<10||n%100>=
 /* non-breaking spaces after short words and before units, so «в» or «°» never hang at a line end */
 const nb=s=>String(s).replace(/(^|[\s(«])([а-яёА-ЯЁA-Za-z]{1,2}|\d+)\s(?=\S)/g,'$1$2 ').replace(/(\d)\s(?=(°|%|€|₪|£|CHF|км|м|мм|млн|млрд|тыс\.?|шек|руб|фр\.?)(?![а-яё]))/g,'$1 ');
 const T=s=>nb(esc(s));
+/* stored article text may hold a little HTML (<b>, <br>, links): keep only that, drop every other tag and attribute */
+const SAFE_TAG=/^(b|strong|i|em|br|a)$/i;
+function safe(h){return String(h).replace(/<\/?([a-z0-9]+)([^>]*)>/gi,(t,n,a)=>{if(!SAFE_TAG.test(n))return '';const close=t[1]==='/';n=n.toLowerCase();
+ if(n==='a'){if(close)return '</a>';const u=(a.match(/href\s*=\s*"(https?:\/\/[^"]+)"/i)||a.match(/href\s*=\s*'(https?:\/\/[^']+)'/i)||[])[1];return u?`<a href="${u.replace(/"/g,'%22')}" target="_blank" rel="noopener">`:'<a>'}
+ return close?`</${n}>`:n==='br'?'<br>':`<${n}>`})}
+/* Telegram leftovers in stored posts (mirrors tidyParas in scripts/tg-core.mjs): reader polls («…?» + «Да / Нет»),
+   emoji, link-only paragraphs, «&amp;amp;»; summary bullets that start mid-sentence are left out */
+const EMOJI_RE=/[\p{Extended_Pictographic}\p{Regional_Indicator}\u{FE0F}\u{200D}\u{20E3}]/gu,POLL_RE=/^(да|нет|не знаю|затрудняюсь ответить|возможно|скорее да|скорее нет)[.!]?$/i;
+const lineTxt=l=>l.replace(/<[^>]+>/g,'').replace(EMOJI_RE,'').replace(/\s+/g,' ').trim();
+function tidyParas(ps){const out=[];for(let p of ps||[]){p=String(p).replace(/&amp;(amp;)+/g,'&amp;').replace(EMOJI_RE,'').replace(/<b>\s*<\/b>/g,'');let L=p.split('<br>');
+  if(L.length>=2&&POLL_RE.test(lineTxt(L[L.length-1]))){while(L.length&&POLL_RE.test(lineTxt(L[L.length-1])))L.pop();if(L.length&&/\?$/.test(lineTxt(L[L.length-1])))L.pop()}
+  L=L.filter(l=>lineTxt(l)&&!/^https?:\/\/\S+$/.test(lineTxt(l)));if(L.length)out.push(L.join('<br>'))}return out}
+const unent=s=>String(s).replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>');
+function tidyPost(p){if(p.src||p.ad)return p;const q=Object.assign({},p,{paras:tidyParas(p.paras),title:String(p.title||'').replace(EMOJI_RE,'').trim()});
+ if(q.bullets)q.bullets=q.bullets.map(b=>unent(String(b).replace(EMOJI_RE,'')).trim()).filter(b=>b.length>=25&&!/^[\d,;:)–—-]|^[а-яё]/.test(b)&&!/\b[A-Z]{1,3}\.$/.test(b)&&!/^https?:/.test(b));return q}
+
 
 /* ---------- ads: Telegram ad posts never go into the news feed; the newest one (≤ 14 days) is shown once, marked «Реклама».
    Same markers as scripts/tg-core.mjs (AD_RE): the bot flags ads with ad:true, the regex also catches older posts. */
@@ -85,6 +104,11 @@ const AMG_TG='';
 function adSlot(){const u=AMG_TG?'https://t.me/'+AMG_TG.replace(/^@/,''):'ads.html',ext=AMG_TG?' target="_blank" rel="noopener"':'';
  return `<aside class="adslot" aria-label="Реклама"><span class="kick kad">Реклама</span><p class="adh">Здесь могла быть ваша реклама</p><p class="adx">Русскоязычные читатели в Швейцарии, Британии, Монако, Ницце и Израиле. Пост, баннер или спецпроект — в одной стране или во всех.</p><a class="btn" href="${u}"${ext}>Купить рекламу${AMG_TG?' ↗':''}</a><span class="adm">Alpine Media Group${AMG_TG?' · @'+esc(AMG_TG.replace(/^@/,'')):''}</span></aside>`}
 const firstSentence=t=>{const m=String(t).match(/^[^.!?…]{10,220}[.!?]/);return m?m[0]:''};
+/* search: «е» finds «ё», and Latin/German place names find the Russian ones */
+const QAL={zurich:'цюрих',zürich:'цюрих',zuerich:'цюрих',geneva:'женев',genève:'женев',geneve:'женев',genf:'женев',bern:'берн',berne:'берн',basel:'базел',bâle:'базел',lausanne:'лозанн',lugano:'лугано',luzern:'люцерн',lucerne:'люцерн',winterthur:'винтертур',zug:'цуг',london:'лондон',manchester:'манчестер',monaco:'монако',nice:'ницц',nizza:'ницц',israel:'израил',tel:'тель',jerusalem:'иерусалим',haifa:'хайф',switzerland:'швейцар',schweiz:'швейцар',suisse:'швейцар'};
+const qn=s=>String(s).toLowerCase().replace(/ё/g,'е');
+function qmatch(p,q){const t=qn(p.title+' '+(p.paras||[]).join(' ')+' '+(p.city||'')+' '+(p.place||''));
+ return qn(q).split(/\s+/).filter(Boolean).every(w=>t.includes(w)||(QAL[w]&&t.includes(QAL[w])))}
 function filtered(){
  const r=R[region];const seen=new Set(),mt=MAPS[region]&&MAPS[region].tg;
  let ps=(DATA[region]||[]).filter(p=>!isAd(p)&&p.tg!==mt&&!seen.has(p.title)&&seen.add(p.title));
@@ -92,16 +116,21 @@ function filtered(){
  else if(chip==='Лондон')ps=ps.filter(p=>p.london);
  else if(r.cities&&r.cities.includes(chip))ps=ps.filter(p=>p.city===chip);
  else if(chip!=='Главная')ps=ps.filter(p=>p.cat===chip);
- if(query){const q=query.toLowerCase();ps=ps.filter(p=>(p.title+' '+p.paras.join(' ')).toLowerCase().includes(q))}
+ if(query)ps=ps.filter(p=>qmatch(p,query));
  return ps;
 }
 function score(p){const h=(Date.now()-new Date(p.date))/36e5;return (p.img?1:.35)*((p.views||0)+40)/Math.pow(h+6,0.9)}
 /* whole sentences only: a bullet the bot had to cut («…») is left out */
 const fullBullets=p=>(p.bullets||[]).filter(b=>b&&b.trim().length>=15&&!/…$|\.\.\.$/.test(b.trim()));
-const kick=(p,tz)=>{const ru=p._ru?' · на русском':'';return p.urgent?`<span class="kick urg">Срочно${isToday(p.date,tz)?' · обновлено в '+hm(p.date,tz):''}${ru}</span>`:`<span class="kick">${esc(p.cat||'Движ')}${ru}</span>`};
+const kick=(p,tz)=>{const ru=p._ru?' · на русском':'';return p.urgent&&Date.now()-new Date(p.date)<864e5?`<span class="kick urg">Срочно${isToday(p.date,tz)?' · обновлено в '+hm(p.date,tz):''}${ru}</span>`:`<span class="kick">${esc(p.cat||'Движ')}${ru}</span>`};
 /* a list item shows the post's photo; a post without a photo is text only (no placeholder box) */
+/* the bots keep two smaller copies of every saved photo (scripts/thumbs.py): img/t (480 px) for thumbnails,
+   img/m (1000 px) for the lead and the article. Photos still on Telegram's CDN (live posts) have none: the original is used. */
+const SMALL={sth:'t',rth:'t',eth:'t',cth:'m',tfth:'m',lth:'m'};
+const sized=(u,k)=>/^img\/[^?]+\.(jpe?g|png|webp)$/i.test(u||'')?'img/'+k+'/'+u.slice(4).replace(/\.\w+$/,'.webp'):u;
+const FALLBACK=`onerror="if(this.dataset.f){this.src=this.dataset.f;this.dataset.f=''}else this.parentNode.remove()"`;
 function pic(p,cls,w,h,eager){
- if(p.img)return `<span class="${cls}"><img src="${esc(p.img)}" alt="" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async" width="${w}" height="${h}" onerror="this.parentNode.remove()"></span>`;
+ if(p.img){const s=sized(p.img,SMALL[cls]||'m');return `<span class="${cls}"><img src="${esc(s)}"${s!==p.img?` data-f="${esc(p.img)}"`:''} alt="" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async" width="${w}" height="${h}" ${FALLBACK}></span>`}
  return ''}
 const href=p=>'#'+p.id;
 function row(p){const tz=R[region].tz,b=fullBullets(p)[0];
@@ -132,7 +161,7 @@ function renderFeed(){
  if(!LOADED[region]){feed.innerHTML=`<p class="loading">Загружаем…</p>`;return}
  let ps=filtered();
  const h1=`<h1 class="vh" tabindex="-1">${esc(r.title)}</h1>`;
- if(!ps.length){feed.innerHTML=h1+mapStrip()+`<p class="empty">${query?'По запросу «'+esc(query)+'» ничего не нашли.':'В этой рубрике пока нет новостей.'} <a href="#${region}" data-chip="Главная">Все новости ${esc(r.in)}</a></p>`;return}
+ if(!ps.length){feed.innerHTML=h1+mapStrip()+`<p class="empty">${query?'По запросу «'+esc(query)+'» ничего не нашли.':'В этой рубрике пока нет новостей.'} <a href="#${region}" data-chip="Главная" data-clear>Все новости ${esc(r.in)}</a></p>`;return}
  let html=h1+mapStrip(),rest=ps;
  if(chip==='Главная'&&!query){
   /* home (David, 02.12.2026, after Blick / 20 Minuten / BBC): lead + «Также важно», the night briefing as its own block
@@ -167,7 +196,10 @@ function renderFeed(){
  feed.innerHTML=html;nowFilm();
 }
 function renderChips(){const r=R[region],dz=/-dvizh$|^eho-/.test(location.hash.slice(1));
- const list=dz?DZF:r.chips,on=dz?dzf:chip;
+ let list=dz?DZF:r.chips;const on=dz?dzf:chip;
+ // rubrics with no stories are not shown (the one that is open stays)
+ if(dz?DATA.eho:LOADED[region]){const save=[chip,query,dzf];query='';
+  list=list.filter((c,i)=>{if(!i||c===on)return true;if(dz){dzf=c;return dzList().length>0}chip=c;return filtered().length>0});[chip,query,dzf]=save}
  $('#chips').innerHTML=list.map(c=>`<a href="#${dz?'ch-dvizh':region}" data-${dz?'dzf':'chip'}="${esc(c)}" ${c===on?'aria-current="true" class="on"':''}>${esc(c)}</a>`).join('');
  requestAnimationFrame(catMore)}
 function catMore(){const n=$('#chips'),b=$('#cmore');if(!n||!b)return;const over=n.scrollWidth>n.clientWidth+4;$('#catw').classList.toggle('over',over);$('#catw').classList.toggle('end',n.scrollLeft+n.clientWidth>=n.scrollWidth-4)}
@@ -198,8 +230,8 @@ function renderPost(p,k){
  $('#post').innerHTML=`<a class="backl" href="${backTo[0]}">← ${backTo[1]}</a>
   ${kick(p,tz)}<h1 class="ah" tabindex="-1">${T(p.title)}</h1>
   <p class="ameta">${when(p.date,tz,p.urgent)} · ${p.src?esc(p.src.name):(k==='eho'?'ehoschweiz':esc(r.name))}${!p.src&&k==='eho'&&p.views?' · '+views(p.views)+' '+pl(p.views,['просмотр','просмотра','просмотров']):''}</p>
-  ${p.img?`<figure class="afig"><img src="${esc(p.img)}" alt="" fetchpriority="high" decoding="async" width="1200" height="800">${p.credit?`<figcaption class="cred">Фото: <a href="${esc(p.credit.url)}" target="_blank" rel="noopener">${esc(p.credit.by)}</a>, ${esc(p.credit.lic)} · Wikimedia Commons</figcaption>`:''}</figure>`:''}
-  <div class="body">${p.paras.map(x=>`<p>${nb(x)}</p>`).join('')}</div>
+  ${p.img?`<figure class="afig"><img src="${esc(sized(p.img,'m'))}" data-f="${esc(p.img)}" onerror="if(this.dataset.f){this.src=this.dataset.f;this.dataset.f=''}" alt="" fetchpriority="high" decoding="async" width="1200" height="800">${p.credit?`<figcaption class="cred">Фото: <a href="${esc(p.credit.url)}" target="_blank" rel="noopener">${esc(p.credit.by)}</a>, ${esc(p.credit.lic)} · Wikimedia Commons</figcaption>`:''}</figure>`:''}
+  <div class="body">${p.paras.map(x=>`<p>${nb(safe(x))}</p>`).join('')}</div>
   <p class="asrc">${src}</p>
   <div class="share" aria-label="Поделиться"><span class="shl">Поделиться</span>
    ${navigator.share?`<button type="button" class="lnk" data-share>Отправить…</button>`:''}
@@ -219,7 +251,7 @@ let dzf='Всё';
 const DZF=['Всё','Видео','Фото','От подписчиков','Срочно'];
 function dzList(){let ps=DATA.eho||[];
  if(dzf==='Видео')ps=ps.filter(p=>p.video);else if(dzf==='Фото')ps=ps.filter(p=>p.img&&!p.video);else if(dzf==='От подписчиков')ps=ps.filter(p=>p.sub);else if(dzf==='Срочно')ps=ps.filter(p=>p.urgent);
- if(query){const q=query.toLowerCase();ps=ps.filter(p=>(p.title+' '+p.paras.join(' ')).toLowerCase().includes(q))}return ps}
+ if(query)ps=ps.filter(p=>qmatch(p,query));return ps}
 function giveaway(){const days=Math.ceil((new Date(GIVE.date)-Date.now())/864e5);if(days<0)return '';
  return `<section class="ticket" aria-labelledby="gvh"><a class="tpost" href="${GIVE.tg}" target="_blank" rel="noopener" aria-label="Пост о розыгрыше в Telegram"><img src="eho/giveaway.jpg" alt="Постер: Scally Milano, Цюрих, 14 декабря, Maison25" loading="lazy" decoding="async" width="1015" height="1280"></a>
   <div class="tmain"><span class="tkick">Розыгрыш · ${esc(GIVE.prize)}</span>
@@ -232,7 +264,7 @@ function giveaway(){const days=Math.ceil((new Date(GIVE.date)-Date.now())/864e5)
 function tile(p){const tz=R.ch.tz,m=`<span class="tm">${when(p.date,tz)}${p.views?' · '+views(p.views):''}</span>`;
  if(!p.img)return `<a class="tile tnote" href="#${p.id}"><span class="tq" aria-hidden="true">«</span>${p.sub?'<span class="tkick">От подписчика</span>':''}<span class="tt">${T(p.sub?p.title.replace(/^От подписчика:\s*/,''):p.title)}</span>${m}</a>`;
  const badge=p.urgent?'<span class="tb red">Срочно</span>':p.video?`<span class="tb">▶ ${esc(p.dur||'видео')}</span>`:'';
- return `<a class="tile" href="#${p.id}"><span class="tim"><img src="${esc(p.img)}" alt="" loading="lazy" decoding="async" style="aspect-ratio:${p.ar||1.25}">${badge}</span><span class="tt">${T(p.title)}</span>${m}</a>`}
+ return `<a class="tile" href="#${p.id}"><span class="tim"><img src="${esc(sized(p.img,'t'))}" data-f="${esc(p.img)}" onerror="if(this.dataset.f){this.src=this.dataset.f;this.dataset.f=''}" alt="" loading="lazy" decoding="async" style="aspect-ratio:${p.ar||1.25}">${badge}</span><span class="tt">${T(p.title)}</span>${m}</a>`}
 function renderDvizh(){
  renderChips();
  const feed=$('#feed');if(!LOADED.ch){feed.innerHTML=`<p class="loading">Загружаем…</p>`;return}
@@ -282,7 +314,7 @@ function chFromLive(J){const groups=[],cnt={};
  const av=(J.items||[]).find(i=>i.sec==='weather'),lvl=av&&((av.kicker||'').match(/(\d) из 5/)||[])[1];
  const stats=[[cnt.train,pl(cnt.train,['нарушение','нарушения','нарушений'])+' в работе транспорта'],[cnt.road,pl(cnt.road,['затруднение','затруднения','затруднений'])+' на дорогах'],[cnt.warn,pl(cnt.warn,['предупреждение','предупреждения','предупреждений'])+' властей']];
  if(lvl)stats.push([lvl+'/5','лавинная опасность']);
- Object.assign(MAPS.ch,{updated:J.time||MAPS.ch.updated,groups:groups.length?groups:MAPS.ch.groups,stats,areas:Array.isArray(J.areas)?J.areas:[],errors:J.errors||[],live:true})}
+ Object.assign(MAPS.ch,{updated:J.time?String(J.time).replace(/[^\d:. ]/g,'').slice(0,16):MAPS.ch.updated,groups:groups.length?groups:MAPS.ch.groups,stats,areas:Array.isArray(J.areas)?J.areas:[],errors:J.errors||[],live:true})}
 function loadCH(){return fetch(CHLIVE+'?v='+Math.floor(Date.now()/6e4)).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.items))chFromLive(j)}).catch(()=>{})}
 function mapStrip(){if(chip!=='Главная'||query)return '';
  if(region==='mc')return MAPS.mc?mcTop():'';
@@ -296,7 +328,8 @@ function nowBand(k,title,time,line,stats,extra){
    fades in over the photo; stays a still photo with «reduce motion» or data saver on */
 let nowIO=null;
 function nowFilm(){const v=document.querySelector('.now video');if(!v||v.dataset.on)return;v.dataset.on='1';
- if(matchMedia('(prefers-reduced-motion: reduce)').matches||(navigator.connection&&navigator.connection.saveData))return;
+ // phones keep the still photo (the clip is about 1 MB); slow connections too
+ if(matchMedia('(prefers-reduced-motion: reduce), (max-width: 760px)').matches||(navigator.connection&&(navigator.connection.saveData||/2g|3g/.test(navigator.connection.effectiveType||''))))return;
  const go=()=>{if(!v.isConnected)return;v.src=v.dataset.src;v.playbackRate=.8;v.addEventListener('playing',()=>v.classList.add('on'),{once:true});
   nowIO?.disconnect();nowIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)v.play().catch(()=>{});else v.pause()}),{threshold:.1});nowIO.observe(v)};
  ('requestIdleCallback' in window?requestIdleCallback:f=>setTimeout(f,300))(go,{timeout:1200})}
@@ -357,7 +390,7 @@ function chLeaflet(M,evs){
   const AR=M.areas&&M.areas.length?M.areas:null;
   if(AR)AR.filter(a=>a.poly&&a.poly.length>2).forEach(a=>{const c=(a.col||[255,150,0]).join(',');
    L.polygon(a.poly.map(([x,y])=>[y,x]),{color:`rgb(${c})`,weight:1,opacity:.8,fillColor:`rgb(${c})`,fillOpacity:.28,interactive:!!a.name}).bindTooltip(a.name?esc(a.name)+(a.level?' · '+a.level:''):'',{sticky:true}).addTo(m)});
-  else if(M.aval&&M.aval.length)fetch(M.geo).then(r=>r.json()).then(t=>{if(chMap!==m)return;const av=new Set(M.aval);
+  else if(M.aval&&M.aval.length)needD3().then(()=>fetch(M.geo)).then(r=>r.json()).then(t=>{if(chMap!==m)return;const av=new Set(M.aval);
    L.geoJSON({type:'FeatureCollection',features:topojson.feature(t,t.objects.cantons).features.filter(f=>av.has(+f.id))},{style:{color:'#d69e2e',weight:1,fillColor:'#d69e2e',fillOpacity:.22},interactive:false}).addTo(m)}).catch(()=>{});
   // events
   const mk={};
@@ -589,9 +622,11 @@ function heroMine(r){const H=HERO[r];try{let c=JSON.parse(localStorage.getItem(m
   if(!c&&r==='ch'){const o=JSON.parse(localStorage.getItem('nwCityCH')||'null');const f=o&&H.list.find(x=>x[0]===o);if(f)c=f}
   return Array.isArray(c)&&c.length===3?c:null}catch(e){return null}}
 function heroCities(r){const H=HERO[r],m=heroMine(r);return m?[m,...H.main.filter(x=>x[0]!==m[0])].slice(0,3):H.main}
+const HWP={};   // one request at a time per country and city set (the band is drawn twice while the news arrive)
 function loadHW(r){const H=HERO[r],L=heroCities(r),key=r+L.map(x=>x[0]).join();if(HW[r]&&HW[r].key===key&&Date.now()-HW[r].t<6e5)return Promise.resolve();
- return fetch(`https://api.open-meteo.com/v1/forecast?latitude=${L.map(x=>x[1].toFixed(3)).join()}&longitude=${L.map(x=>x[2].toFixed(3)).join()}&current=temperature_2m,weather_code&timezone=${encodeURIComponent(H.tz)}`).then(x=>x.json()).then(w=>{const a=Array.isArray(w)?w:[w];
-  HW[r]={key,t:Date.now(),v:L.map((c,i)=>[c[0],a[i]&&a[i].current&&a[i].current.temperature_2m])}}).catch(()=>{})}
+ if(HWP[key])return HWP[key];
+ return HWP[key]=fetch(`https://api.open-meteo.com/v1/forecast?latitude=${L.map(x=>x[1].toFixed(3)).join()}&longitude=${L.map(x=>x[2].toFixed(3)).join()}&current=temperature_2m,weather_code&timezone=${encodeURIComponent(H.tz)}`).then(x=>x.json()).then(w=>{const a=Array.isArray(w)?w:[w];
+  HW[r]={key,t:Date.now(),v:L.map((c,i)=>[c[0],a[i]&&a[i].current&&a[i].current.temperature_2m])}}).catch(()=>{}).finally(()=>{delete HWP[key]})}
 function heroWx(r){const L=heroCities(r),W=HW[r];if(!W||W.key!==r+L.map(x=>x[0]).join())return L.map(c=>c[0]).join(' · ');return W.v.map(([n,t])=>t==null?n:`${n} ${deg(t)}`).join(' · ')}
 function heroPaint(r){document.querySelectorAll(`.chwx[data-r="${r}"]`).forEach(e=>e.textContent=heroWx(r))}
 const PIN='<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/>';
@@ -628,7 +663,7 @@ function needLeaflet(){if(window.L)return Promise.resolve();return needLeaflet.p
  // wait for BOTH the stylesheet and the script: a map built before leaflet.css applies measures itself wrong (grey tiles, wrong view)
  const c=document.createElement('link');c.rel='stylesheet';c.href='leaflet/leaflet.css';const css=new Promise(r=>{c.onload=c.onerror=r});document.head.appendChild(c);
  const js=new Promise((r,x)=>{const s=document.createElement('script');s.src='leaflet/leaflet.js';s.onload=r;s.onerror=x;document.head.appendChild(s)});
- Promise.all([css,js]).then(ok,no)}))}
+ Promise.all([css,js]).then(()=>{try{Object.assign(L.Control.Zoom.prototype.options,{zoomInTitle:tr('Приблизить'),zoomOutTitle:tr('Отдалить')})}catch(e){}ok()},no)}))}
 const MCB={mc:[[43.7265,7.4105],[43.7485,7.4395]],nice:[[43.690,7.245],[43.712,7.285]],all:[[43.684,7.235],[43.752,7.447]]};
 let mcf='Всё',mcMap=null,mcLayer=null,mcMk={};
 const MCF={'Всё':p=>1,'Движ':p=>['Тусовки','Афиша','Нетворкинг'].includes(p.cat),'Тусовки':p=>p.cat==='Тусовки','Афиша':p=>p.cat==='Афиша','Нетворкинг':p=>p.cat==='Нетворкинг','Спорт':p=>p.cat==='Спорт','Новости':p=>!p.start&&!['Тусовки','Афиша','Нетворкинг'].includes(p.cat)};
@@ -663,7 +698,7 @@ function renderMapMC(){const ev=mcEvents(),now=ev.filter(mcNow),next=ev.filter(p
   mcDistricts();mcTransit();
   mcDraw()}).catch(()=>{const el=$('#lmap');if(el)el.innerHTML='<p class="more2" style="padding:20px">Карта не загрузилась.</p>'})}
 function mcDraw(){if(!mcMap)return;if(mcLayer)mcLayer.remove();mcLayer=L.layerGroup().addTo(mcMap);mcMk={};const seen={};
- const pop=p=>`${p.img?`<img src="${p.img}" alt="">`:''}<small style="color:${mcCol(p.cat)}">${esc(p.cat)}${p.when?' · '+esc(p.when):''}</small><b>${esc(p.title)}</b><span>${esc(p.place||p.city)}</span><a href="#${p.id}">Читать</a>`;
+ const pop=p=>`${p.img?`<img src="${esc(sized(p.img,'t'))}" alt="" loading="lazy">`:''}<small style="color:${mcCol(p.cat)}">${esc(p.cat)}${p.when?' · '+esc(p.when):''}</small><b>${esc(p.title)}</b><span>${esc(p.place||p.city)}</span><a href="#${p.id}">Читать</a>`;
  const pins=mcPins(),evs=pins.filter(p=>p.start).sort((a,b)=>(mcNow(b)-mcNow(a))||new Date(a.start)-new Date(b.start)),groups=[];
  // events close together (≈150 m) share one pin: the soonest date, «+2» for the rest, all of them in the popup
  for(const p of evs){const g=groups.find(g=>Math.hypot(g.ll[0]-p.geo[0],(g.ll[1]-p.geo[1])*.72)<.0014);if(g)g.ps.push(p);else groups.push({ll:p.geo,ps:[p]})}
@@ -807,7 +842,7 @@ function renderMapIL(){const news=ilPins();
   ilPaint();ilDraw();requestAnimationFrame(()=>{m.invalidateSize(false);m.fitBounds(ILB.all,{animate:false})})})
   .catch(e=>{console.error('map',e);const el=$('#lmap');if(el)el.innerHTML='<p class="more2" style="padding:20px">Карта не загрузилась.</p>'})}
 function ilDraw(){if(!ilMap)return;if(ilLayer)ilLayer.remove();ilLayer=L.layerGroup().addTo(ilMap);ilMk={};const seen={};
- const pop=p=>`${p.img?`<img src="${p.img}" alt="">`:''}<small style="color:${ilCol(p.cat)}">${esc(p.cat)}</small><b>${esc(p.title)}</b><span>${esc(p.place||p.city)}</span><a href="#${p.id}">Читать</a>`;
+ const pop=p=>`${p.img?`<img src="${esc(sized(p.img,'t'))}" alt="" loading="lazy">`:''}<small style="color:${ilCol(p.cat)}">${esc(p.cat)}</small><b>${esc(p.title)}</b><span>${esc(p.place||p.city)}</span><a href="#${p.id}">Читать</a>`;
  for(const p of ilPins()){const k=p.geo.join(),n=seen[k]=(seen[k]||0)+1,ll=[p.geo[0]+(n-1)*.004,p.geo[1]+(n-1)*.005];
   const mk=L.marker(ll,{icon:L.divIcon({className:'lic',html:`<span class="ldot" style="--c:${ilCol(p.cat)}"></span>`,iconSize:null}),title:p.title,zIndexOffset:400}).addTo(ilLayer);
   mk.bindPopup(`<div class="lpop">${pop(p)}</div>`,{maxWidth:260,minWidth:220});ilMk[p.id]=mk}}
@@ -839,12 +874,14 @@ function route(){
  paint(v);
  const y=back?back.y||0:same?scrollY:0;scrollTo(0,y);if(y)requestAnimationFrame(()=>scrollTo(0,y));
  if(!same)focusH1(v.post?'#post':'#feed');
- if(!LOADED[region])loadRegion(region).then(()=>{if(region===v.reg&&location.hash.slice(1)===h){paint(v);if(v.post)focusH1('#post')}}).catch(()=>{$('#feed').innerHTML='<p class="empty">Не удалось загрузить новости. Проверьте интернет и обновите страницу.</p>'});
- if(region==='ch')loadCH().then(()=>{if(!v.post&&!v.dz)paintNow()});
- if(region==='uk')loadUK().then(()=>{if(!v.post&&!v.dz)paintNow()});
+ if(!LOADED[region])loadRegion(region).then(()=>{if(region===v.reg&&location.hash.slice(1)===h){paint(v);if(v.post)focusH1('#post')}}).catch(()=>{if(region!==v.reg||location.hash.slice(1)!==h)return;$('#post').hidden=true;$('#feed').hidden=false;$('#feed').innerHTML='<div class="empty" role="alert"><h1 tabindex="-1" class="vh">Не удалось загрузить новости</h1><p>Не удалось загрузить новости. Проверьте интернет и попробуйте ещё раз.</p><button class="btn" data-retry>Повторить</button></div>'});
+ // the live maps' data only where it is shown: the feed's top band and the map (never on an article or Движ)
+ if(!v.post&&!v.dz&&region==='ch')loadCH().then(()=>paintNow());
+ if(!v.post&&!v.dz&&region==='uk')loadUK().then(()=>paintNow());
 }
 // focus moves for screen readers after the page has settled, so it never costs a frame of the transition
-const focusH1=sel=>setTimeout(()=>{const e=document.querySelector(sel+' h1');if(e&&document.activeElement!==e)e.focus({preventScroll:true})},420);
+const focusH1=sel=>setTimeout(()=>{let c=document.querySelector(sel);if(!c||c.hidden)c=$('#post').hidden?$('#feed'):$('#post');const e=c&&c.querySelector('h1');
+ if(e&&document.activeElement!==e){if(!e.hasAttribute('tabindex'))e.setAttribute('tabindex','-1');e.focus({preventScroll:true})}},420);
 /* draw the current view from the current state (route, data arrival, live updates) */
 function paint(v){v=v||parseHash(location.hash.slice(1));if(!v)return;
  const r=R[region],tabs=[[region,'Новости',!v.dz&&!v.map&&!(v.post&&v.k==='eho')]];
@@ -854,7 +891,7 @@ function paint(v){v=v||parseHash(location.hash.slice(1));if(!v)return;
  $('#seg').innerHTML=tabs.map(([go,b,on])=>`<a href="#${go}" ${on?'aria-current="page" class="on"':''}>${b}</a>`).join('');
  const p=v.post&&(DATA[v.k]||[]).find(x=>x.id===location.hash.slice(1));
  $('#feed').hidden=!!p;$('#post').hidden=!p;$('#catw').hidden=!!p||v.map;document.documentElement.classList.toggle('onmap',!!v.map&&!p);document.documentElement.classList.toggle('dz',v.dz||v.k==='eho');
- applyTheme();
+ applyTheme();$('#themeBtn').hidden=!!v.map&&!p;   // map pages are always dark: no theme switch there
  if(p){renderPost(p,v.k);return}
  setMeta(v.dz?'Движ — ehoschweiz · Ne Alpy':v.map?`${MAPS[region].title} — ${r.name}`:r.title,r.desc,BASE);
  if(v.post&&LOADED[region]){document.title=tr('Новость не найдена')+' — '+r.name;$('#feed').innerHTML=`<h1 tabindex="-1" class="vh">Новость не найдена</h1><p class="empty">Этой новости больше нет на сайте. <a href="#${region}">Все новости ${esc(r.in)}</a></p>`;return}
@@ -875,7 +912,18 @@ function show(v){
 
 /* ---------- globe: flat, calm; dots for the countries, a label only for the one you point at ---------- */
 Object.assign(R_,R);
-const globe=(()=>{
+/* the globe's libraries (d3, topojson, world-110m.json) load only when the globe page is shown: an article or a feed
+   opened from a link never downloads them. Calls made before they arrive wait (start, peek, wake) or fall back (fly). */
+const needD3=()=>window.__lib?Promise.all([__lib('d3.min.js'),__lib('topojson-client.min.js')]):Promise.resolve();
+let G=null,gWant=false;const GQ=[];
+const globe={};
+['start','stop','hl','repaint','wake','zoom','peek','fly'].forEach(k=>globe[k]=(...a)=>{
+ if(G)return G[k](...a);
+ if(k==='start'){gWant=true;needD3().then(()=>{if(!G)G=makeGlobe();if(gWant){G.start();GQ.splice(0).forEach(([m,x])=>G[m](...x))}}).catch(()=>{});return}
+ if(k==='stop'){gWant=false;GQ.length=0;return}
+ if(k==='fly'){location.hash=a[0];return}
+ if(k==='peek'||k==='wake'||k==='zoom')GQ.push([k,a])});
+function makeGlobe(){
  const veil=$('#veil'),cv=$('#globe'),ctx=cv.getContext('2d'),tip=$('#tip'),slotEl=$('#gslot'),pk=$('#picker');
  let landM=null,soonM=null,active=[],W=0,H=0,dpr=1,countries=null,borders=null,hover=null,running=false,auto=true,t0=0,uz=1,raf=0,flying=false,fly0=null,nextF=[],spin=null,hl=null,dirty=true,lastSlot='';
  let cx=0,cy=0,R=100,labelA=1,C={},wasMv=false;
@@ -936,11 +984,16 @@ const globe=(()=>{
  }
  function inSphere(e){return Math.hypot(e.clientX-cx,e.clientY-cy)<R}
  function at(e){if(!countries||!inSphere(e))return null;const p=proj.invert([e.clientX,e.clientY]);if(!p)return null;
-  for(const k of Object.keys(R_)){const c=R_[k].coord;if(!vis(c))continue;const [x,y]=proj(c);if(Math.hypot(e.clientX-x,e.clientY-y)<16)return countries.features.find(f=>f.reg===k)||R_[k].pseudo||(R_[k].pseudo={reg:k,properties:{}})}
-  for(const n of Object.values(NEXT)){const c=n.coord;if(vis(c)){const [x,y]=proj(c);if(Math.hypot(e.clientX-x,e.clientY-y)<14)return nextF.find(f=>f.next===n)||n.pseudo||(n.pseudo={next:n,properties:{}})}}
+  // the nearest dot wins (Switzerland, Monaco, France and Germany sit a few pixels apart on a phone)
+  let best=null,bd=1e9;
+  for(const k of Object.keys(R_)){const c=R_[k].coord;if(!vis(c))continue;const [x,y]=proj(c),d=Math.hypot(e.clientX-x,e.clientY-y);if(d<16&&d<bd){bd=d;best=['r',k]}}
+  for(const n of Object.values(NEXT)){const c=n.coord;if(!vis(c))continue;const [x,y]=proj(c),d=Math.hypot(e.clientX-x,e.clientY-y);if(d<14&&d<bd){bd=d;best=['n',n]}}
+  if(best&&best[0]==='r'){const k=best[1];return countries.features.find(f=>f.reg===k)||R_[k].pseudo||(R_[k].pseudo={reg:k,properties:{}})}
+  if(best){const n=best[1];return nextF.find(f=>f.next===n)||n.pseudo||(n.pseudo={next:n,properties:{}})}
   return countries.features.find(f=>d3.geoContains(f,p))||null}
  const soon=$('#soon');
- const hideSoon=()=>{soon.classList.remove('on');soon.innerHTML=''};
+ let soonFrom=null;   // focus goes into the «скоро» card and back to what opened it
+ const hideSoon=()=>{const was=soon.classList.contains('on');soon.classList.remove('on');soon.innerHTML='';if(was&&soonFrom&&soonFrom.isConnected&&soon.contains(document.activeElement)===false&&(document.activeElement===document.body||!document.activeElement))soonFrom.focus({preventScroll:true});soonFrom=null};
  const openSoon=n=>{tip.style.opacity=0;
   // the logo first, then the camera flies into it and the country clip plays (video/<id>.mp4); no clip = the logo stays
   soon.innerHTML=`<button type="button" class="x" aria-label="Закрыть">×</button><div class="sm"><video muted loop playsinline preload="auto" poster="video/${n.id}.jpg" src="video/${n.id}.mp4"></video><img class="lg" src="logo-${n.id}.png" alt="${esc(n.name)}"></div><div class="sx"><span class="kick">Скоро</span><h2>${esc(n.name)}</h2><p class="sl">${esc(n.label)}</p><p>${esc(n.desc)}</p></div>`;
@@ -950,7 +1003,8 @@ const globe=(()=>{
   clearTimeout(soon._t);soon._t=setTimeout(()=>{if(sm.classList.contains('nov'))return;
    const go=()=>{sm.classList.add('fly');if(!red)v.play().catch(()=>{})};
    v.readyState>=2?go():v.addEventListener('loadeddata',go,{once:true})},red?0:1300);
-  soon.querySelector('.x').onclick=e=>{e.stopPropagation();hideSoon()};soon.classList.add('on')};
+  soon.querySelector('.x').onclick=e=>{e.stopPropagation();hideSoon()};soon.classList.add('on');
+  soonFrom=document.activeElement&&document.activeElement!==document.body?document.activeElement:null;if(soonFrom&&soonFrom.closest('.crow'))soon.querySelector('.x').focus({preventScroll:true})};
  const tipFor=f=>tr(f.next?`${f.next.label} · скоро`:R_[f.reg]?`${R_[f.reg].label} · открыть ленту`:`${esc(LANG==='ru'?(f.properties.ru||f.properties.name||''):(f.properties.name||''))}${f.soon?' · скоро':''}`);
  const showTip=(f,x,y)=>{if(f.reg||f.next){tip.style.opacity=0;return}tip.innerHTML=tipFor(f);const tw=tip.offsetWidth;x=Math.max(tw/2+8,Math.min(innerWidth-tw/2-8,x));tip.style.left=x+'px';tip.style.top=y+'px';tip.style.opacity=1};
  const syncList=()=>{const k=hl||(hover&&(hover.reg||hover.next&&hover.next.id));document.querySelectorAll('.crow').forEach(c=>c.classList.toggle('hl',(c.dataset.r||c.dataset.next)===k))};
@@ -1033,7 +1087,7 @@ const globe=(()=>{
           spin={t0:performance.now(),d:matchMedia('(prefers-reduced-motion: reduce)').matches?1:800,ir:d3.interpolate(rot.slice(),[-n.coord[0],-n.coord[1],0]),done(){openSoon(n)}}},
         fly(k){hideSoon();const f=countries&&countries.features.find(x=>x.reg===k)||(R_[k]&&(R_[k].pseudo||(R_[k].pseudo={reg:k,properties:{}})));if(f)fly(f);else location.hash=k}};
  return api;
-})();
+}
 window.nwGlobe=globe;
 /* welcome screen exit: the round logo flies into the real globe, the page shows through */
 {const IN=$('#intro');if(IN&&!IN.hidden){let done=false;const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1043,16 +1097,19 @@ window.nwGlobe=globe;
    globe.wake();setTimeout(()=>{IN.hidden=true},760)}
   else{IN.classList.add('gone');setTimeout(()=>{IN.hidden=true},320)}};
  IN.addEventListener('click',end);
- const t0=window.__introT0||performance.now();setTimeout(end,Math.max(300,3200-(performance.now()-t0)))}}
+ const t0=window.__introT0||performance.now();setTimeout(end,Math.max(300,2600-(performance.now()-t0)))}}   // 2.6 s (was 3.2): every line is on screen from 1.65 s
 
 /* ---------- country list beside the globe (linked with the dots) ---------- */
-$('#choices').innerHTML=abc(Object.values(R)).map(x=>x.id).map(k=>`<li><a class="crow" href="#${k}" data-r="${k}"><img src="${R[k].logo}" alt="" width="56" height="42" decoding="async"><span class="cn"><b>${esc(R[k].label)}</b><span>${esc(R[k].name)} — ${esc(R[k].tag.replace(/^Новости /,'новости '))}</span></span></a></li>`).join('')+
- abc(Object.values(NEXT)).map(n=>`<li><button type="button" class="crow next" data-next="${n.id}"><img src="${n.logo}" alt="" width="56" height="42" decoding="async"><span class="cn"><b>${esc(n.label)}</b><span>${esc(n.name)} — ${esc(n.tag.replace(/^Новости /,'новости '))}</span></span><span class="soonl">скоро</span></button></li>`).join('');
+/* alphabetical, but the reader's last country comes first */
+const lastR=store.get();
+$('#choices').innerHTML=abc(Object.values(R)).map(x=>x.id).sort((a,b)=>(b===lastR)-(a===lastR)).map(k=>`<li><a class="crow" href="#${k}" data-r="${k}"><img src="${R[k].logo}" alt="" width="56" height="42" loading="lazy" decoding="async"><span class="cn"><b>${esc(R[k].label)}</b><span>${esc(R[k].name)} — ${esc(R[k].tag.replace(/^Новости /,'новости '))}</span></span></a></li>`).join('')+
+ abc(Object.values(NEXT)).map(n=>`<li><button type="button" class="crow next" data-next="${n.id}"><img src="${n.logo}" alt="" width="56" height="42" loading="lazy" decoding="async"><span class="cn"><b>${esc(n.label)}</b><span>${esc(n.name)} — ${esc(n.tag.replace(/^Новости /,'новости '))}</span></span><span class="soonl">скоро</span></button></li>`).join('');
 document.querySelectorAll('.crow').forEach(c=>{const k=c.dataset.r||c.dataset.next;
  ['mouseenter','focus'].forEach(t=>c.addEventListener(t,()=>globe.hl(k)));['mouseleave','blur'].forEach(t=>c.addEventListener(t,()=>globe.hl(null)))});
 
 /* ---------- header: country menu, search, theme, rubric scroller, hide-on-scroll on phones ---------- */
-function closeMenus(){const lm=$('#lmenu');if(lm)lm.hidden=true;const m=$('#cmenu');if(m&&!m.hidden){m.hidden=true;$('#regionBtn').setAttribute('aria-expanded','false')}document.querySelector('.chmenu')?.remove()}
+function closeMenus(){const lm=$('#lmenu');if(lm)lm.hidden=true;const m=$('#cmenu');if(m&&!m.hidden){const inside=m.contains(document.activeElement);m.hidden=true;$('#regionBtn').setAttribute('aria-expanded','false');if(inside)$('#regionBtn').focus({preventScroll:true})}document.querySelector('.chmenu')?.remove()}
+$('#cmenu').addEventListener('focusout',e=>{const m=$('#cmenu');if(!m.hidden&&e.relatedTarget&&!m.contains(e.relatedTarget)&&e.relatedTarget!==$('#regionBtn')){m.hidden=true;$('#regionBtn').setAttribute('aria-expanded','false')}});
 function openCMenu(){const m=$('#cmenu');
  m.innerHTML=`<ul>${abc(Object.values(R)).map(r=>`<li><a href="#${r.id}" ${r.id===region?'aria-current="true"':''}>${flag(r.id)}<span>${esc(r.label)}</span></a></li>`).join('')}<li class="sep"><a href="#globe">Все страны на глобусе</a></li></ul>`;
  m.hidden=false;$('#regionBtn').setAttribute('aria-expanded','true');m.querySelector('a')?.focus()}
@@ -1087,16 +1144,18 @@ THEME_MQ.addEventListener?.('change',applyTheme);
 
 /* ---------- clicks ---------- */
 document.addEventListener('click',e=>{
+ if(e.target.closest('a.skip')){e.preventDefault();const m=!$('#feedview').hidden?($('#post').hidden?$('#feed'):$('#post')):$('#picker');const t=m.querySelector('h1')||m;if(!t.hasAttribute('tabindex'))t.setAttribute('tabindex','-1');t.focus();t.scrollIntoView({block:'start'});return}
  if(!e.target.closest('#cmenu,#regionBtn')&&!$('#cmenu').hidden)closeMenus();
  if(e.target.closest('[data-city]')){e.stopPropagation();chCityMenu(e.target.closest('[data-city]'));return}
  {const cs=e.target.closest('[data-cset]'),cf=e.target.closest('[data-cfound]'),mn=e.target.closest('.chmenu');
   if(cs&&mn){const i=+cs.dataset.cset;heroSet(mn.dataset.r,i<0?null:HERO[mn.dataset.r].list[i]);return}
   if(cf&&mn){const f=heroFound[+cf.dataset.cfound];if(f)heroSet(mn.dataset.r,f.slice(0,3));return}
   if(e.target.closest('[data-cgeo]')){chGeo();return}if(mn)return}
+ if(e.target.closest('[data-retry]')){$('#feed').innerHTML='<p class="loading">Загружаем…</p>';route();return}
  const gz=e.target.closest('[data-gz]');if(gz){globe.zoom(+gz.dataset.gz);return}
  const nx=e.target.closest('[data-next]');if(nx){globe.peek(nx.dataset.next);return}
  const cr=e.target.closest('a.crow');if(cr&&!e.metaKey&&!e.ctrlKey){e.preventDefault();globe.fly(cr.dataset.r);return}
- const ch=e.target.closest('[data-chip]');if(ch){e.preventDefault();chip=ch.dataset.chip;shown=PAGE;if(location.hash.slice(1)!==region)location.hash=region;else{paint();scrollTo(0,0)}return}
+ const ch=e.target.closest('[data-chip]');if(ch){e.preventDefault();chip=ch.dataset.chip;if(ch.hasAttribute('data-clear')&&query){query='';$('#q').value='';$('#search').hidden=true;$('#searchBtn').setAttribute('aria-expanded','false')}shown=PAGE;if(location.hash.slice(1)!==region)location.hash=region;else{paint();scrollTo(0,0)}return}
  const f=e.target.closest('[data-dzf]');if(f){e.preventDefault();dzf=f.dataset.dzf;if(location.hash.slice(1)!=='ch-dvizh')location.hash='ch-dvizh';else paint();return}
  if(e.target.closest('[data-more]')){shown+=PAGE;paint();return}
  const sh=e.target.closest('[data-share]');if(sh){navigator.share({title:document.title,url:document.querySelector('link[rel=canonical]').href}).catch(()=>{});return}
@@ -1126,8 +1185,10 @@ function mergeLive(d){for(const k in LIVEP){if(!d[k])continue;const list=d[k],id
   if(LIVEP[k].length)d[k]=[...LIVEP[k],...list].sort(byDate)}return d}
 const onFeedTop=()=>{const v=parseHash(location.hash.slice(1));return v&&!v.post&&!v.map&&scrollY<300}
 let liveBusy=false;
-function pollLive(){if(!LIVE_RELAY||liveBusy||document.visibilityState==='hidden'||!(LOADED.ch||LOADED.uk))return;liveBusy=true;
-  import('./live/tg-live.mjs').then(m=>m.freshPosts(LIVE_RELAY,DATA,HIDDEN)).then(fr=>{let n=0;
+/* only the open country's channel is asked (Движ → ehoschweiz), never in the background or on the globe page */
+function liveKeys(){const v=parseHash(location.hash.slice(1));if(!v||v.map)return [];if(v.k==='eho'||v.dz)return ['eho'];return v.reg==='ch'||v.reg==='uk'?[v.reg]:[]}
+function pollLive(){const ks=liveKeys();if(!LIVE_RELAY||liveBusy||document.visibilityState==='hidden'||!ks.length||!ks.some(k=>DATA[k]))return;liveBusy=true;
+  import('./live/tg-live.mjs').then(m=>m.freshPosts(LIVE_RELAY,DATA,HIDDEN,ks)).then(fr=>{let n=0;
     for(const k in fr){const cur=LIVEP[k]||(LIVEP[k]=[]),ids=new Set(cur.map(p=>p.id));for(const p of fr[k])if(!ids.has(p.id)){cur.push(p);n++}}
     if(n){DATA=mergeLive(DATA);if(onFeedTop())paint()}
   }).catch(()=>{}).finally(()=>{liveBusy=false})}
@@ -1137,8 +1198,9 @@ function refreshPosts(){const ks=Object.keys(LOADED).filter(k=>LOADED[k]);if(!ks
  ks.forEach(k=>{LOADED[k]=false});Promise.all(ks.map(loadRegion)).then(()=>{if(JSON.stringify(ks.map(k=>R[k].files.map(f=>DATA[f[1]])))!==before&&onFeedTop())paint()}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){pollLive();refreshPosts()}});
 setInterval(pollLive,25e3);setInterval(refreshPosts,12e4);
-setInterval(()=>{if(region==='ch'&&new Date().getMinutes()%5===1)loadCH().then(()=>{if(location.hash==='#ch-map')renderMap()})},6e4);
-setInterval(()=>{if(region==='uk')loadUK().then(()=>{if(location.hash==='#uk-map')renderMapUK()})},12e4);
+const onLiveView=()=>{const v=parseHash(location.hash.slice(1));return v&&!v.post&&!v.dz&&!document.hidden};
+setInterval(()=>{if(region==='ch'&&onLiveView()&&new Date().getMinutes()%5===1)loadCH().then(()=>{if(location.hash==='#ch-map')renderMap()})},6e4);
+setInterval(()=>{if(region==='uk'&&onLiveView())loadUK().then(()=>{if(location.hash==='#uk-map')renderMapUK()})},12e4);
 applyTheme();route();
 // warm up the date formatters (the first one per time zone is slow) while the reader looks at the globe
 (window.requestIdleCallback||(f=>setTimeout(f,800)))(()=>{for(const k in R){const tz=R[k].tz;if(!tz)continue;const d=new Date();
@@ -1146,6 +1208,8 @@ applyTheme();route();
 // back in the app after 10+ min away: reload so the news are fresh
 {const K='nwAway',MIN=10*60e3;document.addEventListener('visibilitychange',()=>{try{
   if(document.hidden){sessionStorage.setItem(K,String(Date.now()));return}
-  const t=+sessionStorage.getItem(K)||0;sessionStorage.removeItem(K);if(t&&Date.now()-t>MIN){sessionStorage.removeItem('nwIntro');location.replace(location.pathname)}}catch(e){}})}
+  const t=+sessionStorage.getItem(K)||0;sessionStorage.removeItem(K);if(t&&Date.now()-t>MIN){const h=location.hash.slice(1);
+   // on the globe page: start fresh with the welcome screen (David, 28.11.2026); anywhere else: reload the same page, no welcome screen
+   if(!h||h==='globe'){sessionStorage.removeItem('nwIntro');location.replace(location.pathname)}else location.reload()}}catch(e){}})}
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 }

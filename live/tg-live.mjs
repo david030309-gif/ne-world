@@ -33,9 +33,10 @@ function parse(html, channel) {
 }
 
 /** Returns { key: [posts…] } with only the posts the app does not have yet (and that are not hidden). */
-export async function freshPosts(relay, data, hidden) {
+export async function freshPosts(relay, data, hidden, only) {
   const res = {};
-  await Promise.all(CHANNELS.map(async ({ key, channel }) => {
+  // only the channel(s) of the page that is open, and only once its data is loaded
+  await Promise.all(CHANNELS.filter(({ key }) => data[key] && (!only || only.includes(key))).map(async ({ key, channel }) => {
     try {
       const r = await fetch(`${relay}?c=${channel}`, { cache: 'no-store' });
       if (!r.ok) return;

@@ -2,6 +2,7 @@
 // so a link shared in Telegram or WhatsApp shows a proper preview (title, text, photo), plus sitemap.xml and robots.txt.
 // The app itself keeps working with the old hash links (#ch-1116). No dependencies; run: node scripts/build-pages.mjs
 import { readFile, writeFile, mkdir, readdir, rm } from 'node:fs/promises';
+import { tidyParas } from './tg-core.mjs';   // same clean-up as the app: no polls, emoji, link-only lines
 
 const BASE = 'https://david030309-gif.github.io/ne-world/';
 const SRC = [
@@ -14,6 +15,8 @@ const SRC = [
 const AD_RE = /#?реклама|erid|партн[её]рск(ий|ая) материал|промокод|резервация стол|билеты уже ждут|переходи(те)? и забира|забирай(те)? сво[йи]|купить билеты|билеты по ссылке|karabas\.|ticketmaster\.|eventbrite\./i;
 const isAd = p => !p.src && (p.ad || AD_RE.test(p.title + ' ' + (p.paras || []).join(' ')));
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+// only <b>, <strong>, <i>, <em>, <br> and http(s) links survive in article text
+const safe = h => String(h).replace(/<\/?([a-z0-9]+)([^>]*)>/gi, (t, n, a) => { n = n.toLowerCase(); if (!/^(b|strong|i|em|br|a)$/.test(n)) return ''; if (t[1] === '/') return `</${n}>`; if (n === 'br') return '<br>'; if (n !== 'a') return `<${n}>`; const u = (a.match(/href\s*=\s*"(https?:\/\/[^"]+)"/i) || [])[1]; return u ? `<a href="${u}" rel="noopener">` : '<a>'; });
 const plain = s => String(s ?? '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 const date = (iso, tz) => new Date(iso).toLocaleString('ru-RU', { timeZone: tz, day: 'numeric', month: 'long', year: 'numeric' });   // date only, no time (David, 30.11.2026)
 const hm = (iso, tz) => new Date(iso).toLocaleTimeString('ru-RU', { timeZone: tz, hour: '2-digit', minute: '2-digit' });
@@ -57,7 +60,7 @@ ${THEME}
 <h1>${esc(p.title)}</h1>
 <p class="ameta">${date(p.date, m.tz)} · ${esc(p.src ? p.src.name : m.name)}</p>
 ${p.img && !String(p.img).startsWith('data:') ? `<figure class="afig"><img src="${/^https?:/.test(p.img) ? esc(p.img) : '../../' + esc(p.img)}" alt="" width="1200" height="800">${p.credit ? `<figcaption class="cred">Фото: <a href="${esc(p.credit.url)}">${esc(p.credit.by)}</a>, ${esc(p.credit.lic)} · Wikimedia Commons</figcaption>` : ''}</figure>` : ''}
-<div class="body">${(p.paras || []).map(x => `<p>${x}</p>`).join('\n')}</div>
+<div class="body">${(p.src || p.ad ? (p.paras || []) : tidyParas(p.paras)).map(x => `<p>${safe(x)}</p>`).join('\n')}</div>
 <p class="asrc">${src}</p>
 <p><a class="btn" href="../../#${id}">Открыть в Ne Globus</a></p>
 </main>

@@ -13,7 +13,38 @@ export const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/
 // Russian typography: a hyphen with a space before it between words («тебя -переходи», «A1 - закрыта») becomes « — »
 export const typo = s => s.replace(/(\d) +[-–] +(\d)/g, '$1–$2').replace(/(\S) +[-–] *(?=[A-Za-zА-Яа-яЁё«"0-9])/g, '$1 — ');
 export const clean = s => typo(s.replace(EMOJI, '').replace(/[ \t ]+/g, ' ').replace(/^[\s|•·\-–—:]+|[\s|•·\-–—]+$/g, '').trim());
-export const sentences = t => t.replace(/<br>/g, ' ').match(/[^.!?…]+[.!?…]*/g)?.map(s => s.trim()).filter(Boolean) || [];
+// sentences: split only where a new sentence starts (punctuation, space, capital/digit/quote), never inside
+// «ST.1», «PJ.2.1», «кв.», «т.е.», initials and the like (review 02.12.2026)
+const ABBR = /(?:^|[\s(«])(?:кв|г|гг|ул|им|ст|т\.\s?е|т\.\s?д|т\.\s?п|т|млн|млрд|тыс|руб|см|др|пр|св|напр|проф|англ|нем|фр|итал|ок|прим|[A-ZА-ЯЁ])$/;
+export const sentences = t => {
+  t = String(t).replace(/<br\s*\/?>/g, ' ').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+  const out = []; let start = 0, m; const re = /[.!?…]+(?=\s+[«"„(]?[А-ЯЁA-Z0-9]|\s*$)/g;
+  while ((m = re.exec(t))) {
+    if (m[0] === '.' && ABBR.test(t.slice(start, m.index))) continue;
+    const end = m.index + m[0].length; out.push(t.slice(start, end).trim()); start = end;
+  }
+  if (t.slice(start).trim()) out.push(t.slice(start).trim());
+  return out.filter(Boolean);
+};
+const unent = s => s.replace(/&amp;(?=(?:amp|lt|gt|quot|#\d+);)/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
+/** Paragraph clean-up (review 02.12.2026): no reader polls («…?» + «Да / Нет»), no emoji, no paragraph that is only a link,
+ *  no double-escaped «&amp;amp;». Mirrored in app.js (tidyParas) for posts already stored. */
+const POLL = /^(да|нет|не знаю|затрудняюсь ответить|возможно|скорее да|скорее нет)[.!]?$/i;
+const strip = l => l.replace(/<[^>]+>/g, '').replace(EMOJI, '').replace(/\s+/g, ' ').trim();
+export function tidyParas(paras) {
+  const out = [];
+  for (let p of paras || []) {
+    p = p.replace(/&amp;(amp;)+/g, '&amp;').replace(EMOJI, '').replace(/<b>\s*<\/b>/g, '').replace(/[ \t]+(<br>|$)/g, '$1');
+    let lines = p.split('<br>');
+    if (lines.length >= 2 && POLL.test(strip(lines[lines.length - 1]))) {
+      while (lines.length && POLL.test(strip(lines[lines.length - 1]))) lines.pop();
+      if (lines.length && /\?$/.test(strip(lines[lines.length - 1]))) lines.pop();
+    }
+    lines = lines.filter(l => strip(l) && !/^https?:\/\/\S+$/.test(strip(l)));
+    if (lines.length) out.push(lines.join('<br>'));
+  }
+  return out;
+}
 export function cut(s, n = 78) {
   s = s.replace(/[.\s]+$/, '');
   if (s.length <= n) return s;
@@ -79,11 +110,11 @@ export const AD_RE = /#?реклама|erid|партн[её]рск(ий|ая) м
 /** Turn a parsed post into the shape stored in posts.json. `img` = saved path (bot) or the Telegram CDN url (browser). */
 export function toPost(p, key, channel, img) {
   const id = `${key}-${p.num}`, text = `${p.title} ${p.whole}`;
-  const post = { id, tg: `https://t.me/${channel}/${p.num}`, date: p.date, views: p.views, title: p.title, paras: p.paras };
+  const post = { id, tg: `https://t.me/${channel}/${p.num}`, date: p.date, views: p.views, title: p.title, paras: p.ad ? p.paras : tidyParas(p.paras) };
   if (p.ad) return Object.assign(post, { ad: true, img: img || null, ar: p.ar || null });
   if (key === 'eho') return Object.assign(post, { video: p.video, dur: p.dur, urgent: p.urgent, sub: p.sub, ...(img ? { img, ar: p.ar || 1.25 } : {}) });
   const cat = catOf(text);
-  return Object.assign(post, { bullets: sentences(p.paras.join(' ')).filter(s => s.length <= 110).slice(0, 3),   // whole sentences only, never cut with «…»
+  return Object.assign(post, { bullets: sentences(unent(post.paras.join(' '))).filter(s => s.length >= 25 && s.length <= 110 && !/^[\d,;:)–—-]/.test(s)).slice(0, 3),   // whole sentences only, never cut with «…»
     cat, img, video: p.video,
     digest: cat === 'Главное за ночь', london: key === 'uk' && /лондон|london|tfl|метро|темз|хитроу|heathrow/i.test(text), urgent: p.urgent });
 }
