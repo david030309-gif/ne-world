@@ -1,6 +1,42 @@
 {
  "mc": [
   {
+   "id": "mc-73",
+   "date": "2026-12-02T11:10:36+01:00",
+   "views": 0,
+   "city": "Ницца",
+   "cat": "Общество",
+   "title": "Нападений волков на скот в Приморских Альпах стало на 20% меньше",
+   "paras": [
+    "По данным префектуры, объявленным 30 ноября, в 2026 году зафиксировано 577 нападений волков, то есть на 188 меньше, чем в 2025 году. Число пострадавших животных снизилось примерно на 480.",
+    "Префектура объясняет спад тем, что скотоводы вкладывались в защиту, которую оплачивает государство. Это защитные сетки, помощь пастухам и охранные собаки. В 2025 году на такие меры ушло больше 2,7 млн €. Префект подчеркнул, что по хищничеству волков департамент всё равно остаётся первым в стране.",
+    "Фермер из Сен-Этьен-де-Тине, пишет France 3, говорит, что у него нападения не изменились, и считает, что волков нужно продолжать регулировать. Экологи из FNE Alpes-Maritimes рады спаду и советуют туристам спокойно проходить мимо стад, не кричать и не махать палками, чтобы собаки не подходили."
+   ],
+   "bullets": [
+    "Пострадавших животных около 1249 против 1729 в 2025 году",
+    "Префектура связывает спад с сетками, помощью пастухам и собаками",
+    "В 2025 году государство потратило на защиту больше 2,7 млн €",
+    "По числу нападений департамент остаётся самым пострадавшим во Франции"
+   ],
+   "img": null,
+   "src": {
+    "name": "France 3 Provence-Alpes-Côte d'Azur",
+    "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/ils-sont-tres-importants-dans-la-chaine-alimentaire-les-attaques-de-loups-ont-baisse-de-20-en-2026-dans-les-alpes-maritimes-3459257.html"
+   },
+   "tg": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/ils-sont-tres-importants-dans-la-chaine-alimentaire-les-attaques-de-loups-ont-baisse-de-20-en-2026-dans-les-alpes-maritimes-3459257.html",
+   "digest": false,
+   "london": false,
+   "urgent": false,
+   "lead": "Префектура Приморских Альп сообщила, что в 2026 году заявлено 577 нападений волков на скот против 765 годом ранее.",
+   "for_you": "В горах рядом со стадами идите спокойно, без криков и палок, охранные собаки реагируют на резкие движения.",
+   "geo": [
+    44.0,
+    7.2
+   ],
+   "place": "Приморские Альпы",
+   "pic": "Приморские Альпы"
+  },
+  {
    "id": "mc-69",
    "date": "2026-12-02T12:40:00+01:00",
    "views": 0,
@@ -2347,47 +2383,6 @@
     "lic": "CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Monte-Carlo_harbour_at_night.jpg",
     "file": "File:Monte-Carlo harbour at night.jpg"
-   }
-  },
-  {
-   "id": "mc-15",
-   "date": "2026-11-12T19:00:00+01:00",
-   "views": 0,
-   "city": "Ницца",
-   "cat": "Афиша",
-   "title": "Карнавал Ниццы 2027: «Vive l'Amour» и бесплатные места на шествиях",
-   "paras": [
-    "Карнавал Ниццы 2027 года пройдёт с 9 по 28 февраля под лозунгом «Vive l'Amour». Программу 12 ноября представил мэр Эрик Чотти: 56 событий, из них 45 бесплатные, сообщает Fréquence Sud.",
-    "Главная новость — места для зрителей (promenoirs) на шествиях и битвах цветов в 2027 году бесплатные, но их нужно бронировать заранее. Маршрут битвы цветов продлят по набережной Quai des États-Unis, у моря появятся больше 2000 мест, а платформ станет 16 вместо 14.",
-    "Светящееся шествие-открытие — 13 февраля в 21:00, затем светящиеся корсо 16, 20 и 23 февраля в 20:30. Битвы цветов — 17, 20, 24 и 27 февраля в 14:30. 27 февраля карнавал закроют сожжением короля и фейерверком. Подробности и бронь — на nicecarnaval.com."
-   ],
-   "bullets": [
-    "9–28 февраля 2027, тема «Vive l'Amour»",
-    "56 событий, 45 из них бесплатные",
-    "Битвы цветов: 17, 20, 24, 27 февраля в 14:30"
-   ],
-   "img": "img/mc/mc-15.jpg",
-   "src": {
-    "name": "Fréquence Sud",
-    "url": "https://www.frequence-sud.fr/art-114484-56_rendez-vous_dont_45_gratuits__le_programme_du_carnaval_de_nice_2027_devoile_nice"
-   },
-   "tg": "https://www.frequence-sud.fr/art-114484-56_rendez-vous_dont_45_gratuits__le_programme_du_carnaval_de_nice_2027_devoile_nice",
-   "digest": false,
-   "london": false,
-   "urgent": false,
-   "pic": "Bataille de fleurs Nice",
-   "geo": [
-    43.6975,
-    7.27
-   ],
-   "place": "Площадь Массена",
-   "start": "2027-02-09T00:00:00+01:00",
-   "end": "2027-02-28T23:00:00+01:00",
-   "credit": {
-    "by": "Zil",
-    "lic": "CC BY-SA 3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Carnaval_de_Nice_-_bataille_de_fleurs_-_14.jpg",
-    "file": "File:Carnaval de Nice - bataille de fleurs - 14.jpg"
    }
   }
  ]
