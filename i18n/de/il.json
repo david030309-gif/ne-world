@@ -43,21 +43,6 @@
   "pl": "Flughafen Ben Gurion",
   "src": "Air Canada вернулась в Израиль, из Бен-Гуриона снова летают прямо в Торонто"
  },
- "il-7": {
-  "t": "Grüne Tramlinie: Abschnitt bis Gilo könnte im Dezember öffnen",
-  "p": [
-   "Jerusalem bereitet die Eröffnung des nächsten Abschnitts seiner zweiten Stadtbahnlinie vor. Der Abschnitt L4 vom Zentralen Busbahnhof bis zum Quartier Gilo im Süden der Stadt soll planmässig im Dezember in Betrieb gehen. Testfahrten ohne Passagiere zwischen Gonenim und Gilo laufen seit Ende August, tagsüber und nachts.",
-   "Der erste Teil der Grünen Linie, L3, wurde am 21. August eröffnet: rund 7 km und 13 Stationen zwischen der Station HaTurim beim Markt Mahane Jehuda und Malha. Zu Stosszeiten fahren die Züge alle acht Minuten. Die Linie führt an Binyanei HaUma, dem Regierungsviertel, dem Campus Givat Ram, dem Teddy-Stadion und der Pais Arena vorbei.",
-   "Insgesamt wird die Grüne Linie rund 20 km lang sein und 41 Stationen haben: Die Verlängerung bis zum Skopusberg ist für 2027 versprochen. Wie das ganze System verkehrt sie am Schabbat nicht."
-  ],
-  "b": [
-   "Abschnitt bis Gilo planmässig im Dezember",
-   "L3 fährt seit dem 21. August",
-   "Kein Betrieb am Schabbat"
-  ],
-  "pl": "Zentraler Busbahnhof, Jerusalem",
-  "src": "Зелёная линия трамвая: в декабре может открыться участок до Гило"
- },
  "il-3": {
   "t": "Eine Woche Regen: Höhepunkt am Mittwoch, Schnee auf dem Hermon und Überschwemmungsgefahr",
   "p": [
@@ -349,5 +334,84 @@
   ],
   "pl": "Tel Aviv, Zentraler Busbahnhof",
   "src": "Мосты у центральной автостанции Тель-Авива начнут сносить в январе"
+ },
+ "il-28": {
+  "t": "Grüne Tramlinie in Jerusalem fährt ab Freitag, 4. Dezember, bis Gilo",
+  "p": [
+   "Der Abschnitt L4 der zweiten Linie der Jerusalemer Stadtbahn wird am Freitag, 4. Dezember, dem ersten Tag von Chanukka, für Fahrgäste eröffnet, berichtet NEWSru.co.il. Die Strecke hat die Tests bestanden und Sicherheitszertifikate internationaler Prüfgesellschaften erhalten.",
+   "Das neue, rund 5 km lange Teilstück verlängert den im August eröffneten Abschnitt L3 ab Malcha. Es hat 12 neue Haltestellen: eine bei Beit Safafa, die übrigen in Gilo im Süden der Stadt.",
+   "Die nächste Etappe, rund 3 km und fünf Haltestellen bis zum Campus der Hebräischen Universität auf dem Skopusberg und zum Hadassah-Spital, soll in der zweiten Märzhälfte 2027 folgen. Der Abschnitt durch ultraorthodoxe Viertel in der Bar-Ilan-Strasse ist auf 2027 verschoben.",
+   "Die ganze 20 km lange Linie kostet rund 14 Milliarden Schekel. Geplant war sie bereits bis 2015, die Fristen wurden mehrfach verschoben. Wie die gesamte Jerusalemer Stadtbahn verkehrt sie am Schabbat nicht."
+  ],
+  "b": [
+   "Am 4. Dezember gehen 12 neue Haltestellen bis Gilo in Betrieb.",
+   "Der Abschnitt zum Skopusberg ist für März 2027 geplant.",
+   "Am Schabbat fährt die Tram nicht."
+  ],
+  "pl": "Gilo, Jerusalem",
+  "src": "Зелёная линия трамвая дойдёт до Гило в пятницу, 4 декабря"
+ },
+ "il-27": {
+  "t": "Pflegegeld für Senioren könnte gekürzt werden: Was eine Kommission vorschlägt",
+  "p": [
+   "Eine interministerielle Kommission, die den raschen Anstieg der Ausgaben für das Pflegegeld (Gimlat Siud) untersucht hat, schlägt eine Reihe von Massnahmen vor, um ihn zu stoppen. Das schreibt NEWSru.co.il unter Berufung auf Calcalist. Der grösste Teil der Änderungen würde neue Bezüger betreffen.",
+   "Derzeit bringt die erste Stufe des Pflegegelds rund 1700 Schekel pro Monat in bar. Die Kommission schlägt vor, sie auf anderthalb Stunden Pflege zu begrenzen, das sind rund 580 Schekel, und die zweite Stufe auf drei Stunden. Ein Teil der Stunden auf den Grundstufen soll in Programme für körperliche und geistige Aktivität fliessen.",
+   "Die Pflegebedürftigkeit soll in 20% der Fälle persönlich geprüft werden, und falls die Bewilligungen nicht merklich zurückgehen, in der Hälfte. Eindeutige Fälle wie Alzheimer, Rollstuhl oder Krebs würden weiterhin anhand von Unterlagen beurteilt. Angehörige würden für höchstens 4 Stunden pro Woche bezahlt, und nur wenn sie in der Nähe wohnen.",
+   "Seit der Reform von 2018 hat sich die Zahl der Bezüger mehr als verdoppelt: von 180 000 auf über 390 000 im Jahr 2025, fast 30% der Rentner. Die Ausgaben stiegen von 7 auf rund 21 Milliarden Schekel. Es handelt sich vorerst um Empfehlungen, einen Regierungsentscheid dazu gibt es nicht."
+  ],
+  "b": [
+   "Die erste Stufe könnte von rund 1700 auf 580 Schekel sinken.",
+   "Ein Fünftel der Prüfungen soll persönlich stattfinden.",
+   "Die Änderungen beträfen vor allem neue Bezüger."
+  ],
+  "pl": "Israel",
+  "src": "Пособие по уходу для пожилых могут урезать: что предлагает комиссия"
+ },
+ "il-26": {
+  "t": "Knesset wählt Ex-Richter Josef Elron zum Staatskontrolleur",
+  "p": [
+   "Die Knesset hat am 2. Dezember den früheren Richter am Obersten Gericht Josef Elron zum Staatskontrolleur gewählt. Das Amt war fast fünf Monate unbesetzt, schreibt die Times of Israel.",
+   "Elron war der einzige Kandidat: Der rechte Block unter Führung des Likud stellte keinen eigenen auf. In geheimer Abstimmung stimmten 106 der 120 Abgeordneten für ihn, sechs dagegen, vier enthielten sich. Parlamentspräsident Matan Kahana verbot, die Stimmzettel mit dem Handy zu fotografieren.",
+   "Die vorherige Wahl im Juni hatte Michael Rabello gewonnen, doch das Oberste Gericht (BAGAZ) hob sie auf: Mehrere Abgeordnete der Koalition hatten das Stimmgeheimnis verletzt, indem sie ihre Stimmzettel zeigten oder fotografierten. Elron war von 2017 bis 2024 Richter am Obersten Gericht und leitete davor das Bezirksgericht Haifa.",
+   "Die Partei von Gadi Eisenkot nannte die Abstimmung einen Erfolg des Blocks des Wandels, der Chef der Demokraten Jair Golan unterstützte die Wahl. Präsident Isaac Herzog nannte das Amt des Staatskontrolleurs eine der Säulen der israelischen Demokratie."
+  ],
+  "b": [
+   "Er erhielt 106 von 120 Stimmen, andere Kandidaten gab es nicht.",
+   "Die Abstimmung vom Juni hatte das Oberste Gericht aufgehoben.",
+   "Das Amt war fast fünf Monate unbesetzt."
+  ],
+  "pl": "Knesset, Jerusalem",
+  "src": "Кнессет избрал государственным контролёром бывшего судью Йосефа Эльрона"
+ },
+ "il-25": {
+  "t": "Nvidia will Belegschaft in Israel auf 12 000 verdoppeln",
+  "p": [
+   "Nvidia plant, die Zahl seiner Mitarbeitenden in Israel zu verdoppeln, sagte der Vizepräsident des Konzerns für Europa, Nahost und Afrika, Paolo Guglielmini, gegenüber Calcalist. Eine Zusammenfassung des Interviews veröffentlichte NEWSru.co.il am 2. Dezember.",
+   "Laut dem Bericht des Unternehmens vom August beschäftigt Nvidia in Israel rund 6200 Personen, es geht also um etwa 12 400. Bei Kirjat Tiwon entsteht ein Campus für mehr als 10 000 Personen.",
+   "Das Interview folgte auf die Ankündigung eines Netzes von KI-Rechenzentren, die Nvidia mit Partnern bis 2030 in Israel bauen will: mehr als 200 000 Prozessoren, rund 20 Milliarden Dollar Investitionen. Guglielmini ist überzeugt, dass israelische Start-ups Rechenleistung künftig nicht mehr im Ausland suchen müssen.",
+   "Wie viele und welche Stellen geschaffen werden, hat das Unternehmen nicht mitgeteilt. Derzeit sucht es Programmierer, Netzwerkingenieure und Rechenzentrumsingenieure in Jokneam und Tel Aviv."
+  ],
+  "b": [
+   "Nvidia Israel hat derzeit rund 6200 Mitarbeitende.",
+   "Der Campus bei Kirjat Tiwon ist für 10 000 Personen ausgelegt.",
+   "Offene Stellen gibt es in Jokneam und Tel Aviv."
+  ],
+  "pl": "Jokneam",
+  "src": "Nvidia хочет вдвое увеличить штат в Израиле, до 12 тысяч человек"
+ },
+ "il-24": {
+  "t": "Israelische Eon sammelt 250 Millionen Dollar bei Bewertung von 7 Milliarden",
+  "p": [
+   "Das israelische Unternehmen Eon, das Cloud-Datensicherungen anbietet, hat 250 Millionen Dollar bei einer Bewertung von 7 Milliarden eingesammelt, meldete Globes am 1. Dezember. Angeführt wurde die Runde vom Fonds Georgian, beteiligt waren Sequoia, Lightspeed, Greenoaks und weitere bisherige Investoren.",
+   "Vor einem Jahr, im Dezember 2025, hatte Eon 300 Millionen bei einer Bewertung von 4 Milliarden erhalten. Seit 2025 sind mehr als 100 Grossunternehmen Kunden geworden, und für 2026 erwartet das Unternehmen einen zehnmal höheren Umsatz als im Vorjahr. Seine Plattform zum Testen von KI-Agenten nutzen mehr als 500 Unternehmen.",
+   "Laut Berechnung von Globes haben israelische Start-ups im November mehr als 900 Millionen Dollar eingesammelt, von Januar bis November 12,8 Milliarden. Das ist bereits mehr als im ganzen Jahr 2025 (10,7 Milliarden), aber weit vom Rekord von 2021 mit 25,6 Milliarden entfernt."
+  ],
+  "b": [
+   "Die Bewertung von Eon stieg innert eines Jahres von 4 auf 7 Milliarden Dollar.",
+   "Im November sammelten Start-ups mehr als 900 Millionen Dollar ein.",
+   "In den ersten 11 Monaten 2026 waren es 12,8 Milliarden, mehr als im ganzen Jahr 2025."
+  ],
+  "pl": "Tel Aviv",
+  "src": "Израильская Eon привлекла 250 млн долларов при оценке в 7 млрд"
  }
 }

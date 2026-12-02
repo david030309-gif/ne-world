@@ -43,21 +43,6 @@
   "pl": "Aéroport Ben Gourion",
   "src": "Air Canada вернулась в Израиль, из Бен-Гуриона снова летают прямо в Торонто"
  },
- "il-7": {
-  "t": "Ligne verte du tramway : le tronçon jusqu'à Gilo pourrait ouvrir en décembre",
-  "p": [
-   "Jérusalem s'apprête à mettre en service le tronçon suivant de sa deuxième ligne de métro léger. Le tronçon L4, de la gare routière centrale au quartier de Gilo, dans le sud de la ville, doit entrer en service en décembre selon le calendrier. Des circulations d'essai sans passagers ont lieu jour et nuit entre Gonenim et Gilo depuis fin août.",
-   "La première partie de la ligne verte, L3, a ouvert le 21 août : environ 7 km et 13 stations entre la station HaTurim, près du marché Mahane Yehuda, et Malha. Aux heures de pointe, les rames passent toutes les huit minutes. La ligne dessert Binyanei HaUma, le quartier gouvernemental, le campus de Givat Ram, le stade Teddy et la Pais Arena.",
-   "Au total, la ligne verte mesurera environ 20 km et comptera 41 stations : le prolongement jusqu'au mont Scopus est promis pour 2027. Comme l'ensemble du réseau, elle ne circule pas pendant le shabbat."
-  ],
-  "b": [
-   "Tronçon jusqu'à Gilo prévu en décembre",
-   "L3 en service depuis le 21 août",
-   "Pas de service pendant le shabbat"
-  ],
-  "pl": "Gare routière centrale, Jérusalem",
-  "src": "Зелёная линия трамвая: в декабре может открыться участок до Гило"
- },
  "il-3": {
   "t": "Une semaine de pluie : pic mercredi, neige sur le mont Hermon et risque d'inondations",
   "p": [
@@ -349,5 +334,84 @@
   ],
   "pl": "Tel-Aviv, gare routière centrale",
   "src": "Мосты у центральной автостанции Тель-Авива начнут сносить в январе"
+ },
+ "il-28": {
+  "t": "La ligne verte du tramway de Jérusalem atteindra Gilo vendredi 4 décembre",
+  "p": [
+   "Le tronçon L4 de la deuxième ligne du tramway de Jérusalem ouvre aux voyageurs le vendredi 4 décembre, premier jour de Hanoukka, rapporte NEWSru.co.il. La branche a passé ses essais et obtenu les certificats de sécurité d'organismes d'inspection internationaux.",
+   "Le nouveau tronçon, long d'environ 5 km, prolonge le tronçon L3 depuis Malha, ouvert en août. Il compte 12 nouvelles stations : une près de Beit Safafa, les autres à Gilo, dans le sud de la ville.",
+   "L'étape suivante, environ 3 km et cinq stations jusqu'au campus de l'Université hébraïque sur le mont Scopus et à l'hôpital Hadassah, est promise pour la seconde quinzaine de mars 2027. Le tronçon traversant les quartiers ultraorthodoxes de la rue Bar-Ilan est reporté à 2027.",
+   "La ligne entière, longue de 20 km, coûte environ 14 milliards de shekels. Elle était prévue dès 2015, et les délais ont été repoussés à maintes reprises. Comme tout le tramway de Jérusalem, elle ne circule pas pendant le shabbat."
+  ],
+  "b": [
+   "Le tronçon ouvre le 4 décembre avec 12 nouvelles stations jusqu'à Gilo.",
+   "Le tronçon vers le mont Scopus est prévu pour mars 2027.",
+   "Le tramway ne circule pas pendant le shabbat."
+  ],
+  "pl": "Gilo, Jérusalem",
+  "src": "Зелёная линия трамвая дойдёт до Гило в пятницу, 4 декабря"
+ },
+ "il-27": {
+  "t": "L'allocation de dépendance des personnes âgées pourrait être réduite : ce que propose une commission",
+  "p": [
+   "Une commission interministérielle chargée d'étudier la hausse rapide des dépenses liées à l'allocation de dépendance (guimlat siyoud) a proposé une série de mesures pour l'enrayer, écrit NEWSru.co.il en citant Calcalist. La plupart des changements toucheraient les nouveaux bénéficiaires.",
+   "Aujourd'hui, le premier niveau de l'allocation rapporte environ 1 700 shekels par mois en espèces. La commission propose de le limiter à une heure et demie de soins, soit environ 580 shekels, et le deuxième niveau à trois heures. Une partie des heures aux niveaux de base irait à des programmes d'activité physique et cognitive.",
+   "Le degré de dépendance serait évalué en personne dans 20 % des cas, et dans la moitié si les accords ne diminuent pas sensiblement. Les cas évidents, comme la maladie d'Alzheimer, le fauteuil roulant ou le cancer, continueraient d'être évalués sur dossier. Les proches ne seraient rémunérés que pour 4 heures par semaine au maximum, et seulement s'ils habitent à proximité.",
+   "Depuis la réforme de 2018, le nombre de bénéficiaires a plus que doublé : de 180 000 à plus de 390 000 en 2025, soit près de 30 % des retraités. Les dépenses sont passées de 7 à environ 21 milliards de shekels. Il ne s'agit pour l'instant que de recommandations, le gouvernement n'a rien décidé."
+  ],
+  "b": [
+   "Le premier niveau pourrait passer d'environ 1 700 à 580 shekels.",
+   "Un cinquième des évaluations se ferait en personne.",
+   "Les changements toucheraient surtout les nouveaux bénéficiaires."
+  ],
+  "pl": "Israël",
+  "src": "Пособие по уходу для пожилых могут урезать: что предлагает комиссия"
+ },
+ "il-26": {
+  "t": "La Knesset élit l'ancien juge Yosef Elron contrôleur de l'État",
+  "p": [
+   "Le 2 décembre, la Knesset a élu contrôleur de l'État l'ancien juge de la Cour suprême Yosef Elron. Le poste était vacant depuis près de cinq mois, écrit le Times of Israel.",
+   "Elron était le seul candidat : le bloc de droite mené par le Likoud n'a pas présenté le sien. Au scrutin secret, 106 des 120 députés ont voté pour lui, six contre et quatre se sont abstenus. Le président de la Knesset, Matan Kahana, a interdit de photographier les bulletins avec un téléphone.",
+   "L'élection précédente, en juin, avait été remportée par Michael Rabello, mais la Haute Cour de justice l'a annulée : plusieurs députés de la coalition avaient violé le secret du vote en montrant ou en photographiant leur bulletin. Elron a siégé à la Cour suprême de 2017 à 2024 et présidait auparavant le tribunal de district de Haïfa.",
+   "Le parti de Gadi Eisenkot a qualifié le vote de succès pour le bloc du changement, et le chef des Démocrates, Yaïr Golan, a soutenu ce choix. Le président Isaac Herzog a qualifié l'institution du contrôleur de l'un des piliers de la démocratie israélienne."
+  ],
+  "b": [
+   "Il a obtenu 106 voix sur 120, sans autre candidat.",
+   "Le vote de juin avait été annulé par la Haute Cour de justice.",
+   "Le poste était vacant depuis près de cinq mois."
+  ],
+  "pl": "Knesset, Jérusalem",
+  "src": "Кнессет избрал государственным контролёром бывшего судью Йосефа Эльрона"
+ },
+ "il-25": {
+  "t": "Nvidia veut doubler ses effectifs en Israël, jusqu'à 12 000 personnes",
+  "p": [
+   "Nvidia prévoit de doubler le nombre de ses employés en Israël, a déclaré à Calcalist le vice-président de l'entreprise pour l'Europe, le Moyen-Orient et l'Afrique, Paolo Guglielmini. NEWSru.co.il a publié un résumé de l'entretien le 2 décembre.",
+   "Selon le rapport d'août de l'entreprise, Nvidia compte environ 6 200 employés en Israël, il s'agirait donc d'environ 12 400. Un campus pour plus de 10 000 personnes est en construction près de Kiryat Tivon.",
+   "L'entretien fait suite à l'annonce d'un réseau de centres de données pour l'IA que Nvidia et ses partenaires construiront en Israël d'ici 2030 : plus de 200 000 processeurs et environ 20 milliards de dollars d'investissements. Selon Guglielmini, les start-up israéliennes n'auront plus besoin de chercher de la puissance de calcul à l'étranger.",
+   "L'entreprise n'a pas précisé combien de postes seront créés ni lesquels. Elle recrute actuellement des programmeurs, des ingénieurs réseau et des ingénieurs de centres de données à Yokneam et à Tel-Aviv."
+  ],
+  "b": [
+   "Nvidia Israël compte actuellement environ 6 200 employés.",
+   "Le campus près de Kiryat Tivon est conçu pour 10 000 personnes.",
+   "Des postes sont ouverts à Yokneam et à Tel-Aviv."
+  ],
+  "pl": "Yokneam",
+  "src": "Nvidia хочет вдвое увеличить штат в Израиле, до 12 тысяч человек"
+ },
+ "il-24": {
+  "t": "L'israélienne Eon lève 250 millions de dollars sur une valorisation de 7 milliards",
+  "p": [
+   "La société israélienne Eon, spécialisée dans la sauvegarde de données dans le cloud, a levé 250 millions de dollars sur une valorisation de 7 milliards, a annoncé Globes le 1er décembre. Le tour de table a été mené par le fonds Georgian, avec la participation de Sequoia, Lightspeed, Greenoaks et d'autres investisseurs existants.",
+   "Il y a un an, en décembre 2025, Eon avait obtenu 300 millions sur une valorisation de 4 milliards. Depuis 2025, plus de 100 grandes entreprises sont devenues ses clientes, et la société prévoit pour 2026 un chiffre d'affaires dix fois supérieur à celui de l'an dernier. Plus de 500 entreprises utilisent sa plateforme de test d'agents d'IA.",
+   "Selon les calculs de Globes, les start-up israéliennes ont levé plus de 900 millions de dollars en novembre et 12,8 milliards de janvier à novembre. C'est déjà plus que sur toute l'année 2025 (10,7 milliards), mais loin du record de 2021, à 25,6 milliards."
+  ],
+  "b": [
+   "La valorisation d'Eon est passée de 4 à 7 milliards de dollars en un an.",
+   "Les start-up ont levé plus de 900 millions de dollars en novembre.",
+   "Sur les 11 premiers mois de 2026, elles ont levé 12,8 milliards, plus que sur toute l'année 2025."
+  ],
+  "pl": "Tel-Aviv",
+  "src": "Израильская Eon привлекла 250 млн долларов при оценке в 7 млрд"
  }
 }

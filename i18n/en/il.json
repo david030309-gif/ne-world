@@ -43,21 +43,6 @@
   "pl": "Ben Gurion Airport",
   "src": "Air Canada вернулась в Израиль, из Бен-Гуриона снова летают прямо в Торонто"
  },
- "il-7": {
-  "t": "Green Line light rail: the section to Gilo may open in December",
-  "p": [
-   "Jerusalem is preparing to launch the next stretch of its second light rail line. Section L4, from the Central Bus Station to the Gilo neighbourhood in the south of the city, is scheduled to start running in December. Test runs without passengers between Gonenim and Gilo have been taking place day and night since the end of August.",
-   "The first part of the Green Line, L3, opened on 21 August: about 7 km and 13 stations between HaTurim station by the Mahane Yehuda market and Malha. At rush hour, trains run every eight minutes. The line passes Binyanei HaUma, the government quarter, the Givat Ram campus, Teddy Stadium and Pais Arena.",
-   "The full Green Line will be about 20 km long with 41 stations: an extension to Mount Scopus is promised for 2027. Like the rest of the system, it does not run on Shabbat."
-  ],
-  "b": [
-   "Section to Gilo planned for December",
-   "L3 running since 21 August",
-   "No service on Shabbat"
-  ],
-  "pl": "Central Bus Station, Jerusalem",
-  "src": "Зелёная линия трамвая: в декабре может открыться участок до Гило"
- },
  "il-3": {
   "t": "A week of rain: peak on Wednesday, snow on Mount Hermon and flood risk",
   "p": [
@@ -349,5 +334,84 @@
   ],
   "pl": "Tel Aviv, Central Bus Station",
   "src": "Мосты у центральной автостанции Тель-Авива начнут сносить в январе"
+ },
+ "il-28": {
+  "t": "Jerusalem's Green Line tram reaches Gilo on Friday, 4 December",
+  "p": [
+   "Section L4 of the second line of the Jerusalem light rail opens to passengers on Friday, 4 December, the first day of Hanukkah, NEWSru.co.il reports. The branch has passed its tests and received safety certificates from international inspection companies.",
+   "The new stretch, about 5 km long, continues section L3 from Malha, which opened in August. It has 12 new stations: one near Beit Safafa, the rest in Gilo in the south of the city.",
+   "The next stage, about 3 km and five stations up to the Hebrew University campus on Mount Scopus and Hadassah hospital, is promised for the second half of March 2027. The section through ultra-Orthodox neighbourhoods on Bar-Ilan Street has been postponed to 2027.",
+   "The whole 20 km line costs about 14 billion shekels. It was originally planned for 2015, and the deadline has been pushed back many times. Like the rest of the Jerusalem light rail, it does not run on Shabbat."
+  ],
+  "b": [
+   "The section opens on 4 December with 12 new stations up to Gilo.",
+   "The section to Mount Scopus is planned for March 2027.",
+   "The tram does not run on Shabbat."
+  ],
+  "pl": "Gilo, Jerusalem",
+  "src": "Зелёная линия трамвая дойдёт до Гило в пятницу, 4 декабря"
+ },
+ "il-27": {
+  "t": "Care allowance for the elderly may be cut: what a committee proposes",
+  "p": [
+   "An inter-ministerial committee that studied the rapid growth in spending on the long-term care allowance (gimlat siud) has proposed a set of measures to stop it, NEWSru.co.il writes, citing Calcalist. Most of the changes would affect new recipients.",
+   "At present the first level of the allowance pays about 1,700 shekels a month in cash. The committee proposes limiting it to an hour and a half of care, about 580 shekels, and the second level to three hours. Some of the hours at the basic levels would go to physical and cognitive activity programmes.",
+   "The degree of dependence would be assessed in person in 20% of cases, and in half of them if approvals do not drop noticeably. Clear-cut cases, such as Alzheimer's disease, a wheelchair or cancer, would still be assessed on paper. Relatives would be paid for no more than 4 hours a week, and only if they live nearby.",
+   "Since the 2018 reform the number of recipients has more than doubled, from 180,000 to over 390,000 in 2025, almost 30% of pensioners. Spending has risen from 7 to about 21 billion shekels. These are only recommendations; the government has not decided on them."
+  ],
+  "b": [
+   "The first level could be cut from about 1,700 to 580 shekels.",
+   "A fifth of assessments would be carried out in person.",
+   "The changes would mainly affect new recipients."
+  ],
+  "pl": "Israel",
+  "src": "Пособие по уходу для пожилых могут урезать: что предлагает комиссия"
+ },
+ "il-26": {
+  "t": "Knesset elects former judge Yosef Elron as State Comptroller",
+  "p": [
+   "On 2 December the Knesset elected former Supreme Court justice Yosef Elron as State Comptroller. The post had been vacant for almost five months, the Times of Israel writes.",
+   "Elron was the only candidate: the right-wing bloc led by Likud did not put forward its own. In a secret ballot 106 of the 120 members voted for him, six against and four abstained. Speaker Matan Kahana banned photographing ballots with phones.",
+   "The previous election in June was won by Michael Rabello, but the High Court of Justice annulled it: several coalition members broke the secrecy of the ballot by showing or photographing their ballots. Elron was a Supreme Court justice from 2017 to 2024 and before that headed the Haifa District Court.",
+   "Gadi Eisenkot's party called the vote a success for the bloc of change, and Democrats leader Yair Golan backed the choice. President Isaac Herzog called the Comptroller's office one of the pillars of Israeli democracy."
+  ],
+  "b": [
+   "He received 106 votes out of 120, and there were no other candidates.",
+   "The June vote was annulled by the High Court of Justice.",
+   "The post had been vacant for almost five months."
+  ],
+  "pl": "Knesset, Jerusalem",
+  "src": "Кнессет избрал государственным контролёром бывшего судью Йосефа Эльрона"
+ },
+ "il-25": {
+  "t": "Nvidia wants to double its Israeli workforce to 12,000",
+  "p": [
+   "Nvidia plans to double the number of its employees in Israel, the company's vice president for Europe, the Middle East and Africa, Paolo Guglielmini, told Calcalist. NEWSru.co.il published a summary of the interview on 2 December.",
+   "According to the company's August report, Nvidia has about 6,200 employees in Israel, which means about 12,400. A campus for more than 10,000 people is being built near Kiryat Tivon.",
+   "The interview followed the announcement of a network of AI data centres that Nvidia and its partners will build in Israel by 2030: more than 200,000 processors and about 20 billion dollars of investment. Guglielmini believes Israeli start-ups will no longer have to look for computing power abroad.",
+   "The company has not said how many or what kind of jobs will open. It is currently looking for programmers, network engineers and data-centre engineers in Yokneam and Tel Aviv."
+  ],
+  "b": [
+   "Nvidia Israel currently has about 6,200 employees.",
+   "The campus near Kiryat Tivon is designed for 10,000 people.",
+   "There are vacancies in Yokneam and Tel Aviv."
+  ],
+  "pl": "Yokneam",
+  "src": "Nvidia хочет вдвое увеличить штат в Израиле, до 12 тысяч человек"
+ },
+ "il-24": {
+  "t": "Israel's Eon raises 250 million dollars at a 7 billion valuation",
+  "p": [
+   "Israeli company Eon, which makes cloud data backup, has raised 250 million dollars at a valuation of 7 billion, Globes reported on 1 December. The round was led by Georgian, with Sequoia, Lightspeed, Greenoaks and other existing investors taking part.",
+   "A year ago, in December 2025, Eon raised 300 million at a valuation of 4 billion. Since 2025 more than 100 large companies have become its customers, and the company expects revenue in 2026 to be ten times last year's. More than 500 companies use its platform for testing AI agents.",
+   "By Globes' count, Israeli start-ups raised more than 900 million dollars in November and 12.8 billion from January to November. That is already more than in the whole of 2025 (10.7 billion), but far from the 2021 record of 25.6 billion."
+  ],
+  "b": [
+   "Eon's valuation rose from 4 to 7 billion dollars in a year.",
+   "Start-ups raised more than 900 million dollars in November.",
+   "In the first 11 months of 2026 they raised 12.8 billion, more than in all of 2025."
+  ],
+  "pl": "Tel Aviv",
+  "src": "Израильская Eon привлекла 250 млн долларов при оценке в 7 млрд"
  }
 }
