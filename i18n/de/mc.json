@@ -644,21 +644,6 @@
   "pl": "Monaco",
   "src": "Монако начало готовить свой павильон для Expo 2030 в Эр-Рияде"
  },
- "mc-15": {
-  "t": "Karneval von Nizza 2027: «Vive l'Amour» und kostenlose Plätze bei den Umzügen",
-  "p": [
-   "Der Karneval von Nizza 2027 findet vom 9. bis 28. Februar unter dem Motto «Vive l'Amour» statt. Bürgermeister Éric Ciotti stellte das Programm am 12. November vor: 56 Veranstaltungen, davon 45 kostenlos, berichtet Fréquence Sud.",
-   "Die wichtigste Neuigkeit: Die Zuschauerplätze (promenoirs) bei den Umzügen und Blumenschlachten sind 2027 kostenlos, müssen aber im Voraus reserviert werden. Die Strecke der Blumenschlacht wird entlang des Quai des États-Unis verlängert, am Meer kommen über 2000 Plätze hinzu, und es gibt 16 statt 14 Tribünen.",
-   "Der leuchtende Eröffnungsumzug findet am 13. Februar um 21:00 Uhr statt, danach leuchtende Corsos am 16., 20. und 23. Februar um 20:30 Uhr. Die Blumenschlachten sind am 17., 20., 24. und 27. Februar um 14:30 Uhr. Am 27. Februar endet der Karneval mit der Verbrennung des Königs und einem Feuerwerk. Details und Reservation auf nicecarnaval.com."
-  ],
-  "b": [
-   "9.–28. Februar 2027, Motto «Vive l'Amour»",
-   "56 Veranstaltungen, davon 45 kostenlos",
-   "Blumenschlachten: 17., 20., 24., 27. Februar um 14:30 Uhr"
-  ],
-  "pl": "Place Masséna",
-  "src": "Карнавал Ниццы 2027: «Vive l'Amour» и бесплатные места на шествиях"
- },
  "mc-58": {
   "t": "Bronze-Elefant von Bugatti erzielt 87 000 € an Monacos erster Auktion von beschlagnahmtem Vermögen",
   "p": [
@@ -931,5 +916,21 @@
   ],
   "pl": "Allianz Riviera",
   "src": "Кубок Франции: прошлогодний финалист «Ницца» в 1/32 примет «Тулузу»"
+ },
+ "mc-73": {
+  "t": "Wolfsangriffe auf Nutztiere in den Alpes-Maritimes um 20% zurückgegangen",
+  "p": [
+   "Nach Angaben der Präfektur vom 30. November wurden 2026 insgesamt 577 Wolfsangriffe registriert, 188 weniger als 2025. Die Zahl der betroffenen Tiere sank um rund 480.",
+   "Die Präfektur erklärt den Rückgang damit, dass die Viehhalter in staatlich finanzierten Herdenschutz investiert haben: Schutznetze, Unterstützung für Hirten und Herdenschutzhunde. 2025 wurden dafür mehr als 2,7 Mio. € ausgegeben. Der Präfekt betonte, dass das Departement bei Wolfsrissen dennoch landesweit an erster Stelle bleibt.",
+   "Ein Landwirt aus Saint-Étienne-de-Tinée sagt laut France 3, bei ihm hätten sich die Angriffe nicht verändert, und er findet, der Wolfsbestand müsse weiterhin reguliert werden. Die Umweltschützer von FNE Alpes-Maritimes begrüssen den Rückgang und raten Wanderern, ruhig an Herden vorbeizugehen, nicht zu schreien und nicht mit Stöcken zu fuchteln, damit die Hunde nicht näherkommen."
+  ],
+  "b": [
+   "Betroffen waren rund 1249 Tiere gegenüber 1729 im Jahr 2025.",
+   "Die Präfektur führt den Rückgang auf Schutznetze, Hilfe für Hirten und Hunde zurück.",
+   "2025 gab der Staat mehr als 2,7 Mio. € für den Herdenschutz aus.",
+   "Nach Zahl der Angriffe bleibt das Departement das am stärksten betroffene in Frankreich."
+  ],
+  "pl": "Alpes-Maritimes",
+  "src": "Нападений волков на скот в Приморских Альпах стало на 20% меньше"
  }
 }

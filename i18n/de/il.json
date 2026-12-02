@@ -318,5 +318,36 @@
    "Netanyahu rief zu einer Kundgebung vor der Knesset am 1. Dezember um 19:30 Uhr auf."
   ],
   "src": "Переговоры о правительстве единства сорвались, Айзенкот близок к соглашению с Беннетом"
+ },
+ "il-23": {
+  "t": "Gesetz soll Veteranen der IDF-Techeinheiten verpflichten, ihre Firmen in Israel zu halten",
+  "p": [
+   "Wie Globes berichtet, treibt die israelische Steuerbehörde still einen Gesetzentwurf voran, der alle Veteranen der Technologieeinheiten der IDF betreffen würde. Jedes Unternehmen, das in den ersten zehn Jahren nach dem Ausscheiden aus dem Dienst gegründet wird, müsste als israelisches Unternehmen registriert werden.",
+   "Ziel ist, dass der Staat, der in die militärische Ausbildung investiert hat, Steuern auf die Gewinne der Firmen und die Einkünfte der Gründer erhält. Laut der Zeitung gehört der Entwurf zu einem Paket von Steuergesetzen, das für das Budget 2027 vorbereitet wird.",
+   "Hintergrund sind der Streit um die Gründer von Wiz, von denen die Steuerbehörden rund 20 Milliarden Schekel aus dem Verkauf des Unternehmens an Google fordern, und der Deal um Decart, das von Amazon übernommen wird. Einzelheiten des Entwurfs können sich noch ändern, offiziell veröffentlicht wurde er bisher nicht."
+  ],
+  "b": [
+   "Die Steuerbehörde treibt den Entwurf im Gesetzespaket zum Budget 2027 voran.",
+   "Firmen von Veteranen müssten in Israel registriert werden, damit die Steuern hier anfallen.",
+   "Anlass waren die Steuerstreitigkeiten um die Verkäufe von Wiz und Decart.",
+   "Der Entwurf wird noch ausgearbeitet und ist noch nicht in die Knesset eingebracht."
+  ],
+  "src": "Закон для ветеранов техчастей ЦАХАЛа обяжет держать их компании в Израиле"
+ },
+ "il-22": {
+  "t": "Abriss der Brücken am Zentralen Busbahnhof Tel Aviv beginnt im Januar",
+  "p": [
+   "Laut einer Mitteilung der Stadtverwaltung Tel Aviv, die Globes zitiert, beginnt der Rückbau im Januar mit dem westlichen Flügel der Brücken. Sie werden schrittweise zerschnitten und abgebaut, mit provisorischen Schutzvorrichtungen und schweren Maschinen. Die erste Etappe soll bis April 2027 dauern.",
+   "Die Eile hängt mit der Purpurnen Linie der Stadtbahn zusammen, die neben den Brücken verläuft. Würde der Abriss verschoben, so die Stadt, könnten die Brücken noch viele Jahre stehen bleiben oder der Bau der Linie müsste für lange Zeit gestoppt werden.",
+   "Der Nord- und der Südflügel werden in späteren Etappen abgebaut, Termine sind noch nicht bekannt. Während der Arbeiten gibt es vorübergehende Strassensperrungen. Bürgermeister Ron Huldai nannte den Abriss einen Schritt zur Korrektur früherer Planung, die den Bewohnern des Viertels jahrelang geschadet habe. Die Buslinien sollen dabei auf andere Terminals der Stadt verlegt werden."
+  ],
+  "b": [
+   "Zuerst wird der Westflügel abgebaut, Nord- und Südflügel folgen später, die Termine werden separat bekannt gegeben.",
+   "Die Arbeiten laufen im Zeitfenster vor den Testfahrten auf der Purpurnen Linie der Stadtbahn.",
+   "Erwartet werden vorübergehende Strassensperrungen und Änderungen an öffentlichen Plätzen.",
+   "Der Busbahnhof soll in etwa fünf Jahren geräumt werden."
+  ],
+  "pl": "Tel Aviv, Zentraler Busbahnhof",
+  "src": "Мосты у центральной автостанции Тель-Авива начнут сносить в январе"
  }
 }

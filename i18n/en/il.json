@@ -318,5 +318,36 @@
    "Netanyahu has called for a rally outside the Knesset on 1 December at 19:30."
   ],
   "src": "Переговоры о правительстве единства сорвались, Айзенкот близок к соглашению с Беннетом"
+ },
+ "il-23": {
+  "t": "Bill would require IDF tech-unit veterans to keep their companies in Israel",
+  "p": [
+   "Globes reports that the Israel Tax Authority is quietly advancing a bill that would affect all veterans of the IDF's technology units. Any company founded in the first ten years after discharge would have to be registered as an Israeli company.",
+   "The aim is for the state, which invested in their military training, to collect taxes on the companies' profits and the founders' income. According to the paper, the bill is part of a package of tax laws being prepared for the 2027 budget.",
+   "The background is the dispute over the founders of Wiz, from whom the tax authorities are demanding around 20 billion shekels over the sale of the company to Google, and the Decart deal, with the company being bought by Amazon. Details of the bill may change; it has not yet been officially published."
+  ],
+  "b": [
+   "The Tax Authority is advancing the bill as part of the legislative package for the 2027 budget.",
+   "Veterans' companies would have to be registered in Israel so that taxes are paid here.",
+   "The trigger was the tax disputes over the sales of Wiz and Decart.",
+   "The bill is still being drafted and has not been submitted to the Knesset."
+  ],
+  "src": "Закон для ветеранов техчастей ЦАХАЛа обяжет держать их компании в Израиле"
+ },
+ "il-22": {
+  "t": "Demolition of the bridges at Tel Aviv's Central Bus Station to begin in January",
+  "p": [
+   "According to a Tel Aviv municipality statement cited by Globes, the dismantling will start in January with the western wing of the bridges. They will be cut and taken down in stages, with temporary protection in place and heavy machinery at work. The first phase is scheduled to run until April 2027.",
+   "The urgency is due to the Purple Line of the light rail, which runs next to the bridges. The municipality says that if the demolition were postponed, the bridges could stay standing for many more years or construction of the line would have to be halted for a long time.",
+   "The northern and southern wings will be dismantled in later phases; dates have not yet been announced. There will be temporary street closures during the works. Mayor Ron Huldai called the demolition a step towards correcting past planning that harmed the area's residents for years. Bus routes are meanwhile set to be moved to other terminals in the city."
+  ],
+  "b": [
+   "The western wing goes first; the northern and southern wings will follow later, with dates to be announced separately.",
+   "The works are timed for the window before test runs on the light rail's Purple Line.",
+   "Temporary road closures and changes to public spaces are expected.",
+   "The bus station is due to be vacated in about five years."
+  ],
+  "pl": "Tel Aviv, Central Bus Station",
+  "src": "Мосты у центральной автостанции Тель-Авива начнут сносить в январе"
  }
 }

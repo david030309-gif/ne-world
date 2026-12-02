@@ -644,21 +644,6 @@
   "pl": "Monaco",
   "src": "Монако начало готовить свой павильон для Expo 2030 в Эр-Рияде"
  },
- "mc-15": {
-  "t": "Carnaval de Nice 2027 : « Vive l'Amour » et places gratuites aux défilés",
-  "p": [
-   "Le Carnaval de Nice 2027 se tiendra du 9 au 28 février sous le thème « Vive l'Amour ». Le maire Éric Ciotti a présenté le programme le 12 novembre : 56 événements, dont 45 gratuits, rapporte Fréquence Sud.",
-   "La grande nouveauté : les places spectateurs (promenoirs) aux défilés et batailles de fleurs seront gratuites en 2027, mais il faudra les réserver à l'avance. Le parcours de la bataille de fleurs sera prolongé le long du quai des États-Unis, plus de 2000 places seront ajoutées face à la mer, et il y aura 16 tribunes au lieu de 14.",
-   "Le corso illuminé d'ouverture aura lieu le 13 février à 21h, suivi de corsos illuminés les 16, 20 et 23 février à 20h30. Les batailles de fleurs se tiendront les 17, 20, 24 et 27 février à 14h30. Le 27 février, le carnaval se clôturera par l'incinération du roi et un feu d'artifice. Détails et réservations sur nicecarnaval.com."
-  ],
-  "b": [
-   "Du 9 au 28 février 2027, thème « Vive l'Amour »",
-   "56 événements, dont 45 gratuits",
-   "Batailles de fleurs : 17, 20, 24, 27 février à 14h30"
-  ],
-  "pl": "Place Masséna",
-  "src": "Карнавал Ниццы 2027: «Vive l'Amour» и бесплатные места на шествиях"
- },
  "mc-58": {
   "t": "Un éléphant en bronze de Bugatti adjugé 87 000 € lors de la première vente aux enchères de biens confisqués à Monaco",
   "p": [
@@ -931,5 +916,21 @@
   ],
   "pl": "Allianz Riviera",
   "src": "Кубок Франции: прошлогодний финалист «Ницца» в 1/32 примет «Тулузу»"
+ },
+ "mc-73": {
+  "t": "Les attaques de loups sur les troupeaux en baisse de 20 % dans les Alpes-Maritimes",
+  "p": [
+   "Selon les chiffres communiqués par la préfecture le 30 novembre, 577 attaques de loups ont été recensées en 2026, soit 188 de moins qu'en 2025. Le nombre d'animaux touchés a baissé d'environ 480.",
+   "La préfecture explique ce recul par les investissements des éleveurs dans les moyens de protection financés par l'État : filets, aide aux bergers et chiens de protection. Plus de 2,7 millions d'euros ont été consacrés à ces mesures en 2025. Le préfet a souligné que le département reste malgré tout le premier du pays pour la prédation du loup.",
+   "Un éleveur de Saint-Étienne-de-Tinée, cité par France 3, affirme que les attaques n'ont pas changé chez lui et estime qu'il faut continuer à réguler les loups. Les écologistes de FNE Alpes-Maritimes se réjouissent de la baisse et conseillent aux randonneurs de passer calmement à côté des troupeaux, sans crier ni agiter de bâton, pour que les chiens ne s'approchent pas."
+  ],
+  "b": [
+   "Environ 1 249 animaux touchés, contre 1 729 en 2025.",
+   "La préfecture attribue la baisse aux filets, à l'aide aux bergers et aux chiens.",
+   "En 2025, l'État a dépensé plus de 2,7 millions d'euros pour la protection.",
+   "Le département reste le plus touché de France en nombre d'attaques."
+  ],
+  "pl": "Alpes-Maritimes",
+  "src": "Нападений волков на скот в Приморских Альпах стало на 20% меньше"
  }
 }

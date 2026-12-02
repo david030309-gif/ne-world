@@ -318,5 +318,36 @@
    "Netanyahou a appelé à un rassemblement devant la Knesset le 1er décembre à 19h30."
   ],
   "src": "Переговоры о правительстве единства сорвались, Айзенкот близок к соглашению с Беннетом"
+ },
+ "il-23": {
+  "t": "Un projet de loi obligerait les vétérans des unités tech de Tsahal à garder leurs entreprises en Israël",
+  "p": [
+   "Selon Globes, l'Autorité fiscale israélienne fait discrètement avancer un projet de loi qui concernerait tous les vétérans des unités technologiques de Tsahal. Toute entreprise fondée dans les dix ans suivant la fin du service devrait être enregistrée comme israélienne.",
+   "L'objectif est que l'État, qui a investi dans leur formation militaire, perçoive des impôts sur les bénéfices des entreprises et les revenus des fondateurs. D'après le journal, le texte fait partie d'un paquet de lois fiscales préparé pour le budget 2027.",
+   "Le contexte : le litige avec les fondateurs de Wiz, à qui le fisc réclame environ 20 milliards de shekels sur la vente de l'entreprise à Google, et l'opération Decart, rachetée par Amazon. Les détails du projet peuvent encore changer ; il n'a pas encore été rendu public officiellement."
+  ],
+  "b": [
+   "L'Autorité fiscale fait avancer le projet dans le paquet de lois lié au budget 2027.",
+   "Les entreprises des vétérans devraient être enregistrées en Israël pour que les impôts y soient payés.",
+   "Les litiges fiscaux autour des ventes de Wiz et de Decart en sont à l'origine.",
+   "Le projet est encore en préparation et n'a pas été déposé à la Knesset."
+  ],
+  "src": "Закон для ветеранов техчастей ЦАХАЛа обяжет держать их компании в Израиле"
+ },
+ "il-22": {
+  "t": "La démolition des ponts de la gare routière centrale de Tel-Aviv commencera en janvier",
+  "p": [
+   "Selon un communiqué de la mairie de Tel-Aviv cité par Globes, le démontage commencera en janvier par l'aile ouest des ponts. Ils seront découpés et démontés par étapes, avec des protections provisoires et des engins lourds. La première phase doit durer jusqu'en avril 2027.",
+   "L'urgence tient à la ligne violette du tramway, qui passe à côté des ponts. Selon la mairie, si la démolition était reportée, les ponts pourraient rester debout encore de nombreuses années, ou il faudrait arrêter longtemps le chantier de la ligne.",
+   "Les ailes nord et sud seront démontées lors des phases suivantes, dont les dates n'ont pas encore été annoncées. Des fermetures temporaires de rues sont prévues pendant les travaux. Le maire Ron Huldai a qualifié la démolition de pas vers la correction d'une planification passée qui a nui pendant des années aux habitants du quartier. Les lignes de bus doivent par ailleurs être transférées vers d'autres terminaux de la ville."
+  ],
+  "b": [
+   "L'aile ouest sera démontée en premier, les ailes nord et sud suivront, avec un calendrier annoncé séparément.",
+   "Les travaux se font dans la fenêtre précédant les essais de la ligne violette du tramway.",
+   "Des fermetures temporaires de routes et des changements dans les espaces publics sont attendus.",
+   "La gare routière devrait être libérée dans environ cinq ans."
+  ],
+  "pl": "Tel-Aviv, gare routière centrale",
+  "src": "Мосты у центральной автостанции Тель-Авива начнут сносить в январе"
  }
 }

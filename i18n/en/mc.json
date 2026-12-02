@@ -644,21 +644,6 @@
   "pl": "Monaco",
   "src": "Монако начало готовить свой павильон для Expo 2030 в Эр-Рияде"
  },
- "mc-15": {
-  "t": "Nice Carnival 2027: \"Vive l'Amour\" and free places at the parades",
-  "p": [
-   "The 2027 Nice Carnival will run from 9 to 28 February under the motto \"Vive l'Amour\". Mayor Éric Ciotti presented the programme on 12 November: 56 events, 45 of them free, Fréquence Sud reports.",
-   "The main news is that spectator places (promenoirs) at the parades and flower battles will be free in 2027, but they must be booked in advance. The flower battle route will be extended along the Quai des États-Unis, more than 2,000 places will be added by the sea, and there will be 16 stands instead of 14.",
-   "The illuminated opening parade is on 13 February at 21:00, followed by illuminated corsos on 16, 20 and 23 February at 20:30. The flower battles are on 17, 20, 24 and 27 February at 14:30. On 27 February the carnival closes with the burning of the king and fireworks. Details and booking at nicecarnaval.com."
-  ],
-  "b": [
-   "9–28 February 2027, theme \"Vive l'Amour\"",
-   "56 events, 45 of them free",
-   "Flower battles: 17, 20, 24, 27 February at 14:30"
-  ],
-  "pl": "Place Masséna",
-  "src": "Карнавал Ниццы 2027: «Vive l'Amour» и бесплатные места на шествиях"
- },
  "mc-58": {
   "t": "Bugatti bronze elephant fetches €87,000 at Monaco's first auction of confiscated property",
   "p": [
@@ -931,5 +916,21 @@
   ],
   "pl": "Allianz Riviera",
   "src": "Кубок Франции: прошлогодний финалист «Ницца» в 1/32 примет «Тулузу»"
+ },
+ "mc-73": {
+  "t": "Wolf attacks on livestock in the Alpes-Maritimes down 20%",
+  "p": [
+   "According to figures released by the prefecture on 30 November, 577 wolf attacks were recorded in 2026, 188 fewer than in 2025. The number of animals harmed fell by about 480.",
+   "The prefecture attributes the drop to farmers investing in state-funded protection: fencing, help for shepherds and guard dogs. More than €2.7 million was spent on these measures in 2025. The prefect stressed that the department still ranks first in the country for wolf predation.",
+   "A farmer from Saint-Étienne-de-Tinée told France 3 that the attacks on his farm have not changed and that he believes wolf numbers must still be controlled. Environmentalists from FNE Alpes-Maritimes welcome the decline and advise hikers to walk calmly past flocks, without shouting or waving sticks, so that the dogs keep their distance."
+  ],
+  "b": [
+   "About 1,249 animals were harmed, compared with 1,729 in 2025.",
+   "The prefecture links the decline to fencing, help for shepherds and guard dogs.",
+   "In 2025 the state spent more than €2.7 million on protection.",
+   "The department remains the hardest hit in France by number of attacks."
+  ],
+  "pl": "Alpes-Maritimes",
+  "src": "Нападений волков на скот в Приморских Альпах стало на 20% меньше"
  }
 }
