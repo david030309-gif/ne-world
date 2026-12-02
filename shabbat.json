@@ -87,7 +87,7 @@
     "Июньское голосование отменил БАГАЦ",
     "Должность пустовала почти пять месяцев"
    ],
-   "img": null,
+   "img": "img/il/il-26.jpg",
    "src": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/knesset-elects-ex-judge-elron-as-state-comptroller-filling-post-after-5-months/"
@@ -102,7 +102,13 @@
     35.2054
    ],
    "place": "Кнессет, Иерусалим",
-   "pic": "Knesset building"
+   "pic": "Knesset building",
+   "credit": {
+    "by": "Clema12",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Knesset_front_side_-_2022.jpg",
+    "file": "File:Knesset front side - 2022.jpg"
+   }
   },
   {
    "id": "il-25",
