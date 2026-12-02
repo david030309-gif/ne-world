@@ -582,38 +582,6 @@
   "pl": "Monaco",
   "src": "После выхода из «серого списка» Монако собрало своих почётных консулов"
  },
- "mc-6": {
-  "t": "Le Yacht Club de Monaco ouvre le vote du public pour le « Yachtsman de l'année »",
-  "p": [
-   "Le Yacht Club de Monaco a ouvert un vote public pour le titre de « Yachtsman de l'année 2026 ». Tout le monde peut voter sur le site du club, rapporte Monaco Life.",
-   "La liste compte six propriétaires et barreurs : Peter Harrison, lauréat de l'an dernier, Lord Laidlaw, Remon Vos, Joost Schuijff, Giovanni Lombardi Stronati et Karel Komárek. Au cours de la saison, les navigateurs du club ont disputé 119 régates et remporté 52 victoires, dont un titre mondial et deux européens.",
-   "Le vote du public compte pour un quart du résultat. La moitié est décidée par les membres du club, et un autre quart par sa section sportive. Le prix est décerné depuis 2005 ; en 2025, il a été partagé entre Pierre Casiraghi et Peter Harrison.",
-   "Le lauréat sera annoncé le 21 décembre, lorsque le prince Albert II remettra le Trophée UBS. Le club n'indique pas la date de clôture du vote, mieux vaut donc ne pas tarder."
-  ],
-  "b": [
-   "Vote sur le site du Yacht Club de Monaco",
-   "Six nommés, le vote du public compte pour 25 % du résultat",
-   "Le lauréat sera annoncé le 21 décembre"
-  ],
-  "pl": "Yacht Club de Monaco",
-  "src": "Яхт-клуб Монако открыл народное голосование за «Яхтсмена года»"
- },
- "mc-11": {
-  "t": "Vigilance jaune à Nice : averses et orages",
-  "p": [
-   "Pour le mercredi 25 novembre, les Alpes-Maritimes sont placées en vigilance météo jaune : fortes pluies avec risque d'inondations, et orages. La Métropole Nice Côte d'Azur a lancé l'alerte.",
-   "En raison des intempéries, la déchetterie Nice Nord, boulevard Jean-Behra, est fermée toute la journée. Elle est normalement ouverte du lundi au samedi, de 8h30 à 12h et de 13h30 à 17h.",
-   "La ville compte deux autres déchetteries : Nice Est, boulevard Jean-Baptiste-Vérany, et Nice Ouest, avenue Simone-Veil. Les horaires sont les mêmes, mais l'accès est limité aux véhicules de moins de 2 mètres. Pour toute question, Allo Mairies au 3906.",
-   "La mairie de Nice envoie des alertes SMS en cas d'inondations et d'orages ; inscription sur alerterisquesmajeurs.nice.fr."
-  ],
-  "b": [
-   "Vigilance jaune : averses, inondations et orages",
-   "Déchetterie Nice Nord fermée toute la journée le 25 novembre",
-   "Nice Est et Nice Ouest ouvertes, 8h30–12h et 13h30–17h"
-  ],
-  "pl": "Nice",
-  "src": "В Ницце жёлтый уровень опасности: ливни и грозы"
- },
  "mc-10": {
   "t": "Festival Résonance : huit concerts gratuits à Monaco",
   "p": [
@@ -659,22 +627,6 @@
   ],
   "pl": "Gare de Nice-Ville",
   "src": "Ночной поезд Ницца — Париж не получит новых спальных вагонов"
- },
- "mc-2": {
-  "t": "En Ligue 1, l'AS Monaco enchaîne six matches sans victoire",
-  "p": [
-   "Lors de la 11e journée de Ligue 1 au Stade Louis-II, l'équipe de Filipe Luís a fait match nul 1-1 contre Auxerre et reste sur six matches de championnat sans victoire, indique le site asmfc.com.",
-   "Les visiteurs ont ouvert le score en première période sur une frappe lointaine du gauche de Romain Faivre. Entré en jeu, Edan Diop a égalisé à la 82e minute sur une passe de Vanderson. Aux tirs, les locaux ont nettement dominé : 15 contre 6.",
-   "Après la rencontre, Filipe Luís a critiqué l'arbitrage : selon lui, l'action impliquant Paris Brunner dans la surface était un penalty évident. La direction de l'arbitrage a ensuite reconnu l'erreur, écrit L'Équipe. En 11 journées, Monaco n'a obtenu aucun penalty.",
-   "L'équipe est actuellement huitième avec 17 points, à un point de Brest, qui occupe la dernière place européenne."
-  ],
-  "b": [
-   "Monaco – Auxerre 1-1, but de Diop à la 82e minute",
-   "Six journées de suite sans victoire",
-   "8e place, 17 points, à un point des places européennes"
-  ],
-  "pl": "Stade Louis-II",
-  "src": "В Лиге 1 у «Монако» шесть матчей без побед"
  },
  "mc-8": {
   "t": "Monaco commence à préparer son pavillon pour l'Expo 2030 de Riyad",
@@ -781,21 +733,6 @@
   ],
   "pl": "Promenade des Anglais",
   "src": "Голос, взявший на себя теракт 14 июля в Ницце, получил пожизненный срок в Ираке"
- },
- "mc-63": {
-  "t": "Grève du 1er décembre : rassemblement à Nice place Garibaldi à 10h",
-  "p": [
-   "Aujourd'hui, mardi 1er décembre, la France vit une journée de grèves et de manifestations. À Nice, le principal rassemblement est appelé par la CGT des Alpes-Maritimes à 10h place Garibaldi ; lundi matin, le parcours du cortège n'avait pas encore été annoncé.",
-   "Les revendications sont fortes : augmenter tous les salaires de 10 %, porter le SMIC à 2 200 € brut par mois, indexer les salaires sur l'inflation, revaloriser les pensions et augmenter les moyens des services publics. Huit syndicats ont appelé séparément les fonctionnaires à se mobiliser : ils veulent le dégel du point d'indice, sur lequel sont calculés leurs traitements.",
-   "Ce que cela change pour les habitants : selon les informations de lundi, aucune fermeture de rues ni perturbation des trams et bus Lignes d'Azur n'avait été annoncée, pas plus que des fermetures d'agences de la CPAM. Mais mieux vaut prévoir de la marge autour de Garibaldi et du Vieux-Nice dans la matinée."
-  ],
-  "b": [
-   "Rassemblement à 10h, place Garibaldi",
-   "La CGT réclame +10 % sur les salaires et un SMIC à 2 200 €",
-   "Aucune perturbation des transports annoncée"
-  ],
-  "pl": "Place Garibaldi, Nice",
-  "src": "Забастовка 1 декабря: в Ницце митинг на площади Гарибальди в 10:00"
  },
  "mc-62": {
   "t": "51 logements pour les Monégasques près de la tour Odéon : chantier lancé, livraison seulement en 2031",
@@ -934,5 +871,65 @@
   ],
   "pl": "Allianz Riviera",
   "src": "Хет-трик Элье Ваи: «Ницца» разгромила «Труа» 4:1 и готовится к дерби в Марселе"
+ },
+ "mc-69": {
+  "t": "Ferrandi, la plus célèbre école de cuisine de Paris, va ouvrir un campus à Nice",
+  "p": [
+   "L'école parisienne Ferrandi, par laquelle sont passés bon nombre de chefs français, ouvre une antenne sur la Côte d'Azur. La convention avec la Chambre de commerce de Nice (CCI Nice Côte d'Azur) a été signée le 27 octobre, et les détails ont été connus le 1er décembre.",
+   "Le campus s'installera dans le bâtiment The Crown, dans le nouveau quartier de Nice-Méridia, près de l'aéroport et de la gare Saint-Augustin. Sont prévus quatre laboratoires de cuisine et de pâtisserie, un restaurant d'application avec terrasse, une pâtisserie et un hôtel d'application avec des partenaires professionnels. En attendant que le bâtiment soit prêt, la première promotion étudiera dans les locaux de la Chambre de commerce.",
+   "Dès septembre 2027 ouvriront deux bachelors de trois ans reconnus par l'État : arts culinaires et entrepreneuriat, et management hôtelier et restauration. La logique est claire : en 2025, la Côte d'Azur a accueilli plus de 12 millions de touristes et l'aéroport de Nice plus de 15,2 millions de passagers, mais chaque saison les cuisiniers et les managers manquent."
+  ],
+  "b": [
+   "La première promotion fera sa rentrée en septembre 2027.",
+   "Deux bachelors sont prévus : cuisine et hôtellerie.",
+   "À terme, plus de 400 étudiants occuperont le bâtiment The Crown."
+  ],
+  "pl": "Nice-Méridia",
+  "src": "В Ницце откроется кампус Ferrandi — самой известной кулинарной школы Парижа"
+ },
+ "mc-70": {
+  "t": "Le transport des personnes handicapées à Nice pourrait être entièrement confié au privé : un trajet coûte 54 €",
+  "p": [
+   "Mobil'Azur existe depuis 2009 : un service de transport à la demande, de porte à porte, pour les personnes en situation de handicap. Il dessert Nice, les communes du littoral et les vallées de la Tinée et de la Vésubie. Selon la Métropole, il compte en moyenne environ 3 850 usagers et 75 000 à 80 000 trajets par an.",
+   "Le 30 novembre, Nice-Matin a révélé un document confidentiel qui conseille à l'opérateur Lignes d'Azur de confier entièrement le service à une entreprise privée. Le principal argument est financier : en moyenne, un trajet coûte 54 € au transporteur. Ce n'est pas ce que paie le passager, mais le coût du service lui-même.",
+   "Une partie des trajets peut déjà être sous-traitée selon les règles, mais seulement aux mêmes conditions de prix et de qualité. Il n'y a encore ni décision définitive ni calendrier, et les associations devraient veiller de près à ce que le service ne se dégrade pas."
+  ],
+  "b": [
+   "Mobil'Azur compte environ 3 850 usagers et jusqu'à 80 000 trajets par an.",
+   "Un trajet coûte 54 € au service.",
+   "Il n'y a encore ni décision ni calendrier."
+  ],
+  "pl": "Nice",
+  "src": "Такси для людей с инвалидностью в Ницце могут целиком отдать частникам: одна поездка стоит 54 €"
+ },
+ "mc-71": {
+  "t": "30 000 meublés de tourisme et 22 000 emplois : ce qui fait vivre Nice",
+  "p": [
+   "Le tourisme représente environ 22 000 emplois dans la Métropole de Nice, soit 13 % de l'ensemble des salariés. En 2025, plus de 12 millions de touristes sont venus sur la Côte d'Azur, mais l'activité est inégale : l'été en concentre 37 %, l'hiver seulement 15 %.",
+   "Autre sujet : les meublés de tourisme. En 2025, la Métropole en comptait près de 30 000. La Ville et la Métropole ont déjà instauré des quotas dans certains quartiers pour que les logements reviennent aux habitants à l'année.",
+   "Autre menace, la chaleur : début septembre, le syndicat hôtelier UMIH avertissait que les fortes chaleurs pesaient sur le taux d'occupation des hôtels niçois. La recette proposée par le plan Côte d'Azur France Tourisme 2027 : allonger la saison avec des événements, le patrimoine, la gastronomie et la montagne en hiver. Le débat était organisé par l'« Observatoire de la transition écologique » sur le campus Saint-Jean-d'Angély."
+  ],
+  "b": [
+   "Le tourisme représente 13 % des emplois de la Métropole.",
+   "On compte près de 30 000 meublés de tourisme, avec des quotas dans certains quartiers.",
+   "L'été pèse 37 % de l'activité, l'hiver 15 %."
+  ],
+  "pl": "Promenade des Anglais",
+  "src": "30 тысяч квартир для туристов и 22 тысячи рабочих мест: на чём держится Ницца"
+ },
+ "mc-72": {
+  "t": "Coupe de France : finaliste l'an dernier, Nice recevra Toulouse en 32es de finale",
+  "p": [
+   "La saison dernière, Nice a atteint la finale de la Coupe de France, et cette fois encore le parcours commence face à un adversaire coriace : Toulouse l'attend en 32es de finale. Les deux équipes ne se sont pas encore affrontées cette saison ; en championnat, Nice ne se rendra à Toulouse qu'à la fin janvier.",
+   "Le match se jouera à domicile, à l'Allianz Riviera. La fédération (FFF) annoncera la date exacte cette semaine : le vendredi 18, le samedi 19 ou le dimanche 20 décembre sont envisagés.",
+   "Tous les matchs de ce tour seront diffusés sur beIN SPORTS. La rencontre pourrait aussi être retenue par France Télévisions, en clair, qui choisit lui-même ses retransmissions."
+  ],
+  "b": [
+   "L'adversaire est Toulouse, pensionnaire de Ligue 1.",
+   "Nice joue à domicile entre le 18 et le 20 décembre, date annoncée cette semaine.",
+   "Le match sera diffusé sur beIN SPORTS."
+  ],
+  "pl": "Allianz Riviera",
+  "src": "Кубок Франции: прошлогодний финалист «Ницца» в 1/32 примет «Тулузу»"
  }
 }

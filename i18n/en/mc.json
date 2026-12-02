@@ -582,38 +582,6 @@
   "pl": "Monaco",
   "src": "После выхода из «серого списка» Монако собрало своих почётных консулов"
  },
- "mc-6": {
-  "t": "Yacht Club de Monaco opens public vote for 'Yachtsman of the Year'",
-  "p": [
-   "The Yacht Club de Monaco has opened a public vote for the title of 'Yachtsman of the Year 2026'. Anyone can vote on the club's website, Monaco Life reports.",
-   "The list has six owners and helmsmen: Peter Harrison, last year's winner, Lord Laidlaw, Remon Vos, Joost Schuijff, Giovanni Lombardi Stronati and Karel Komárek. Over the season the club's sailors competed in 119 regattas and won 52 of them, including a world title and two European ones.",
-   "The public vote counts for a quarter of the result. Half is decided by club members and another quarter by its sports section. The award has been presented since 2005; in 2025 it was shared by Pierre Casiraghi and Peter Harrison.",
-   "The winner will be named on 21 December, when Prince Albert II presents the UBS Trophy. The club has not said when voting closes, so it is best not to wait."
-  ],
-  "b": [
-   "Voting on the Yacht Club de Monaco website",
-   "Six nominees, the public vote is 25% of the result",
-   "The winner will be named on 21 December"
-  ],
-  "pl": "Yacht Club de Monaco",
-  "src": "Яхт-клуб Монако открыл народное голосование за «Яхтсмена года»"
- },
- "mc-11": {
-  "t": "Yellow alert in Nice: downpours and thunderstorms",
-  "p": [
-   "A yellow weather alert has been issued for the Alpes-Maritimes for Wednesday 25 November: heavy rain with a risk of flooding, and thunderstorms. The Métropole Nice Côte d'Azur issued the warning.",
-   "Because of the weather, the Nice Nord waste collection centre on Boulevard Jean-Behra is closed all day. It normally opens Monday to Saturday, 8:30–12:00 and 13:30–17:00.",
-   "The city has two more such centres: Nice Est on Boulevard Jean-Baptiste-Vérany and Nice Ouest on Avenue Simone-Veil. They have the same hours, but access is limited to vehicles under 2 metres. Questions can be put to Allo Mairies on 3906.",
-   "Nice city hall sends SMS alerts about floods and thunderstorms; you can sign up at alerterisquesmajeurs.nice.fr."
-  ],
-  "b": [
-   "Yellow alert: downpours, flooding and thunderstorms",
-   "Déchetterie Nice Nord closed all day on 25 November",
-   "Nice Est and Nice Ouest open, 8:30–12:00 and 13:30–17:00"
-  ],
-  "pl": "Nice",
-  "src": "В Ницце жёлтый уровень опасности: ливни и грозы"
- },
  "mc-10": {
   "t": "Résonance festival: eight free concerts in Monaco",
   "p": [
@@ -659,22 +627,6 @@
   ],
   "pl": "Nice-Ville station",
   "src": "Ночной поезд Ницца — Париж не получит новых спальных вагонов"
- },
- "mc-2": {
-  "t": "Monaco go six Ligue 1 games without a win",
-  "p": [
-   "In the 11th round of Ligue 1 at the Stade Louis II, Filipe Luís's side drew 1–1 with Auxerre and have now gone six league games in a row without a win, the club's website asmfc.com reports.",
-   "The visitors took the lead in the first half when Romain Faivre struck from distance with his left foot. Substitute Edan Diop equalised in the 82nd minute from a Vanderson pass. The hosts were clearly stronger on shots: 15 to 6.",
-   "After the game Filipe Luís criticised the referees: in his view, the incident involving Paris Brunner in the box was an obvious penalty. The league's refereeing department later admitted the mistake, L'Équipe reports. In 11 rounds Monaco have not been awarded a single penalty.",
-   "The team are currently eighth with 17 points, one point behind Brest, who hold the last European place."
-  ],
-  "b": [
-   "Monaco 1–1 Auxerre, Diop scores in the 82nd minute",
-   "Six rounds in a row without a win",
-   "8th place, 17 points, one point off the European places"
-  ],
-  "pl": "Stade Louis II",
-  "src": "В Лиге 1 у «Монако» шесть матчей без побед"
  },
  "mc-8": {
   "t": "Monaco begins preparing its pavilion for Expo 2030 in Riyadh",
@@ -781,21 +733,6 @@
   ],
   "pl": "Promenade des Anglais",
   "src": "Голос, взявший на себя теракт 14 июля в Ницце, получил пожизненный срок в Ираке"
- },
- "mc-63": {
-  "t": "1 December strike: rally in Nice on Place Garibaldi at 10:00",
-  "p": [
-   "Today, Tuesday 1 December, France is holding a day of strikes and demonstrations. In Nice, the main gathering has been called by the CGT union of the Alpes-Maritimes for 10:00 on Place Garibaldi; as of Monday morning, the route of the march had not yet been announced.",
-   "The demands are bold: a 10% rise in all wages, an increase in the SMIC minimum wage to €2,200 gross a month, wages indexed to inflation, and more money for pensions and public services. Eight unions have separately called on civil servants to join — they want the base index, from which their salaries are calculated, to be unfrozen.",
-   "What it means for residents: as of Monday, no road closures and no disruption to Lignes d'Azur trams and buses had been announced in advance, nor any closures of CPAM health insurance offices. But it is worth allowing extra time around Garibaldi and the old town in the morning."
-  ],
-  "b": [
-   "Gathering at 10:00, Place Garibaldi",
-   "CGT demands +10% on wages and a €2,200 SMIC",
-   "No transport disruption announced in advance"
-  ],
-  "pl": "Place Garibaldi, Nice",
-  "src": "Забастовка 1 декабря: в Ницце митинг на площади Гарибальди в 10:00"
  },
  "mc-62": {
   "t": "51 flats for Monegasques by the Odéon tower: construction announced, but completion only in 2031",
@@ -934,5 +871,65 @@
   ],
   "pl": "Allianz Riviera",
   "src": "Хет-трик Элье Ваи: «Ницца» разгромила «Труа» 4:1 и готовится к дерби в Марселе"
+ },
+ "mc-69": {
+  "t": "Ferrandi, Paris's best-known culinary school, to open a campus in Nice",
+  "p": [
+   "The Paris school Ferrandi, which has trained a good share of France's chefs, is opening a branch on the Côte d'Azur. The agreement with the Nice Chamber of Commerce (CCI Nice Côte d'Azur) was signed on 27 October, and the details became known on 1 December.",
+   "The campus will be housed in The Crown building in the new Nice-Méridia district, near the airport and Saint-Augustin station. Plans include four kitchen laboratories for cooking and baking, a training restaurant with a terrace, a pastry shop and a training hotel run with professional partners. Until the building is ready, the first intake will study on the Chamber of Commerce's premises.",
+   "From September 2027 two state-recognised three-year bachelor's degrees will open: culinary arts and entrepreneurship, and hotel and restaurant management. The logic is clear: in 2025 the Côte d'Azur welcomed more than 12 million tourists and Nice airport over 15.2 million passengers, yet every season there are not enough chefs and managers."
+  ],
+  "b": [
+   "The first intake starts in September 2027.",
+   "There will be two bachelor's degrees: cuisine and hospitality.",
+   "Later, more than 400 students will study in The Crown building."
+  ],
+  "pl": "Nice-Méridia",
+  "src": "В Ницце откроется кампус Ferrandi — самой известной кулинарной школы Парижа"
+ },
+ "mc-70": {
+  "t": "Nice's transport service for disabled people may be handed entirely to a private firm: one trip costs €54",
+  "p": [
+   "Mobil'Azur has run since 2009: an on-demand, door-to-door transport service for people with disabilities. It covers Nice, the coastal communes and the Tinée and Vésubie valleys. According to the Metropolis, it has about 3,850 users on average and makes 75,000–80,000 trips a year.",
+   "On 30 November Nice-Matin reported on a confidential document advising the operator Lignes d'Azur to hand the service over entirely to a private company. The main argument is money: on average, a single trip costs the operator €54. Passengers do not pay that much; it is the cost of running the service.",
+   "Under the rules, part of the trips can already be subcontracted, but only on the same terms of price and quality. There is no final decision or timetable yet, and associations are likely to watch closely to make sure the service does not get worse."
+  ],
+  "b": [
+   "Mobil'Azur has about 3,850 users and up to 80,000 trips a year.",
+   "Each trip costs €54 to provide.",
+   "There is no decision or timetable yet."
+  ],
+  "pl": "Nice",
+  "src": "Такси для людей с инвалидностью в Ницце могут целиком отдать частникам: одна поездка стоит 54 €"
+ },
+ "mc-71": {
+  "t": "30,000 holiday flats and 22,000 jobs: what keeps Nice going",
+  "p": [
+   "Tourism provides about 22,000 jobs in the Nice Metropolis, 13% of all employees. In 2025 more than 12 million tourists came to the Côte d'Azur, but the load is uneven: summer accounts for 37% of all activity, winter for only 15%.",
+   "Furnished holiday lets are a separate issue: in 2025 there were almost 30,000 of them in the Metropolis. The city and the Metropolis have already introduced quotas in some neighbourhoods so that flats go back to people who live in the city all year round.",
+   "Another threat is heat: in early September the hoteliers' union UMIH warned that the heat was hurting hotel occupancy in Nice. The remedy proposed by the Côte d'Azur France Tourisme 2027 plan is to stretch the season: events, heritage, gastronomy and the mountains in winter. The discussion was held by the Observatory of the Ecological Transition at the Saint-Jean-d'Angély campus."
+  ],
+  "b": [
+   "Tourism accounts for 13% of jobs in the Metropolis.",
+   "There are almost 30,000 holiday flats, with quotas in some neighbourhoods.",
+   "Summer accounts for 37% of activity, winter for 15%."
+  ],
+  "pl": "Promenade des Anglais",
+  "src": "30 тысяч квартир для туристов и 22 тысячи рабочих мест: на чём держится Ницца"
+ },
+ "mc-72": {
+  "t": "Coupe de France: last season's finalists Nice host Toulouse in the round of 64",
+  "p": [
+   "Last season Nice reached the Coupe de France final, and this time the road again starts against a tough opponent: Toulouse await them in the round of 64. The two sides have not met yet this season; in the league, Nice travel to Toulouse only at the end of January.",
+   "The match will be played at home, at the Allianz Riviera. The federation (FFF) will announce the exact date this week: Friday 18, Saturday 19 or Sunday 20 December are being considered.",
+   "All matches in this round will be shown on beIN SPORTS. The game may also be picked up by free-to-air France Télévisions, which chooses its own broadcasts."
+  ],
+  "b": [
+   "The opponents are Ligue 1 side Toulouse.",
+   "Nice play at home on 18–20 December, with the date to be named this week.",
+   "The match will be broadcast on beIN SPORTS."
+  ],
+  "pl": "Allianz Riviera",
+  "src": "Кубок Франции: прошлогодний финалист «Ницца» в 1/32 примет «Тулузу»"
  }
 }
