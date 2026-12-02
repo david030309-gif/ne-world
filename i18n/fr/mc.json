@@ -1,4 +1,20 @@
 {
+ "mc-74": {
+  "t": "Un ancien aide-soignant de l'hôpital Pasteur à Nice condamné à 12 ans pour le viol de deux patientes",
+  "p": [
+   "Comme le rapporte France 3, le verdict a été rendu mercredi vers 13 heures au palais de justice de Nice. Le procès s'était ouvert le 30 novembre.",
+   "L'accusé a reconnu le viol de 2023, filmé dans une vidéo de neuf minutes qui a été décrite à l'audience mais pas diffusée. Il nie les faits de 2021 et affirme que la patiente a mal interprété un geste fait en ajustant son cathéter.",
+   "L'une des deux victimes est décédée depuis. L'avocat des deux femmes a qualifié le condamné de violeur en série et estime qu'il pourrait y avoir d'autres victimes."
+  ],
+  "b": [
+   "Les faits ont été commis en 2021 et 2023 au service de réanimation de l'hôpital Pasteur.",
+   "Le second viol a été filmé par une infirmière, ce qui a déclenché l'enquête.",
+   "Le condamné a interdiction à vie d'exercer une profession médicale et fera l'objet de cinq ans de suivi.",
+   "Le parquet avait requis de 10 à 12 ans, la cour a prononcé le maximum."
+  ],
+  "pl": "Nice",
+  "src": "Бывший санитар больницы Пастера в Ницце получил 12 лет за два изнасилования пациенток"
+ },
  "mc-49": {
   "t": "Plaque d'immatriculation personnalisée : 10 000 € par lettre",
   "p": [
@@ -627,22 +643,6 @@
   ],
   "pl": "Gare de Nice-Ville",
   "src": "Ночной поезд Ницца — Париж не получит новых спальных вагонов"
- },
- "mc-8": {
-  "t": "Monaco commence à préparer son pavillon pour l'Expo 2030 de Riyad",
-  "p": [
-   "Monaco a lancé les travaux de son pavillon national pour l'Exposition universelle Expo 2030 de Riyad. Le contrat de participation a été signé le 16 novembre au ministère d'État, rapporte HelloMonaco.",
-   "Il a été signé pour Monaco par la commissaire générale du pavillon, Mireille Martini, et pour les organisateurs par le directeur d'Expo 2030 Riyadh, Talal Al-Marri. L'ambassadeur de Monaco en Arabie saoudite assistait également à la signature.",
-   "L'exposition se tiendra du 1er octobre 2030 au 31 mars 2031 sur le thème « Regard vers demain ». Le pavillon monégasque sera situé dans la zone « Humanité », consacrée à la manière dont les gens vivent ensemble et prennent leurs responsabilités les uns envers les autres, envers la planète et les générations futures.",
-   "Commence maintenant le travail sur la conception, le programme et ce que verront les visiteurs. Dans son pavillon, Monaco veut présenter son expérience en matière d'innovation et de développement durable. Le calendrier des prochaines étapes n'a pas encore été annoncé."
-  ],
-  "b": [
-   "Expo 2030 : du 1er octobre 2030 au 31 mars 2031",
-   "Le pavillon se trouve dans la zone « Humanité »",
-   "Commissaire du pavillon : Mireille Martini"
-  ],
-  "pl": "Monaco",
-  "src": "Монако начало готовить свой павильон для Expo 2030 в Эр-Рияде"
  },
  "mc-58": {
   "t": "Un éléphant en bronze de Bugatti adjugé 87 000 € lors de la première vente aux enchères de biens confisqués à Monaco",
