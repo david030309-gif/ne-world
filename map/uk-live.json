@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:06:28.672Z",
+ "updated": "2026-12-03T05:11:09.483Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,21 @@
  },
  "lines": {
   "ok": true,
-  "total": 0,
-  "items": []
+  "total": 1,
+  "items": [
+   {
+    "id": "elizabeth",
+    "name": "Elizabeth",
+    "bg": "#6950A1",
+    "fg": "#fff",
+    "mode": "elizabeth-line",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "No service between Whitechapel and Shenfield while we fix a track fault at Stratford. GOOD SERVICE on the rest of the line."
+   }
+  ]
  },
  "roads": {
   "ok": true,
@@ -49,14 +62,14 @@
     ]
    },
    {
-    "badge": "A1010",
-    "title": "High Road (Enfield,Haringey)",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.068175,
-     51.605584
+     0.058788,
+     51.554479
     ]
    },
    {
@@ -71,14 +84,14 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
+    "badge": "A1010",
+    "title": "High Road (Enfield,Haringey)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     0.058788,
-     51.554479
+     -0.068175,
+     51.605584
     ]
    }
   ]
