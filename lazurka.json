@@ -1,6 +1,142 @@
 {
  "mc": [
   {
+   "id": "mc-78",
+   "date": "2026-12-03T07:40:00+01:00",
+   "views": 0,
+   "city": "Монако",
+   "cat": "Спорт",
+   "title": "Евролига может вернуться в Монако: израильский «Хапоэль» хочет играть домашние матчи в зале Гастона Медсена",
+   "paras": [
+    "Тель-авивский «Хапоэль IBI» попросил разрешения проводить домашние матчи Евролиги в Монако, в зале Гастона Медсена на стадионе «Луи II». Сейчас команда принимает соперников в Софии: дома, в Тель-Авиве, играть пока нельзя, и когда это изменится, неизвестно.",
+    "Владелец клуба Офер Янай сам предложил Монако. В подкасте Shot он объяснил выбор местным деловым сообществом и тем, что здесь есть по-настоящему увлечённые баскетбольные болельщики. По данным BeBasket, израильское правительство переезд уже одобрило, решение теперь за властями княжества.",
+    "Для Монако это шанс снова увидеть мужской баскетбол высшего европейского уровня после того, как история «Рока Тим» в Евролиге резко оборвалась. В клубе надеются сыграть первый матч в княжестве ещё до конца 2026 года."
+   ],
+   "bullets": [
+    "Кандидаты на первые матчи в Монако: «Париж» 12 января и «Дубай» 25 марта",
+    "У гостей бывшие игроки «Монако»: Терри Тарпи в «Париже», Эли Окобо и Джерон Блоссомгейм в «Дубае»",
+    "Все трое ушли из «Рока Тим» прошлым летом"
+   ],
+   "img": null,
+   "src": {
+    "name": "Monaco Life",
+    "url": "https://monacolife.net/euroleague-return-on-the-cards-for-monaco-as-israeli-club-seeks-approval/"
+   },
+   "tg": "https://monacolife.net/euroleague-return-on-the-cards-for-monaco-as-israeli-club-seeks-approval/",
+   "digest": false,
+   "london": false,
+   "urgent": false,
+   "lead": "Израильский клуб с лицензией Евролиги ждёт решения княжества. Правительство Израиля уже согласилось.",
+   "geo": [
+    43.7277,
+    7.4155
+   ],
+   "place": "Зал Гастона Медсена, стадион «Луи II»",
+   "pic": "Stade Louis II Monaco"
+  },
+  {
+   "id": "mc-79",
+   "date": "2026-12-03T07:30:00+01:00",
+   "views": 0,
+   "city": "Монако",
+   "cat": "Общество",
+   "title": "Умер Майкл Кейн. Что связывало его с Монако и Лазурным берегом",
+   "paras": [
+    "Сэр Майкл Кейн умер 1 декабря в своём доме в Лондоне в 93 года. За семь десятилетий он снялся примерно в 160 фильмах и дважды получил «Оскар»: за «Ханну и её сестёр» и «Правила виноделов».",
+    "С Монако его имя связано через легендарный клуб Maona на Монте-Карло Бич, открытый в 1962 году. Когда SBM возродила его в 2023-м, Кейна назвали среди звёзд, бывавших там вместе с Джерри Льюисом, Жозефиной Бейкер, Омаром Шарифом и Ивом Монтаном.",
+    "В фильме «Зыбучие пески» (2003) он сыграл стареющую звезду боевиков, и действие разворачивается в Монако. А комедию «Отпетые мошенники» (1988) со Стивом Мартином снимали в Больё, Антибе, Сен-Жан-Кап-Ферра и Ницце."
+   ],
+   "bullets": [
+    "Кейну было 93 года",
+    "Клуб Maona на Монте-Карло Бич открылся в 1962 году и вернулся в 2023-м",
+    "«Отпетых мошенников» снимали в Больё и на Кап-Ферра"
+   ],
+   "img": null,
+   "src": {
+    "name": "News.mc",
+    "url": "https://news.mc/2026/12/02/sir-michael-caine-dies-aged-93-leaving-a-cinematic-legacy-with-monaco-ties/"
+   },
+   "tg": "https://news.mc/2026/12/02/sir-michael-caine-dies-aged-93-leaving-a-cinematic-legacy-with-monaco-ties/",
+   "digest": false,
+   "london": false,
+   "urgent": false,
+   "geo": [
+    43.7499,
+    7.4374
+   ],
+   "place": "Монте-Карло Бич",
+   "pic": "Monte-Carlo Beach"
+  },
+  {
+   "id": "mc-80",
+   "date": "2026-12-03T07:20:00+01:00",
+   "views": 0,
+   "city": "Монако",
+   "cat": "Экономика",
+   "title": "Бизнес Монако подписал соглашение с Камбоджей и присматривается к Вьетнаму",
+   "paras": [
+    "Monaco Economic Board, главная деловая палата княжества, вернулся из поездки по Юго-Восточной Азии с меморандумом в кармане. 14–16 ноября его директор Гийом Роз и заместитель Джастин Хайман были в Пномпене на шестой встрече франкоязычных предпринимателей: почти 3000 участников из 42 стран, впервые в этом регионе.",
+    "Там палата подписала соглашение с Советом по развитию Камбоджи, государственным агентством по инвестициям. Документ задаёт рамки для торговли и совместных проектов. Летом палату приняли в Альянс франкоязычных работодателей, и это первая крупная поездка в его составе.",
+    "Затем Хайман с двадцатью представителями бизнеса съездил в Хошимин: консульство Франции, компания QIMA, контейнерный терминал Gemalink в Кайме, совместный проект с CMA CGM. Палата думает сделать Хошимин базой большой деловой миссии Монако во Вьетнам в 2028 году."
+   ],
+   "bullets": [
+    "Меморандум с Советом по развитию Камбоджи подписан в ноябре",
+    "Следующий форум франкоязычных предпринимателей — на Маврикии в сентябре 2027-го",
+    "Деловая миссия во Вьетнам планируется на 2028 год"
+   ],
+   "img": null,
+   "src": {
+    "name": "Monaco Life",
+    "url": "https://monacolife.net/monaco-signs-cambodia-cooperation-deal-and-eyes-2028-vietnam-business-mission/"
+   },
+   "tg": "https://monacolife.net/monaco-signs-cambodia-cooperation-deal-and-eyes-2028-vietnam-business-mission/",
+   "digest": false,
+   "london": false,
+   "urgent": false,
+   "geo": [
+    43.729,
+    7.417
+   ],
+   "place": "Фонвьей",
+   "pic": "Fontvieille Monaco"
+  },
+  {
+   "id": "mc-81",
+   "date": "2026-12-03T07:10:00+01:00",
+   "views": 0,
+   "city": "Монако",
+   "cat": "Афиша",
+   "title": "Магритт в Монако: летом 2027-го Grimaldi Forum покажет больше ста работ, билеты пока за полцены",
+   "paras": [
+    "Grimaldi Forum объявил главную летнюю выставку 2027 года: «Магритт. Вырезать. Вклеить.» С 3 июля по 12 сентября в зале Равеля покажут больше ста работ бельгийского сюрреалиста.",
+    "Тема необычная: как коллаж повлиял на то, как Рене Магритт придумывал свои картины. То есть зрителю покажут не только знаменитые полотна, но и сам способ мышления художника, который резал и склеивал образы.",
+    "Билеты уже продаются. До 30 июня 2027 года они стоят 9 € вместо обычных 18 €. Купить можно на сайте Grimaldi Forum или по телефону +377 99 99 30 00 со вторника по субботу с 12:00 до 19:00."
+   ],
+   "bullets": [
+    "3 июля — 12 сентября 2027, зал Равеля",
+    "Больше 100 работ Магритта",
+    "До 30 июня билет 9 € вместо 18 €"
+   ],
+   "img": null,
+   "src": {
+    "name": "Monaco Life",
+    "url": "https://monacolife.net/grimaldi-forum-announces-major-rene-magritte-exhibition-for-summer-2027/"
+   },
+   "tg": "https://monacolife.net/grimaldi-forum-announces-major-rene-magritte-exhibition-for-summer-2027/",
+   "digest": false,
+   "london": false,
+   "urgent": false,
+   "geo": [
+    43.7437,
+    7.4319
+   ],
+   "place": "Grimaldi Forum",
+   "pic": "Grimaldi Forum Monaco",
+   "start": "2027-07-03T10:00:00+02:00",
+   "end": "2027-09-12T20:00:00+02:00",
+   "when": "3 июля — 12 сентября 2027"
+  },
+  {
    "id": "mc-77",
    "date": "2026-12-02T19:40:00+01:00",
    "views": 0,
@@ -2026,46 +2162,6 @@
    }
   },
   {
-   "id": "mc-19",
-   "date": "2026-11-28T09:30:00+01:00",
-   "views": 0,
-   "city": "Монако",
-   "cat": "Нетворкинг",
-   "title": "Где заводить полезные знакомства в Монако",
-   "paras": [
-    "Деловые встречи в Монако устраивают сразу несколько организаторов. Вот самые заметные.",
-    "International University of Monaco проводит для студентов и выпускников презентации компаний, воркшопы и встречи с профессионалами. Главное событие года — Career Week: весной 2026 года на неё пришли около 80 компаний и больше тысячи студентов и выпускников.",
-    "Инкубатор Monaco Boost вместе с Junior Chamber International Monaco и Monaco Economic Board устраивает афтерворки для молодых предпринимателей, сообщает правительство княжества. Monaco Women Network собирает женщин-профессионалов на networking happy hour, например в Le Neptune на пляже Ларвотто.",
-    "Раз в год в Grimaldi Forum проходит форум «Monaco pour l'Emploi», в 2026 году он был 6 февраля. Вход бесплатный, но регистрироваться лучше заранее на monacopourlemploi.com. Другие встречи — на Eventbrite и Meetup."
-   ],
-   "bullets": [
-    "IUM: Career Week и карьерные события",
-    "Monaco Boost + JCI — афтерворки для предпринимателей",
-    "Monaco pour l'Emploi — раз в год, вход бесплатный"
-   ],
-   "img": "img/mc/mc-19.jpg",
-   "src": {
-    "name": "Gouvernement Princier / IUM",
-    "url": "https://en.gouv.mc/Portail-du-Gouvernement/A-la-Une-du-Portail/Inaugural-Afterwork-Networking-event-at-Monaco-Boost"
-   },
-   "tg": "https://en.gouv.mc/Portail-du-Gouvernement/A-la-Une-du-Portail/Inaugural-Afterwork-Networking-event-at-Monaco-Boost",
-   "digest": false,
-   "london": false,
-   "urgent": false,
-   "pic": "Grimaldi Forum Monaco",
-   "geo": [
-    43.7437,
-    7.4313
-   ],
-   "place": "Grimaldi Forum / IUM",
-   "credit": {
-    "by": "Grimaldi Forum Monaco",
-    "lic": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Grimaldi_Forum_Monaco_-_photographe_Olivia_Marocco.jpg",
-    "file": "File:Grimaldi Forum Monaco - photographe Olivia Marocco.jpg"
-   }
-  },
-  {
    "id": "mc-17",
    "date": "2026-11-28T09:10:00+01:00",
    "views": 0,
@@ -2106,45 +2202,6 @@
     "lic": "CC BY 3.0",
     "url": "https://commons.wikimedia.org/wiki/File:Monte_Carlo_Sporting_Club_in_2023.jpg",
     "file": "File:Monte Carlo Sporting Club in 2023.jpg"
-   }
-  },
-  {
-   "id": "mc-13",
-   "date": "2026-11-26T22:00:00+01:00",
-   "views": 0,
-   "city": "Ницца",
-   "cat": "Происшествия",
-   "title": "Полиция Ниццы устроила большую проверку на Английской набережной",
-   "paras": [
-    "Вечером 26 ноября, с 21:00 до 23:00, на западном въезде на Английскую набережную прошла крупная проверка водителей. В ней участвовали около сорока сотрудников муниципальной и национальной полиции, сообщает Nice Mag.",
-    "Всего остановили 56 машин. 23 водителя ехали быстрее разрешённых 50 км/ч, ещё нашли 23 других нарушения, среди них два по водительским правам и пять по страховке. Один из превысивших скорость вёз детей сзади без бустера, несколько человек держали в руке телефон.",
-    "Как объяснил комиссар Орельен Фрожер, глава службы общественной безопасности департамента, проверяли всех: автомобили, мотоциклы и самокаты. Аварии на набережной случаются регулярно, и полиция хочет напомнить простые правила."
-   ],
-   "bullets": [
-    "Проверено 56 машин, 23 превышения скорости",
-    "Лимит на набережной — 50 км/ч",
-    "Проверяли машины, мотоциклы и самокаты"
-   ],
-   "img": "img/mc/mc-13.jpg",
-   "src": {
-    "name": "Nice Mag",
-    "url": "https://www.nicemag.fr/article/8288/nice-23-exces-de-vitesse-sur-56-vehicules-lors-d-un-controle-de-nuit-sur-la-promenade-des-anglais"
-   },
-   "tg": "https://www.nicemag.fr/article/8288/nice-23-exces-de-vitesse-sur-56-vehicules-lors-d-un-controle-de-nuit-sur-la-promenade-des-anglais",
-   "digest": false,
-   "london": false,
-   "urgent": false,
-   "pic": "Promenade des Anglais Nice",
-   "geo": [
-    43.6935,
-    7.256
-   ],
-   "place": "Английская набережная",
-   "credit": {
-    "by": "Uhooep",
-    "lic": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_(Nice),_plage.jpg",
-    "file": "File:Promenade des Anglais (Nice), plage.jpg"
    }
   },
   {
@@ -2305,85 +2362,6 @@
     "lic": "CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Cathedrale-Notre-Dame-Immaculee-de-Monaco-byBelleSoeur2Rundvald-2.jpg",
     "file": "File:Cathedrale-Notre-Dame-Immaculee-de-Monaco-byBelleSoeur2Rundvald-2.jpg"
-   }
-  },
-  {
-   "id": "mc-7",
-   "date": "2026-11-23T11:00:00+01:00",
-   "views": 0,
-   "city": "Монако",
-   "cat": "Общество",
-   "title": "Ларвотто: из-за ночного ремонта дороги меняется доступ к парковкам",
-   "paras": [
-    "На авеню Принцессы Грейс у Ларвотто перекладывают асфальт, и на время работ изменили въезд на парковки. Работы идут шесть ночей с 20:00 до 6:00, с 23 ноября до утра 2 декабря, сообщает HelloMonaco со ссылкой на Управление городского развития.",
-    "Схема меняется каждую ночь. В понедельник, 30 ноября, закрыт участок от Sea Club до кольца Sporting: парковки Sporting и Monte-Carlo Bay доступны только со стороны Рокбрюна, Testimonio I — тоже оттуда и лишь с 20:00 до 22:00. Bahia, Le Roccabella и Méridien закрыты.",
-    "1 декабря перекроют участок от кольца Sporting до бульвара Ларвотто, проезд оставят только местным жителям. Le Roccabella, Méridien, Testimonio I и Larvotto будут доступны лишь со стороны Ларвотто, Sources — через бульвар Ларвотто, Sporting и Monte-Carlo Bay закрыты."
-   ],
-   "bullets": [
-    "Оставшиеся ночи работ: 30 ноября и 1 декабря",
-    "Ограничения с 20:00 до 6:00",
-    "1 декабря проезд только для местных жителей"
-   ],
-   "img": "img/mc/mc-7.jpg",
-   "src": {
-    "name": "HelloMonaco",
-    "url": "https://www.hellomonaco.com/news/latest-news/larvotto-after-dark-monaco-updates-parking-access-during-road-resurfacing/"
-   },
-   "tg": "https://www.hellomonaco.com/news/latest-news/larvotto-after-dark-monaco-updates-parking-access-during-road-resurfacing/",
-   "digest": false,
-   "london": false,
-   "urgent": false,
-   "pic": "Larvotto beach Monaco",
-   "geo": [
-    43.7457,
-    7.4337
-   ],
-   "place": "Ларвотто",
-   "credit": {
-    "by": "Benoît Prieur",
-    "lic": "CC0",
-    "url": "https://commons.wikimedia.org/wiki/File:Plage_de_Larvotto_(Monaco)_en_novembre_2021_(3).jpg",
-    "file": "File:Plage de Larvotto (Monaco) en novembre 2021 (3).jpg"
-   }
-  },
-  {
-   "id": "mc-14",
-   "date": "2026-11-22T12:00:00+01:00",
-   "views": 0,
-   "city": "Ницца",
-   "cat": "Транспорт",
-   "title": "Ночной поезд Ницца — Париж не получит новых спальных вагонов",
-   "paras": [
-    "Новых спальных вагонов для ночных поездов Париж — Ницца и Париж — Бриансон не будет. 19 ноября министерство транспорта Франции объявило, что тендер, объявленный в феврале 2025 года, закрывают без покупки новых вагонов.",
-    "Ни одно предложение не обещало быстрой поставки по разумной цене. Вместо этого SNCF полностью переделает 180 старых вагонов Corail, которые ездят с 1975 года: от них останется только кузов. Обновлённые вагоны выйдут на линии поэтапно с 2032 года.",
-    "Зато государство возьмёт в аренду 27 новых локомотивов, способных ходить и на электричестве, и на дизеле. Они появятся в 2030 году и должны сделать поезда надёжнее. Ассоциации опасаются, что новые ночные маршруты из Ниццы, на Бордо и Страсбург, теперь отложат, сообщают France 3 и MisterTravel.",
-    "Для пассажиров пока ничего не меняется. Поезд Ницца — Париж продолжает ходить в нынешних вагонах."
-   ],
-   "bullets": [
-    "Ночной поезд Ницца — Париж остаётся в старых вагонах",
-    "Обновлённые вагоны Corail — с 2032 года",
-    "Новые локомотивы — с 2030 года"
-   ],
-   "img": "img/mc/mc-14.jpg",
-   "src": {
-    "name": "France 3 Provence-Alpes-Côte d'Azur",
-    "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/douche-froide-pour-les-trains-de-nuit-il-n-y-aura-pas-de-nouvelles-voitures-couchettes-pour-les-lignes-briancon-paris-et-nice-marseille-paris-3453168.html"
-   },
-   "tg": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/douche-froide-pour-les-trains-de-nuit-il-n-y-aura-pas-de-nouvelles-voitures-couchettes-pour-les-lignes-briancon-paris-et-nice-marseille-paris-3453168.html",
-   "digest": false,
-   "london": false,
-   "urgent": false,
-   "pic": "Gare de Nice-Ville",
-   "geo": [
-    43.7046,
-    7.2619
-   ],
-   "place": "Вокзал Ницца-Виль",
-   "credit": {
-    "by": "H.R. Tsua",
-    "lic": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Nice-Ville_railway_station.jpg",
-    "file": "File:Nice-Ville railway station.jpg"
    }
   }
  ]
