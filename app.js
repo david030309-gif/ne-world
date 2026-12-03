@@ -1,6 +1,8 @@
 {
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* light theme: the white logos have dark twins (*-lt.webp, made by scripts/logo-light.py) whose flags keep their real colours */
+const LG=p=>document.documentElement.classList.contains('lt')&&/\.webp$/.test(p)?p.replace(/\.webp$/,'-lt.webp'):p;
 const BASE='https://david030309-gif.github.io/ne-world/';
 let uid=0;
 const flag=(r,cls='fl')=>{const i=++uid;if(r==='il')return `<svg class="${cls}" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#fff"/><rect y="4" width="32" height="4" fill="#0038b8"/><rect y="24" width="32" height="4" fill="#0038b8"/><path d="M16 10.6l4.7 8.1h-9.4zM16 21.4l-4.7-8.1h9.4z" fill="none" stroke="#0038b8" stroke-width="1.3" stroke-linejoin="round"/></svg>`;if(r==='ae')return `<svg class="${cls}" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#fff"/><rect width="32" height="11" fill="#00732f"/><rect y="21" width="32" height="11" fill="#000"/><rect width="9" height="32" fill="#ff0000"/></svg>`;if(r==='mc')return `<svg class="${cls}" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="16" fill="#CE1126"/><rect y="16" width="32" height="16" fill="#fff"/></svg>`;if(r==='de'||r==='fr')return '';return r==='ch'
@@ -210,7 +212,7 @@ function applyRegion(){
  const r=R[region];
  document.documentElement.dataset.r=region;
  $('#regionBtn').innerHTML=`${flag(region)}<span class="nm">${esc(r.label)}</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>`;
- $('#logo').innerHTML=`<img src="${r.logo}" alt="" width="40" height="30"><span>${esc(r.name)}</span>`;
+ $('#logo').innerHTML=`<img src="${LG(r.logo)}" data-lg="${r.logo}" alt="" width="40" height="30"><span>${esc(r.name)}</span>`;
  $('#logo').href='#'+region;$('#logo').setAttribute('aria-label',r.name+' — главная');
  {let ic=document.querySelector('link[rel=icon]');if(ic)ic.href=r.logo}
  $('#foot').innerHTML=r.channel?`${esc(r.name)} · Alpine Media Group`:`${esc(r.name)}: пишем своими словами, со ссылкой на источник`;
@@ -1110,8 +1112,8 @@ window.nwGlobe=globe;
 /* ---------- country list beside the globe (linked with the dots) ---------- */
 /* alphabetical, but the reader's last country comes first */
 const lastR=store.get();
-$('#choices').innerHTML=abc(Object.values(R)).map(x=>x.id).sort((a,b)=>(b===lastR)-(a===lastR)).map(k=>`<li><a class="crow" href="#${k}" data-r="${k}"><img src="${R[k].logo}" alt="" width="56" height="42" loading="lazy" decoding="async"><span class="cn"><b>${esc(R[k].label)}</b><span>${esc(R[k].name)} — ${esc(R[k].tag.replace(/^Новости /,'новости '))}</span></span></a></li>`).join('')+
- abc(Object.values(NEXT)).map(n=>`<li><button type="button" class="crow next" data-next="${n.id}"><img src="${n.logo}" alt="" width="56" height="42" loading="lazy" decoding="async"><span class="cn"><b>${esc(n.label)}</b><span>${esc(n.name)} — ${esc(n.tag.replace(/^Новости /,'новости '))}</span></span><span class="soonl">скоро</span></button></li>`).join('');
+$('#choices').innerHTML=abc(Object.values(R)).map(x=>x.id).sort((a,b)=>(b===lastR)-(a===lastR)).map(k=>`<li><a class="crow" href="#${k}" data-r="${k}"><img src="${LG(R[k].logo)}" data-lg="${R[k].logo}" alt="" width="56" height="42" loading="lazy" decoding="async"><span class="cn"><b>${esc(R[k].label)}</b><span>${esc(R[k].name)} — ${esc(R[k].tag.replace(/^Новости /,'новости '))}</span></span></a></li>`).join('')+
+ abc(Object.values(NEXT)).map(n=>`<li><button type="button" class="crow next" data-next="${n.id}"><img src="${LG(n.logo)}" data-lg="${n.logo}" alt="" width="56" height="42" loading="lazy" decoding="async"><span class="cn"><b>${esc(n.label)}</b><span>${esc(n.name)} — ${esc(n.tag.replace(/^Новости /,'новости '))}</span></span><span class="soonl">скоро</span></button></li>`).join('');
 document.querySelectorAll('.crow').forEach(c=>{const k=c.dataset.r||c.dataset.next;
  ['mouseenter','focus'].forEach(t=>c.addEventListener(t,()=>globe.hl(k)));['mouseleave','blur'].forEach(t=>c.addEventListener(t,()=>globe.hl(null)))});
 
@@ -1146,6 +1148,7 @@ const ICON={moon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A
 function applyTheme(){const lt=themeLight(),was=document.documentElement.classList.contains('lt');document.documentElement.classList.toggle('lt',lt);
  document.querySelector('meta[name=theme-color]').content=lt?'#F6F4EF':'#0B0B0C';
  const b=$('#themeBtn');b.innerHTML=lt?ICON.moon:ICON.sun;b.setAttribute('aria-label',lt?'Тёмная тема':'Светлая тема');
+ document.querySelectorAll('img[data-lg]').forEach(i=>{const p=LG(i.dataset.lg);if(i.getAttribute('src')!==p)i.src=p});
  if(was!==lt)globe.repaint()}
 $('#themeBtn').onclick=()=>{try{localStorage.setItem('nwTheme',themeLight()?'dark':'light')}catch(e){}applyTheme()};
 THEME_MQ.addEventListener?.('change',applyTheme);
