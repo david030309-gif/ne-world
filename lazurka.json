@@ -17,7 +17,7 @@
     "На кону в том матче место в финальной восьмёрке",
     "Сейчас Монако 28-е в рейтинге, Бельгия четвёртая сеяная"
    ],
-   "img": null,
+   "img": "img/mc/mc-85.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/monacos-davis-cup-breakthrough-sets-up-home-tie-with-belgium/"
@@ -32,7 +32,13 @@
     7.4246
    ],
    "place": "Монако",
-   "pic": "Monte-Carlo Country Club"
+   "pic": "Monte-Carlo Country Club",
+   "credit": {
+    "by": "Gael13011",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Halte_de_Monte-Carlo-Country-Club.JPG",
+    "file": "File:Halte de Monte-Carlo-Country-Club.JPG"
+   }
   },
   {
    "id": "mc-84",
@@ -51,7 +57,7 @@
     "596 номеров и больше 5000 м² конференц-залов",
     "Отель работает в Монако с 1975 года"
    ],
-   "img": null,
+   "img": "img/mc/mc-84.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/monaco-hotel-beats-nearly-100-fairmont-properties-to-top-global-award/"
@@ -66,7 +72,13 @@
     7.4296
    ],
    "place": "Fairmont Monte Carlo, авеню Спелюг",
-   "pic": "Fairmont Monte Carlo"
+   "pic": "Fairmont Monte Carlo",
+   "credit": {
+    "by": "otterboris",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:MONACO_LE_FAIRMONT_HOTEL_5_-_panoramio.jpg",
+    "file": "File:MONACO LE FAIRMONT HOTEL 5 - panoramio.jpg"
+   }
   },
   {
    "id": "mc-83",
@@ -85,7 +97,7 @@
     "Действующий срок для SAM: 19 апреля 2028 года",
     "Дальше обсуждение и голосование в Национальном совете"
    ],
-   "img": null,
+   "img": "img/mc/mc-83.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/monaco-moves-to-loosen-company-law-rules-a-year-after-its-overhaul/"
@@ -100,7 +112,13 @@
     7.4225
    ],
    "place": "Национальный совет, Монако-Вилль",
-   "pic": "Conseil National Monaco"
+   "pic": "Conseil National Monaco",
+   "credit": {
+    "by": "Cbaisan",
+    "lic": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:National_Council_of_Women_1895_meeting.jpg",
+    "file": "File:National Council of Women 1895 meeting.jpg"
+   }
   },
   {
    "id": "mc-82",
@@ -119,7 +137,7 @@
     "Найдено или опознано больше 55 млн $",
     "По оценке Интерпола, 99% преступных активов так и не возвращают"
    ],
-   "img": null,
+   "img": "img/mc/mc-82.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/interpol-steps-up-global-hunt-for-criminal-wealth/"
@@ -134,7 +152,13 @@
     7.4275
    ],
    "place": "Монте-Карло",
-   "pic": "Monte-Carlo Monaco view"
+   "pic": "Monte-Carlo Monaco view",
+   "credit": {
+    "by": "Photochrom Print Collection",
+    "lic": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Monte_Carlo_Casino,_Monaco_(Riviera)-LCCN2002707976.jpg",
+    "file": "File:Monte Carlo Casino, Monaco (Riviera)-LCCN2002707976.jpg"
+   }
   },
   {
    "id": "mc-78",
