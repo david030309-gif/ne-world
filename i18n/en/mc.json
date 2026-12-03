@@ -454,22 +454,6 @@
   "pl": "Start: Port of Monaco",
   "src": "Ралли Монте-Карло 2027 откроет сезон WRC"
  },
- "mc-19": {
-  "t": "Where to make useful contacts in Monaco",
-  "p": [
-   "Several organisers run business networking events in Monaco. Here are the most notable.",
-   "The International University of Monaco holds company presentations, workshops and meetings with professionals for students and alumni. The highlight of the year is Career Week: in spring 2026 it drew around 80 companies and more than a thousand students and alumni.",
-   "The Monaco Boost incubator, together with Junior Chamber International Monaco and the Monaco Economic Board, organises afterworks for young entrepreneurs, the Principality's government reports. Monaco Women Network brings together professional women at networking happy hours, for example at Le Neptune on Larvotto beach.",
-   "Once a year the Grimaldi Forum hosts the «Monaco pour l'Emploi» forum; in 2026 it was held on 6 February. Entry is free, but it is best to register in advance at monacopourlemploi.com. Other meetups are listed on Eventbrite and Meetup."
-  ],
-  "b": [
-   "IUM: Career Week and career events",
-   "Monaco Boost + JCI — afterworks for entrepreneurs",
-   "Monaco pour l'Emploi — once a year, free entry"
-  ],
-  "pl": "Grimaldi Forum / IUM",
-  "src": "Где заводить полезные знакомства в Монако"
- },
  "mc-17": {
   "t": "New Year's Eve at Jimmy'z: the big night in Monte-Carlo",
   "p": [
@@ -486,21 +470,6 @@
   "w": "31 December",
   "pl": "Jimmy'z, Sporting Monte-Carlo",
   "src": "Новый год в Jimmy'z: главная ночь в Монте-Карло"
- },
- "mc-13": {
-  "t": "Nice police carry out a major check on the Promenade des Anglais",
-  "p": [
-   "On the evening of 26 November, from 21:00 to 23:00, a large-scale driver check took place at the western entrance to the Promenade des Anglais. About forty municipal and national police officers took part, Nice Mag reports.",
-   "In total, 56 vehicles were stopped. 23 drivers were going faster than the 50 km/h limit, and 23 other offences were found, including two relating to driving licences and five to insurance. One of the speeding drivers had children in the back without a booster seat, and several people were holding a phone in their hand.",
-   "As Commissioner Aurélien Froger, head of the department’s public security service, explained, everyone was checked: cars, motorcycles and scooters. Accidents happen regularly on the Promenade, and the police want to remind people of the basic rules."
-  ],
-  "b": [
-   "56 vehicles checked, 23 speeding offences",
-   "The limit on the Promenade is 50 km/h",
-   "Cars, motorcycles and scooters were checked"
-  ],
-  "pl": "Promenade des Anglais",
-  "src": "Полиция Ниццы устроила большую проверку на Английской набережной"
  },
  "mc-4": {
   "t": "From 1 December Monaco pays more towards e-bikes",
@@ -563,37 +532,6 @@
   ],
   "pl": "Monaco, various venues",
   "src": "Фестиваль Résonance: восемь бесплатных концертов в Монако"
- },
- "mc-7": {
-  "t": "Larvotto: night roadworks change access to car parks",
-  "p": [
-   "Avenue Princesse Grace near Larvotto is being resurfaced, and access to the car parks has been changed while the work goes on. The work runs for six nights from 20:00 to 6:00, from 23 November until the morning of 2 December, HelloMonaco reports, citing the Urban Development Department.",
-   "The arrangements change every night. On Monday 30 November, the section from the Sea Club to the Sporting roundabout is closed: the Sporting and Monte-Carlo Bay car parks can only be reached from the Roquebrune side, Testimonio I also from there and only from 20:00 to 22:00. Bahia, Le Roccabella and Méridien are closed.",
-   "On 1 December the section from the Sporting roundabout to Boulevard du Larvotto will be closed, with access for local residents only. Le Roccabella, Méridien, Testimonio I and Larvotto will only be reachable from the Larvotto side, Sources via Boulevard du Larvotto, and Sporting and Monte-Carlo Bay will be closed."
-  ],
-  "b": [
-   "Remaining nights of work: 30 November and 1 December",
-   "Restrictions from 20:00 to 6:00",
-   "1 December: access for local residents only"
-  ],
-  "pl": "Larvotto",
-  "src": "Ларвотто: из-за ночного ремонта дороги меняется доступ к парковкам"
- },
- "mc-14": {
-  "t": "The Nice–Paris night train will not get new sleeper cars",
-  "p": [
-   "There will be no new sleeper cars for the Paris–Nice and Paris–Briançon night trains. On 19 November the French transport ministry announced that the tender launched in February 2025 is being closed without buying new carriages.",
-   "None of the bids promised quick delivery at a reasonable price. Instead, SNCF will completely rebuild 180 old Corail carriages that have been running since 1975: only the body shell will remain. The refurbished carriages will enter service in stages from 2032.",
-   "On the other hand, the state will lease 27 new locomotives that can run on both electricity and diesel. They will arrive in 2030 and should make the trains more reliable. Associations fear that new night routes from Nice, to Bordeaux and Strasbourg, will now be postponed, France 3 and MisterTravel report.",
-   "Nothing changes for passengers for now. The Nice–Paris train continues to run with the current carriages."
-  ],
-  "b": [
-   "The Nice–Paris night train keeps its old carriages",
-   "Refurbished Corail carriages from 2032",
-   "New locomotives from 2030"
-  ],
-  "pl": "Nice-Ville station",
-  "src": "Ночной поезд Ницца — Париж не получит новых спальных вагонов"
  },
  "mc-58": {
   "t": "Bugatti bronze elephant fetches €87,000 at Monaco's first auction of confiscated property",
@@ -928,5 +866,66 @@
   ],
   "pl": "Rainier III breakwater",
   "src": "Из-под дамбы Ренье III в порту Монако подняли три тонны мусора и до 100 км лески"
+ },
+ "mc-78": {
+  "t": "EuroLeague could return to Monaco: Israel's Hapoel wants to play home games at the Salle Gaston Médecin",
+  "p": [
+   "Hapoel IBI Tel Aviv has asked for permission to play its EuroLeague home games in Monaco, at the Salle Gaston Médecin in the Stade Louis II. The team currently hosts opponents in Sofia: it cannot play at home in Tel Aviv for now, and it is unclear when that will change.",
+   "Club owner Ofer Yannay proposed Monaco himself. On the Shot podcast he explained the choice by pointing to the local business community and to genuinely passionate basketball fans. According to BeBasket, the Israeli government has already approved the move, and the decision now rests with the principality's authorities.",
+   "For Monaco, it is a chance to see top-level European men's basketball again after the Roca Team's EuroLeague story came to an abrupt end. The club hopes to play its first game in the principality before the end of 2026."
+  ],
+  "b": [
+   "The candidates for the first games in Monaco are Paris on 12 January and Dubai on 25 March.",
+   "The visitors include former Monaco players: Terry Tarpey at Paris, and Elie Okobo and Jaron Blossomgame at Dubai.",
+   "All three left the Roca Team last summer."
+  ],
+  "pl": "Salle Gaston Médecin, Stade Louis II",
+  "src": "Евролига может вернуться в Монако: израильский «Хапоэль» хочет играть домашние матчи в зале Гастона Медсена"
+ },
+ "mc-79": {
+  "t": "Michael Caine has died. What tied him to Monaco and the Riviera",
+  "p": [
+   "Sir Michael Caine died on 1 December at his home in London, aged 93. Over seven decades he appeared in around 160 films and won two Oscars, for \"Hannah and Her Sisters\" and \"The Cider House Rules\".",
+   "His name is linked to Monaco through the legendary Maona club at the Monte-Carlo Beach, which opened in 1962. When SBM revived it in 2023, Caine was named among the stars who had been there, alongside Jerry Lewis, Josephine Baker, Omar Sharif and Yves Montand.",
+   "In \"The Actors\" (2003) he played an ageing action star, in a story set in Monaco. And the comedy \"Dirty Rotten Scoundrels\" (1988), with Steve Martin, was shot in Beaulieu, Antibes, Saint-Jean-Cap-Ferrat and Nice."
+  ],
+  "b": [
+   "Caine was 93.",
+   "The Maona club at the Monte-Carlo Beach opened in 1962 and returned in 2023.",
+   "\"Dirty Rotten Scoundrels\" was shot in Beaulieu and on Cap Ferrat."
+  ],
+  "pl": "Monte-Carlo Beach",
+  "src": "Умер Майкл Кейн. Что связывало его с Монако и Лазурным берегом"
+ },
+ "mc-80": {
+  "t": "Monaco business signs an agreement with Cambodia and eyes Vietnam",
+  "p": [
+   "The Monaco Economic Board, the principality's main business chamber, came back from a tour of Southeast Asia with a memorandum in hand. On 14–16 November its director Guillaume Rose and deputy Justin Hyman were in Phnom Penh for the sixth meeting of French-speaking entrepreneurs: almost 3,000 participants from 42 countries, the first time it was held in the region.",
+   "There the chamber signed an agreement with the Council for the Development of Cambodia, the state investment agency. The document sets a framework for trade and joint projects. In the summer the chamber joined the Alliance of French-speaking Employers, and this is its first major trip as a member.",
+   "Hyman then travelled with twenty business representatives to Ho Chi Minh City: the French consulate, the company QIMA, and the Gemalink container terminal in Cai Mep, a joint venture with CMA CGM. The chamber is considering making Ho Chi Minh City the base for a large Monaco business mission to Vietnam in 2028."
+  ],
+  "b": [
+   "The memorandum with the Council for the Development of Cambodia was signed in November.",
+   "The next forum of French-speaking entrepreneurs will be in Mauritius in September 2027.",
+   "A business mission to Vietnam is planned for 2028."
+  ],
+  "pl": "Fontvieille",
+  "src": "Бизнес Монако подписал соглашение с Камбоджей и присматривается к Вьетнаму"
+ },
+ "mc-81": {
+  "t": "Magritte in Monaco: in summer 2027 the Grimaldi Forum will show more than a hundred works, and tickets are half price for now",
+  "p": [
+   "The Grimaldi Forum has announced its main summer exhibition for 2027: \"Magritte. Cut. Paste.\" From 3 July to 12 September, the Salle Ravel will show more than a hundred works by the Belgian surrealist.",
+   "The theme is unusual: how collage influenced the way René Magritte conceived his paintings. So visitors will see not only famous canvases but the artist's very way of thinking, cutting up and pasting together images.",
+   "Tickets are already on sale. Until 30 June 2027 they cost €9 instead of the usual €18. They can be bought on the Grimaldi Forum website or by phone on +377 99 99 30 00, Tuesday to Saturday from 12:00 to 19:00."
+  ],
+  "b": [
+   "3 July – 12 September 2027, Salle Ravel.",
+   "More than 100 works by Magritte.",
+   "Until 30 June a ticket costs €9 instead of €18."
+  ],
+  "w": "3 July – 12 September 2027",
+  "pl": "Grimaldi Forum",
+  "src": "Магритт в Монако: летом 2027-го Grimaldi Forum покажет больше ста работ, билеты пока за полцены"
  }
 }
