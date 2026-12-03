@@ -19,7 +19,7 @@
     "Налог на вывоз мусора остаётся на сниженном уровне этого года",
     "Tous pour Nice воздержалась, левые и экологи голосовали против"
    ],
-   "img": null,
+   "img": "img/mc/mc-86.jpg",
    "src": {
     "name": "France 3 Provence-Alpes-Côte d'Azur",
     "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/metropole-de-nice-le-budget-2027-d-eric-ciotti-adopte-sans-hausse-d-impots-l-opposition-denonce-des-mesurettes-3460427.html"
@@ -35,7 +35,13 @@
     7.262
    ],
    "place": "Ницца",
-   "pic": "Ницца"
+   "pic": "Ницца",
+   "credit": {
+    "by": "Moody Dreiza (Moody751 at English Wikipedia)",
+    "lic": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Port_Of_Nice,_C%C3%B4te_d%27Azur.jpg",
+    "file": "File:Port Of Nice, Côte d'Azur.jpg"
+   }
   },
   {
    "id": "mc-85",
