@@ -534,5 +534,21 @@
   ],
   "pl": "Supreme Court, Jerusalem",
   "src": "БАГАЦ отменил запрет правительства на рекламу и подписку на «Гаарец»"
+ },
+ "il-37": {
+  "t": "Nvidia data centres could eat up to 20% of Israel's electricity",
+  "p": [
+   "According to Globes, Nvidia's deliveries for the AI centres being built in Israel are forcing the authorities to speed up the expansion of the power grid. Estimates put the load from 200,000 processors at around 400 MW.",
+   "Demand is rising even without them, driven by electric cars, population and the economy. A government decision provides for 13 new gas-fired power stations by 2040; six have secured financing, and the first, Kesem, will start supplying power in 2029. Some of the projects have not yet signed gas supply contracts.",
+   "Israel's market is closed and prices are uniform, so grid costs and availability payments to power stations are shared between data centres and households. Government officials and the organisation Lobby 99 fear the gas will last less than the 20 years estimated by the Dayan Commission.",
+   "The paper also points to the upsides. Data centres are seen as a strategic asset, including for the Defence Ministry, which will not have to move its data abroad."
+  ],
+  "b": [
+   "Centres with 200,000 processors will need around 400 MW, half the capacity of a typical power station.",
+   "In the future, data centres could account for up to 20% of all electricity consumption in Israel.",
+   "By 2040 summer peak demand will almost double, and the government plans 13 new gas-fired power stations.",
+   "There is no separate tariff for data centres, so grid costs will fall on both them and households."
+  ],
+  "src": "Дата-центры Nvidia могут съесть до 20% электричества Израиля"
  }
 }

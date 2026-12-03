@@ -534,5 +534,21 @@
   ],
   "pl": "Oberster Gerichtshof, Jerusalem",
   "src": "БАГАЦ отменил запрет правительства на рекламу и подписку на «Гаарец»"
+ },
+ "il-37": {
+  "t": "Nvidia-Rechenzentren könnten bis zu 20 % des israelischen Stroms verbrauchen",
+  "p": [
+   "Laut Globes zwingen die Nvidia-Lieferungen für die in Israel entstehenden KI-Zentren die Behörden, den Ausbau des Stromnetzes zu beschleunigen. Schätzungen zufolge erzeugen 200 000 Prozessoren eine Last von rund 400 MW.",
+   "Die Nachfrage steigt auch ohne sie – wegen Elektroautos, Bevölkerungswachstum und Wirtschaft. Ein Regierungsbeschluss sieht bis 2040 13 neue Gaskraftwerke vor; bei sechs ist die Finanzierung gesichert, das erste, Kesem, soll 2029 Strom liefern. Einige Projekte haben noch keine Gaslieferverträge unterzeichnet.",
+   "Der israelische Markt ist abgeschottet, die Preise sind einheitlich, daher teilen sich Rechenzentren und Haushalte die Netzkosten und die Bereitschaftszahlungen an Kraftwerke. Regierungsbeamte und die Organisation Lobby 99 befürchten, dass das Gas weniger lange reicht als die von der Dayan-Kommission geschätzten 20 Jahre.",
+   "Die Zeitung nennt auch Vorteile. Rechenzentren gelten als strategisches Gut, auch für das Verteidigungsministerium, das seine Daten nicht ins Ausland auslagern muss."
+  ],
+  "b": [
+   "Zentren mit 200 000 Prozessoren benötigen rund 400 MW, die Hälfte der Leistung eines gewöhnlichen Kraftwerks.",
+   "Künftig könnten Rechenzentren bis zu 20 % des gesamten Stromverbrauchs in Israel ausmachen.",
+   "Bis 2040 wird sich die Spitzennachfrage im Sommer fast verdoppeln, die Regierung plant 13 neue Gaskraftwerke.",
+   "Einen eigenen Tarif für Rechenzentren gibt es nicht, die Netzkosten tragen sie und die Haushalte gemeinsam."
+  ],
+  "src": "Дата-центры Nvidia могут съесть до 20% электричества Израиля"
  }
 }

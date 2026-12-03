@@ -534,5 +534,21 @@
   ],
   "pl": "Cour suprême, Jérusalem",
   "src": "БАГАЦ отменил запрет правительства на рекламу и подписку на «Гаарец»"
+ },
+ "il-37": {
+  "t": "Les centres de données de Nvidia pourraient consommer jusqu'à 20 % de l'électricité d'Israël",
+  "p": [
+   "Selon Globes, les livraisons de Nvidia pour les centres d'IA en construction en Israël obligent les autorités à accélérer l'extension du réseau électrique. D'après les estimations, 200 000 processeurs représenteront une charge d'environ 400 MW.",
+   "La demande augmente déjà sans cela, portée par les voitures électriques, la démographie et l'économie. Une décision du gouvernement prévoit 13 nouvelles centrales à gaz d'ici 2040 ; six ont bouclé leur financement, et la première, Kesem, commencera à fournir du courant en 2029. Certains projets n'ont pas encore signé de contrats d'approvisionnement en gaz.",
+   "Le marché israélien est fermé et les prix sont uniformes : les coûts du réseau et les paiements de disponibilité aux centrales sont donc partagés entre les centres de données et les ménages. Des responsables gouvernementaux et l'organisation Lobby 99 craignent que le gaz dure moins longtemps que les 20 ans estimés par la commission Dayan.",
+   "Le journal souligne aussi les avantages. Les centres de données sont considérés comme un atout stratégique, notamment pour le ministère de la Défense, qui n'aura pas à transférer ses données à l'étranger."
+  ],
+  "b": [
+   "Des centres de 200 000 processeurs nécessiteront environ 400 MW, soit la moitié de la puissance d'une centrale ordinaire.",
+   "À l'avenir, les centres de données pourraient représenter jusqu'à 20 % de la consommation totale d'électricité en Israël.",
+   "D'ici 2040, le pic de demande estival va presque doubler, et le gouvernement prévoit 13 nouvelles centrales à gaz.",
+   "Il n'existe pas de tarif distinct pour les centres de données : les coûts du réseau pèseront à la fois sur eux et sur les ménages."
+  ],
+  "src": "Дата-центры Nvidia могут съесть до 20% электричества Израиля"
  }
 }
