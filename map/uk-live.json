@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:32:56.655Z",
+ "updated": "2026-12-03T10:14:19.136Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 6,
+  "total": 5,
   "items": [
-   {
-    "id": "elizabeth",
-    "name": "Elizabeth",
-    "bg": "#6950A1",
-    "fg": "#fff",
-    "mode": "elizabeth-line",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "проблема с путями",
-    "text": "Не ходит на части линии, проблема с путями",
-    "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield and MINOR DELAYS between Heathrow Terminals 2&3 and Heathrow Terminal 5. Tickets are being accepted on London Underground. GOOD SERVICE on the rest of the line."
-   },
    {
     "id": "piccadilly",
     "name": "Piccadilly",
@@ -32,31 +20,31 @@
     "status": "Не ходит на части линии",
     "cause": "проблема с путями",
     "text": "Не ходит на части линии, проблема с путями",
-    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS Between Acton Town and Rayners Lane/Heathrow Airport and MINOR DELAYS on the rest of the line due to an earlier points failure at Cockfosters. Tickets are being accepted on London Buses, Elizabeth line and South Western Railway services."
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by significant leaf fall. Please use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane/Heathrow Terminals due to an earlier points failure at Cockfosters. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "windrush",
-    "name": "Windrush",
-    "bg": "#DC241F",
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
     "fg": "#fff",
-    "mode": "overground",
-    "severity": 3,
-    "status": "Не ходит на части линии",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "elizabeth",
+    "name": "Elizabeth",
+    "bg": "#6950A1",
+    "fg": "#fff",
+    "mode": "elizabeth-line",
+    "severity": 9,
+    "status": "Небольшие задержки",
     "cause": "проблема с путями",
-    "text": "Не ходит на части линии, проблема с путями",
-    "reason": "Windrush Line: No service between Clapham Junction and Wandsworth Road while we fix a points failure in the Clapham area. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "suffragette",
-    "name": "Suffragette",
-    "bg": "#18A95D",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "плановые работы",
-    "text": "Сильные задержки, плановые работы",
-    "reason": "Suffragette Line: Severe delays following a late finish of engineering work. London Underground are accepting tickets via any reasonable route."
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Minor delays between Whitechapel and Shenfield due to earlier track fault at Stratford. Tickets are being accepted on London Underground. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "jubilee",
@@ -80,23 +68,23 @@
     "status": "Небольшие задержки",
     "cause": "проблема с путями",
     "text": "Небольшие задержки, проблема с путями",
-    "reason": "Northern Line: Minor delays between Camden Town and Kennington via Charing Cross while we fix a points failure at Kennington. GOOD SERVICE on the rest of the line."
+    "reason": "Northern Line: Minor delays between Camden Town and Kennington via Charing Cross duet to a points failure at Kennington. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 6,
+  "total": 13,
   "items": [
    {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
+    "badge": "A12",
+    "title": "Blackwall Tunnel Northern Approach (Tower Hamlets)",
+    "text": "Авария",
+    "severity": "Serious",
+    "rank": 5,
     "ll": [
-     -0.098252,
-     51.593518
+     -0.009845,
+     51.51764
     ]
    },
    {
@@ -111,6 +99,17 @@
     ]
    },
    {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.098252,
+     51.593518
+    ]
+   },
+   {
     "badge": "A40",
     "title": "Westway (Westminster)",
     "text": "Дорожные работы, сужение полос",
@@ -119,6 +118,17 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.15332,
+     51.504823
     ]
    },
    {
@@ -131,37 +141,15 @@
      -0.068175,
      51.605584
     ]
-   },
-   {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
-    ]
-   },
-   {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
-    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 43,
+  "total": 26,
   "severe": 0,
-  "warnings": 3,
-  "alerts": 40,
+  "warnings": 2,
+  "alerts": 24,
   "items": [
    {
     "level": 2,
@@ -186,17 +174,6 @@
     ]
    },
    {
-    "level": 2,
-    "label": "Наводнение ожидается",
-    "area": "River Harbourne at Crowdy Mill, Beenleigh, Bow and Tuckenhay",
-    "county": "Devon",
-    "river": "River Harbourne",
-    "ll": [
-     -3.68329,
-     50.39606
-    ]
-   },
-   {
     "level": 3,
     "label": "Может подняться вода",
     "area": "Upper Bristol Avon area",
@@ -210,45 +187,12 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "Lower River Soar in Leicestershire",
-    "county": "Derbyshire, Leicestershire, Nottinghamshire",
-    "river": "River Soar",
-    "ll": [
-     -1.21257,
-     52.79207
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "Upper Stour and tributaries",
     "county": "Dorset Council, Somerset, Wiltshire",
     "river": "River Stour, River Lodden, River Shreen",
     "ll": [
      -2.33431,
      50.93909
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Axe area",
-    "county": "Devon, Dorset Council, Somerset",
-    "river": "River Coly, River Yarty, Umborne Brook",
-    "ll": [
-     -3.01594,
-     50.78851
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Otter and Sid, and Exmouth area",
-    "county": "Devon, Somerset",
-    "river": "River Otter, River Sid",
-    "ll": [
-     -3.18402,
-     50.82516
     ]
    },
    {
@@ -287,28 +231,6 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "River Teign area",
-    "county": "Devon, Torbay",
-    "river": "River Teign, River Bovey, River Lemon, River Kenn",
-    "ll": [
-     -3.68379,
-     50.61404
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Chew catchment",
-    "county": "Bath and North East Somerset, North Somerset, Somerset",
-    "river": "River Chew, Chew Stoke Stream, Winford Brook",
-    "ll": [
-     -2.59745,
-     51.34459
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "Middle Stour and tributaries",
     "county": "Dorset Council",
     "river": "River Stour, River Lodden",
@@ -337,17 +259,6 @@
     "ll": [
      -2.82658,
      51.19369
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Western Rother",
-    "county": "Hampshire, West Sussex",
-    "river": "Western Rother",
-    "ll": [
-     -0.72489,
-     50.98655
     ]
    },
    {
@@ -386,17 +297,6 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "River Lynher",
-    "county": "Cornwall",
-    "river": "River Lynher",
-    "ll": [
-     -4.37839,
-     50.50719
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "Mid Bristol Avon area",
     "county": "Bath and North East Somerset, Wiltshire",
     "river": "Bristol River Avon",
@@ -414,17 +314,6 @@
     "ll": [
      -1.5665,
      51.73606
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Adur East Branch",
-    "county": "East Sussex, West Sussex",
-    "river": "Adur",
-    "ll": [
-     -0.21887,
-     50.96028
     ]
    },
    {
@@ -485,17 +374,6 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "River Dart area",
-    "county": "Devon, Torbay",
-    "river": "River Dart",
-    "ll": [
-     -3.80442,
-     50.50858
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "West Cornwall Rivers",
     "county": "Cornwall",
     "river": "River Hayle, Perrancoombe Stream, Bolingey Stream, Portreath Stream, Newlyn Coombe River",
@@ -513,50 +391,6 @@
     "ll": [
      -3.81669,
      50.36763
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Anker and River Sence",
-    "county": "Leicestershire, Staffordshire, Warwickshire",
-    "river": "River Anker, River Sence",
-    "ll": [
-     -1.50643,
-     52.59672
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Cole, Dorcan Brook and South Marston Brook",
-    "county": "Oxfordshire, Swindon",
-    "river": "River Cole",
-    "ll": [
-     -1.69256,
-     51.6096
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Somerset Frome area",
-    "county": "Bath and North East Somerset, Somerset, Wiltshire",
-    "river": "Somerset Frome, River Mells, Whatley Brook, Nunney Brook",
-    "ll": [
-     -2.3479,
-     51.24009
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Yealm",
-    "county": "Devon, Plymouth",
-    "river": "River Yealm",
-    "ll": [
-     -3.973,
-     50.38712
     ]
    },
    {
@@ -595,12 +429,12 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "Ravensbourne area in the London Boroughs of Lewisham, Bromley, Greenwich and Croydon",
-    "county": "Bromley, Croydon, Greater London, Greenwich, Lewisham",
-    "river": "River Ravensbourne",
+    "area": "Barnstaple, Braunton, Ilfracombe and Combe Martin area",
+    "county": "Devon",
+    "river": "River Caen, Bradiford Water, River Yeo",
     "ll": [
-     -0.00096,
-     51.42031
+     -4.00927,
+     51.10529
     ]
    }
   ]
