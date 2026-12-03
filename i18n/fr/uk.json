@@ -523,19 +523,6 @@
   ],
   "src": "На Eurotunnel будут сдавать отпечатки пальцев, не выходя из машины"
  },
- "uk-179": {
-  "t": "Alerte sur une base aérienne britannique abritant des militaires américains en raison d'un drone présumé",
-  "p": [
-   "Le personnel de la base de Lakenheath a reçu l'ordre de se mettre à l'abri. L'US Air Force a confirmé avoir réagi à une activité suspecte de drone. Il n'y a ni blessés ni dégâts.",
-   "Le député local Nick Timothy a indiqué que l'incident était clos et qu'il n'y avait aucune menace pour les habitants. On ignore encore qui a lancé le drone."
-  ],
-  "b": [
-   "Le personnel de la base de Lakenheath a reçu l'ordre de se mettre à l'abri",
-   "L'US Air Force a confirmé avoir réagi à une activité suspecte de drone",
-   "Il n'y a ni blessés ni dégâts"
-  ],
-  "src": "На британской авиабазе с американскими военными объявили тревогу из-за предполагаемого беспилотника"
- },
  "uk-220": {
   "t": "Le Royaume-Uni veut interdire la revente de billets avec majoration",
   "p": [
@@ -594,5 +581,20 @@
    "TfL assure que la semaine sera plus courte sans perte de salaire."
   ],
   "src": "В Лондоне ждут ещё две забастовки машинистов метро перед Рождеством"
+ },
+ "uk-227": {
+  "t": "Les visas britanniques pour les jeunes Européens seront attribués par tirage au sort",
+  "p": [
+   "Selon le Guardian, en vertu du nouvel accord entre le Royaume-Uni et l'UE conclu par Andrew Burnham à Bruxelles en novembre, le plafond global sera de 100 000 visas par an. Il sera réparti entre les pays de l'UE en fonction de leur population, et chaque pays organisera sa propre loterie parmi les candidats.",
+   "Selon le gouvernement, le dispositif permettra de vivre jusqu'à trois ans dans l'autre pays, d'y travailler, d'étudier, d'être au pair, de faire du bénévolat ou de voyager. Il faut avoir entre 18 et 31 ans le jour où le visa prend effet. Le dispositif n'ouvre pas droit aux prestations sociales ni à faire venir des personnes à charge, et les Européens paieront la surtaxe santé IHS avec une réduction de 25 %.",
+   "Les premiers participants partiront au plus tard en janvier 2030 : pour la famille et les amis en Europe, c'est donc encore une perspective lointaine.",
+   "Pour l'instant, il s'agit d'un accord et non d'un visa ouvert : impossible de postuler dès maintenant."
+  ],
+  "b": [
+   "Il faut avoir entre 18 et 31 ans le jour où le visa prend effet.",
+   "Le dispositif n'ouvre pas droit aux prestations sociales ni à faire venir des personnes à charge, et les Européens paieront la surtaxe santé IHS avec une réduction de 25 %.",
+   "Pour l'instant, il s'agit d'un accord et non d'un visa ouvert : impossible de postuler dès maintenant."
+  ],
+  "src": "Визы для молодых европейцев в Британию будут разыгрывать по жребию"
  }
 }

@@ -523,19 +523,6 @@
   ],
   "src": "На Eurotunnel будут сдавать отпечатки пальцев, не выходя из машины"
  },
- "uk-179": {
-  "t": "Alarm auf britischem Luftwaffenstützpunkt mit US-Militär wegen mutmasslicher Drohne",
-  "p": [
-   "Das Personal des Stützpunkts Lakenheath wurde angewiesen, Schutz zu suchen. Die US Air Force bestätigte, auf verdächtige Drohnenaktivität reagiert zu haben. Es gab weder Verletzte noch Schäden.",
-   "Der örtliche Abgeordnete Nick Timothy erklärte, der Vorfall sei beendet und es bestehe keine Gefahr für die Anwohner. Wer die Drohne gestartet hat, ist noch unbekannt."
-  ],
-  "b": [
-   "Das Personal des Stützpunkts Lakenheath wurde angewiesen, Schutz zu suchen",
-   "Die US Air Force bestätigte, auf verdächtige Drohnenaktivität reagiert zu haben",
-   "Es gab weder Verletzte noch Schäden"
-  ],
-  "src": "На британской авиабазе с американскими военными объявили тревогу из-за предполагаемого беспилотника"
- },
  "uk-220": {
   "t": "Grossbritannien will Weiterverkauf von Tickets mit Aufschlag verbieten",
   "p": [
@@ -594,5 +581,20 @@
    "TfL versichert, die Woche werde ohne Lohneinbusse kürzer."
   ],
   "src": "В Лондоне ждут ещё две забастовки машинистов метро перед Рождеством"
+ },
+ "uk-227": {
+  "t": "Visa für junge Europäer in Grossbritannien werden per Los vergeben",
+  "p": [
+   "Wie der Guardian schreibt, liegt die Gesamtobergrenze nach der neuen Vereinbarung zwischen Grossbritannien und der EU, die Andrew Burnham im November in Brüssel abgeschlossen hat, bei 100 000 Visa pro Jahr. Sie wird nach Bevölkerungszahl auf die EU-Staaten verteilt, und jedes Land führt unter den Interessierten eine eigene Lotterie durch.",
+   "Nach Angaben der Regierung können Teilnehmende bis zu drei Jahre im anderen Land leben, arbeiten, studieren, als Au-pair tätig sein, Freiwilligenarbeit leisten oder reisen. Das Alter muss am Tag des Visumsbeginns zwischen 18 und 31 Jahren liegen. Anspruch auf Sozialleistungen und das Recht, Angehörige mitzubringen, gibt es nicht; für Europäer ist der Gesundheitszuschlag IHS mit 25% Rabatt vorgesehen.",
+   "Die ersten Teilnehmenden reisen spätestens im Januar 2030 aus, für Familie und Freunde in Europa ist das also noch eine ferne Aussicht.",
+   "Vorerst ist das eine Vereinbarung und kein geöffnetes Visum: Bewerben kann man sich noch nicht."
+  ],
+  "b": [
+   "Das Alter muss am Tag des Visumsbeginns zwischen 18 und 31 Jahren liegen.",
+   "Anspruch auf Sozialleistungen und das Recht, Angehörige mitzubringen, gibt es nicht; für Europäer ist der Gesundheitszuschlag IHS mit 25% Rabatt vorgesehen.",
+   "Vorerst ist das eine Vereinbarung und kein geöffnetes Visum: Bewerben kann man sich noch nicht."
+  ],
+  "src": "Визы для молодых европейцев в Британию будут разыгрывать по жребию"
  }
 }

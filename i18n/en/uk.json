@@ -523,19 +523,6 @@
   ],
   "src": "На Eurotunnel будут сдавать отпечатки пальцев, не выходя из машины"
  },
- "uk-179": {
-  "t": "Alert at British airbase with US forces over suspected drone",
-  "p": [
-   "Personnel at RAF Lakenheath were ordered to shelter. The US Air Force confirmed it had responded to suspicious drone activity. No one was hurt and nothing was damaged.",
-   "Local MP Nick Timothy said the incident was over and there was no threat to residents. It is not yet known who launched the drone."
-  ],
-  "b": [
-   "Personnel at RAF Lakenheath were ordered to shelter",
-   "The US Air Force confirmed it had responded to suspicious drone activity",
-   "No one was hurt and nothing was damaged"
-  ],
-  "src": "На британской авиабазе с американскими военными объявили тревогу из-за предполагаемого беспилотника"
- },
  "uk-220": {
   "t": "Britain moves to ban ticket resale at a mark-up",
   "p": [
@@ -594,5 +581,20 @@
    "TfL insists the week will be shorter with no loss of pay."
   ],
   "src": "В Лондоне ждут ещё две забастовки машинистов метро перед Рождеством"
+ },
+ "uk-227": {
+  "t": "UK visas for young Europeans will be allocated by lottery",
+  "p": [
+   "According to the Guardian, under the new UK–EU agreement that Andrew Burnham concluded in Brussels in November, the overall cap will be 100,000 visas a year. It will be split among EU countries by population, and each country will hold its own lottery among applicants.",
+   "According to the government, the scheme will let people live in the other country for up to three years, and work, study, be an au pair, volunteer or travel. Applicants must be aged 18 to 31 on the day the visa starts. The scheme gives no access to benefits and no right to bring dependants, while Europeans will pay the IHS health surcharge at a 25% discount.",
+   "The first participants will travel no later than January 2030, so for family and friends in Europe this is still a distant prospect.",
+   "For now this is an agreement, not an open visa: you cannot apply yet."
+  ],
+  "b": [
+   "Applicants must be aged 18 to 31 on the day the visa starts.",
+   "The scheme gives no access to benefits and no right to bring dependants, while Europeans will pay the IHS health surcharge at a 25% discount.",
+   "For now this is an agreement, not an open visa: you cannot apply yet."
+  ],
+  "src": "Визы для молодых европейцев в Британию будут разыгрывать по жребию"
  }
 }
