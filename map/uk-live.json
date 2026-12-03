@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:11:09.483Z",
+ "updated": "2026-12-03T07:32:56.655Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 1,
+  "total": 6,
   "items": [
    {
     "id": "elizabeth",
@@ -20,7 +20,67 @@
     "status": "Не ходит на части линии",
     "cause": "проблема с путями",
     "text": "Не ходит на части линии, проблема с путями",
-    "reason": "No service between Whitechapel and Shenfield while we fix a track fault at Stratford. GOOD SERVICE on the rest of the line."
+    "reason": "No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield and MINOR DELAYS between Heathrow Terminals 2&3 and Heathrow Terminal 5. Tickets are being accepted on London Underground. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS Between Acton Town and Rayners Lane/Heathrow Airport and MINOR DELAYS on the rest of the line due to an earlier points failure at Cockfosters. Tickets are being accepted on London Buses, Elizabeth line and South Western Railway services."
+   },
+   {
+    "id": "windrush",
+    "name": "Windrush",
+    "bg": "#DC241F",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Windrush Line: No service between Clapham Junction and Wandsworth Road while we fix a points failure in the Clapham area. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "suffragette",
+    "name": "Suffragette",
+    "bg": "#18A95D",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "плановые работы",
+    "text": "Сильные задержки, плановые работы",
+    "reason": "Suffragette Line: Severe delays following a late finish of engineering work. London Underground are accepting tickets via any reasonable route."
+   },
+   {
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Jubilee Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "northern",
+    "name": "Northern",
+    "bg": "#000000",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Northern Line: Minor delays between Camden Town and Kennington via Charing Cross while we fix a points failure at Kennington. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -62,6 +122,17 @@
     ]
    },
    {
+    "badge": "A1010",
+    "title": "High Road (Enfield,Haringey)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.068175,
+     51.605584
+    ]
+   },
+   {
     "badge": "A118",
     "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
@@ -81,17 +152,6 @@
     "ll": [
      -0.214323,
      51.465613
-    ]
-   },
-   {
-    "badge": "A1010",
-    "title": "High Road (Enfield,Haringey)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.068175,
-     51.605584
     ]
    }
   ]
