@@ -550,5 +550,19 @@
    "Il n'existe pas de tarif distinct pour les centres de données : les coûts du réseau pèseront à la fois sur eux et sur les ménages."
   ],
   "src": "Дата-центры Nvidia могут съесть до 20% электричества Израиля"
+ },
+ "il-38": {
+  "t": "En Israël, le salaire moyen a augmenté de 4,9 % en octobre, à 14 197 shekels",
+  "p": [
+   "Selon le Bureau central des statistiques, le salaire mensuel moyen des salariés s'est établi à 14 197 shekels en octobre 2026. C'est 4,9 % de plus qu'en octobre 2025.",
+   "L'inflation annuelle était de 1,1 % en octobre, si bien que la hausse des salaires la dépasse nettement. Le nombre d'emplois salariés a atteint 4,16 millions.",
+   "Globes attribue cette tendance à un marché du travail tendu. Avec un chômage bas, les employeurs sont contraints d'augmenter les salaires pour attirer du personnel."
+  ],
+  "b": [
+   "L'inflation sur la même période n'a été que de 1,1 %, les salaires réels augmentent donc.",
+   "On compte 4,16 millions d'emplois salariés, soit 1,6 % de plus qu'il y a un an.",
+   "À fin septembre 2026, le nombre de ces emplois avait progressé de 1,1 %."
+  ],
+  "src": "Средняя зарплата в Израиле в октябре выросла на 4,9%, до 14 197 шекелей"
  }
 }

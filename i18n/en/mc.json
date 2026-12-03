@@ -166,21 +166,6 @@
   "pl": "Frigo 16, Le 109",
   "src": "Acid Pauli играет в Ницце 4 декабря: REF Session во Frigo 16"
  },
- "mc-43": {
-  "t": "After-work jazz, soul and funk at Caves Bianchi on 9 and 10 December",
-  "p": [
-   "The Opéra de Nice invites you after work to Caves Bianchi — old cellars in the Old Town at 7 rue Raoul Bosio. On Wednesday, 9 December, and Thursday, 10 December, from 18:00 there will be jazz, soul and funk, with Valérie Orts and Cristina Greco singing with a band.",
-   "The format is live music in an intimate hall straight after the working day, a handy way to meet colleagues or friends. Seats must be booked in advance through the Opéra de Nice box office."
-  ],
-  "b": [
-   "Wed 9 and Thu 10 December, 18:00",
-   "Caves Bianchi, 7 rue Raoul Bosio",
-   "Booking through the Opéra de Nice"
-  ],
-  "w": "9–10 December",
-  "pl": "Caves Bianchi",
-  "src": "Афтерворк с джазом, соулом и фанком в Caves Bianchi 9 и 10 декабря"
- },
  "mc-42": {
   "t": "Grigory Sokolov plays Monaco on 17 December",
   "p": [
@@ -303,22 +288,6 @@
   ],
   "pl": "Esplanade des Pêcheurs",
   "src": "Эспланада Рыбаков: Монако по-прежнему должно 210 млн € застройщику"
- },
- "mc-28": {
-  "t": "Nice tram: from 29 November to 3 December, lines 2 and 3 run only as far as Magnan late in the evening",
-  "p": [
-   "Repairs to Nice's tram network are entering their final phase. From Sunday, 29 November, to Thursday, 3 December, late in the evening, after the last full services, lines 2 and 3 will terminate at Magnan.",
-   "During these hours the eastern part of the lines has no trams: six stops from Centre Universitaire Méditerranéen to Port Lympia. Replacement buses run between Magnan and the port roughly every 10 minutes.",
-   "Track maintenance has been under way since 25 October. In the previous two weeks of November the lines stopped at Jean Médecin in the evening, leaving only the three stations near the port without trams, Nice Mag reports.",
-   "The restrictions apply only late in the evening; during the day trams run as normal, including line B. If you are heading to the centre or the port in the evening, allow time for the change and check the timetable on the Lignes d'Azur website or on the station displays."
-  ],
-  "b": [
-   "When: 29 November – 3 December, late evening",
-   "In the evening lines 2 and 3 run only as far as Magnan",
-   "Bus between Magnan and Port Lympia roughly every 10 minutes"
-  ],
-  "pl": "Jean Médecin tram stop",
-  "src": "Трамвай в Ницце: с 29 ноября по 3 декабря поздно вечером линии 2 и 3 доходят только до Маньяна"
  },
  "mc-32": {
   "t": "Monaco car owners: vehicle registration must be renewed by 31 December",
@@ -486,52 +455,6 @@
   ],
   "pl": "Monaco",
   "src": "С 1 декабря Монако больше доплачивает за электровелосипеды"
- },
- "mc-31": {
-  "t": "Monaco will pay up to €20,000 to those who move from state housing to a smaller flat",
-  "p": [
-   "The Monaco government has expanded its state housing exchange programme, HelloMonaco reports. If a family moves to a flat with one room fewer, it still receives €10,000 towards the move, as before. Now each additional room freed up earns a further €5,000.",
-   "The programme was launched in 2023 for families swapping a four- or five-room flat for a smaller one: they kept their previous rent even if the new flat was more expensive. In the first year, 63 families moved this way.",
-   "Following talks with the National Council in June 2026, families without children who swap a three-room flat for a two-room one have been included in the programme for the first time.",
-   "The aim is to free up large flats for families who need them more. An exchange option by district can be found in your personal MonGuichet account."
-  ],
-  "b": [
-   "Two rooms fewer: €15,000; three rooms fewer: €20,000",
-   "New: moving from F3 to F2 for families without children",
-   "Exchange options on the MonGuichet portal"
-  ],
-  "pl": "Government of Monaco",
-  "src": "Монако доплатит до 20 000 € тем, кто переедет из госквартиры в меньшую"
- },
- "mc-5": {
-  "t": "Off the grey list, Monaco gathers its honorary consuls",
-  "p": [
-   "A few weeks after leaving the FATF grey list, Monaco brought together its honorary consuls. The meeting took place on 20 November, after National Day, Monaco Life reports. The Principality has 135 active consulates in 88 countries.",
-   "The FATF removed Monaco from the list at its plenary session in Paris on 28–30 October; the Principality had been on it since June 2024. In that time it introduced the notion of 'presumed laundering', gave more money to the financial regulator and set up a dedicated unit in the prosecutor's office. According to the authorities, convictions in such cases rose to 28 in 2025 from 3 in 2021.",
-   "At the meeting, Finance Minister Frédéric Cottalorda linked leaving the list to confidence in Monaco's financial system. Head of government Christophe Mirmand said back in October that this was not the finish line, and the consuls are now being asked to help promote the Principality abroad."
-  ],
-  "b": [
-   "Monaco has been off the FATF grey list since 30 October",
-   "The Principality had been on the list since June 2024",
-   "Money-laundering convictions: 3 in 2021 → 28 in 2025"
-  ],
-  "pl": "Monaco",
-  "src": "После выхода из «серого списка» Монако собрало своих почётных консулов"
- },
- "mc-10": {
-  "t": "Résonance festival: eight free concerts in Monaco",
-  "p": [
-   "Since 24 November Monaco has been hosting the Résonance festival: eight concerts, all with free entry. Monaco Life reports.",
-   "The concerts take place in five of the Principality's churches and chapels. The festival runs until 10 December, so there are almost two more weeks of concerts.",
-   "The full programme with the dates, times and venue of each concert is in the Monaco Life guide. Check it before you go: the concerts are on different days and in different churches."
-  ],
-  "b": [
-   "8 concerts, free entry",
-   "24 November – 10 December",
-   "Five churches and chapels in Monaco"
-  ],
-  "pl": "Monaco, various venues",
-  "src": "Фестиваль Résonance: восемь бесплатных концертов в Монако"
  },
  "mc-58": {
   "t": "Bugatti bronze elephant fetches €87,000 at Monaco's first auction of confiscated property",
@@ -927,5 +850,82 @@
   "w": "3 July – 12 September 2027",
   "pl": "Grimaldi Forum",
   "src": "Магритт в Монако: летом 2027-го Grimaldi Forum покажет больше ста работ, билеты пока за полцены"
+ },
+ "mc-86": {
+  "t": "Nice metropolis adopts 2027 budget with no tax rises",
+  "p": [
+   "The budget was passed by the majority of Nice mayor Éric Ciotti. According to France 3, the rates of the tax on built and unbuilt land, the CFE business tax and the tax on second homes are unchanged. The waste collection tax, already cut this year, also stays the same.",
+   "Ciotti called the budget a serious one and said it raises neither taxes nor debt. The 56 per cent increase in the metropolitan solidarity grant adopted in April 2026 is also maintained.",
+   "Philippe Pradal of Tous pour Nice criticises an overly optimistic revenue forecast and a fall in investment; by his estimate, at least €20 million in possible expenses has not been accounted for. Patrick Allemand, for the left and the Greens, says the budget does not address the housing crisis, with around 20,000 applications on the housing waiting list.",
+   "The report gives neither the total size of the budget nor the vote count."
+  ],
+  "b": [
+   "Investment of €230.6 million, with €16.3 million for debt reduction.",
+   "Property tax, CFE and second-home tax rates are not rising.",
+   "The waste collection tax stays at this year's reduced level.",
+   "Tous pour Nice abstained, while the left and the Greens voted against."
+  ],
+  "pl": "Nice",
+  "src": "Метрополия Ниццы приняла бюджет на 2027 год без повышения налогов"
+ },
+ "mc-85": {
+  "t": "Monaco to play Davis Cup qualifiers for the first time — at home against Belgium",
+  "p": [
+   "Monaco's tennis team makes its Davis Cup qualifiers debut, and its very first opponent is a serious one: Belgium, the fourth seeds. The draw was held in Bologna on Sunday, 29 November. The tie will take place in Monaco, provisionally from 5 to 7 February 2027; the venue, surface and exact dates have yet to be confirmed.",
+   "Monaco is 28th in the Davis Cup rankings, 24 places below the Belgians. But Belgium's captain Steve Darcis is clearly not underestimating his opponents: he named Valentin Vacherot, world No. 26 at the time of the draw, and the doubles pair Hugo Nys and Romain Arneodo as the main threat.",
+   "The road here was spectacular. In February Vacherot beat Alexander Bublik, then world No. 10, in two tie-breaks, and in September Monaco won 3–1 against Finland in Espoo: Nys and Arneodo took the key doubles match, and Vacherot secured the deciding point."
+  ],
+  "b": [
+   "The winner will face Argentina or Slovakia on 17–19 September 2027.",
+   "A place in the final eight is at stake in that tie.",
+   "Monaco is currently 28th in the rankings, Belgium the fourth seeds."
+  ],
+  "pl": "Monaco",
+  "src": "Монако впервые сыграет в квалификации Кубка Дэвиса — и сразу дома против Бельгии"
+ },
+ "mc-84": {
+  "t": "The world's best Fairmont is in Monte Carlo: hotel beats The Plaza and The Savoy",
+  "p": [
+   "Fairmont Monte Carlo has won its chain's top annual award, the title of \"Fairmont Hotel of the Year 2026\". Almost a hundred of the brand's hotels were in contention, including The Plaza in New York and The Savoy in London. The award was presented on 23 November in Tokyo at Fairmont's annual leadership summit.",
+   "The trophy was received by the hotel's general manager Alexandre Ariel from Accor chief Sébastien Bazin and Raffles & Fairmont CEO Omer Acar. Everything was assessed: financial results, service, guest experience and teamwork. Ariel himself said the award bears the hotel's name but honours Monaco.",
+   "Since 1975 the hotel has stood on the waterfront by the famous hairpin of the Grand Prix circuit, between Monte Carlo and the new Mareterra district. It has 596 recently renovated rooms, two pools, a spa, more than 5,000 m² of event space, as well as Nobu, Nikki Beach and Amù."
+  ],
+  "b": [
+   "The award was presented on 23 November 2026 in Tokyo.",
+   "596 rooms and more than 5,000 m² of conference space.",
+   "The hotel has operated in Monaco since 1975."
+  ],
+  "pl": "Fairmont Monte Carlo, avenue des Spélugues",
+  "src": "Лучший Fairmont мира — в Монте-Карло: отель обошёл The Plaza и The Savoy"
+ },
+ "mc-83": {
+  "t": "Monaco softens its company law reform: existing SAMs can keep their current board",
+  "p": [
+   "On 25 November the Principality's government submitted a bill to the National Council amending last year's corporate law reform, Law No. 1.573 of 8 April 2025. That reform introduced single-member SARLs in Monaco, simplified the governance of public limited companies and created a conciliation procedure for companies in difficulty.",
+   "The key point for business: existing Monegasque public limited companies (SAMs) will be able to keep their current governance structure rather than choose between a chair-and-chief-executive model and a separate managing director. Under the 2025 reform they must restructure by 19 April 2028, and until parliament votes, that deadline applies.",
+   "The bill also tightens the review of changes to articles of association, clarifies from what point those changes take effect for banks, suppliers and creditors, and sets out how liquidators are appointed and replaced. The deadline for registration in the RCI trade register will be extended; the amendments take into account comments from the Order of Chartered Accountants."
+  ],
+  "b": [
+   "The bill was submitted on 25 November 2026.",
+   "The current deadline for SAMs is 19 April 2028.",
+   "Next comes debate and a vote in the National Council."
+  ],
+  "pl": "National Council, Monaco-Ville",
+  "src": "Монако смягчает реформу о компаниях: старые SAM смогут оставить прежний совет директоров"
+ },
+ "mc-82": {
+  "t": "Interpol launches a \"silver\" notice to trace criminals' money. Monaco among key financial centres",
+  "p": [
+   "Interpol has formally introduced a new type of international notice, the Silver Notice. It looks not for people but for their assets: flats, bank accounts and companies used to hide criminal money. The General Assembly in Hong Kong voted for it unanimously; it is the first new colour in Interpol's notice system in more than 20 years.",
+   "The pilot ran from January 2025. In that time more than 300 such asset requests worth about $2.5 billion were issued, and more than $55 million was located or identified. The first request, from Italy, led to $1.7 million belonging to a major mafia figure in Brazil, and in another case two luxury flats in the Alps turned up, registered to companies owned by a suspect's relatives.",
+   "The notice itself freezes nothing: it only tells all 196 Interpol member countries what to look for. But for financial centres such as Monaco, where banks and estate agents are already under tighter supervision after leaving the \"grey list\", it is one more channel through which questions about clients may arrive."
+  ],
+  "b": [
+   "Pilot since January 2025: more than 300 requests worth $2.5 billion.",
+   "More than $55 million located or identified.",
+   "According to Interpol, 99% of criminal assets are never recovered."
+  ],
+  "pl": "Monte Carlo",
+  "src": "У Интерпола появился «серебряный» розыск — за деньгами преступников. Монако в списке важных финцентров"
  }
 }

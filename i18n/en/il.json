@@ -550,5 +550,19 @@
    "There is no separate tariff for data centres, so grid costs will fall on both them and households."
   ],
   "src": "Дата-центры Nvidia могут съесть до 20% электричества Израиля"
+ },
+ "il-38": {
+  "t": "Average wage in Israel rose 4.9% in October to 14,197 shekels",
+  "p": [
+   "According to the Central Bureau of Statistics, the average monthly wage of employees in October 2026 was 14,197 shekels. That is 4.9% higher than in October 2025.",
+   "Annual inflation in October was 1.1%, so wage growth is clearly outpacing it. The number of salaried jobs reached 4.16 million.",
+   "Globes links the trend to a tight labour market. With low unemployment, employers are forced to raise pay to attract staff."
+  ],
+  "b": [
+   "Inflation over the same period was only 1.1%, so real wages are rising.",
+   "There are 4.16 million salaried jobs, 1.6% more than a year ago.",
+   "By September 2026 the number of such jobs had grown by 1.1%."
+  ],
+  "src": "Средняя зарплата в Израиле в октябре выросла на 4,9%, до 14 197 шекелей"
  }
 }
