@@ -23,6 +23,10 @@ const W=`Главная|Top stories|Top|À la une
 Франция|France|Frankreich|France
 ОАЭ|UAE|VAE|EAU
 Тель-Авив|Tel Aviv|Tel Aviv|Tel-Aviv
+ОАЭ сейчас|UAE now|VAE jetzt|Les EAU maintenant
+Недвижимость|Property|Immobilien|Immobilier
+Погода, цены, транспорт и события Эмиратов|Weather, prices, transport and events in the Emirates|Wetter, Preise, Verkehr und Events in den Emiraten|Météo, prix, transports et événements aux Émirats
+Новости Дубая и ОАЭ на русском: недвижимость, цены, транспорт, события и жизнь в Эмиратах. Ne Habibi.|News from Dubai and the UAE in Russian: property, prices, transport, events and life in the Emirates. Ne Habibi.|News aus Dubai und den VAE auf Russisch. Ne Habibi.|L'actualité de Dubaï et des EAU en russe. Ne Habibi.
 Иерусалим|Jerusalem|Jerusalem|Jérusalem
 Хайфа|Haifa|Haifa|Haïfa
 Транспорт|Transport|Verkehr|Transports
@@ -315,7 +319,18 @@ Ne Globus — русскоязычные новости там, где вы жи
 Перевод скоро|Translation coming soon|Übersetzung folgt|Traduction bientôt
 на русском|in Russian|auf Russisch|en russe
 Интерфейс переведён, часть новостей ещё на русском|Interface translated; some stories are still in Russian|Oberfläche übersetzt, manche Meldungen noch auf Russisch|Interface traduite ; certains articles sont encore en russe`;
-const CITY=`Цюрих|Zurich|Zürich|Zurich
+const CITY=`Дубай|Dubai|Dubai|Dubaï
+Абу-Даби|Abu Dhabi|Abu Dhabi|Abou Dabi
+Шарджа|Sharjah|Schardscha|Charjah
+Аджман|Ajman|Adschman|Ajman
+Рас-эль-Хайма|Ras Al Khaimah|Ras al-Chaima|Ras el Khaïmah
+Фуджейра|Fujairah|Fudschaira|Fujaïrah
+Умм-эль-Кайвайн|Umm Al Quwain|Umm al-Qaiwain|Oumm al Qaïwaïn
+Эль-Айн|Al Ain|Al Ain|Al-Aïn
+Дубай Марина|Dubai Marina|Dubai Marina|Dubai Marina
+Пальма Джумейра|Palm Jumeirah|Palm Jumeirah|Palm Jumeirah
+Даунтаун Дубай|Downtown Dubai|Downtown Dubai|Downtown Dubaï
+Цюрих|Zurich|Zürich|Zurich
 Женева|Geneva|Genf|Genève
 Лугано|Lugano|Lugano|Lugano
 Базель|Basel|Basel|Bâle

@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 
 // one entry per site-only region: [file, key]; photos go to img/<key>/<id>.jpg
-const SITES = [['lazurka.json', 'mc'], ['shabbat.json', 'il']];
+const SITES = [['lazurka.json', 'mc'], ['shabbat.json', 'il'], ['habibi.json', 'ae']];
 const API = 'https://commons.wikimedia.org/w/api.php';
 const UA = 'NeGlobus/1.0 (https://david030309-gif.github.io/ne-world/; news site photos)';
 const OK_LIC = /^(cc[ -]?by(-sa)?[ -]?\d|cc[ -]?by(-sa)?$|cc0|public domain|pd)/i;

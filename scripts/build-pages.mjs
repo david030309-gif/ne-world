@@ -11,6 +11,7 @@ const SRC = [
   ['eho', 'data/eho.json', null, { name: 'ehoschweiz', in: 'ehoschweiz', tz: 'Europe/Zurich', logo: 'logo-ch.webp', back: 'ch-dvizh', backText: 'Весь «Движ»', acc: 'ch' }],
   ['mc', 'lazurka.json', 'mc', { name: 'Ne Lazurka', in: 'Монако и Ниццы', tz: 'Europe/Monaco', logo: 'logo-mc-head.webp' }],
   ['il', 'shabbat.json', 'il', { name: 'Ne Shabbat', in: 'Израиля', tz: 'Asia/Jerusalem', logo: 'logo-il.webp' }],
+  ['ae', 'habibi.json', 'ae', { name: 'Ne Habibi', in: 'ОАЭ', tz: 'Asia/Dubai', logo: 'logo-ae.webp' }],
 ];
 const AD_RE = /#?реклама|erid|партн[её]рск(ий|ая) материал|промокод|резервация стол|билеты уже ждут|переходи(те)? и забира|забирай(те)? сво[йи]|купить билеты|билеты по ссылке|karabas\.|ticketmaster\.|eventbrite\./i;
 const isAd = p => !p.src && (p.ad || AD_RE.test(p.title + ' ' + (p.paras || []).join(' ')));

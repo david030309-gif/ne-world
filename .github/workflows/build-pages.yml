@@ -6,7 +6,7 @@ on:
     - cron: "17,47 * * * *"
   push:
     branches: [main]
-    paths: ["lazurka.json", "shabbat.json", "scripts/build-pages.mjs"]
+    paths: ["lazurka.json", "shabbat.json", "habibi.json", "scripts/build-pages.mjs"]
   workflow_dispatch:
 permissions:
   contents: write

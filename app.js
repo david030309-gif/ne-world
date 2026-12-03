@@ -3,7 +3,7 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const BASE='https://david030309-gif.github.io/ne-world/';
 let uid=0;
-const flag=(r,cls='fl')=>{const i=++uid;if(r==='il')return `<svg class="${cls}" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#fff"/><rect y="4" width="32" height="4" fill="#0038b8"/><rect y="24" width="32" height="4" fill="#0038b8"/><path d="M16 10.6l4.7 8.1h-9.4zM16 21.4l-4.7-8.1h9.4z" fill="none" stroke="#0038b8" stroke-width="1.3" stroke-linejoin="round"/></svg>`;if(r==='mc')return `<svg class="${cls}" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="16" fill="#CE1126"/><rect y="16" width="32" height="16" fill="#fff"/></svg>`;if(r==='de'||r==='fr')return '';return r==='ch'
+const flag=(r,cls='fl')=>{const i=++uid;if(r==='il')return `<svg class="${cls}" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#fff"/><rect y="4" width="32" height="4" fill="#0038b8"/><rect y="24" width="32" height="4" fill="#0038b8"/><path d="M16 10.6l4.7 8.1h-9.4zM16 21.4l-4.7-8.1h9.4z" fill="none" stroke="#0038b8" stroke-width="1.3" stroke-linejoin="round"/></svg>`;if(r==='ae')return `<svg class="${cls}" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#fff"/><rect width="32" height="11" fill="#00732f"/><rect y="21" width="32" height="11" fill="#000"/><rect width="9" height="32" fill="#ff0000"/></svg>`;if(r==='mc')return `<svg class="${cls}" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="16" fill="#CE1126"/><rect y="16" width="32" height="16" fill="#fff"/></svg>`;if(r==='de'||r==='fr')return '';return r==='ch'
  ?`<svg class="${cls}" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#e4232f"/><path d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z" fill="#fff"/></svg>`
  :`<svg class="${cls}" viewBox="15 0 30 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="t${i}"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><rect width="60" height="30" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#t${i})" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg>`};
 
@@ -12,10 +12,8 @@ const R_={};
 const NEXT={de:{id:'de',iso:'276',name:'Ne Kaputt',label:'Германия',coord:[10.4,51.1],logo:'logo-de.webp',zoom:3.2,tag:'Новости Германии на русском',
    hook:'Германия на русском.',desc:'Главные события страны, важные изменения и повседневная жизнь — в одном русскоязычном приложении.'},
  fr:{id:'fr',iso:'250',name:'Ne Provence',label:'Франция',coord:[2.4,46.8],logo:'logo-fr.webp',zoom:2.9,tag:'Новости Франции на русском',
-   hook:'Франция на русском.',desc:'Главные события страны, важные изменения и повседневная жизнь — в одном русскоязычном приложении.'},
- ae:{id:'ae',iso:'784',name:'Ne Habibi',label:'ОАЭ',coord:[55.3,25.2],logo:'logo-ae.webp',zoom:4.2,tag:'Новости Дубая и ОАЭ на русском',
-   hook:'Дубай и ОАЭ на русском.',desc:'Главные события страны, важные изменения и повседневная жизнь — в одном русскоязычном приложении.'}};
-const SOON={'276':'Германия','380':'Италия','250':'Франция','724':'Испания','040':'Австрия','528':'Нидерланды','616':'Польша','203':'Чехия','196':'Кипр','840':'США','124':'Канада','792':'Турция','784':'ОАЭ','268':'Грузия','688':'Сербия','499':'Черногория','620':'Португалия','428':'Латвия','233':'Эстония','440':'Литва','246':'Финляндия'};
+   hook:'Франция на русском.',desc:'Главные события страны, важные изменения и повседневная жизнь — в одном русскоязычном приложении.'}};
+const SOON={'276':'Германия','380':'Италия','250':'Франция','724':'Испания','040':'Австрия','528':'Нидерланды','616':'Польша','203':'Чехия','196':'Кипр','840':'США','124':'Канада','792':'Турция','268':'Грузия','688':'Сербия','499':'Черногория','620':'Португалия','428':'Латвия','233':'Эстония','440':'Литва','246':'Финляндия'};
 /* live countries. files: where the posts are (loaded only when the country is opened). desc: meta description */
 const R={
  ch:{id:'ch',name:'Ne Alpy',label:'Швейцария',iso:'756',coord:[8.23,46.8],tz:'Europe/Zurich',channel:'golosswiss',logo:'logo-ch.webp',
@@ -35,7 +33,12 @@ const R={
  il:{id:'il',name:'Ne Shabbat',label:'Израиль',iso:'376',coord:[35.0,31.6],tz:'Asia/Jerusalem',channel:null,site:true,logo:'logo-il.webp',
      about:'Израиля',home:null,cities:['Тель-Авив','Иерусалим','Хайфа'],chips:['Главная','Тель-Авив','Иерусалим','Хайфа','Политика','Безопасность','Экономика','Общество','Технологии','Транспорт'],
      tag:'Новости Израиля на русском',in:'Израиля',title:'Ne Shabbat — новости Израиля на русском',files:[['shabbat.json','il',1]],
-     desc:'Новости Израиля на русском: жизнь в стране, экономика, политика и время шаббата.'}
+     desc:'Новости Израиля на русском: жизнь в стране, экономика, политика и время шаббата.'},
+ // Ne Habibi: site-only like Lazurka and Shabbat (since 03.12.2026). Posts live in habibi.json, written in Russian from UAE sources.
+ ae:{id:'ae',name:'Ne Habibi',label:'ОАЭ',iso:'784',coord:[55.3,25.2],tz:'Asia/Dubai',channel:null,site:true,logo:'logo-ae.webp',
+     about:'ОАЭ',home:null,cities:['Дубай','Абу-Даби','Шарджа'],chips:['Главная','Дубай','Абу-Даби','Шарджа','Недвижимость','Экономика','Транспорт','Общество','Афиша','Спорт'],
+     tag:'Новости Дубая и ОАЭ на русском',in:'ОАЭ',title:'Ne Habibi — новости Дубая и ОАЭ на русском',files:[['habibi.json','ae',1]],
+     desc:'Новости Дубая и ОАЭ на русском: недвижимость, цены, транспорт, события и жизнь в Эмиратах. Ne Habibi.'}
 };
 let DATA={}, region=null, chip='Главная', query='';
 const store={get(){try{return localStorage.getItem('region')}catch(e){return null}},set(v){try{localStorage.setItem('region',v)}catch(e){}}};
@@ -594,7 +597,12 @@ const HERO={
   main:[['Тель-Авив',32.0853,34.7818],['Иерусалим',31.7683,35.2137],['Хайфа',32.794,34.9896]],
   list:[['Тель-Авив',32.0853,34.7818],['Иерусалим',31.7683,35.2137],['Хайфа',32.794,34.9896],['Беэр-Шева',31.2518,34.7913],['Ашдод',31.8044,34.6553],['Ришон-ле-Цион',31.973,34.7925],['Петах-Тиква',32.0871,34.8875],['Нетания',32.3215,34.8532],['Герцлия',32.1663,34.8433],['Рамат-Ган',32.0823,34.8106],['Холон',32.0158,34.7874],['Бат-Ям',32.0171,34.7454],['Ашкелон',31.6688,34.5743],['Реховот',31.8928,34.8113],['Модиин',31.8969,35.0095],['Кфар-Саба',32.175,34.9069],['Раанана',32.1848,34.8713],['Хадера',32.434,34.919],['Кармиэль',32.9171,35.2952],['Акко',32.9281,35.0818],['Нагария',33.0059,35.0941],['Тверия',32.7959,35.531],['Арад',31.2589,35.2128],['Эйлат',29.5577,34.9519]],
   time:()=>hebDate(),
-  stats:()=>shabbatLine(),html:true}};
+  stats:()=>shabbatLine(),html:true},
+ ae:{title:'ОАЭ сейчас',cc:'ae',tz:'Asia/Dubai',
+  main:[['Дубай',25.2048,55.2708],['Абу-Даби',24.4539,54.3773],['Шарджа',25.3463,55.4209]],
+  list:[['Дубай',25.2048,55.2708],['Абу-Даби',24.4539,54.3773],['Шарджа',25.3463,55.4209],['Аджман',25.4052,55.5136],['Рас-эль-Хайма',25.8007,55.9762],['Фуджейра',25.1288,56.3265],['Умм-эль-Кайвайн',25.5647,55.5552],['Эль-Айн',24.2075,55.7447],['Дубай Марина',25.0805,55.1403],['Пальма Джумейра',25.1124,55.139],['Даунтаун Дубай',25.1972,55.2744]],
+  time:()=>'в Дубае '+hm(new Date().toISOString(),'Asia/Dubai'),
+  stats:()=>'Погода, цены, транспорт и события Эмиратов'}};
 /* Ne Shabbat: Hebrew date and the coming Shabbat (candle lighting: Jerusalem sunset −40 min, Tel Aviv −20; end ≈ sunset +40),
    from Open-Meteo sunset times, no key. Hanukkah nights from a small table. */
 const HEBM={'тишрей':'тишрея','хешван':'хешвана','кислев':'кислева','тевет':'тевета','шеват':'швата','адар':'адара','адар I':'адара I','адар II':'адара II','нисан':'нисана','ияр':'ияра','сиван':'сивана','таммуз':'таммуза','ав':'ава','элул':'элула'};
@@ -858,7 +866,7 @@ function navStep(h){const top=NAV[NAV.length-1];
  if(NAV.length>1&&NAV[NAV.length-2].h===h){NAV.pop();return NAV[NAV.length-1]}
  NAV.push({h});return 'new'}
 const HOME_META=['Ne Globus — русскоязычные новости там, где вы живёте','Новости на русском для тех, кто живёт в Швейцарии, Британии, Монако и Израиле. Выберите страну на глобусе.'];
-function parseHash(h){const m=h.match(/^(ch|uk|mc|il|eho)(?:-(\d+|dvizh|map))?$/);if(!m)return null;
+function parseHash(h){const m=h.match(/^(ch|uk|mc|il|ae|eho)(?:-(\d+|dvizh|map))?$/);if(!m)return null;
  const k=m[1],reg=k==='eho'?'ch':k,post=/^\d+$/.test(m[2]||'');
  return {k,reg,post,dz:m[2]==='dvizh'||(k==='eho'&&!post),map:m[2]==='map'}}
 function route(){
@@ -931,7 +939,7 @@ function makeGlobe(){
  const sphere={type:'Sphere'},grat=d3.geoGraticule().step([20,20])();   // a 20° grid: half the lines of geoGraticule10, same calm look
  let rot=[-4,-40,0];
  const ease=d3.easeCubicInOut,cl=x=>Math.max(0,Math.min(1,x));
- const ACC={dark:{ch:'#ff4d55',uk:'#7c9dff',mc:'#e3b75a',il:'#7cc0f2'},light:{ch:'#c8102e',uk:'#1f4fd1',mc:'#8a6110',il:'#1765a8'}};
+ const ACC={dark:{ch:'#ff4d55',uk:'#7c9dff',mc:'#e3b75a',il:'#7cc0f2',ae:'#3fcf8e'},light:{ch:'#c8102e',uk:'#1f4fd1',mc:'#8a6110',il:'#1765a8',ae:'#0a7a46'}};
  function colors(){const lt=document.documentElement.classList.contains('lt');
   C=lt?{bg:'#F6F4EF',land:'#dcd6ca',soon:'#cbc4b6',hover:'#bdb5a5',border:'#F6F4EF',grat:'rgba(20,20,20,.07)',rim:'rgba(20,20,20,.28)',ink:'#141414',inv:'#F6F4EF',mute:'#8c877d',acc:ACC.light}
      :{bg:'#0B0B0C',land:'#2b2b2f',soon:'#3a3a40',hover:'#4a4a52',border:'#0B0B0C',grat:'rgba(255,255,255,.06)',rim:'rgba(255,255,255,.22)',ink:'#F2F1ED',inv:'#0B0B0C',mute:'#8f8f96',acc:ACC.dark};dirty=true}
@@ -1015,7 +1023,7 @@ function makeGlobe(){
   if(matchMedia('(prefers-reduced-motion: reduce)').matches||!countries){go();return}
   const c=R_[f.reg].coord;
   flying=true;pk.classList.add('flying');veil.style.background=C.bg;
-  fly0={t0:performance.now(),d:900,ir:d3.interpolate(rot.slice(),[-c[0],-c[1],0]),R0:R,cx0:cx,cy0:cy,Z:f.reg==='ch'?2.4:f.reg==='mc'?3.4:f.reg==='il'?3.0:2.0,go,done:false};
+  fly0={t0:performance.now(),d:900,ir:d3.interpolate(rot.slice(),[-c[0],-c[1],0]),R0:R,cx0:cx,cy0:cy,Z:f.reg==='ch'?2.4:f.reg==='mc'?3.4:f.reg==='il'?3.0:f.reg==='ae'?3.0:2.0,go,done:false};
  }
  let down=null,moved=false,pinch=null,uzT=null,lastTap=0,tpin=null;const tps=new Map();
  const mid=()=>{const [a,b]=[...tps.values()];return [(a[0]+b[0])/2,(a[1]+b[1])/2,Math.hypot(a[0]-b[0],a[1]-b[1])]};
