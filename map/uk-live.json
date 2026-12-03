@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:44:11.727Z",
+ "updated": "2026-12-03T20:46:47.657Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -11,6 +11,30 @@
   "total": 6,
   "items": [
    {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "неисправность поезда",
+    "text": "Сильные задержки, неисправность поезда",
+    "reason": "District Line: Severe delays while we fix a faulty train at Dagenham Heathway. Tickets are being accepted on London Buses via any reasonable route."
+   },
+   {
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "происшествие с пассажиром",
+    "text": "Сильные задержки, происшествие с пассажиром",
+    "reason": "Jubilee Line: Severe delays due to an earlier person ill on a train at Canning Town. London Buses are accepting tickets via any reasonable route."
+   },
+   {
     "id": "metropolitan",
     "name": "Metropolitan",
     "bg": "#9B0056",
@@ -20,19 +44,7 @@
     "status": "Сильные задержки",
     "cause": "сбой сигнализации",
     "text": "Сильные задержки, сбой сигнализации",
-    "reason": "Metropolitan Line: Severe delays between Moor Park and Amersham / Chesham / Watford while we fix a signal failure at Chalfont & Latimer. Tickets are being accepted on London Buses via any reasonable route. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "weaver",
-    "name": "Weaver",
-    "bg": "#9B0058",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с электропитанием",
-    "text": "Сильные задержки, проблема с электропитанием",
-    "reason": "Weaver Line: Severe delays between Hackney Downs and Enfield Town/Cheshunt due to an earlier power supply failure. GOOD SERVICE on the rest of the line. London Underground are accepting tickets via any reasonable route."
+    "reason": "Metropolitan Line: Severe delays between Moor Park and Amersham / Chesham due to an earlier signal failure at Chalfont & Latimer. Tickets are being accepted on London Buses via any reasonable route. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "central",
@@ -47,28 +59,16 @@
     "reason": "Central Line: Minor delays due to train cancellations."
    },
    {
-    "id": "dlr",
-    "name": "DLR",
-    "bg": "#00A4A7",
-    "fg": "#fff",
-    "mode": "dlr",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "Docklands Light Railway: Minor delays between Canning Town and Woolwich Arsenal while we fix a points failure at Woolwich Arsenal. GOOD SERVICE on other DLR routes."
-   },
-   {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
     "fg": "#111",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Jubilee Line: Minor delays due to train cancellations."
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Hammersmith and City Line: Minor delays between Liverpool Street and Barking westbound only due to an earlier faulty train. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "northern",
@@ -86,19 +86,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 14,
+  "total": 11,
   "items": [
-   {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.098252,
-     51.593518
-    ]
-   },
    {
     "badge": "A4202",
     "title": "Park Lane (Westminster)",
@@ -108,17 +97,6 @@
     "ll": [
      -0.15332,
      51.504823
-    ]
-   },
-   {
-    "badge": "A1000",
-    "title": "High Road (Barnet)",
-    "text": "Авария",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.175003,
-     51.607263
     ]
    },
    {
@@ -133,6 +111,17 @@
     ]
    },
    {
+    "badge": "A20",
+    "title": "Swanley Bypass (Bexley,Bromley,UNK)",
+    "text": "Сломанная машина, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     0.150977,
+     51.407516
+    ]
+   },
+   {
     "badge": "A4020",
     "title": "Uxbridge Road (Ealing)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -141,6 +130,17 @@
     "ll": [
      -0.346825,
      51.50883
+    ]
+   },
+   {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.098252,
+     51.593518
     ]
    },
    {
