@@ -110,7 +110,7 @@
     "Комиссия потребовала два других источника денег",
     "Обсуждение продолжится на новом заседании"
    ],
-   "img": null,
+   "img": "img/il/il-33.jpg",
    "src": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/knesset-finance-panel-refuses-to-greenlight-nis-300-million-cut-to-border-residents/"
@@ -125,7 +125,13 @@
     31.7767,
     35.2052
    ],
-   "place": "Кнессет, Иерусалим"
+   "place": "Кнессет, Иерусалим",
+   "credit": {
+    "by": "Suicasmo",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Knesset_building_20180705.jpg",
+    "file": "File:Knesset building 20180705.jpg"
+   }
   },
   {
    "id": "il-34",
@@ -202,7 +208,7 @@
     "Отменены запрет рекламы и запрет подписки",
     "Юрсоветник правительства поддержала иск газеты"
    ],
-   "img": null,
+   "img": "img/il/il-36.jpg",
    "src": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/high-court-rules-government-ban-on-haaretz-subscriptions-and-advertising-unlawful/"
@@ -217,7 +223,13 @@
     31.7808,
     35.2055
    ],
-   "place": "Верховный суд, Иерусалим"
+   "place": "Верховный суд, Иерусалим",
+   "credit": {
+    "by": "Avi1111 dr. avishai teicher",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hearing_hall_in_Israel_supreme_court.jpg",
+    "file": "File:Hearing hall in Israel supreme court.jpg"
+   }
   },
   {
    "id": "il-29",
