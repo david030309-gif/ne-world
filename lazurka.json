@@ -17,7 +17,7 @@
     "У гостей бывшие игроки «Монако»: Терри Тарпи в «Париже», Эли Окобо и Джерон Блоссомгейм в «Дубае»",
     "Все трое ушли из «Рока Тим» прошлым летом"
    ],
-   "img": null,
+   "img": "img/mc/mc-78.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/euroleague-return-on-the-cards-for-monaco-as-israeli-club-seeks-approval/"
@@ -32,7 +32,13 @@
     7.4155
    ],
    "place": "Зал Гастона Медсена, стадион «Луи II»",
-   "pic": "Stade Louis II Monaco"
+   "pic": "Stade Louis II Monaco",
+   "credit": {
+    "by": "Валерий Дед",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monaco_Stade_Louis-II_2.jpg",
+    "file": "File:Monaco Stade Louis-II 2.jpg"
+   }
   },
   {
    "id": "mc-79",
@@ -51,7 +57,7 @@
     "Клуб Maona на Монте-Карло Бич открылся в 1962 году и вернулся в 2023-м",
     "«Отпетых мошенников» снимали в Больё и на Кап-Ферра"
    ],
-   "img": null,
+   "img": "img/mc/mc-79.jpg",
    "src": {
     "name": "News.mc",
     "url": "https://news.mc/2026/12/02/sir-michael-caine-dies-aged-93-leaving-a-cinematic-legacy-with-monaco-ties/"
@@ -65,7 +71,13 @@
     7.4374
    ],
    "place": "Монте-Карло Бич",
-   "pic": "Monte-Carlo Beach"
+   "pic": "Monte-Carlo Beach",
+   "credit": {
+    "by": "Curt Teich &amp; Co., Chicago (publisher)",
+    "lic": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Monte_Carlo_Hotel_02.jpg",
+    "file": "File:Miami Beach - Monte Carlo Hotel 02.jpg"
+   }
   },
   {
    "id": "mc-80",
@@ -84,7 +96,7 @@
     "Следующий форум франкоязычных предпринимателей — на Маврикии в сентябре 2027-го",
     "Деловая миссия во Вьетнам планируется на 2028 год"
    ],
-   "img": null,
+   "img": "img/mc/mc-80.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/monaco-signs-cambodia-cooperation-deal-and-eyes-2028-vietnam-business-mission/"
@@ -98,7 +110,13 @@
     7.417
    ],
    "place": "Фонвьей",
-   "pic": "Fontvieille Monaco"
+   "pic": "Fontvieille Monaco",
+   "credit": {
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Fontvieille_Monaco_IMG_1179.jpg",
+    "file": "File:Fontvieille Monaco IMG 1179.jpg"
+   }
   },
   {
    "id": "mc-81",
@@ -117,7 +135,7 @@
     "Больше 100 работ Магритта",
     "До 30 июня билет 9 € вместо 18 €"
    ],
-   "img": null,
+   "img": "img/mc/mc-81.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/grimaldi-forum-announces-major-rene-magritte-exhibition-for-summer-2027/"
@@ -134,7 +152,13 @@
    "pic": "Grimaldi Forum Monaco",
    "start": "2027-07-03T10:00:00+02:00",
    "end": "2027-09-12T20:00:00+02:00",
-   "when": "3 июля — 12 сентября 2027"
+   "when": "3 июля — 12 сентября 2027",
+   "credit": {
+    "by": "Grimaldi Forum Monaco",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Grimaldi_Forum_Monaco_-_photographe_Olivia_Marocco.jpg",
+    "file": "File:Grimaldi Forum Monaco - photographe Olivia Marocco.jpg"
+   }
   },
   {
    "id": "mc-77",
