@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:47:48.597Z",
+ "updated": "2026-12-04T04:57:14.485Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -13,17 +13,17 @@
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 7,
   "items": [
    {
-    "badge": "A406",
-    "title": "Angel Road (Enfield)",
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
     "severity": "Moderate",
     "rank": 4,
     "ll": [
-     -0.064144,
-     51.614623
+     -0.098252,
+     51.593518
     ]
    },
    {
@@ -38,17 +38,6 @@
     ]
    },
    {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.098252,
-     51.593518
-    ]
-   },
-   {
     "badge": "A40",
     "title": "Westway (Westminster)",
     "text": "Дорожные работы, сужение полос",
@@ -57,6 +46,17 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "A107",
+    "title": "Mare Street (Hackney)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.055134,
+     51.54668
     ]
    },
    {
@@ -71,14 +71,14 @@
     ]
    },
    {
-    "badge": "A107",
-    "title": "Mare Street (Hackney)",
+    "badge": "A1010",
+    "title": "High Road (Enfield,Haringey)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.055134,
-     51.54668
+     -0.068175,
+     51.605584
     ]
    }
   ]
