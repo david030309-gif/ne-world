@@ -1,4 +1,18 @@
 {
+ "uk-228": {
+  "t": "Moskau bestellt britischen Botschafter wegen «Transkript» eines Gesprächs zwischen Burnham und Macron ein",
+  "p": [
+   "Am 4. Dezember hat das russische Aussenministerium den britischen Botschafter Nigel Casey einbestellt, zugleich auch den französischen Botschafter. Der Kreml behauptet, eine Aufnahme eines Gesprächs zwischen Premierminister Andy Burnham und Präsident Emmanuel Macron zu besitzen. Nach Moskauer Darstellung wollen London und Paris angeblich, dass die Ukraine noch jahrelang weiterkämpft, und planen eine nukleare Konfrontation mit Russland.",
+   "Casey sagte vor Journalisten, das Transkript sei gefälscht, und fragte, warum es überhaupt veröffentlicht worden sei. Aussenminister Ed Miliband bezeichnete die Behauptungen über ein solches Telefonat als «durchsichtigen und lächerlichen Unsinn» und als Versuch, Verbündete von der Hilfe für die Ukraine abzuschrecken. Später wollen Miliband und der französische Aussenminister Jean-Noël Barrot eine gemeinsame Erklärung abgeben.",
+   "London bezeichnet das Dokument als Fälschung, Moskau hat bislang keine Beweise vorgelegt."
+  ],
+  "b": [
+   "Casey sagte vor Journalisten, das Transkript sei gefälscht, und fragte, warum es überhaupt veröffentlicht worden sei.",
+   "Später wollen Miliband und der französische Aussenminister Jean-Noël Barrot eine gemeinsame Erklärung abgeben.",
+   "London bezeichnet das Dokument als Fälschung, Moskau hat bislang keine Beweise vorgelegt."
+  ],
+  "src": "Москва вызвала посла Британии из-за «стенограммы» разговора Бёрнема и Макрона"
+ },
  "uk-224": {
   "t": "Britische Regierung fordert von sozialen Netzwerken, betrügerische Werbung zu entfernen",
   "p": [
@@ -507,21 +521,6 @@
    "Gerechnet wird mit maximal 9 Monaten, also £14 130 bzw. £10 827"
   ],
   "src": "С 30 ноября студентам для британской визы нужно показать на счёте больше денег"
- },
- "uk-180": {
-  "t": "Am Eurotunnel werden Fingerabdrücke künftig direkt aus dem Auto abgegeben",
-  "p": [
-   "Die EU-Kommission hat dem Eurotunnel-Betreiber Getlink erlaubt, ein neues Kontrollverfahren für das europäische Ein- und Ausreisesystem EES zu testen, berichtet der Guardian. Nach dessen Regeln geben Briten wie alle Nicht-EU-Bürger bei Ein- und Ausreise in den Schengenraum Fingerabdrücke und ein Gesichtsfoto ab.",
-   "In Folkestone und Calais stehen bereits je 120 Kioske. Das Auto fährt an einen Kiosk heran, und die Insassen scannen Pass, Finger und Gesicht direkt aus dem Wagen. Die Polizei überwacht die Kioske per Kamera, wie die elektronischen Gates an den Flughäfen von Rom und Paris.",
-   "Der Test ist auf zwei Jahre angelegt, danach könnte das Verfahren dauerhaft werden. Ohne es befürchtete Getlink kilometerlange Staus vor dem Terminal.",
-   "<b>Wann die Kioske in Betrieb gehen, ist noch unklar. Frankreich hat sie noch nicht an sein EES-System angeschlossen, und das EES selbst funktioniert in 9 von 27 EU-Ländern noch immer nicht vollständig.</b>"
-  ],
-  "b": [
-   "Die EU-Kommission hat dem Eurotunnel-Betreiber Getlink erlaubt, ein neues…",
-   "Nach dessen Regeln geben Briten wie alle Nicht-EU-Bürger Fingerabdrücke…",
-   "In Folkestone und Calais stehen bereits je 120 Kioske"
-  ],
-  "src": "На Eurotunnel будут сдавать отпечатки пальцев, не выходя из машины"
  },
  "uk-220": {
   "t": "Grossbritannien will Weiterverkauf von Tickets mit Aufschlag verbieten",

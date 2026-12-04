@@ -1,4 +1,18 @@
 {
+ "uk-228": {
+  "t": "Moscow summons British ambassador over 'transcript' of Burnham–Macron call",
+  "p": [
+   "On 4 December the Russian Foreign Ministry summoned the British ambassador, Nigel Casey, and the French ambassador as well. The Kremlin claims to have a recording of a conversation between Prime Minister Andy Burnham and President Emmanuel Macron. According to Moscow, London and Paris supposedly want Ukraine to keep fighting for years and are planning a nuclear confrontation with Russia.",
+   "Casey told journalists that the transcript was fake and asked why it had been released at all. Foreign Secretary Ed Miliband called the claims about such a call \"transparent and ridiculous nonsense\" and an attempt to scare allies away from helping Ukraine. Miliband and French Foreign Minister Jean-Noël Barrot are due to issue a joint statement later.",
+   "London calls the document a fake; Moscow has not yet shown any evidence."
+  ],
+  "b": [
+   "Casey told journalists that the transcript was fake and asked why it had been released at all.",
+   "Miliband and French Foreign Minister Jean-Noël Barrot are due to issue a joint statement later.",
+   "London calls the document a fake; Moscow has not yet shown any evidence."
+  ],
+  "src": "Москва вызвала посла Британии из-за «стенограммы» разговора Бёрнема и Макрона"
+ },
  "uk-224": {
   "t": "UK government demands social media remove scam adverts",
   "p": [
@@ -507,21 +521,6 @@
    "A maximum of 9 months is counted, which comes to £14,130 and £10,827"
   ],
   "src": "С 30 ноября студентам для британской визы нужно показать на счёте больше денег"
- },
- "uk-180": {
-  "t": "Eurotunnel travellers will give fingerprints without leaving their cars",
-  "p": [
-   "The European Commission has allowed Eurotunnel's owner Getlink to trial a new checking arrangement for the EU's Entry/Exit System (EES), the Guardian reports. Under its rules, Britons, like all non-EU nationals, give fingerprints and a facial photo when entering and leaving the Schengen area.",
-   "There are already 120 kiosks each at Folkestone and Calais. A car drives up to a kiosk, and passengers scan their passports, fingers and faces without getting out. Police monitor the kiosks via cameras, as with the e-gates at Rome and Paris airports.",
-   "The trial is planned for two years, after which the arrangement could become permanent. Without it, Getlink feared queues many kilometres long at the terminal.",
-   "<b>It is not yet known when the kiosks will start working. France has still not connected them to its EES system, and EES itself is still not fully operational in 9 of the 27 EU countries.</b>"
-  ],
-  "b": [
-   "The European Commission has allowed Eurotunnel's owner Getlink to trial a new…",
-   "Under its rules, Britons, like all non-EU nationals, give fingerprints…",
-   "There are already 120 kiosks each at Folkestone and Calais"
-  ],
-  "src": "На Eurotunnel будут сдавать отпечатки пальцев, не выходя из машины"
  },
  "uk-220": {
   "t": "Britain moves to ban ticket resale at a mark-up",

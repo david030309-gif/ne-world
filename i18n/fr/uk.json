@@ -1,4 +1,18 @@
 {
+ "uk-228": {
+  "t": "Moscou convoque l'ambassadeur britannique au sujet d'une « transcription » d'un échange entre Burnham et Macron",
+  "p": [
+   "Le 4 décembre, le ministère russe des Affaires étrangères a convoqué l'ambassadeur britannique Nigel Casey, ainsi que l'ambassadeur de France. Le Kremlin affirme détenir l'enregistrement d'une conversation entre le Premier ministre Andy Burnham et le président Emmanuel Macron. Selon Moscou, Londres et Paris voudraient que l'Ukraine continue de se battre pendant des années et prépareraient une confrontation nucléaire avec la Russie.",
+   "Nigel Casey a déclaré aux journalistes que la transcription était un faux et a demandé pourquoi elle avait même été publiée. Le ministre des Affaires étrangères Ed Miliband a qualifié les affirmations sur un tel appel de « non-sens transparent et ridicule » et de tentative de dissuader les alliés d'aider l'Ukraine. Ed Miliband et le ministre français des Affaires étrangères Jean-Noël Barrot doivent publier plus tard une déclaration commune.",
+   "Londres qualifie le document de faux ; Moscou n'a pour l'instant présenté aucune preuve."
+  ],
+  "b": [
+   "Nigel Casey a déclaré aux journalistes que la transcription était un faux et a demandé pourquoi elle avait même été publiée.",
+   "Ed Miliband et le ministre français des Affaires étrangères Jean-Noël Barrot doivent publier plus tard une déclaration commune.",
+   "Londres qualifie le document de faux ; Moscou n'a pour l'instant présenté aucune preuve."
+  ],
+  "src": "Москва вызвала посла Британии из-за «стенограммы» разговора Бёрнема и Макрона"
+ },
  "uk-224": {
   "t": "Le gouvernement britannique exige des réseaux sociaux qu'ils retirent les publicités frauduleuses",
   "p": [
@@ -507,21 +521,6 @@
    "Le calcul porte sur 9 mois au maximum, soit 14 130 £ et 10 827 £"
   ],
   "src": "С 30 ноября студентам для британской визы нужно показать на счёте больше денег"
- },
- "uk-180": {
-  "t": "À l'Eurotunnel, on donnera ses empreintes digitales sans sortir de sa voiture",
-  "p": [
-   "La Commission européenne a autorisé Getlink, propriétaire d'Eurotunnel, à tester un nouveau dispositif de contrôle pour le système européen d'entrée/sortie EES, rapporte le Guardian. Selon ses règles, les Britanniques, comme tous les ressortissants de pays hors UE, donnent leurs empreintes digitales et une photo du visage à l'entrée et à la sortie de l'espace Schengen.",
-   "À Folkestone et à Calais, 120 bornes sont déjà installées de chaque côté. La voiture s'approche d'une borne, et les passagers scannent passeport, doigts et visage depuis l'habitacle. La police surveille les bornes par caméra, comme les sas électroniques des aéroports de Rome et de Paris.",
-   "L'essai est prévu pour deux ans, après quoi le dispositif pourrait devenir permanent. Sans lui, Getlink craignait des bouchons de plusieurs kilomètres devant le terminal.",
-   "<b>On ne sait pas encore quand les bornes entreront en service. La France ne les a toujours pas connectées à son système EES, et l'EES lui-même ne fonctionne toujours pas pleinement dans 9 des 27 pays de l'UE.</b>"
-  ],
-  "b": [
-   "La Commission européenne a autorisé Getlink, propriétaire d'Eurotunnel, à tester un nouveau…",
-   "Selon ses règles, les Britanniques, comme tous les ressortissants de pays hors UE, donnent leurs empreintes…",
-   "À Folkestone et à Calais, 120 bornes sont déjà installées de chaque côté"
-  ],
-  "src": "На Eurotunnel будут сдавать отпечатки пальцев, не выходя из машины"
  },
  "uk-220": {
   "t": "Le Royaume-Uni veut interdire la revente de billets avec majoration",
