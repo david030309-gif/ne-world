@@ -17,7 +17,7 @@
     "Под закон попадут меньше 30 компаний",
     "Первые платежи — с 2029 года, налог ISB не меняется"
    ],
-   "img": null,
+   "img": "img/mc/mc-93.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/monaco-approves-15-minimum-tax-for-large-multinationals/"
@@ -33,7 +33,13 @@
    ],
    "place": "Национальный совет",
    "pic": "Conseil National Monaco",
-   "for_you": "Если вы работаете в группе с выручкой от 750 млн €, налоговому отделу стоит готовиться к отчётности по новым правилам уже с 2027 финансового года."
+   "for_you": "Если вы работаете в группе с выручкой от 750 млн €, налоговому отделу стоит готовиться к отчётности по новым правилам уже с 2027 финансового года.",
+   "credit": {
+    "by": "Nxr-at",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2017_National_Council_of_the_Slovak_Republic.JPG",
+    "file": "File:2017 National Council of the Slovak Republic.JPG"
+   }
   },
   {
    "id": "mc-94",
@@ -52,7 +58,7 @@
     "Регбийный союз Уэльса хочет оставить три клуба из четырёх к 2028 году",
     "Князь и актриса — первые патроны"
    ],
-   "img": null,
+   "img": "img/mc/mc-94.jpg",
    "src": {
     "name": "news.mc",
     "url": "https://news.mc/2026/12/03/hollywood-star-catherine-zeta-jones-and-prince-albert-ii-back-welsh-rugby-clubs-fight-for-survival/"
@@ -67,7 +73,13 @@
     7.4198
    ],
    "place": "Княжеский дворец",
-   "pic": "Prince's Palace of Monaco"
+   "pic": "Prince's Palace of Monaco",
+   "credit": {
+    "by": "Niels Mickers",
+    "lic": "CC BY 3.0 nl",
+    "url": "https://commons.wikimedia.org/wiki/File:Princely_Palace_of_Monaco.JPG",
+    "file": "File:Princely Palace of Monaco.JPG"
+   }
   },
   {
    "id": "mc-95",
@@ -121,7 +133,7 @@
     "Около 50 участников",
     "Наказание — вплоть до пожизненной дисквалификации и уголовного дела"
    ],
-   "img": null,
+   "img": "img/mc/mc-96.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/monaco-athletes-told-match-fixing-can-bring-lifetime-bans-and-prosecution"
@@ -136,7 +148,13 @@
     7.4414
    ],
    "place": "Country Club Монте-Карло",
-   "pic": "Monte-Carlo Country Club"
+   "pic": "Monte-Carlo Country Club",
+   "credit": {
+    "by": "Domaina",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Terrains_Monte-Carlo_Rolex_Masters_1000.JPG",
+    "file": "File:Terrains Monte-Carlo Rolex Masters 1000.JPG"
+   }
   },
   {
    "id": "mc-97",
@@ -154,7 +172,7 @@
     "Salle Garnier, Казино Монте-Карло",
     "Последний спектакль — в новогоднюю ночь"
    ],
-   "img": null,
+   "img": "img/mc/mc-97.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/christian-lacroixs-uncensored-la-vie-parisienne-arrives-in-monte-carlo-for-the-festive-season/"
@@ -172,7 +190,13 @@
    "pic": "Salle Garnier Monte-Carlo Opera",
    "when": "23–31 декабря",
    "start": "2026-12-23T00:00:00+01:00",
-   "end": "2026-12-31T23:59:00+01:00"
+   "end": "2026-12-31T23:59:00+01:00",
+   "credit": {
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Casino_de_Montecarlo,_M%C3%B3naco,_2016-06-23,_DD_06.jpg",
+    "file": "File:Casino de Montecarlo, Mónaco, 2016-06-23, DD 06.jpg"
+   }
   },
   {
    "id": "mc-92",
