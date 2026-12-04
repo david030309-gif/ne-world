@@ -642,7 +642,7 @@ const HEBM={'тишрей':'тишрея','хешван':'хешвана','ки�
 function hebDate(){if(LANG!=='ru')try{return new Intl.DateTimeFormat(NWI18N.LOC+'-u-ca-hebrew',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Jerusalem'}).format(new Date()).replace(/ AM$/,'')}catch(e){return ''}try{const p=new Intl.DateTimeFormat('ru-RU-u-ca-hebrew',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Jerusalem'}).formatToParts(new Date()),g=t=>(p.find(x=>x.type===t)||{}).value||'',m=g('month');return `${g('day')} ${HEBM[m]||m} ${g('year')}`}catch(e){return ''}}
 const SHB={};
 function loadShabbat(){if(SHB.t&&Date.now()-SHB.t<36e5)return Promise.resolve();
- return fetch('https://api.open-meteo.com/v1/forecast?latitude=31.7683,32.0853&longitude=35.2137,34.7818&daily=sunset&timezone=Asia%2FJerusalem&forecast_days=9').then(r=>r.json()).then(w=>{const a=Array.isArray(w)?w:[w];
+ return fetch('https://api.open-meteo.com/v1/forecast?latitude=31.7683,32.0853&longitude=35.2137,34.7818&daily=sunset&timezone=Asia%2FJerusalem&past_days=1&forecast_days=9').then(r=>r.json()).then(w=>{const a=Array.isArray(w)?w:[w];
   const off=s=>{const o=a[0].utc_offset_seconds||0,h=Math.abs(o)/3600|0,m=Math.abs(o)/60%60;return s+(o<0?'-':'+')+String(h).padStart(2,'0')+':'+String(m).padStart(2,'0')};
   SHB.t=Date.now();SHB.d=a[0].daily.time;SHB.jer=a[0].daily.sunset.map(x=>new Date(off(x)));SHB.ta=a[1].daily.sunset.map(x=>new Date(off(x)))}).catch(()=>{})}
 const HANUKKAH=[['2026-12-04','2026-12-12'],['2027-12-24','2028-01-01']];
