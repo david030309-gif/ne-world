@@ -393,23 +393,6 @@
   "pl": "Start im Hafen von Monaco",
   "src": "Ралли Монте-Карло 2027 откроет сезон WRC"
  },
- "mc-17": {
-  "t": "Silvester im Jimmy'z: die grosse Nacht in Monte-Carlo",
-  "p": [
-   "Das Jimmy'z Monte-Carlo, der legendäre Club im Sporting Monte-Carlo, feiert am 31. Dezember eine Silvesterparty. Einlass ist um 23:00 Uhr, am Pult steht DJ Cerrone, versprochen werden Shows und Tanz bis zum Morgengrauen, teilt Monte-Carlo SBM mit.",
-   "Den Club gibt es seit über 50 Jahren. In dieser Saison sind dort bereits Quavo und Bob Sinclar aufgetreten, früher legten Robin Schulz, Martin Solveig und Fatboy Slim auf. 2025 wurde der Club renoviert.",
-   "Dresscode: elegant. Preise stehen nicht auf der Veranstaltungsseite, man sollte bei der Reservierung danach fragen.",
-   "Tische für die Silvesternacht reserviert man am besten frühzeitig: +377 98 06 70 68 oder jimmyz@sbm.mc. Adresse: Sporting Monte-Carlo, 26 avenue Princesse Grace."
-  ],
-  "b": [
-   "31. Dezember, ab 23:00 Uhr, DJ Cerrone",
-   "Dresscode elegant",
-   "Reservierung: +377 98 06 70 68, jimmyz@sbm.mc"
-  ],
-  "w": "31. Dezember",
-  "pl": "Jimmy'z, Sporting Monte-Carlo",
-  "src": "Новый год в Jimmy'z: главная ночь в Монте-Карло"
- },
  "mc-58": {
   "t": "Bronze-Elefant von Bugatti erzielt 87 000 € an Monacos erster Auktion von beschlagnahmtem Vermögen",
   "p": [
@@ -928,5 +911,21 @@
   "w": "7.–8. Dezember",
   "pl": "Hôtel Métropole",
   "src": "«Пол Ньюман» Daytona и кресты кардинала: Wannenes выставляет в Монако часы, украшения и сумки"
+ },
+ "mc-92": {
+  "t": "Nizza: Verein Nicexpo löst sich auf, die Foire de Nice findet nicht mehr statt",
+  "p": [
+   "Der Verein Nicexpo, der die Foire de Nice seit 1925 organisierte, wird endgültig aufgelöst. Das teilte er am 1. Dezember in einer Erklärung auf seiner Website mit, berichtet France 3.",
+   "Als Gründe nennt die Erklärung Veränderungen in der Branche, die Gewohnheiten der Konsumenten, geschwächte Geschäftsmodelle und hohe Investitionen. Laut den Organisatoren liess all das keinen weiteren Betrieb zu.",
+   "Die 80. Messe öffnete am 7. März 2026 im Palais des Expositions, mit 350 Ausstellern und rund 80'000 Besuchern. Von den drei grossen Messen des Vereins hat nur ID Weekend einen Nachfolger gefunden: Sie wird von der Gruppe Nice-Matin übernommen.",
+   "Ob die Messe einen neuen Veranstalter bekommt, geht aus der Mitteilung nicht hervor."
+  ],
+  "b": [
+   "Nicexpo gab die Auflösung am 1. Dezember auf seiner Website bekannt.",
+   "Die Messe gab es seit 1925, im März 2026 kamen 80'000 Besucher.",
+   "Von den drei Messen von Nicexpo geht nur ID Weekend weiter, übernommen von der Gruppe Nice-Matin."
+  ],
+  "pl": "Nizza",
+  "src": "В Ницце закрылась ассоциация Nicexpo, ярмарка Foire de Nice больше не пройдёт"
  }
 }

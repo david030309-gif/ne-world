@@ -393,23 +393,6 @@
   "pl": "Start: Port of Monaco",
   "src": "Ралли Монте-Карло 2027 откроет сезон WRC"
  },
- "mc-17": {
-  "t": "New Year's Eve at Jimmy'z: the big night in Monte-Carlo",
-  "p": [
-   "Jimmy'z Monte-Carlo, the legendary club inside the Sporting Monte-Carlo, is throwing a New Year's Eve party on 31 December. Doors open at 23:00, DJ Cerrone is on the decks, and there will be shows and dancing until dawn, Monte-Carlo SBM says.",
-   "The club is more than 50 years old. This season Quavo and Bob Sinclar have already performed there, and in the past Robin Schulz, Martin Solveig and Fatboy Slim have played. The club was renovated in 2025.",
-   "The dress code is elegant. Prices are not listed on the event page, so it is worth asking when booking.",
-   "Tables for New Year's Eve are best booked in advance: +377 98 06 70 68 or jimmyz@sbm.mc. Address: Sporting Monte-Carlo, 26 avenue Princesse Grace."
-  ],
-  "b": [
-   "31 December, from 23:00, DJ Cerrone",
-   "Elegant dress code",
-   "Bookings: +377 98 06 70 68, jimmyz@sbm.mc"
-  ],
-  "w": "31 December",
-  "pl": "Jimmy'z, Sporting Monte-Carlo",
-  "src": "Новый год в Jimmy'z: главная ночь в Монте-Карло"
- },
  "mc-58": {
   "t": "Bugatti bronze elephant fetches €87,000 at Monaco's first auction of confiscated property",
   "p": [
@@ -928,5 +911,21 @@
   "w": "7–8 December",
   "pl": "Hôtel Métropole",
   "src": "«Пол Ньюман» Daytona и кресты кардинала: Wannenes выставляет в Монако часы, украшения и сумки"
+ },
+ "mc-92": {
+  "t": "Nice's Nicexpo association closes down, ending the Foire de Nice",
+  "p": [
+   "The Nicexpo association, which had organised the Foire de Nice since 1925, is closing for good. It announced this in a statement on its website on 1 December, France 3 reports.",
+   "The statement cited changes in the industry, consumer habits, weakened business models and heavy investment needs. According to the organisers, all this made it impossible to keep operating.",
+   "The 80th fair opened on 7 March 2026 at the Palais des Expositions, with 350 exhibitors and about 80,000 visitors. Of the association's three main shows, only ID Weekend has found a successor: the Nice-Matin group will take it over.",
+   "The statement does not say whether the fair will get a new organiser."
+  ],
+  "b": [
+   "Nicexpo announced its closure on its website on 1 December.",
+   "The fair had been held since 1925, and 80,000 visitors came in March 2026.",
+   "Of Nicexpo's three shows, only ID Weekend will continue, taken over by the Nice-Matin group."
+  ],
+  "pl": "Nice",
+  "src": "В Ницце закрылась ассоциация Nicexpo, ярмарка Foire de Nice больше не пройдёт"
  }
 }

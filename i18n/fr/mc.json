@@ -393,23 +393,6 @@
   "pl": "Départ : port de Monaco",
   "src": "Ралли Монте-Карло 2027 откроет сезон WRC"
  },
- "mc-17": {
-  "t": "Réveillon au Jimmy'z : la grande nuit de Monte-Carlo",
-  "p": [
-   "Le Jimmy'z Monte-Carlo, club mythique situé au Sporting Monte-Carlo, organise une soirée du Nouvel An le 31 décembre. Ouverture des portes à 23h00, DJ Cerrone aux platines, avec shows et danse jusqu'à l'aube, annonce Monte-Carlo SBM.",
-   "Le club a plus de 50 ans. Cette saison, Quavo et Bob Sinclar s'y sont déjà produits, et par le passé Robin Schulz, Martin Solveig et Fatboy Slim y ont joué. Le club a été rénové en 2025.",
-   "Tenue élégante exigée. Les prix ne figurent pas sur la page de l'événement, il faut les demander à la réservation.",
-   "Mieux vaut réserver sa table pour le réveillon à l'avance : +377 98 06 70 68 ou jimmyz@sbm.mc. Adresse : Sporting Monte-Carlo, 26 avenue Princesse Grace."
-  ],
-  "b": [
-   "31 décembre, dès 23h00, DJ Cerrone",
-   "Tenue élégante",
-   "Réservation : +377 98 06 70 68, jimmyz@sbm.mc"
-  ],
-  "w": "31 décembre",
-  "pl": "Jimmy'z, Sporting Monte-Carlo",
-  "src": "Новый год в Jimmy'z: главная ночь в Монте-Карло"
- },
  "mc-58": {
   "t": "Un éléphant en bronze de Bugatti adjugé 87 000 € lors de la première vente aux enchères de biens confisqués à Monaco",
   "p": [
@@ -928,5 +911,21 @@
   "w": "7-8 décembre",
   "pl": "Hôtel Métropole",
   "src": "«Пол Ньюман» Daytona и кресты кардинала: Wannenes выставляет в Монако часы, украшения и сумки"
+ },
+ "mc-92": {
+  "t": "À Nice, l'association Nicexpo ferme et la Foire de Nice n'aura plus lieu",
+  "p": [
+   "L'association Nicexpo, qui organisait la Foire de Nice depuis 1925, ferme définitivement. Elle l'a annoncé le 1er décembre dans un communiqué publié sur son site, rapporte France 3.",
+   "Le communiqué invoque les mutations du secteur, les habitudes des consommateurs, des modèles économiques fragilisés et de lourds investissements. Selon les organisateurs, tout cela n'a pas permis de maintenir les conditions de fonctionnement.",
+   "La 80e foire s'était ouverte le 7 mars 2026 au Palais des expositions, avec 350 exposants et environ 80 000 visiteurs. Des trois grands salons de l'association, seul ID Weekend a trouvé un repreneur : le groupe Nice-Matin.",
+   "Le communiqué ne dit pas si la foire aura un nouvel organisateur."
+  ],
+  "b": [
+   "Nicexpo a annoncé sa fermeture sur son site le 1er décembre.",
+   "La foire existait depuis 1925, et 80 000 visiteurs sont venus en mars 2026.",
+   "Des trois salons de Nicexpo, seul ID Weekend continuera, repris par le groupe Nice-Matin."
+  ],
+  "pl": "Nice",
+  "src": "В Ницце закрылась ассоциация Nicexpo, ярмарка Foire de Nice больше не пройдёт"
  }
 }
