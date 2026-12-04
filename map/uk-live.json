@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:59:03.486Z",
+ "updated": "2026-12-04T07:14:07.049Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 1,
+  "total": 4,
   "items": [
    {
     "id": "jubilee",
@@ -16,11 +16,47 @@
     "bg": "#A0A5A9",
     "fg": "#111",
     "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "плановые работы",
+    "text": "Сильные задержки, плановые работы",
+    "reason": "Jubilee Line: Severe delays following a late finish of engineering work. Tickets are being accepted on London Buses, Mildmay line, Elizabeth line DLR C2C, Thameslink and Southeastern."
+   },
+   {
+    "id": "northern",
+    "name": "Northern",
+    "bg": "#000000",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "проблема с путями",
+    "text": "Сильные задержки, проблема с путями",
+    "reason": "Northern Line: Severe delays while we fix a points failure at Morden. Tickets are being accepted by London Buses, London Trams, Southeastern, Thameslink and South Western Railway services via any reasonable route."
+   },
+   {
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
+    "fg": "#fff",
+    "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "плановые работы",
-    "text": "Небольшие задержки, плановые работы",
-    "reason": "Jubilee Line: Minor delays southbound only following a late finish of engineering work. GOOD SERVICE on the rest of the line."
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Central Line: Minor delays between North Acton and West Ruislip due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge northbound only due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -62,17 +98,6 @@
     ]
    },
    {
-    "badge": "A107",
-    "title": "Mare Street (Hackney)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.055134,
-     51.54668
-    ]
-   },
-   {
     "badge": "A118",
     "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
@@ -84,14 +109,25 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
+    "badge": "A1010",
+    "title": "High Road (Enfield,Haringey)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     -0.068175,
+     51.605584
+    ]
+   },
+   {
+    "badge": "A107",
+    "title": "Mare Street (Hackney)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.055134,
+     51.54668
     ]
    }
   ]
@@ -294,24 +330,8 @@
  },
  "weather": {
   "ok": true,
-  "total": 3,
-  "items": [
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: туман",
-    "title": "Yellow warning of fog affecting Dumfries, Galloway, Lothian &amp; Borders"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: туман",
-    "title": "Yellow warning of fog affecting Central, Tayside &amp; Fife"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: туман",
-    "title": "Yellow warning of fog affecting Strathclyde"
-   }
-  ]
+  "total": 0,
+  "items": []
  },
  "motorways": {
   "ok": false,
