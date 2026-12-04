@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:42:20.120Z",
+ "updated": "2026-12-04T12:47:27.617Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 1,
   "items": [
    {
     "id": "piccadilly",
@@ -21,30 +21,6 @@
     "cause": "нехватка персонала",
     "text": "Не ходит на части линии, нехватка персонала",
     "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "bakerloo",
-    "name": "Bakerloo",
-    "bg": "#B36305",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Bakerloo Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Central Line: Minor delays between North Acton and West Ruislip/Ealing Broadway, and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -52,6 +28,17 @@
   "ok": true,
   "total": 9,
   "items": [
+   {
+    "badge": "!",
+    "title": "the Mall (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.138844,
+     51.502582
+    ]
+   },
    {
     "badge": "A4020",
     "title": "Uxbridge Road (Ealing)",
@@ -105,17 +92,6 @@
     "ll": [
      -0.068175,
      51.605584
-    ]
-   },
-   {
-    "badge": "A107",
-    "title": "Mare Street (Hackney)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.055134,
-     51.54668
     ]
    }
   ]
