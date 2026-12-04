@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:47:27.617Z",
+ "updated": "2026-12-04T13:59:24.171Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -28,17 +28,6 @@
   "ok": true,
   "total": 9,
   "items": [
-   {
-    "badge": "!",
-    "title": "the Mall (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.138844,
-     51.502582
-    ]
-   },
    {
     "badge": "A4020",
     "title": "Uxbridge Road (Ealing)",
@@ -92,6 +81,17 @@
     "ll": [
      -0.068175,
      51.605584
+    ]
+   },
+   {
+    "badge": "A107",
+    "title": "Mare Street (Hackney)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.055134,
+     51.54668
     ]
    }
   ]
