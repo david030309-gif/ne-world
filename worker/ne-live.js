@@ -31,8 +31,6 @@ export default {
     // newest position per train, line names from the same API. Cached 30 s, so Hasadna sees at most 2 requests a minute.
     // Israel weather warnings: the official RSS of the Israel Meteorological Service (ims.gov.il, open, English edition).
     // Parsed to JSON, cached 10 minutes.
-    // temporary check (names only, never values): which settings the worker can see
-    if (url.searchParams.get('t') === 'envnames') return new Response(JSON.stringify(Object.keys(env || {})), { headers: { ...cors, 'content-type': 'application/json' } });
     if (url.searchParams.get('t') === 'ilwarn') {
       const cache = caches.default, key = new Request('https://ne-live.cache/il-warn');
       const hit = await cache.match(key);

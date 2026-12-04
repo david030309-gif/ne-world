@@ -883,8 +883,13 @@ function ilWarn(m){const relay=(localStorage.getItem('nwRelay')||LIVE_RELAY||'')
   ILNOW.wr=ws.length?String(ws.length):'нет';ilNowPaint();
   const l=$('#ilwlist');if(l)l.innerHTML=ws.length?ws.map(w=>`<div class="ev"><span class="lwarn" style="--c:${w.c};transform:none">!</span><span><b>${esc(w.ty[0].toUpperCase()+w.ty.slice(1))}</b><small>${esc(w.areas.map(a=>a[0]).join(', ')||'Израиль')}${w.txt?' · '+esc(w.txt):''}</small></span></div>`).join(''):'<p class="more2">Сейчас предупреждений нет.</p>'})
  .catch(()=>{ILNOW.wr='нет данных';ilNowPaint();const l=$('#ilwlist');if(l)l.innerHTML='<p class="more2">Данные ЦГМ сейчас недоступны.</p>'})}
-function ilRoads(m){const relay=(localStorage.getItem('nwRelay')||LIVE_RELAY||'').replace(/\/?$/,'/');if(!relay)return;
- fetch(relay+'?t=ilroads').then(r=>r.status===503?{need:1}:r.ok?r.json():Promise.reject()).then(j=>{if(ilMap!==m)return;
+/* the TomTom key sits in the worker of the rezniklev341 Cloudflare account (same code, built from this repository) */
+const ROADS_RELAY='https://ne-world.rezniklev341.workers.dev/';
+// a point inside Israel's outline (Natural Earth 1:10m, map/outline-il.json): TomTom's boxes also reach Egypt, Jordan and Lebanon
+const inPoly=(p,P)=>P.some(poly=>{const r=poly[0];let c=false;for(let i=0,j=r.length-1;i<r.length;j=i++){const [a1,b1]=r[i],[a2,b2]=r[j];if((b1>p[1])!==(b2>p[1])&&p[0]<(a2-a1)*(p[1]-b1)/(b2-b1)+a1)c=!c}return c});
+function ilRoads(m){
+ Promise.all([fetch(ROADS_RELAY+'?t=ilroads').then(r=>r.status===503?{need:1}:r.ok?r.json():Promise.reject()),(OUTL.il||(OUTL.il=fetch('map/outline-il.json').then(r=>r.json()))).catch(()=>null)])
+ .then(([j,P])=>{if(j.i)j.i=j.i.filter(i=>(!P||inPoly(i.ll,P))&&!/^[A-Z]/.test(i.r||''));return j})/* Israeli roads are numbers; «M50» is Egypt or Jordan */.then(j=>{if(ilMap!==m)return;
   const l=$('#ilrlist');
   if(j.need){ILNOW.rd='скоро';ilNowPaint();if(l)l.innerHTML='<p class="more2">Пробки, аварии и перекрытия появятся здесь совсем скоро.</p>';return}
   const is=(j.i||[]).filter(i=>i.m>=2||[1,8].includes(i.k)).sort((a,b)=>(b.d||0)-(a.d||0));
@@ -895,7 +900,7 @@ function ilRoads(m){const relay=(localStorage.getItem('nwRelay')||LIVE_RELAY||''
   const jam=is.filter(i=>i.k===6).length,oth=is.length-jam;
   ILNOW.rd=is.length?`${jam?jam+' '+pl(jam,['пробка','пробки','пробок']):''}${jam&&oth?' · ':''}${oth?oth+' '+pl(oth,['событие','события','событий']):''}`:'свободно';ilNowPaint();
   if(l)l.innerHTML=is.length?is.slice(0,10).map(i=>`<div class="ev"><span class="bd mcb k-road" style="--c:#c2410c">${esc(i.r||'!')}</span><span><b>${lab(i)}${min(i)}</b><small>${esc([i.f,i.to].filter(Boolean).join(' → ')||i.e.map(ilEv).join(', '))}</small></span></div>`).join(''):'<p class="more2">На дорогах свободно.</p>'})
- .catch(()=>{ILNOW.rd='нет данных';ilNowPaint()})}
+ .catch(e=>{console.warn('il roads',e);ILNOW.rd='нет данных';ilNowPaint()})}
 function renderMapIL(){const news=ilPins();ILNOW={};
  $('#feed').innerHTML=`<section class="mapv mcmapv ilmapv">
   <div class="mapcard"><div class="mhead"><b>Израиль Live</b><span class="mlive"><i class="live"></i><span class="ilwx">${ilWxLine()}</span></span></div>
