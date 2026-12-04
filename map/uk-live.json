@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:02:10.192Z",
+ "updated": "2026-12-04T17:56:51.607Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,31 +8,55 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 8,
   "items": [
    {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "нехватка персонала",
-    "text": "Не ходит на части линии, нехватка персонала",
-    "reason": "Piccadilly Line: Severe delays between Acton Town and Heathrow Terminals due to an earlier trespasser on the track in the Hounslow Central area. Tickets are being accepted on London Buses and the Elizabeth Line. NO SERVICE between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
+    "id": "circle",
+    "name": "Circle",
+    "bg": "#FFD300",
+    "fg": "#111",
     "mode": "tube",
     "severity": 6,
     "status": "Сильные задержки",
     "cause": "неисправность поезда",
     "text": "Сильные задержки, неисправность поезда",
-    "reason": "District Line: Severe delays between Plaistow and Upminster while we fix a faulty train at Plaistow. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses and c2c services via any reasonable route."
+    "reason": "Circle Line: Severe delays due to an earlier faulty train at Farringdon."
+   },
+   {
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "неисправность поезда",
+    "text": "Сильные задержки, неисправность поезда",
+    "reason": "Hammersmith and City Line: Severe delays due to an earlier faulty train at Plaistow."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "сбой сигнализации",
+    "text": "Сильные задержки, сбой сигнализации",
+    "reason": "Mildmay Line: Severe delays due to an earlier signal failure at Shepherd's Bush. London Underground are accepting tickets via any reasonable route."
+   },
+   {
+    "id": "windrush",
+    "name": "Windrush",
+    "bg": "#DC241F",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "происшествие с пассажиром",
+    "text": "Сильные задержки, происшествие с пассажиром",
+    "reason": "Windrush Line: Severe delays between Highbury & Islington and West Croydon/Crystal Palace due to an earlier customer incident at Dalston Junction. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "central",
@@ -47,16 +71,16 @@
     "reason": "Central Line: Minor delays due to train cancellations."
    },
    {
-    "id": "hammersmith-city",
-    "name": "Hammersmith & City",
-    "bg": "#F3A9BB",
-    "fg": "#111",
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
     "cause": "неисправность поезда",
     "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Hammersmith and City Line: Minor delays while we fix a faulty train at Plaistow."
+    "reason": "District Line: Minor delays due to an earlier faulty train at Plaistow."
    },
    {
     "id": "jubilee",
@@ -69,13 +93,36 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Jubilee Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Metropolitan Line: Minor delays due to an earlier faulty train at Farringdon."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 12,
+  "total": 14,
   "items": [
+   {
+    "badge": "A406",
+    "title": "North Circular Road (Newham,Redbridge)",
+    "text": "Авария",
+    "severity": "Severe",
+    "rank": 7,
+    "ll": [
+     0.067486,
+     51.551394
+    ]
+   },
    {
     "badge": "A4202",
     "title": "Park Lane (Westminster)",
@@ -85,6 +132,17 @@
     "ll": [
      -0.15332,
      51.504823
+    ]
+   },
+   {
+    "badge": "M4",
+    "title": "M4 (Hounslow)",
+    "text": "Авария",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.286739,
+     51.492756
     ]
    },
    {
@@ -99,17 +157,6 @@
     ]
    },
    {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.098252,
-     51.593518
-    ]
-   },
-   {
     "badge": "A4020",
     "title": "Uxbridge Road (Ealing)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -121,35 +168,24 @@
     ]
    },
    {
-    "badge": "A40",
-    "title": "Westway (Westminster)",
-    "text": "Дорожные работы, сужение полос",
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
     "severity": "Moderate",
-    "rank": 3,
+    "rank": 4,
     "ll": [
-     -0.174278,
-     51.520091
-    ]
-   },
-   {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
+     -0.098252,
+     51.593518
     ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 10,
+  "total": 8,
   "severe": 0,
   "warnings": 0,
-  "alerts": 10,
+  "alerts": 8,
   "items": [
    {
     "level": 3,
@@ -160,28 +196,6 @@
     "ll": [
      -2.05331,
      51.53083
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Lower Frome and tributaries",
-    "county": "Dorset Council",
-    "river": "River Frome",
-    "ll": [
-     -2.26258,
-     50.69446
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Middle Stour and tributaries",
-    "county": "Dorset Council",
-    "river": "River Stour, River Lodden",
-    "ll": [
-     -2.12433,
-     50.81799
     ]
    },
    {
