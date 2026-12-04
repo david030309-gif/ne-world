@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:14:07.049Z",
+ "updated": "2026-12-04T08:39:17.777Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 6,
   "items": [
-   {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "плановые работы",
-    "text": "Сильные задержки, плановые работы",
-    "reason": "Jubilee Line: Severe delays following a late finish of engineering work. Tickets are being accepted on London Buses, Mildmay line, Elizabeth line DLR C2C, Thameslink and Southeastern."
-   },
    {
     "id": "northern",
     "name": "Northern",
@@ -32,7 +20,7 @@
     "status": "Сильные задержки",
     "cause": "проблема с путями",
     "text": "Сильные задержки, проблема с путями",
-    "reason": "Northern Line: Severe delays while we fix a points failure at Morden. Tickets are being accepted by London Buses, London Trams, Southeastern, Thameslink and South Western Railway services via any reasonable route."
+    "reason": "Northern Line: Severe delays due to an earlier points failure at Morden. Tickets are being accepted on London Buses, London Trams, Southeastern, Thameslink and South Western Railway."
    },
    {
     "id": "central",
@@ -44,7 +32,43 @@
     "status": "Небольшие задержки",
     "cause": "погода",
     "text": "Небольшие задержки, погода",
-    "reason": "Central Line: Minor delays between North Acton and West Ruislip due to train cancellations. GOOD SERVICE on the rest of the line."
+    "reason": "Central Line: Minor delays between North Acton and West Ruislip/Ealing Broadway, and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "District Line: Minor delays between Earl's Court and Wimbledon eastbound only due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Hammersmith and City Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Jubilee Line: Minor delays due to an earlier faulty train at Willesden Green."
    },
    {
     "id": "metropolitan",
@@ -56,7 +80,7 @@
     "status": "Небольшие задержки",
     "cause": "погода",
     "text": "Небольшие задержки, погода",
-    "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge northbound only due to train cancellations. GOOD SERVICE on the rest of the line."
+    "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Watford due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -64,17 +88,6 @@
   "ok": true,
   "total": 7,
   "items": [
-   {
-    "badge": "A4020",
-    "title": "Uxbridge Road (Ealing)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.346825,
-     51.50883
-    ]
-   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -84,6 +97,17 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "A4020",
+    "title": "Uxbridge Road (Ealing)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.346825,
+     51.50883
     ]
    },
    {
@@ -109,6 +133,17 @@
     ]
    },
    {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
+    ]
+   },
+   {
     "badge": "A1010",
     "title": "High Road (Enfield,Haringey)",
     "text": "Дорожные работы",
@@ -117,17 +152,6 @@
     "ll": [
      -0.068175,
      51.605584
-    ]
-   },
-   {
-    "badge": "A107",
-    "title": "Mare Street (Hackney)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.055134,
-     51.54668
     ]
    }
   ]
