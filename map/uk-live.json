@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:59:24.171Z",
+ "updated": "2026-12-04T15:03:42.426Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 1,
+  "total": 2,
   "items": [
    {
     "id": "piccadilly",
@@ -20,14 +20,48 @@
     "status": "Не ходит на части линии",
     "cause": "нехватка персонала",
     "text": "Не ходит на части линии, нехватка персонала",
-    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+    "reason": "Piccadilly Line: Severe delays between Acton Town and Heathrow Terminals due to an earlier trespasser on the track in the Hounslow Central area. Tickets are being accepted on London Buses and Elizabeth Line. NO SERVICE between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "погода",
+    "text": "Сильные задержки, погода",
+    "reason": "Central Line: Severe delays between North Acton and Ealing Broadway and MINOR DELAYS between North Acton and West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 9,
+  "total": 12,
   "items": [
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.15332,
+     51.504823
+    ]
+   },
+   {
+    "badge": "A107",
+    "title": "Mare Street (Hackney)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.055134,
+     51.54668
+    ]
+   },
    {
     "badge": "A4020",
     "title": "Uxbridge Road (Ealing)",
@@ -62,17 +96,6 @@
     ]
    },
    {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.15332,
-     51.504823
-    ]
-   },
-   {
     "badge": "A1010",
     "title": "High Road (Enfield,Haringey)",
     "text": "Дорожные работы",
@@ -81,17 +104,6 @@
     "ll": [
      -0.068175,
      51.605584
-    ]
-   },
-   {
-    "badge": "A107",
-    "title": "Mare Street (Hackney)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.055134,
-     51.54668
     ]
    }
   ]
