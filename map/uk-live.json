@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:57:14.485Z",
+ "updated": "2026-12-04T05:59:03.486Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,24 +8,26 @@
  },
  "lines": {
   "ok": true,
-  "total": 0,
-  "items": []
+  "total": 1,
+  "items": [
+   {
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "плановые работы",
+    "text": "Небольшие задержки, плановые работы",
+    "reason": "Jubilee Line: Minor delays southbound only following a late finish of engineering work. GOOD SERVICE on the rest of the line."
+   }
+  ]
  },
  "roads": {
   "ok": true,
   "total": 7,
   "items": [
-   {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.098252,
-     51.593518
-    ]
-   },
    {
     "badge": "A4020",
     "title": "Uxbridge Road (Ealing)",
@@ -35,6 +37,17 @@
     "ll": [
      -0.346825,
      51.50883
+    ]
+   },
+   {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.098252,
+     51.593518
     ]
    },
    {
@@ -71,14 +84,14 @@
     ]
    },
    {
-    "badge": "A1010",
-    "title": "High Road (Enfield,Haringey)",
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.068175,
-     51.605584
+     -0.214323,
+     51.465613
     ]
    }
   ]
