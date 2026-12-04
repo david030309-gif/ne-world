@@ -36,7 +36,7 @@
 <script>/* globe libraries: loaded on demand (window.__lib), and right away only when the page opens on the globe */
 window.__lib=function(s){var L=window.__libs||(window.__libs={});return L[s]||(L[s]=new Promise(function(ok,no){var e=document.createElement('script');e.src=s;e.onload=ok;e.onerror=function(){delete L[s];no()};document.head.appendChild(e)}))};
 try{var gh=location.hash.slice(1);if(gh===''&&!localStorage.getItem('region')||gh==='globe'){__lib('d3.min.js');__lib('topojson-client.min.js')}}catch(e){}</script>
-<script defer src="app.js?v=26"></script>
+<script defer src="app.js?v=27"></script>
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>

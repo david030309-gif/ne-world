@@ -976,7 +976,7 @@ function glassBg(){const f=$('#fbg'),r=R[region];if(!f||!r||!r.coord)return;
 function makeGlobe(){
  const veil=$('#veil'),cv=$('#globe'),ctx=cv.getContext('2d'),tip=$('#tip'),slotEl=$('#gslot'),pk=$('#picker');
  let landM=null,soonM=null,active=[],W=0,H=0,dpr=1,countries=null,borders=null,hover=null,running=false,auto=true,t0=0,uz=1,raf=0,flying=false,fly0=null,nextF=[],spin=null,hl=null,dirty=true,lastSlot='';
- let cx=0,cy=0,R=100,labelA=1,C={},wasMv=false,sunT=0;
+ let cx=0,cy=0,R=100,labelA=1,C={},wasMv=false,sunT=0,beatT=0;const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const proj=d3.geoOrthographic().clipAngle(90),path=d3.geoPath(proj,ctx);
  const sphere={type:'Sphere'},grat=d3.geoGraticule().step([20,20])();
  // Real Earth (WebGL, since 04.12.2026): NASA Blue Marble on the day side, city lights (Black Marble) on the night side,
@@ -1067,8 +1067,10 @@ void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r
     for(const f of nextF)if(hover===f||hl===f.next.id)hv(f);
     if(hover&&!hover.reg&&!hover.next&&hover.geometry)hv(hover);
     ctx.beginPath();path(borders);ctx.strokeStyle='rgba(255,255,255,.2)';ctx.lineWidth=.6;ctx.stroke();
-    for(const f of active){const on=(hover&&hover.reg===f.reg)||hl===f.reg;ctx.beginPath();path(f);
-     ctx.fillStyle=A[f.reg]||C.ink;ctx.globalAlpha=on?.6:.32;ctx.fill();ctx.globalAlpha=1;ctx.strokeStyle=A[f.reg]||C.ink;ctx.lineWidth=on?2:1.3;ctx.stroke()}
+    // our countries (04.12.2026, David): no colour fill, a thin glowing border; a soft fill only on hover
+    for(const f of active){const on=(hover&&hover.reg===f.reg)||hl===f.reg,a=A[f.reg]||C.ink;ctx.beginPath();path(f);
+     if(on){ctx.fillStyle=a;ctx.globalAlpha=.22;ctx.fill();ctx.globalAlpha=1}
+     ctx.save();ctx.shadowColor=a;ctx.shadowBlur=8;ctx.strokeStyle=a;ctx.globalAlpha=on?1:.8;ctx.lineWidth=on?1.8:1.2;ctx.stroke();ctx.restore()}
    }else{
     ctx.beginPath();path(landM);ctx.fillStyle=C.land;ctx.fill();
     ctx.beginPath();path(soonM);ctx.fillStyle=C.soon;ctx.fill();
@@ -1078,10 +1080,18 @@ void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r
     for(const f of active){ctx.beginPath();path(f);ctx.fillStyle=C.acc[f.reg]||C.ink;ctx.globalAlpha=(hover&&hover.reg===f.reg)||hl===f.reg?1:.85;ctx.fill();ctx.globalAlpha=1}
    }
    if(labelA>0.01){ctx.save();ctx.globalAlpha=labelA;
-    const ring=real?'rgba(255,255,255,.75)':C.mute,edge=real?'#0B0B0C':C.bg;
-    for(const n of Object.values(NEXT)){if(!vis(n.coord))continue;const [x,y]=proj(n.coord);ctx.beginPath();ctx.arc(x,y,4,0,7);ctx.strokeStyle=ring;ctx.lineWidth=1.5;ctx.stroke()}
-    for(const k of Object.keys(R_)){if(!vis(R_[k].coord))continue;const [x,y]=proj(R_[k].coord),on=hl===k||(hover&&hover.reg===k);
-     ctx.beginPath();ctx.arc(x,y,on?7:5,0,7);ctx.fillStyle=A[k]||C.ink;ctx.fill();ctx.lineWidth=2;ctx.strokeStyle=edge;ctx.stroke()}
+    const ring=real?'rgba(255,255,255,.7)':C.mute,edge=real?'#0B0B0C':C.bg;
+    for(const n of Object.values(NEXT)){if(!vis(n.coord))continue;const [x,y]=proj(n.coord);ctx.beginPath();ctx.arc(x,y,real?3.5:4,0,7);ctx.strokeStyle=ring;ctx.lineWidth=real?1.2:1.5;ctx.stroke()}
+    const now=performance.now();
+    for(const k of Object.keys(R_)){if(!vis(R_[k].coord))continue;const [x,y]=proj(R_[k].coord),on=hl===k||(hover&&hover.reg===k),a=A[k]||C.ink;
+     if(real){
+      // a beacon: soft halo, a ring that spreads every 2.4 s, a white core in the country colour
+      const g=ctx.createRadialGradient(x,y,0,x,y,on?22:16);g.addColorStop(0,a);g.addColorStop(.35,a+'99');g.addColorStop(1,a+'00');
+      ctx.fillStyle=g;ctx.globalAlpha=labelA*(on?.9:.7);ctx.beginPath();ctx.arc(x,y,on?22:16,0,7);ctx.fill();
+      if(!RM){const ph=((now/2400)+(k.charCodeAt(0)%7)/7)%1;ctx.globalAlpha=labelA*(1-ph)*.8;ctx.strokeStyle=a;ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(x,y,5+ph*20,0,7);ctx.stroke()}
+      ctx.globalAlpha=labelA;ctx.beginPath();ctx.arc(x,y,on?5:3.8,0,7);ctx.fillStyle='#fff';ctx.fill();ctx.lineWidth=on?2.2:1.8;ctx.strokeStyle=a;ctx.stroke();
+     }else{ctx.beginPath();ctx.arc(x,y,on?7:5,0,7);ctx.fillStyle=a;ctx.fill();ctx.lineWidth=2;ctx.strokeStyle=edge;ctx.stroke()}}
+    ctx.globalAlpha=labelA;
     const lab=hl||(hover&&(hover.reg||hover.next&&hover.next.id));
     if(lab){const o=R_[lab]||NEXT[lab];if(o&&vis(o.coord)){const [x,y]=proj(o.coord);label(x,y,tr(R_[lab]?`${o.label} · ${o.name}`:`${o.label} · скоро`),!!R_[lab])}}
     ctx.restore()}
@@ -1100,7 +1110,8 @@ void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r
    raf=requestAnimationFrame(loop);return}
   if(spin){const p=cl((t-spin.t0)/spin.d);rot=spin.ir(ease(p));dirty=true;if(p>=1){const s=spin;spin=null;s.done()}}
   else if(auto){if(!t0)t0=t;const p=cl((t-t0)/3000);rot[0]=-4+12*d3.easeCubicOut(p);dirty=true;if(p>=1)auto=false}   // turns for at most 3 s, then rests
-  if(EG&&t-sunT>60000){sunT=t;EG.sun();dirty=true}   // the day/night line follows the real Sun
+  if(EG&&t-sunT>60000){sunT=t;EG.sun();dirty=true}
+  if(EG&&EG.ready&&!RM&&t-beatT>33){beatT=t;dirty=true}   // the beacons' rings   // the day/night line follows the real Sun
   if(uzT!=null){uz+=(uzT-uz)*0.22;dirty=true;if(Math.abs(uzT-uz)<0.01){uz=uzT;uzT=null}}
   const [sx,sy,sr]=slot(),key=sx+','+sy+','+sr+','+uz;if(key!==lastSlot){lastSlot=key;dirty=true}
   cx=sx;cy=sy;R=sr*uz;labelA=1;
