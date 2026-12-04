@@ -226,36 +226,6 @@
   "pl": "Palais Nikaïa",
   "src": "«Щелкунчик» с оркестром в Palais Nikaïa 17 декабря"
  },
- "mc-38": {
-  "t": "Dès l'été 2027, un vol direct Nice–Glasgow",
-  "p": [
-   "British Airways (via sa filiale BA CityFlyer) lance une liaison saisonnière directe entre Nice et Glasgow. Le premier vol partira de Nice le samedi 15 mai 2027, et de Glasgow le dimanche 16 mai.",
-   "Il y aura un vol par semaine dans chaque sens : au départ de Nice le samedi à 13h00, au départ de Glasgow le dimanche matin. La saison durera jusqu'à début octobre. Jusqu'ici, rejoindre l'Écosse depuis la Côte d'Azur imposait une correspondance."
-  ],
-  "b": [
-   "Au départ de Nice : le samedi, du 15 mai au 2 octobre 2027",
-   "Au départ de Glasgow : le dimanche, à partir du 16 mai",
-   "Vols BA3296 / BA3297"
-  ],
-  "pl": "Aéroport de Nice",
-  "src": "Летом 2027-го из Ниццы можно будет улететь прямым рейсом в Глазго"
- },
- "mc-33": {
-  "t": "Monaco : la bourse de stage se demande désormais en ligne",
-  "p": [
-   "Depuis le 26 novembre, la demande de bourse publique de stage se dépose sur le portail MonGuichet.mc. Le nouveau service a été lancé par la Direction de l'Éducation nationale, de la Jeunesse et des Sports (DENJS) avec le service du numérique.",
-   "Le portail est accessible 24 heures sur 24. On peut remplir le formulaire étape par étape, l'enregistrer et y revenir plus tard, puis tout vérifier avant l'envoi. On y suit ensuite l'avancement du dossier, on peut ajouter des pièces manquantes et suivre les versements : ils sont effectués chaque mois ou en une seule fois à la fin du stage.",
-   "Peuvent postuler les moins de 30 ans : étudiants et jeunes diplômés sans emploi rémunéré actuellement. Règle essentielle : la demande doit être envoyée avant le début du stage, faute de quoi elle ne sera pas acceptée.",
-   "Ceux qui préfèrent le papier peuvent toujours se rendre au bureau de la DENJS, Promenade Honoré II, et obtenir un récépissé officiel. Le montant de la bourse n'est pas précisé dans l'annonce."
-  ],
-  "b": [
-   "En ligne sur MonGuichet.mc depuis le 26 novembre",
-   "Moins de 30 ans, étudiants et jeunes diplômés",
-   "Demande obligatoirement avant le début du stage"
-  ],
-  "pl": "DENJS, Promenade Honoré II",
-  "src": "Стипендию на стажировку в Монако теперь можно оформить онлайн"
- },
  "mc-36": {
   "t": "Nice ouvre son village de Noël, jusqu'au 3 janvier",
   "p": [
@@ -440,22 +410,6 @@
   "pl": "Jimmy'z, Sporting Monte-Carlo",
   "src": "Новый год в Jimmy'z: главная ночь в Монте-Карло"
  },
- "mc-4": {
-  "t": "À partir du 1er décembre, Monaco aide davantage à l’achat de vélos électriques",
-  "p": [
-   "À partir du 1er décembre, Monaco augmente sensiblement son aide à l’achat d’un vélo électrique. L’État prendra en charge la moitié du prix au lieu de 30 %, et le plafond de la subvention passera de 400 à 2500 €. Pour un vélo cargo ou un longtail, 500 € supplémentaires sont accordés, soit jusqu’à 3000 €.",
-   "Peuvent en faire la demande les résidents de Monaco ainsi que les entreprises, associations et organismes enregistrés en Principauté. L’aide est accordée pour soi-même et pour chaque enfant à partir de 14 ans, à raison d’un vélo par personne. Une nouvelle demande est possible au bout de trois ans.",
-   "La facture doit être datée au plus tôt du 1er décembre 2026. Le vélo doit être acheté auprès d’un vendeur à Monaco ou dans l’UE, porter le marquage CE et être livré à Monaco, rapporte Radio Monaco.",
-   "La demande se fait sur MonGuichet.mc dans les six mois suivant l’achat. Sans internet, les documents peuvent être envoyés par courrier à la Direction de l'Environnement : 4 rue du Gabian, Le Triton."
-  ],
-  "b": [
-   "Facture à partir du 1er décembre 2026",
-   "50 % du prix, 2500 € maximum, jusqu’à 3000 € pour un vélo cargo",
-   "Demande sur MonGuichet.mc dans les 6 mois"
-  ],
-  "pl": "Monaco",
-  "src": "С 1 декабря Монако больше доплачивает за электровелосипеды"
- },
  "mc-58": {
   "t": "Un éléphant en bronze de Bugatti adjugé 87 000 € lors de la première vente aux enchères de biens confisqués à Monaco",
   "p": [
@@ -639,21 +593,6 @@
   "pl": "Monaco",
   "src": "Четыре велосипеда Погачара уйдут с молотка в Абу-Даби. Год назад один такой продали за 190 500 $"
  },
- "mc-66": {
-  "t": "Nice a reçu une fois et demie la normale de pluie en novembre, et un El Niño record se profile",
-  "p": [
-   "Le jour le plus pluvieux a été le 12 novembre, avec 74,4 mm en 24 heures. À Èze, on avait relevé 187,2 mm au 25 novembre, soit 68 % de plus que la normale. Le contraste avec le reste de l'année est saisissant : en avril, il est tombé moins d'un millimètre à Nice, et en septembre, l'aéroport n'a connu aucune pluie.",
-   "Parallèlement, El Niño gagne en puissance dans le Pacifique. La NOAA estime à environ 60 % la probabilité qu'il batte les records depuis 1950, avec un pic attendu fin 2026. Les prévisionnistes n'établissent pas pour l'instant de lien direct entre ce phénomène et les averses sur la Riviera.",
-   "Pour novembre à janvier, Météo-France donne 70 % de probabilité d'un temps plus doux que la normale, sans prévision de précipitations pour le Sud-Est. Selon le service météorologique français, 2027 pourrait être l'année la plus chaude jamais enregistrée."
-  ],
-  "b": [
-   "183,3 mm de pluie à Nice du 1er au 26 novembre, pour une normale de 119,9 mm",
-   "14 jours de pluie au lieu de 8",
-   "L'hiver sera très probablement plus doux que d'habitude"
-  ],
-  "pl": "Nice, aéroport",
-  "src": "В Ницце за ноябрь выпало полторы месячные нормы дождя, а впереди рекордный Эль-Ниньо"
- },
  "mc-65": {
   "t": "Triplé d'Elye Wahi : Nice écrase Troyes 4-1 et prépare le derby à Marseille",
   "p": [
@@ -728,22 +667,6 @@
   ],
   "pl": "Allianz Riviera",
   "src": "Кубок Франции: прошлогодний финалист «Ницца» в 1/32 примет «Тулузу»"
- },
- "mc-73": {
-  "t": "Les attaques de loups sur les troupeaux en baisse de 20 % dans les Alpes-Maritimes",
-  "p": [
-   "Selon les chiffres communiqués par la préfecture le 30 novembre, 577 attaques de loups ont été recensées en 2026, soit 188 de moins qu'en 2025. Le nombre d'animaux touchés a baissé d'environ 480.",
-   "La préfecture explique ce recul par les investissements des éleveurs dans les moyens de protection financés par l'État : filets, aide aux bergers et chiens de protection. Plus de 2,7 millions d'euros ont été consacrés à ces mesures en 2025. Le préfet a souligné que le département reste malgré tout le premier du pays pour la prédation du loup.",
-   "Un éleveur de Saint-Étienne-de-Tinée, cité par France 3, affirme que les attaques n'ont pas changé chez lui et estime qu'il faut continuer à réguler les loups. Les écologistes de FNE Alpes-Maritimes se réjouissent de la baisse et conseillent aux randonneurs de passer calmement à côté des troupeaux, sans crier ni agiter de bâton, pour que les chiens ne s'approchent pas."
-  ],
-  "b": [
-   "Environ 1 249 animaux touchés, contre 1 729 en 2025.",
-   "La préfecture attribue la baisse aux filets, à l'aide aux bergers et aux chiens.",
-   "En 2025, l'État a dépensé plus de 2,7 millions d'euros pour la protection.",
-   "Le département reste le plus touché de France en nombre d'attaques."
-  ],
-  "pl": "Alpes-Maritimes",
-  "src": "Нападений волков на скот в Приморских Альпах стало на 20% меньше"
  },
  "mc-77": {
   "t": "Le nouvel hôtel des polices de Nice, sur le site de l'hôpital Saint-Roch, a coûté 309 M€ et ouvrira en juin 2027",
@@ -927,5 +850,83 @@
   ],
   "pl": "Monte-Carlo",
   "src": "У Интерпола появился «серебряный» розыск — за деньгами преступников. Монако в списке важных финцентров"
+ },
+ "mc-91": {
+  "t": "Le géant américain Corient s'intéresse à Monaco Asset Management et ses 8 milliards de dollars sous gestion",
+  "p": [
+   "La société Corient, basée à Miami et spécialisée dans la gestion de fortune de familles très riches, a mené des discussions pour racheter la monégasque Monaco Asset Management. C'est ce qu'a écrit Financial News le 3 décembre en citant des sources bien informées, avant que news.mc ne reprenne l'information.",
+   "Monaco Asset Management a été fondée en 2001 avec 30 millions de dollars de capitaux clients. Elle gère aujourd'hui environ 8 milliards de dollars et compte 54 collaborateurs à Monaco, au Luxembourg et en Suisse ; entre-temps, elle a racheté la société suisse Chenton.",
+   "Ce ne serait pas la première incursion de Corient dans la Principauté : elle avait déjà racheté le genevois Bedrock Group, présent à Monaco, Londres et Lisbonne, qui gérait 10,7 milliards de dollars.",
+   "Aucune transaction n'a encore été annoncée, aucun prix n'est avancé et Corient s'est refusé à tout commentaire."
+  ],
+  "b": [
+   "Monaco Asset Management gère environ 8 milliards de dollars et emploie 54 personnes.",
+   "La société a 25 ans et a démarré avec 30 millions de dollars de clients.",
+   "L'opération n'est pas annoncée et le prix reste inconnu."
+  ],
+  "pl": "Monte-Carlo",
+  "src": "Американский гигант Corient присматривается к Monaco Asset Management с $8 млрд под управлением"
+ },
+ "mc-90": {
+  "t": "Le PIB de Monaco atteint 10,6 milliards d'euros, prochain objectif : sortir de la « liste noire » de l'UE",
+  "p": [
+   "Le 2 décembre, les prix du Club Eco Monaco ont été remis pour la quinzième fois au Grimaldi Forum ; ils sont organisés par la Chambre de commerce de Monaco et le groupe Nice-Matin. Dans son discours, le ministre d'État Christophe Mirmand a donné des chiffres récents : le PIB de la Principauté s'est élevé à 10,6 milliards d'euros en 2025, et le pays compte 6 444 employeurs.",
+   "Après la sortie de Monaco de la « liste grise » du GAFI, la prochaine tâche du gouvernement est, selon Christophe Mirmand, d'être retiré de la liste européenne des pays à haut risque de blanchiment. Tant que le pays y figure, les banques de l'UE doivent contrôler plus strictement les clients et les fonds venant de Monaco.",
+   "Louis Starck, directeur général de l'Hôtel de Paris, a été élu manager de l'année. Le prix spécial du jury a été remis par le prince Albert II au restaurateur Riccardo Giraudi. D'autres prix sont allés à Sea Further, à la start-up Altores, à la marque Sabrina Monte-Carlo et à la Distillerie de Monaco."
+  ],
+  "b": [
+   "Le PIB de Monaco pour 2025 s'élève à 10,6 milliards d'euros.",
+   "La Principauté compte 6 444 employeurs.",
+   "Le manager de l'année est le directeur de l'Hôtel de Paris, Louis Starck."
+  ],
+  "pl": "Grimaldi Forum",
+  "src": "ВВП Монако — 10,6 млрд €, а следующая цель — уйти из «чёрного» списка ЕС"
+ },
+ "mc-89": {
+  "t": "Pas de Foire de Nice en 2027 : son organisateur fait faillite après cent ans d'existence",
+  "p": [
+   "L'association Nicexpo, qui organisait la Foire de Nice depuis 1925, a annoncé le 1er décembre sur son site sa fermeture définitive. C'est ce que rapporte France 3.",
+   "La foire était l'un des événements les plus fréquentés de la ville : environ 350 exposants et 80 000 visiteurs par édition. La prochaine, la 81e, devait se tenir en 2027, mais aucun nouvel organisateur n'a encore été trouvé.",
+   "Pour les artisans, fabricants de meubles, entreprises du bâtiment et vendeurs d'électroménager locaux, la foire était le principal rendez-vous commercial de l'année. Si personne ne la reprend dans les prochains mois, Nice se retrouvera ce printemps sans sa foire, pour la première fois depuis longtemps."
+  ],
+  "b": [
+   "Nicexpo a fermé le 1er décembre.",
+   "La foire réunissait 350 exposants et 80 000 visiteurs.",
+   "Aucun nouvel organisateur n'est prévu pour 2027."
+  ],
+  "pl": "Nice",
+  "src": "Ярмарки Ниццы в 2027 году не будет: её организатор после ста лет работы обанкротился"
+ },
+ "mc-88": {
+  "t": "Coupe de France : Monaco affrontera un club de Villefranche et Beaulieu, quatre divisions plus bas",
+  "p": [
+   "Le tirage au sort des 32es de finale de la Coupe de France a opposé Monaco à ses voisins : le Riviera FC représente Villefranche-sur-Mer et Beaulieu-sur-Mer et évolue en National 2, le cinquième échelon du football français. Le club n'a que neuf ans, il a été fondé en 2017.",
+   "Pour arriver à ce stade, le Riviera FC a franchi six tours et éliminé Istres, pensionnaire de National 1, aux tirs au but. Son propre stade à Saint-Jean-Cap-Ferrat ne répond pas aux exigences, le match a donc été déplacé à Nice, au stade Charles-Ehrmann.",
+   "Monaco a remporté la Coupe à cinq reprises, la dernière fois en 1991. Les deux clubs se sont affrontés pour la dernière fois lors de la saison 2015/16, et Monaco s'était alors imposé 10-2."
+  ],
+  "b": [
+   "Dimanche 20 décembre, 17h30.",
+   "Stade Charles-Ehrmann, Nice.",
+   "Monaco a remporté la Coupe cinq fois."
+  ],
+  "w": "20 décembre",
+  "pl": "Stade Charles-Ehrmann",
+  "src": "Кубок Франции: «Монако» сыграет с клубом из Вильфранша и Больё, который на четыре лиги ниже"
+ },
+ "mc-87": {
+  "t": "Une Daytona « Paul Newman » et les croix d'un cardinal : Wannenes met aux enchères montres, bijoux et sacs à Monaco",
+  "p": [
+   "La maison de ventes italienne Wannenes organise les 7 et 8 décembre trois ventes d'hiver à l'hôtel Métropole Monte-Carlo. Lundi, place aux bijoux ; mardi, aux sacs de luxe et accessoires ainsi qu'aux montres de collection.",
+   "Parmi les lots phares figurent une broche Belle Époque de Georges Fouquet, signée et numérotée, un bracelet serpent en or à quatre spires serti de diamants signé Attilio Codognato, ainsi que des croix et bagues épiscopales d'un cardinal italien.",
+   "Pour les amateurs d'horlogerie, on trouve une Rolex Cosmograph Daytona en acier dans sa version « Paul Newman », une Daytona 16528 en or et une Jaeger-LeCoultre Tubogas. Côté sacs, plusieurs Hermès Kelly, un Gucci en crocodile et une pochette du soir Chanel en python. Monaco Life ne donne pas les estimations des lots."
+  ],
+  "b": [
+   "Le 7 décembre, les bijoux ; le 8 décembre, les sacs et les montres.",
+   "La vente a lieu à l'hôtel Métropole Monte-Carlo.",
+   "Au catalogue, une Rolex Daytona « Paul Newman » et des Hermès Kelly."
+  ],
+  "w": "7-8 décembre",
+  "pl": "Hôtel Métropole",
+  "src": "«Пол Ньюман» Daytona и кресты кардинала: Wannenes выставляет в Монако часы, украшения и сумки"
  }
 }

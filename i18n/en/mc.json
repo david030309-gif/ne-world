@@ -226,36 +226,6 @@
   "pl": "Palais Nikaïa",
   "src": "«Щелкунчик» с оркестром в Palais Nikaïa 17 декабря"
  },
- "mc-38": {
-  "t": "From summer 2027 you can fly direct from Nice to Glasgow",
-  "p": [
-   "British Airways (through its subsidiary BA CityFlyer) is launching a direct seasonal route between Nice and Glasgow. The first flight leaves Nice on Saturday, 15 May 2027, and Glasgow on Sunday, 16 May.",
-   "There will be one flight a week in each direction: from Nice on Saturdays at 13:00, from Glasgow on Sunday mornings. The season runs until early October. Until now, getting to Scotland from the Côte d'Azur meant a connection."
-  ],
-  "b": [
-   "From Nice: Saturdays, 15 May to 2 October 2027",
-   "From Glasgow: Sundays, from 16 May",
-   "Flights BA3296 / BA3297"
-  ],
-  "pl": "Nice Airport",
-  "src": "Летом 2027-го из Ниццы можно будет улететь прямым рейсом в Глазго"
- },
- "mc-33": {
-  "t": "Monaco internship grants can now be applied for online",
-  "p": [
-   "Since 26 November, applications for the state internship grant are submitted through the MonGuichet.mc portal. The new service was launched by the Directorate of Education, Youth and Sport (DENJS) together with the Digital Services Department.",
-   "The portal is available around the clock. You can fill in the form step by step, save it and come back later, and check everything before submitting. Afterwards you can see there what stage your application is at, upload missing documents and track payments: these are made monthly or as a lump sum at the end of the internship.",
-   "Applicants must be under 30: university students and recent graduates who currently have no paid work. The key rule: the application must be submitted before the internship starts, otherwise it will not be accepted.",
-   "Those who prefer paper can still go to the DENJS office on Promenade Honoré II and receive an official receipt. The amount of the grant is not stated in the announcement."
-  ],
-  "b": [
-   "Online via MonGuichet.mc from 26 November",
-   "Under 30, students and recent graduates",
-   "Apply strictly before the internship starts"
-  ],
-  "pl": "DENJS, Promenade Honoré II",
-  "src": "Стипендию на стажировку в Монако теперь можно оформить онлайн"
- },
  "mc-36": {
   "t": "Nice opens its Christmas village, running until 3 January",
   "p": [
@@ -440,22 +410,6 @@
   "pl": "Jimmy'z, Sporting Monte-Carlo",
   "src": "Новый год в Jimmy'z: главная ночь в Монте-Карло"
  },
- "mc-4": {
-  "t": "From 1 December Monaco pays more towards e-bikes",
-  "p": [
-   "From 1 December, Monaco is significantly increasing its help with buying an electric bike. The state will pay half the price instead of 30%, and the subsidy cap will rise from €400 to €2,500. A cargo bike or longtail gets another €500, i.e. up to €3,000.",
-   "Monaco residents can apply, as can companies, associations and organisations registered in the Principality. Help is given for yourself and for each child aged 14 and over, one bike per person. You can apply again after three years.",
-   "The invoice must be dated no earlier than 1 December 2026. The bike must be bought from a seller in Monaco or the EU, carry the CE mark and be delivered to Monaco, Radio Monaco reports.",
-   "Applications are made on MonGuichet.mc within six months of purchase. Without internet access, documents can be sent by post to the Direction de l'Environnement: 4 rue du Gabian, Le Triton."
-  ],
-  "b": [
-   "Invoice dated from 1 December 2026",
-   "50% of the price, up to €2,500; up to €3,000 for a cargo bike",
-   "Apply on MonGuichet.mc within 6 months"
-  ],
-  "pl": "Monaco",
-  "src": "С 1 декабря Монако больше доплачивает за электровелосипеды"
- },
  "mc-58": {
   "t": "Bugatti bronze elephant fetches €87,000 at Monaco's first auction of confiscated property",
   "p": [
@@ -639,21 +593,6 @@
   "pl": "Monaco",
   "src": "Четыре велосипеда Погачара уйдут с молотка в Абу-Даби. Год назад один такой продали за 190 500 $"
  },
- "mc-66": {
-  "t": "Nice got one and a half months' worth of rain in November, and a record El Niño lies ahead",
-  "p": [
-   "The wettest day was 12 November, with 74.4 mm in 24 hours. In Èze, 187.2 mm had been measured by 25 November — 68% above normal. The contrast with the rest of the year is stark: in April Nice had less than a millimetre of rain, and in September the airport saw no rain at all.",
-   "Meanwhile, El Niño is gathering strength in the Pacific. NOAA puts the chance that it will break records going back to 1950 at about 60%, with the peak expected by the end of 2026. Forecasters do not yet draw a direct link between it and the downpours on the Riviera.",
-   "For November to January, Météo-France gives a 70% probability of warmer-than-usual weather, but has no rainfall forecast for the south-east. The French weather service estimates that 2027 could be the hottest year on record."
-  ],
-  "b": [
-   "183.3 mm of rain in Nice from 1 to 26 November, against a normal of 119.9 mm",
-   "14 rainy days instead of 8",
-   "Winter will most likely be warmer than usual"
-  ],
-  "pl": "Nice, airport",
-  "src": "В Ницце за ноябрь выпало полторы месячные нормы дождя, а впереди рекордный Эль-Ниньо"
- },
  "mc-65": {
   "t": "Elye Wahi hat-trick: Nice thrash Troyes 4-1 ahead of the Marseille derby",
   "p": [
@@ -728,22 +667,6 @@
   ],
   "pl": "Allianz Riviera",
   "src": "Кубок Франции: прошлогодний финалист «Ницца» в 1/32 примет «Тулузу»"
- },
- "mc-73": {
-  "t": "Wolf attacks on livestock in the Alpes-Maritimes down 20%",
-  "p": [
-   "According to figures released by the prefecture on 30 November, 577 wolf attacks were recorded in 2026, 188 fewer than in 2025. The number of animals harmed fell by about 480.",
-   "The prefecture attributes the drop to farmers investing in state-funded protection: fencing, help for shepherds and guard dogs. More than €2.7 million was spent on these measures in 2025. The prefect stressed that the department still ranks first in the country for wolf predation.",
-   "A farmer from Saint-Étienne-de-Tinée told France 3 that the attacks on his farm have not changed and that he believes wolf numbers must still be controlled. Environmentalists from FNE Alpes-Maritimes welcome the decline and advise hikers to walk calmly past flocks, without shouting or waving sticks, so that the dogs keep their distance."
-  ],
-  "b": [
-   "About 1,249 animals were harmed, compared with 1,729 in 2025.",
-   "The prefecture links the decline to fencing, help for shepherds and guard dogs.",
-   "In 2025 the state spent more than €2.7 million on protection.",
-   "The department remains the hardest hit in France by number of attacks."
-  ],
-  "pl": "Alpes-Maritimes",
-  "src": "Нападений волков на скот в Приморских Альпах стало на 20% меньше"
  },
  "mc-77": {
   "t": "Nice's new police complex on the former Saint-Roch hospital site cost €309 million and will open in June 2027",
@@ -927,5 +850,83 @@
   ],
   "pl": "Monte Carlo",
   "src": "У Интерпола появился «серебряный» розыск — за деньгами преступников. Монако в списке важных финцентров"
+ },
+ "mc-91": {
+  "t": "US giant Corient eyes Monaco Asset Management, with $8 billion under management",
+  "p": [
+   "Miami-based Corient, which manages the wealth of very rich families, has held talks about buying Monaco's Monaco Asset Management. Financial News reported this on 3 December, citing people familiar with the matter, and news.mc then relayed the story.",
+   "Monaco Asset Management was founded in 2001 with $30 million of client money. Today it manages about $8 billion and has 54 employees in Monaco, Luxembourg and Switzerland; along the way it bought the Swiss firm Chenton.",
+   "It would not be Corient's first move into the principality: it previously bought Geneva-based Bedrock Group, which has offices in Monaco, London and Lisbon and had $10.7 billion under management.",
+   "No deal has been announced yet, no price has been named, and Corient declined to comment."
+  ],
+  "b": [
+   "Monaco Asset Management has about $8 billion and 54 employees.",
+   "The company is 25 years old and started with $30 million of client money.",
+   "The deal has not been announced and the price is unknown."
+  ],
+  "pl": "Monte Carlo",
+  "src": "Американский гигант Corient присматривается к Monaco Asset Management с $8 млрд под управлением"
+ },
+ "mc-90": {
+  "t": "Monaco's GDP is €10.6 billion, and the next goal is to get off the EU \"blacklist\"",
+  "p": [
+   "On 2 December the Club Eco Monaco awards were presented at the Grimaldi Forum for the fifteenth time; they are organised by the Monaco Chamber of Commerce and the Nice-Matin group. Speaking there, Minister of State Christophe Mirmand gave the latest figures: the principality's GDP for 2025 was €10.6 billion, and the country has 6,444 employers.",
+   "Now that Monaco has left the FATF \"grey list\", Mirmand said the government's next task is removal from the EU list of countries with a high risk of money laundering. As long as the country is on it, EU banks must check clients and money from Monaco more strictly.",
+   "Louis Starck, general manager of the Hôtel de Paris, was named manager of the year. The jury's special prize was presented by Prince Albert II to restaurateur Riccardo Giraudi. Further awards went to Sea Further, the start-up Altores, the brand Sabrina Monte-Carlo and Distillerie de Monaco."
+  ],
+  "b": [
+   "Monaco's GDP for 2025 is €10.6 billion.",
+   "There are 6,444 employers in the principality.",
+   "Manager of the year is Hôtel de Paris director Louis Starck."
+  ],
+  "pl": "Grimaldi Forum",
+  "src": "ВВП Монако — 10,6 млрд €, а следующая цель — уйти из «чёрного» списка ЕС"
+ },
+ "mc-89": {
+  "t": "No Nice Fair in 2027: its organiser has gone bust after a hundred years",
+  "p": [
+   "Nicexpo, the association that had run the Nice Fair since 1925, announced on its website on 1 December that it is closing for good. France 3 reported the news.",
+   "The fair was one of the city's best-attended events, with about 350 exhibitors and 80,000 visitors per edition. The next one, the 81st, was due to take place in 2027, but no new organiser has been found yet.",
+   "For local craftspeople, furniture makers, builders and appliance sellers, the fair was the main sales venue of the year. If nobody takes it over in the coming months, this spring Nice will be without its foire for the first time in a long while."
+  ],
+  "b": [
+   "Nicexpo closed on 1 December.",
+   "The fair drew 350 exhibitors and 80,000 visitors.",
+   "There is no new organiser for 2027."
+  ],
+  "pl": "Nice",
+  "src": "Ярмарки Ниццы в 2027 году не будет: её организатор после ста лет работы обанкротился"
+ },
+ "mc-88": {
+  "t": "Coupe de France: Monaco to play a club from Villefranche and Beaulieu four divisions below",
+  "p": [
+   "The draw for the round of 64 of the Coupe de France has paired Monaco with their neighbours: Riviera FC represents Villefranche-sur-Mer and Beaulieu-sur-Mer and plays in National 2, the fifth tier of French football. The club is only nine years old; it was founded in 2017.",
+   "To reach this stage Riviera FC came through six rounds and knocked out National 1 side Istres on penalties. Its own ground in Saint-Jean-Cap-Ferrat does not meet the requirements, so the match has been moved to the Stade Charles-Ehrmann in Nice.",
+   "Monaco have won the cup five times, most recently in 1991. The last time the clubs met was in the 2015/16 season, when Monaco won 10–2."
+  ],
+  "b": [
+   "Sunday, 20 December, 17:30.",
+   "Stade Charles-Ehrmann, Nice.",
+   "Monaco have won the cup five times."
+  ],
+  "w": "20 December",
+  "pl": "Stade Charles-Ehrmann",
+  "src": "Кубок Франции: «Монако» сыграет с клубом из Вильфранша и Больё, который на четыре лиги ниже"
+ },
+ "mc-87": {
+  "t": "A \"Paul Newman\" Daytona and a cardinal's crosses: Wannenes brings watches, jewellery and bags to auction in Monaco",
+  "p": [
+   "The Italian auction house Wannenes is holding three winter sales at the Hôtel Métropole Monte-Carlo on 7 and 8 December. Jewellery goes under the hammer on Monday; on Tuesday it is luxury bags and accessories, followed by collectors' watches.",
+   "Highlights include a signed and numbered Belle Époque brooch by Georges Fouquet, a four-coil gold snake bracelet with diamonds by Attilio Codognato, and the episcopal crosses and rings of an Italian cardinal.",
+   "For watch lovers there is a steel Rolex Cosmograph Daytona in the \"Paul Newman\" version, a gold Daytona 16528 and a Jaeger-LeCoultre Tubogas. The bag section includes several Hermès Kelly bags, a crocodile Gucci and a python evening bag by Chanel. Monaco Life does not give estimates for the lots."
+  ],
+  "b": [
+   "7 December is jewellery, 8 December bags and watches.",
+   "The venue is the Hôtel Métropole Monte-Carlo.",
+   "Lots include a \"Paul Newman\" Rolex Daytona and Hermès Kelly bags."
+  ],
+  "w": "7–8 December",
+  "pl": "Hôtel Métropole",
+  "src": "«Пол Ньюман» Daytona и кресты кардинала: Wannenes выставляет в Монако часы, украшения и сумки"
  }
 }
