@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:49:49.367Z",
+ "updated": "2026-12-04T10:44:32.276Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 6,
+  "total": 4,
   "items": [
    {
     "id": "piccadilly",
@@ -47,30 +47,6 @@
     "reason": "Central Line: Minor delays between North Acton and West Ruislip/Ealing Broadway, and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Jubilee Line: Minor delays due to an earlier faulty train at Willesden Green."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Metropolitan Line: Minor delays between Watford and Moor Park due to train cancellations. GOOD SERVICE on the rest of the line."
-   },
-   {
     "id": "northern",
     "name": "Northern",
     "bg": "#000000",
@@ -86,19 +62,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 9,
   "items": [
-   {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.098252,
-     51.593518
-    ]
-   },
    {
     "badge": "A4020",
     "title": "Uxbridge Road (Ealing)",
@@ -108,6 +73,17 @@
     "ll": [
      -0.346825,
      51.50883
+    ]
+   },
+   {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.098252,
+     51.593518
     ]
    },
    {
@@ -133,6 +109,17 @@
     ]
    },
    {
+    "badge": "A1010",
+    "title": "High Road (Enfield,Haringey)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.068175,
+     51.605584
+    ]
+   },
+   {
     "badge": "A107",
     "title": "Mare Street (Hackney)",
     "text": "Дорожные работы",
@@ -142,38 +129,16 @@
      -0.055134,
      51.54668
     ]
-   },
-   {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
-    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 14,
+  "total": 10,
   "severe": 0,
-  "warnings": 1,
-  "alerts": 13,
+  "warnings": 0,
+  "alerts": 10,
   "items": [
-   {
-    "level": 2,
-    "label": "Наводнение ожидается",
-    "area": "Keswick Campsite",
-    "county": "Cumberland",
-    "river": "Derwentwater",
-    "ll": [
-     -3.15139,
-     54.60049
-    ]
-   },
    {
     "level": 3,
     "label": "Может подняться вода",
@@ -183,17 +148,6 @@
     "ll": [
      -2.05331,
      51.53083
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper Stour and tributaries",
-    "county": "Dorset Council, Somerset, Wiltshire",
-    "river": "River Stour, River Lodden, River Shreen",
-    "ll": [
-     -2.33431,
-     50.93909
     ]
    },
    {
@@ -276,23 +230,12 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "South Devon Rivers",
-    "county": "Devon",
-    "river": "River Avon, River Erme, River Harbourne",
+    "area": "West Cornwall Rivers",
+    "county": "Cornwall",
+    "river": "River Hayle, Perrancoombe Stream, Bolingey Stream, Portreath Stream, Newlyn Coombe River",
     "ll": [
-     -3.81669,
-     50.36763
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Purbeck Rivers and Streams",
-    "county": "Dorset Council",
-    "river": "Swan Brook, Corfe Stream",
-    "ll": [
-     -2.05996,
-     50.64501
+     -5.40613,
+     50.15847
     ]
    },
    {
@@ -304,17 +247,6 @@
     "ll": [
      -2.97249,
      54.38244
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Barnstaple, Braunton, Ilfracombe and Combe Martin area",
-    "county": "Devon",
-    "river": "River Caen, Bradiford Water, River Yeo",
-    "ll": [
-     -4.00927,
-     51.10529
     ]
    }
   ]
