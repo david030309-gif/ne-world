@@ -1,6 +1,45 @@
 {
  "mc": [
   {
+   "id": "mc-98",
+   "date": "2026-12-04T19:22:08+01:00",
+   "views": 0,
+   "city": "Ницца",
+   "cat": "Афиша",
+   "title": "Auron и Isola 2000 открывают трассы 5 декабря, остальные станции 19 декабря",
+   "paras": [
+    "Как пишет France 3, станции Auron и Isola 2000 в массиве Меркантур откроют часть трасс уже в эту субботу, 5 декабря. Остальные станции департамента, включая Valberg, запустят сезон в субботу 19 декабря.",
+    "Последний естественный снегопад был 25 ноября. Из-за похолодания на станциях включили снежные пушки, искусственный снег, по словам источника, должен продержаться весь сезон. Толщина покрова в статье не названа.",
+    "К сезону готовятся около 400 сезонных работников, которые приехали из разных регионов Франции и даже с Таити. Цены на подъёмники в материале не приводятся."
+   ],
+   "bullets": [
+    "Auron и Isola 2000 открывают часть трасс в субботу 5 декабря",
+    "Valberg и остальные станции департамента откроются 19 декабря",
+    "Последний снегопад был 25 ноября, сейчас работают снежные пушки",
+    "В сезоне заняты около 400 сезонных работников"
+   ],
+   "img": "img/mc/mc-98.jpg",
+   "src": {
+    "name": "France 3 Provence-Alpes-Côte d'Azur",
+    "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/stations-de-ski-des-alpes-maritimes-la-neige-est-au-rendez-vous-les-saisonniers-se-preparent-a-lancer-la-saison-3461012.html"
+   },
+   "tg": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/stations-de-ski-des-alpes-maritimes-la-neige-est-au-rendez-vous-les-saisonniers-se-preparent-a-lancer-la-saison-3461012.html",
+   "digest": false,
+   "london": false,
+   "urgent": false,
+   "lead": "Две станции Приморских Альп начнут катать в субботу 5 декабря, Valberg и остальные откроются через две недели.",
+   "for_you": "Если едете в субботу, заранее проверьте на сайте станции, какие именно трассы открыты. С Ниццы туда идёт автобус Lignes d'Azur.",
+   "geo": [
+    44.1856,
+    7.1581
+   ],
+   "place": "Isola 2000",
+   "credit": {
+    "by": "Wikimedia Commons, Jpch (Isola 2000, февраль 2022)",
+    "lic": "CC BY-SA 4.0"
+   }
+  },
+  {
    "id": "mc-93",
    "date": "2026-12-04T18:40:00+01:00",
    "views": 0,
@@ -2343,49 +2382,6 @@
     "lic": "CC BY 3.0",
     "url": "https://commons.wikimedia.org/wiki/File:Festival_International_du_Cirque_de_Monte-Carlo_-_panoramio.jpg",
     "file": "File:Festival International du Cirque de Monte-Carlo - panoramio.jpg"
-   }
-  },
-  {
-   "id": "mc-20",
-   "date": "2026-11-28T09:40:00+01:00",
-   "views": 0,
-   "city": "Монако",
-   "cat": "Афиша",
-   "title": "Ралли Монте-Карло 2027 откроет сезон WRC",
-   "paras": [
-    "95-е ралли Монте-Карло пройдёт с 21 по 24 января 2027 года и, как всегда, откроет сезон чемпионата мира WRC. Шейкдаун — в среду, 20 января, в Гапе, а официальный старт дадут в четверг в 13:45 в порту Эркюль, сообщает Visit Monaco.",
-    "Экипажей ждут 18 спецучастков на горных дорогах между Альпами и Лазурным берегом. В воскресенье финальный Power Stage пройдёт от Ла-Боллен-Везюби до Мулине через перевал Турини, а в 17:00 в порту Эркюль наградят победителей.",
-    "Следом, с 27 января по 3 февраля, — 29-е Rallye Monte-Carlo Historique для машин, которые участвовали в ралли с 1911 по 1986 год. Старт из Бад-Хомбурга, Барселоны, Монако и Реймса, а 2 февраля после ночного этапа через Турини первые машины вернутся в порт Эркюль, их ждут с 19:50.",
-    "Программу и информацию для зрителей Автомобильный клуб Монако опубликует на своём сайте позже."
-   ],
-   "bullets": [
-    "21–24 января 2027 — WRC, старт в 13:45",
-    "27 января – 3 февраля — Historique",
-    "Награждение 24 января в 17:00, порт Эркюль"
-   ],
-   "img": "img/mc/mc-20.jpg",
-   "src": {
-    "name": "Visit Monaco",
-    "url": "https://www.visitmonaco.com/en/events/monaco-s-major-events/wrc-rallye-monte-carlo"
-   },
-   "tg": "https://www.visitmonaco.com/en/events/monaco-s-major-events/wrc-rallye-monte-carlo",
-   "digest": false,
-   "london": false,
-   "urgent": false,
-   "when": "21–24 января",
-   "pic": "Sébastien Ogier Rallye Monte-Carlo",
-   "geo": [
-    43.735,
-    7.424
-   ],
-   "place": "Старт — порт Монако",
-   "start": "2027-01-21T00:00:00+01:00",
-   "end": "2027-01-24T23:00:00+01:00",
-   "credit": {
-    "by": "Aurélien JEANNE",
-    "lic": "CC BY-SA 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:2014_Rallye_Monte_Carlo_-_S%C3%A9bastien_Ogier.jpg",
-    "file": "File:2014 Rallye Monte Carlo - Sébastien Ogier.jpg"
    }
   }
  ]
