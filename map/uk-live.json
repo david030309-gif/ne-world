@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:55:00.195Z",
+ "updated": "2026-12-04T20:38:25.580Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 3,
   "items": [
    {
     "id": "mildmay",
@@ -20,19 +20,7 @@
     "status": "Сильные задержки",
     "cause": "сбой сигнализации",
     "text": "Сильные задержки, сбой сигнализации",
-    "reason": "Mildmay Line: Severe delays due to an earlier signal failure at Shepherd's Bush. London Underground are accepting tickets via any reasonable route."
-   },
-   {
-    "id": "windrush",
-    "name": "Windrush",
-    "bg": "#DC241F",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "происшествие с пассажиром",
-    "text": "Сильные задержки, происшествие с пассажиром",
-    "reason": "Windrush Line: Severe delays between Highbury & Islington and West Croydon/Crystal Palace due to an earlier customer incident at Dalston Junction. GOOD SERVICE on the rest of the line."
+    "reason": "Mildmay Line: Severe delays while we fix a signal failure at Shepherd's Bush. London Underground are accepting tickets via any reasonable route."
    },
    {
     "id": "central",
@@ -62,8 +50,30 @@
  },
  "roads": {
   "ok": true,
-  "total": 11,
+  "total": 10,
   "items": [
+   {
+    "badge": "A12",
+    "title": "Eastern Avenue (Redbridge)",
+    "text": "Сломанная машина",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     0.039057,
+     51.576246
+    ]
+   },
+   {
+    "badge": "A308",
+    "title": "Kingston Vale (Kingston upon Thames)",
+    "text": "Авария",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.256302,
+     51.435708
+    ]
+   },
    {
     "badge": "A4202",
     "title": "Park Lane (Westminster)",
@@ -73,17 +83,6 @@
     "ll": [
      -0.15332,
      51.504823
-    ]
-   },
-   {
-    "badge": "M4",
-    "title": "M4 (Hounslow)",
-    "text": "Авария",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.286739,
-     51.492756
     ]
    },
    {
@@ -98,6 +97,17 @@
     ]
    },
    {
+    "badge": "A2",
+    "title": "New Cross Road (Lewisham)",
+    "text": "Asset issues",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.033,
+     51.475891
+    ]
+   },
+   {
     "badge": "A40",
     "title": "Westway (Westminster)",
     "text": "Дорожные работы, сужение полос",
@@ -106,28 +116,6 @@
     "ll": [
      -0.174278,
      51.520091
-    ]
-   },
-   {
-    "badge": "A406",
-    "title": "North Circular Road (Newham,Redbridge)",
-    "text": "Авария",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.067486,
-     51.551394
-    ]
-   },
-   {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
     ]
    }
   ]
