@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:17:15.775Z",
+ "updated": "2026-12-04T03:47:48.597Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -13,19 +13,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 9,
+  "total": 8,
   "items": [
-   {
-    "badge": "A4",
-    "title": "Coventry Street (Westminster)",
-    "text": "Авария, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.134326,
-     51.510053
-    ]
-   },
    {
     "badge": "A406",
     "title": "Angel Road (Enfield)",
@@ -71,14 +60,25 @@
     ]
    },
    {
-    "badge": "A1010",
-    "title": "High Road (Enfield,Haringey)",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.068175,
-     51.605584
+     0.058788,
+     51.554479
+    ]
+   },
+   {
+    "badge": "A107",
+    "title": "Mare Street (Hackney)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.055134,
+     51.54668
     ]
    }
   ]
