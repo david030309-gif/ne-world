@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:38:25.580Z",
+ "updated": "2026-12-04T21:31:19.771Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -11,61 +11,50 @@
   "total": 3,
   "items": [
    {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "сбой сигнализации",
-    "text": "Сильные задержки, сбой сигнализации",
-    "reason": "Mildmay Line: Severe delays while we fix a signal failure at Shepherd's Bush. London Underground are accepting tickets via any reasonable route."
-   },
-   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Central Line: Minor delays due to train cancellations."
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Central Line: No service between Northolt and West Ruislip and SEVERE DELAYS between Northolt and North Acton while the emergency services deal with a casualty on the track. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses, Elizabeth line, Great Western Railway and Chiltern Railways."
    },
    {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
     "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "нехватка персонала",
+    "text": "Не ходит на части линии, нехватка персонала",
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Jubilee Line: Minor delays due to train cancellations."
+    "cause": "сбой сигнализации",
+    "text": "Небольшие задержки, сбой сигнализации",
+    "reason": "Mildmay Line: Minor delays while we fix a signal failure at Shepherd's Bush."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 8,
   "items": [
    {
-    "badge": "A12",
-    "title": "Eastern Avenue (Redbridge)",
-    "text": "Сломанная машина",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     0.039057,
-     51.576246
-    ]
-   },
-   {
-    "badge": "A308",
-    "title": "Kingston Vale (Kingston upon Thames)",
+    "badge": "A3",
+    "title": "Robin Hood Way (Kingston upon Thames)",
     "text": "Авария",
     "severity": "Serious",
     "rank": 5,
@@ -116,6 +105,17 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "A107",
+    "title": "Mare Street (Hackney)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.055134,
+     51.54668
     ]
    }
   ]
