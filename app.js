@@ -1063,14 +1063,9 @@ void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r
    ctx.beginPath();path(grat);ctx.strokeStyle=C.grat;ctx.lineWidth=1;ctx.stroke()}
   if(countries){
    if(real){
-    const hv=f=>{ctx.beginPath();path(f);ctx.fillStyle='rgba(255,255,255,.2)';ctx.fill()};
-    for(const f of nextF)if(hover===f||hl===f.next.id)hv(f);
-    if(hover&&!hover.reg&&!hover.next&&hover.geometry)hv(hover);
-    ctx.beginPath();path(borders);ctx.strokeStyle='rgba(255,255,255,.2)';ctx.lineWidth=.6;ctx.stroke();
-    // our countries (04.12.2026, David): no colour fill, a thin glowing border; a soft fill only on hover
-    for(const f of active){const on=(hover&&hover.reg===f.reg)||hl===f.reg,a=A[f.reg]||C.ink;ctx.beginPath();path(f);
-     if(on){ctx.fillStyle=a;ctx.globalAlpha=.22;ctx.fill();ctx.globalAlpha=1}
-     ctx.save();ctx.shadowColor=a;ctx.shadowBlur=8;ctx.strokeStyle=a;ctx.globalAlpha=on?1:.8;ctx.lineWidth=on?1.8:1.2;ctx.stroke();ctx.restore()}
+    // the real Earth (04.12.2026, David): the 1:110m shapes do not match the photo's coastlines, so no country is filled or outlined;
+    // our countries are only the beacons below, and the borders stay faint
+    ctx.beginPath();path(borders);ctx.strokeStyle='rgba(255,255,255,.12)';ctx.lineWidth=.6;ctx.stroke();
    }else{
     ctx.beginPath();path(landM);ctx.fillStyle=C.land;ctx.fill();
     ctx.beginPath();path(soonM);ctx.fillStyle=C.soon;ctx.fill();
