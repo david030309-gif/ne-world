@@ -18,7 +18,7 @@
     "Компании 25 лет, стартовала с $30 млн клиентов",
     "Сделка не объявлена, цена неизвестна"
    ],
-   "img": null,
+   "img": "img/mc/mc-91.jpg",
    "src": {
     "name": "news.mc",
     "url": "https://news.mc/2026/12/03/corient-reportedly-held-talks-to-buy-monaco-asset-management/"
@@ -33,7 +33,13 @@
     7.4271
    ],
    "place": "Монте-Карло",
-   "pic": "Monte-Carlo Monaco"
+   "pic": "Monte-Carlo Monaco",
+   "credit": {
+    "by": "Spike",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monaco_02.jpg",
+    "file": "File:Monaco 02.jpg"
+   }
   },
   {
    "id": "mc-90",
@@ -52,7 +58,7 @@
     "6444 работодателя в княжестве",
     "Менеджер года — директор Hôtel de Paris Луи Старк"
    ],
-   "img": null,
+   "img": "img/mc/mc-90.jpg",
    "src": {
     "name": "news.mc",
     "url": "https://news.mc/2026/12/03/business-leaders-celebrated-at-club-eco-monaco-awards/"
@@ -67,7 +73,13 @@
     7.4319
    ],
    "place": "Grimaldi Forum",
-   "pic": "Grimaldi Forum Monaco"
+   "pic": "Grimaldi Forum Monaco",
+   "credit": {
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Grimaldi_Forum_Top_Marques_2019_IMG_1126.jpg",
+    "file": "File:Grimaldi Forum Top Marques 2019 IMG 1126.jpg"
+   }
   },
   {
    "id": "mc-89",
@@ -86,7 +98,7 @@
     "350 экспонентов и 80 000 посетителей",
     "Нового организатора на 2027 год нет"
    ],
-   "img": null,
+   "img": "img/mc/mc-89.jpg",
    "src": {
     "name": "France 3 Provence-Alpes-Côte d'Azur",
     "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/350-exposants-80-000-visiteurs-la-foire-de-nice-disparait-pour-sa-81-edition-l-association-qui-l-organisait-a-fait-faillite-3460349.html"
@@ -101,7 +113,13 @@
     7.2661
    ],
    "place": "Ницца",
-   "pic": "Nice Côte d'Azur panorama"
+   "pic": "Nice Côte d'Azur panorama",
+   "credit": {
+    "by": "Ximonic (Simo Räsänen)",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Beach_view_from_the_Grand_panorama_de_Nice_in_Nice,_Provence-Alpes-C%C3%B4te_d%27Azur,_France,_2012_July.jpg",
+    "file": "File:Beach view from the Grand panorama de Nice in Nice, Provence-Alpes-Côte d'Azur, France, 2012 July.jpg"
+   }
   },
   {
    "id": "mc-88",
@@ -120,7 +138,7 @@
     "Стадион Шарля Эрмана, Ницца",
     "«Монако» — пятикратный обладатель кубка"
    ],
-   "img": null,
+   "img": "img/mc/mc-88.jpg",
    "src": {
     "name": "news.mc",
     "url": "https://news.mc/2026/12/03/local-underdogs-draw-football-giants-as-as-monaco-face-fifth-tier-riviera-fc-in-french-cup/"
@@ -138,7 +156,13 @@
    "pic": "Villefranche-sur-Mer",
    "when": "20 декабря",
    "start": "2026-12-20T17:30:00+01:00",
-   "end": "2026-12-20T19:30:00+01:00"
+   "end": "2026-12-20T19:30:00+01:00",
+   "credit": {
+    "by": "Tom Corser",
+    "lic": "CC BY-SA 2.0 uk",
+    "url": "https://commons.wikimedia.org/wiki/File:Villefranche-sur-Mer.jpg",
+    "file": "File:Villefranche-sur-Mer.jpg"
+   }
   },
   {
    "id": "mc-87",
@@ -157,7 +181,7 @@
     "Отель Métropole Monte-Carlo",
     "Rolex Daytona «Пол Ньюман» и Hermès Kelly"
    ],
-   "img": null,
+   "img": "img/mc/mc-87.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/a-cardinals-crosses-and-a-paul-newman-daytona-lead-wannenes-december-sales/"
@@ -174,7 +198,13 @@
    "pic": "Hôtel Métropole Monte-Carlo",
    "when": "7–8 декабря",
    "start": "2026-12-07T10:00:00+01:00",
-   "end": "2026-12-08T20:00:00+01:00"
+   "end": "2026-12-08T20:00:00+01:00",
+   "credit": {
+    "by": "Ala Kot",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hotel_Metropole,_Monte_Carlo_-_panoramio.jpg",
+    "file": "File:Hotel Metropole, Monte Carlo - panoramio.jpg"
+   }
   },
   {
    "id": "mc-86",
