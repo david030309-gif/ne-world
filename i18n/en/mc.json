@@ -150,22 +150,6 @@
   "pl": "Automobile Club de Monaco",
   "src": "Формула E в Монако: билеты на E-Prix 2027 поступят в продажу 9 декабря"
  },
- "mc-44": {
-  "t": "Acid Pauli plays Nice on 4 December: REF Session at Frigo 16",
-  "p": [
-   "On Friday, 4 December, Frigo 16 — a venue at the city's Le 109 cultural centre on route de Turin — hosts the 18th party in the REF Sessions series. The headliner is German DJ and producer Acid Pauli, known for house with psychedelic and experimental touches.",
-   "It starts at 20:00, and tickets are sold online through the organiser. The following evening, Saturday, 5 December, Dakeez plays at the same venue — R&amp;B and trap soul with a hip-hop sound.",
-   "A good Friday plan if you want electronic music without the trip to Monte Carlo."
-  ],
-  "b": [
-   "Fri, 4 December, from 20:00",
-   "Frigo 16, Le 109, route de Turin",
-   "Sat, 5 December: Dakeez"
-  ],
-  "w": "4 December",
-  "pl": "Frigo 16, Le 109",
-  "src": "Acid Pauli играет в Ницце 4 декабря: REF Session во Frigo 16"
- },
  "mc-42": {
   "t": "Grigory Sokolov plays Monaco on 17 December",
   "p": [
@@ -210,21 +194,6 @@
   "w": "17 December",
   "pl": "Stade Louis II",
   "src": "Лига конференций: 17 декабря «Монако» принимает «Линкольн Ред Импс»"
- },
- "mc-39": {
-  "t": "The Nutcracker with live orchestra at Palais Nikaïa on 17 December",
-  "p": [
-   "A classic before Christmas: on Thursday, 17 December, Palais Nikaïa stages Tchaikovsky's ballet The Nutcracker, performed by Paris Ballet Theater with a live orchestra.",
-   "It starts at 20:00. Tickets cost 48 to 69 euros and are sold through Ticketmaster. The venue is at 163 boulevard du Mercantour in the west of Nice; the easiest way to get there is by tram or car."
-  ],
-  "b": [
-   "Thu, 17 December, 20:00",
-   "Palais Nikaïa, 163 bd du Mercantour",
-   "Tickets €48–69"
-  ],
-  "w": "17 December",
-  "pl": "Palais Nikaïa",
-  "src": "«Щелкунчик» с оркестром в Palais Nikaïa 17 декабря"
  },
  "mc-36": {
   "t": "Nice opens its Christmas village, running until 3 January",
@@ -292,23 +261,6 @@
   "pl": "Allianz Riviera",
   "src": "«Ницца» примет «Ланс» на «Альянц Ривьере» 12 декабря"
  },
- "mc-26": {
-  "t": "December at Palais Nikaïa: PLK, Christophe Maé and Florent Pagny",
-  "p": [
-   "Palais Nikaïa, Nice's main concert venue, is busy almost without a break in early December. Christophe Maé performs on 4 December, rapper PLK comes on 6 December and Florent Pagny on 7 December.",
-   "This year Maé is again touring large venues in France, Switzerland and Belgium. PLK, one of the most-streamed French rappers, brings his \"Tour 2026\" after a run of sold-out Zénith shows. Pagny is presenting \"65 TOUR — Le Retour de Florent Pagny\", a tour that began at the end of January.",
-   "For those who prefer classical music, Tchaikovsky's \"The Nutcracker\" is on at the same venue on 8 and 17 December. The 17 December performance is the version with ballet and orchestra, with tickets from €48 to €69.",
-   "Prices and dates come from Timenjoy's December listings, which do not give start times. These are worth checking when buying a ticket."
-  ],
-  "b": [
-   "Maé: 4 December, €40–85",
-   "PLK: 6 December, €45–72",
-   "Pagny: 7 December, €42–82"
-  ],
-  "w": "4–7 December",
-  "pl": "Palais Nikaïa",
-  "src": "Декабрь в Palais Nikaïa: PLK, Кристоф Маэ и Флоран Паньи"
- },
  "mc-25": {
   "t": "Grand Christmas parade to make its way along Avenue Jean-Médecin",
   "p": [
@@ -358,40 +310,6 @@
   ],
   "pl": "Nice airport",
   "src": "Из Ниццы в Марсель от 10 евро: с 15 января запускаются автобусы Paco"
- },
- "mc-21": {
-  "t": "Monte-Carlo Circus Festival: 22 to 31 January",
-  "p": [
-   "The 49th International Circus Festival of Monte-Carlo and the 14th New Generation competition for young performers will take place from 22 to 31 January 2027 under the Fontvieille big top. The festival's president is Princess Stéphanie, the festival website says.",
-   "The competition shows run in the first days: the first programme on 22 and 23 January at 20:00, the second on 23 January at 14:00 and 24 January at 15:00. The awards gala is on 26 January at 19:30. From 27 to 31 January the winners' show is staged, and on 24, 27, 30 and 31 January there are two-hour performances at reduced prices.",
-   "Standard tickets cost €35 to €110, gala tickets €45 to €210. Bookings can be made on the festival website or at the box office: Monday–Saturday, 10:00–13:00 and 14:00–18:00.",
-   "The big top is at 5 avenue des Ligures. The most convenient car parks are Stade Louis II, Saint-Nicolas and Salines."
-  ],
-  "b": [
-   "22–31 January 2027, Fontvieille big top",
-   "Gala on 26 January at 19:30",
-   "Tickets €35–110, gala €45–210"
-  ],
-  "w": "22–31 January",
-  "pl": "Fontvieille big top",
-  "src": "Цирковой фестиваль Монте-Карло: с 22 по 31 января"
- },
- "mc-20": {
-  "t": "Monte-Carlo Rally 2027 to open the WRC season",
-  "p": [
-   "The 95th Monte-Carlo Rally will take place from 21 to 24 January 2027 and, as always, will open the WRC World Championship season. The shakedown is on Wednesday, 20 January, in Gap, and the official start will be given on Thursday at 13:45 at Port Hercule, Visit Monaco reports.",
-   "Crews face 18 special stages on mountain roads between the Alps and the Côte d'Azur. On Sunday, the final Power Stage will run from La Bollène-Vésubie to Moulinet over the Col de Turini, and the winners will be honoured at Port Hercule at 17:00.",
-   "Next, from 27 January to 3 February, comes the 29th Rallye Monte-Carlo Historique for cars that took part in the rally between 1911 and 1986. Starts are from Bad Homburg, Barcelona, Monaco and Reims, and on 2 February, after a night stage over the Turini, the first cars will return to Port Hercule, expected from 19:50.",
-   "The Automobile Club de Monaco will publish the programme and spectator information on its website later."
-  ],
-  "b": [
-   "21–24 January 2027 — WRC, start at 13:45",
-   "27 January – 3 February — Historique",
-   "Prize-giving on 24 January at 17:00, Port Hercule"
-  ],
-  "w": "21–24 January",
-  "pl": "Start: Port of Monaco",
-  "src": "Ралли Монте-Карло 2027 откроет сезон WRC"
  },
  "mc-58": {
   "t": "Bugatti bronze elephant fetches €87,000 at Monaco's first auction of confiscated property",
@@ -512,22 +430,6 @@
   ],
   "pl": "Novotel Monte-Carlo, Monaco",
   "src": "Канада зовёт бизнес из Монако: обещает триллион долларов инвестиций за пять лет"
- },
- "mc-59": {
-  "t": "MonacoPhil: 100 of the world's rarest stamps from the collections of Prince Albert and King Charles III",
-  "p": [
-   "From 3 to 5 December, One Monte-Carlo on Place du Casino hosts MonacoPhil, the international stamp exhibition under the patronage of Prince Albert II. Admission is free, open from 10:00 to 18:00, until 17:00 on Saturday. This time all three exhibitions are under one roof.",
-   "The highlight is a hundred of the world's greatest philatelic rarities from the collections of Prince Albert II, Britain's King Charles III and private collectors. Separately, there are almost 300 frames on sub-Saharan Africa and a selection marking the 70th anniversary of the wedding of Rainier III and Grace Kelly in April 1956, including a sheet of eight wedding stamps.",
-   "Monaco closes the world season here: this is the fifth and last exhibition of 2026 with a Universal Postal Union competition, after Dubai, Boston, Macau and London. There will be dealers' stands, signing sessions and live stamp engraving."
-  ],
-  "b": [
-   "3–5 December, One Monte-Carlo, free admission",
-   "100 rarities from the collections of Albert II and Charles III",
-   "Stamps for the 70th anniversary of Rainier and Grace's wedding"
-  ],
-  "w": "3–5 December",
-  "pl": "One Monte-Carlo, Place du Casino",
-  "src": "MonacoPhil: 100 редчайших марок мира из коллекций князя Альбера и короля Карла III"
  },
  "mc-64": {
   "t": "From Nice to the slopes by bus for €14: services to Auron and Isola 2000 from 5 December",
@@ -865,21 +767,6 @@
   "pl": "Grimaldi Forum",
   "src": "ВВП Монако — 10,6 млрд €, а следующая цель — уйти из «чёрного» списка ЕС"
  },
- "mc-89": {
-  "t": "No Nice Fair in 2027: its organiser has gone bust after a hundred years",
-  "p": [
-   "Nicexpo, the association that had run the Nice Fair since 1925, announced on its website on 1 December that it is closing for good. France 3 reported the news.",
-   "The fair was one of the city's best-attended events, with about 350 exhibitors and 80,000 visitors per edition. The next one, the 81st, was due to take place in 2027, but no new organiser has been found yet.",
-   "For local craftspeople, furniture makers, builders and appliance sellers, the fair was the main sales venue of the year. If nobody takes it over in the coming months, this spring Nice will be without its foire for the first time in a long while."
-  ],
-  "b": [
-   "Nicexpo closed on 1 December.",
-   "The fair drew 350 exhibitors and 80,000 visitors.",
-   "There is no new organiser for 2027."
-  ],
-  "pl": "Nice",
-  "src": "Ярмарки Ниццы в 2027 году не будет: её организатор после ста лет работы обанкротился"
- },
  "mc-88": {
   "t": "Coupe de France: Monaco to play a club from Villefranche and Beaulieu four divisions below",
   "p": [
@@ -927,5 +814,112 @@
   ],
   "pl": "Nice",
   "src": "В Ницце закрылась ассоциация Nicexpo, ярмарка Foire de Nice больше не пройдёт"
+ },
+ "mc-99": {
+  "t": "Search under way in Nice for American tourist missing since 13 November",
+  "p": [
+   "According to France 3, 43-year-old American Jacob Kent came to Nice on holiday. He was last in contact on 13 November, when he posted a photo from a bar on the Quai des États-Unis in the city centre.",
+   "He was due to fly home to Georgia on 21 November but did not board his flight. His brother launched an appeal on Instagram on 29 November; relatives raised money and travelled to Nice. The US authorities, the embassy in Paris and the consulate in Marseille have been informed, but the family has not yet received a reply.",
+   "Prosecutors have opened an investigation, which has been handed to the judicial police. According to Laurent Alcaz, a representative of the UNSA police union, investigators intend to analyse phone records and check bank accounts."
+  ],
+  "b": [
+   "The last trace is from 13 November: a photo from a bar on the Quai des États-Unis.",
+   "On 21 November he did not board his flight home to Georgia.",
+   "The family has come to Nice, but the search has so far been unsuccessful.",
+   "Police will check phone data and bank accounts."
+  ],
+  "pl": "Quai des États-Unis, Nice",
+  "src": "В Ницце ищут американского туриста, пропавшего после 13 ноября"
+ },
+ "mc-98": {
+  "t": "Auron and Isola 2000 open their slopes on 5 December, the other resorts on 19 December",
+  "p": [
+   "According to France 3, the Auron and Isola 2000 resorts in the Mercantour massif will open some of their slopes this Saturday, 5 December. The department's other resorts, including Valberg, will start the season on Saturday 19 December.",
+   "The last natural snowfall was on 25 November. With the colder weather the resorts have switched on their snow cannons; according to the source, the artificial snow should last the whole season. The article does not give the depth of the snow cover.",
+   "Around 400 seasonal workers, who have come from various regions of France and even from Tahiti, are getting ready for the season. The article does not give lift pass prices."
+  ],
+  "b": [
+   "Auron and Isola 2000 open some slopes on Saturday 5 December.",
+   "Valberg and the department's other resorts open on 19 December.",
+   "The last snowfall was on 25 November; snow cannons are now running.",
+   "Around 400 seasonal workers are employed this season."
+  ],
+  "pl": "Isola 2000",
+  "src": "Auron и Isola 2000 открывают трассы 5 декабря, остальные станции 19 декабря"
+ },
+ "mc-93": {
+  "t": "Monaco introduces a 15% minimum tax for large multinational groups",
+  "p": [
+   "On 3 December Monaco's National Council voted for a law on a 15% minimum tax for large multinational groups. It applies to companies with consolidated revenue of at least €750 million in at least two of the last four years. According to the authorities, there are fewer than thirty such groups in the Principality.",
+   "The mechanism is called QDMTT: if a group actually pays less than 15% in Monaco, it will pay the difference here rather than in another country. It is a response to the OECD's global reform, under which other states would otherwise collect the unpaid tax. The ordinary corporate tax, ISB, does not change.",
+   "The law covers financial years beginning on or after 31 December 2026; the first returns and payments are expected from 2029. Neither the government nor parliament has said how much money it will bring into the budget or which companies it will affect. The mechanism still has to be recognised by the OECD."
+  ],
+  "b": [
+   "A 15% rate for groups with revenue of €750 million or more.",
+   "Fewer than 30 companies will fall under the law.",
+   "First payments from 2029; the ISB tax is unchanged."
+  ],
+  "pl": "National Council",
+  "src": "Монако ввело минимальный налог 15% для крупных международных групп"
+ },
+ "mc-94": {
+  "t": "Prince Albert and Catherine Zeta-Jones come to the rescue of a Welsh rugby club",
+  "p": [
+   "Prince Albert II and Hollywood actress Catherine Zeta-Jones, who was born in Swansea, have become the first patrons of Ospreys International, a new worldwide supporters' network for the Welsh club the Ospreys. It was launched on 3 December at a reception in Westminster.",
+   "There is a serious reason for it: by 2028 the Welsh Rugby Union wants to cut the number of professional clubs from four to three, and in west Wales the Ospreys and the Scarlets will compete for one place. The club is gathering support beyond Wales and pointing to the £7.6 million redevelopment of the St Helen's ground.",
+   "The network's president will be club chairman James Davies-Yandle; the delegation at the reception was led by Welsh rugby legend Alun Wyn Jones."
+  ],
+  "b": [
+   "The Ospreys International network was launched in London on 3 December.",
+   "The Welsh Rugby Union wants to keep three of its four clubs by 2028.",
+   "The Prince and the actress are the first patrons."
+  ],
+  "pl": "Prince's Palace",
+  "src": "Князь Альбер и Кэтрин Зета-Джонс спасают валлийский регбийный клуб"
+ },
+ "mc-95": {
+  "t": "Golf at the Games of the Small States for the first time: Monte-Carlo Golf Club bets on children",
+  "p": [
+   "In May 2027 Monaco will host the 21st Games of the Small States of Europe (17–23 May), and for the first time golf will be on the programme: four rounds on the Monte-Carlo Golf Club course on Mont Agel. The 18th hole will be renovated by Christmas.",
+   "The club, founded by the British in 1911, has renamed its junior academy The Youth Golf School. Since 2024 any schoolchild in Monaco can sign up, and the bus from the Les Salines car park is paid for by the Olympic Committee. In two years the number of pupils has risen from 26 to 55, more than half of them not children of club members.",
+   "A year of lessons costs €500, with training on Wednesdays and Saturdays. For the club, whose president since 2025 has been Michel Dotta, it is a way to develop its own players for the home Games."
+  ],
+  "b": [
+   "The Games of the Small States take place in Monaco on 17–23 May 2027.",
+   "The junior golf school has 55 pupils aged 7 to 18.",
+   "A year of lessons costs €500."
+  ],
+  "pl": "Mont Agel",
+  "src": "Гольф впервые на Играх малых государств: Монте-Карло Гольф-клуб делает ставку на детей"
+ },
+ "mc-96": {
+  "t": "Monaco's athletes told: match-fixing means a lifetime ban and court",
+  "p": [
+   "On 2 December the Monegasque Olympic Committee held its first Athletes' Forum: around 50 athletes, coaches and federation representatives came to the Monte-Carlo Country Club. The main topic was betting, inside information and match-fixing.",
+   "IOC competition-manipulation expert Laura Vallée explained how athletes are approached with offers to \"help\" with a result and how it ends: anything from a warning to a lifetime ban, and in serious cases a criminal case. Betting on competitions you take part in and passing on confidential information are both banned.",
+   "The forum was the idea of the athletes' commission led by Maxime Maillet. The evening ended with tennis player Valentin Vacherot talking about his career."
+  ],
+  "b": [
+   "Monaco's first Athletes' Forum took place on 2 December.",
+   "There were around 50 participants.",
+   "Penalties go as far as a lifetime ban and a criminal case."
+  ],
+  "pl": "Monte-Carlo Country Club",
+  "src": "Спортсменам Монако объяснили: договорной матч — это пожизненная дисквалификация и суд"
+ },
+ "mc-97": {
+  "t": "An uncensored \"La Vie parisienne\": Christian Lacroix stages Offenbach at the Monte-Carlo Opera",
+  "p": [
+   "Over the holidays the Monte-Carlo Opera is presenting Jacques Offenbach's 1866 operetta \"La Vie parisienne\" in its original, uncensored version. It is staged by fashion designer Christian Lacroix, who designed the costumes and sets and is directing for the first time.",
+   "Five performances will take place in the Salle Garnier from 23 to 31 December, the last on New Year's Eve. Gianluca Capuano conducts the orchestra Les Musiciens du Prince – Monaco; the score was restored together with the Palazzetto Bru Zane centre. The cast includes Alexandra Marcellier, Caroline Gauvin and Éric Huchet."
+  ],
+  "b": [
+   "23–31 December, five performances.",
+   "Salle Garnier, Monte-Carlo Casino.",
+   "The last performance is on New Year's Eve."
+  ],
+  "w": "23–31 December",
+  "pl": "Salle Garnier",
+  "src": "«Парижская жизнь» без цензуры: Кристиан Лакруа ставит Оффенбаха в Опере Монте-Карло"
  }
 }
