@@ -1140,7 +1140,7 @@ void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r
  T_.addEventListener('touchstart',e=>{if(flying)return;
   if(e.touches.length>=2){e.preventDefault();const [mx,my,d]=tmid(e.touches);tpin={d,uz0:uz,mx,my,r0:rot.slice()};
    down=null;pinch=null;tps.clear();moved=true;auto=false;uzT=null;tip.style.opacity=0;hideSoon()}},{passive:false});
- T_.addEventListener('touchmove',e=>{if(!tpin)return;e.preventDefault();if(e.touches.length<2)return;
+ T_.addEventListener('touchmove',e=>{if(!tpin){if(down&&e.cancelable)e.preventDefault();return}e.preventDefault();if(e.touches.length<2)return;
   const [mx,my,d]=tmid(e.touches),k=75/R;uz=Math.max(1,Math.min(6,tpin.uz0*d/tpin.d));
   rot=[tpin.r0[0]+(mx-tpin.mx)*k,Math.max(-80,Math.min(80,tpin.r0[1]-(my-tpin.my)*k)),0];dirty=true},{passive:false});
  const tend=e=>{if(!tpin)return;if(e.touches.length<2){tpin=null;tps.clear();

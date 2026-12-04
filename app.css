@@ -45,7 +45,7 @@ img{max-width:100%}
 #globe,#globegl{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;display:block;pointer-events:none;z-index:0}
 .pgrid{position:relative;z-index:1;display:grid;grid-template-columns:55fr 45fr;min-height:100vh;min-height:100dvh;max-width:1440px;margin:0 auto}
 .pglobe{position:relative;display:grid;place-items:center;padding:32px}
-#gslot{width:min(100%,calc(100vh - 96px),calc(100dvh - 96px),720px);aspect-ratio:1;touch-action:pan-y;-webkit-user-select:none;user-select:none;cursor:grab}
+#gslot{width:min(100%,calc(100vh - 96px),calc(100dvh - 96px),720px);aspect-ratio:1;touch-action:none;-webkit-user-select:none;user-select:none;cursor:grab}
 #gslot.drag{cursor:grabbing}#gslot.ptr{cursor:pointer}
 .zbtns{position:absolute;left:32px;bottom:32px;display:flex;flex-direction:column;border:1px solid var(--line)}
 .zbtns button{width:40px;height:40px;font-size:20px;line-height:1;color:var(--ink)}.zbtns button+button{border-top:1px solid var(--line)}.zbtns button:hover{color:var(--acc)}
