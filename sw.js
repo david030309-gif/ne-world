@@ -1,6 +1,6 @@
 // Ne World service worker: makes the site installable as an app.
 // Network first (news must always be fresh); the cached copy is only a fallback when offline.
-const CACHE = 'ne-world-v58';
+const CACHE = 'ne-world-v59';
 const SHELL = ['./', './index.html', './i18n.js', './app.js', './app.css', './manifest.webmanifest', './icons/icon-192.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).catch(() => {})); self.skipWaiting(); });
 self.addEventListener('activate', e => {
