@@ -936,16 +936,78 @@ const globe={};
 function makeGlobe(){
  const veil=$('#veil'),cv=$('#globe'),ctx=cv.getContext('2d'),tip=$('#tip'),slotEl=$('#gslot'),pk=$('#picker');
  let landM=null,soonM=null,active=[],W=0,H=0,dpr=1,countries=null,borders=null,hover=null,running=false,auto=true,t0=0,uz=1,raf=0,flying=false,fly0=null,nextF=[],spin=null,hl=null,dirty=true,lastSlot='';
- let cx=0,cy=0,R=100,labelA=1,C={},wasMv=false;
+ let cx=0,cy=0,R=100,labelA=1,C={},wasMv=false,sunT=0;
  const proj=d3.geoOrthographic().clipAngle(90),path=d3.geoPath(proj,ctx);
- const sphere={type:'Sphere'},grat=d3.geoGraticule().step([20,20])();   // a 20° grid: half the lines of geoGraticule10, same calm look
+ const sphere={type:'Sphere'},grat=d3.geoGraticule().step([20,20])();
+ // Real Earth (WebGL, since 04.12.2026): NASA Blue Marble on the day side, city lights (Black Marble) on the night side,
+ // the day/night line from the real Sun right now. The 2D canvas on top keeps borders, our countries, dots and labels.
+ // No WebGL or the pictures not loaded yet = the old flat drawing.
+ const EG=(()=>{try{
+  const c=document.createElement('canvas');c.id='globegl';c.setAttribute('aria-hidden','true');cv.before(c);
+  const gl=c.getContext('webgl',{alpha:true,premultipliedAlpha:true,antialias:false,powerPreference:'low-power'});
+  if(!gl||!gl.getExtension('OES_standard_derivatives')){c.remove();return null}
+  const sh=(t,src)=>{const o=gl.createShader(t);gl.shaderSource(o,src);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(o);return o};
+  const pr=gl.createProgram();
+  gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}'));
+  gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,`#extension GL_OES_standard_derivatives:enable
+precision highp float;uniform sampler2D D,N;uniform vec2 C,V;uniform float R,dpr,lam,phi;uniform vec3 S;
+void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r2=x*x+y*y;if(r2>1.)discard;
+ float z=sqrt(1.-r2),cp=cos(phi),sp=sin(phi);
+ float xw=z*cp+y*sp,zw=y*cp-z*sp,yw=x;           /* inverse of d3's rotate([lam,phi,0]) + orthographic */
+ float lon=atan(yw,xw)-lam,lat=asin(clamp(zw,-1.,1.));
+ vec3 n=vec3(cos(lat)*cos(lon),cos(lat)*sin(lon),sin(lat));
+ float ua=fract(lon/6.2831853+.5),ub=fract(lon/6.2831853)-.5;float u=fwidth(ua)<=fwidth(ub)+1e-6?ua:ub;   /* no seam at 180° */
+ vec2 uv=vec2(u,.5-lat/3.1415927);
+ vec3 d=texture2D(D,uv).rgb,nl=texture2D(N,uv).rgb;
+ float s=dot(n,S),day=smoothstep(-.10,.10,s);
+ float g=dot(d,vec3(.3,.59,.11));d=mix(vec3(g),d,.88)*(.42+.72*clamp(s+.15,0.,1.));
+ float l=dot(nl,vec3(.3,.59,.11));float li=pow(clamp((l-.195)/.16,0.,1.),.8);
+ vec3 night=texture2D(D,uv).rgb*.09+vec3(.014,.018,.034)+li*vec3(1.,.8,.52)*1.35;
+ vec3 col=mix(night,d,day);
+ col+=vec3(1.,.45,.18)*.10*exp(-pow(s/.07,2.));                                   /* warm dusk line */
+ col+=vec3(.30,.52,1.)*pow(1.-z,2.6)*(.12+.55*day);                                /* air at the edge */
+ col*=mix(.55,1.,pow(z,.3));
+ float a=clamp((1.-sqrt(r2))*R*dpr*1.5,0.,1.);gl_FragColor=vec4(col*a,a);}`));
+  gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))throw gl.getProgramInfoLog(pr);gl.useProgram(pr);
+  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+  const ap=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(ap);gl.vertexAttribPointer(ap,2,gl.FLOAT,false,0,0);
+  const U={};['D','N','C','V','R','dpr','lam','phi','S'].forEach(k=>U[k]=gl.getUniformLocation(pr,k));
+  gl.uniform1i(U.D,0);gl.uniform1i(U.N,1);
+  const tex=[gl.createTexture(),gl.createTexture()],got=[0,0];
+  const load=(i,src)=>new Promise((ok,no)=>{const im=new Image();im.decoding='async';im.onload=()=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,tex[i]);
+    gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.REPEAT);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+    got[i]=1;dirty=true;ok()};im.onerror=no;im.src=src});
+  const big=Math.min(gl.getParameter(gl.MAX_TEXTURE_SIZE),4096)>=4096;
+  Promise.all([load(0,'img/earth/day-2k.webp'),load(1,'img/earth/night-2k.webp')])
+   .then(()=>big&&new Promise(r=>(window.requestIdleCallback||setTimeout)(r,{timeout:2500})))
+   .then(()=>big&&Promise.all([load(0,'img/earth/day-4k.webp'),load(1,'img/earth/night-4k.webp')])).catch(()=>{});
+  // the point under the Sun right now (low-precision solar formulas, a fraction of a degree off)
+  const sunNow=()=>{const r=Math.PI/180,n=Date.now()/864e5-10957.5,L=(280.46+.9856474*n)%360,g=((357.528+.9856003*n)%360)*r,
+    l=(L+1.915*Math.sin(g)+.02*Math.sin(2*g))*r,e=(23.439-4e-7*n)*r,dec=Math.asin(Math.sin(e)*Math.sin(l)),
+    ra=Math.atan2(Math.cos(e)*Math.sin(l),Math.cos(l))/r,lon=(((ra-(280.46061837+360.98564736629*n))%360)+540)%360-180;
+    const a=lon*r;return [Math.cos(dec)*Math.cos(a),Math.cos(dec)*Math.sin(a),Math.sin(dec)]};
+  let S=sunNow();
+  return {get ready(){return got[0]&&got[1]},sun(){S=sunNow()},
+   size(){c.width=W*dpr;c.height=H*dpr},
+   draw(){gl.viewport(0,0,c.width,c.height);gl.disable(gl.SCISSOR_TEST);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.uniform2f(U.C,cx,cy);gl.uniform2f(U.V,W,H);gl.uniform1f(U.R,R);gl.uniform1f(U.dpr,dpr);
+    gl.uniform1f(U.lam,rot[0]*Math.PI/180);gl.uniform1f(U.phi,rot[1]*Math.PI/180);gl.uniform3f(U.S,S[0],S[1],S[2]);
+    // only the globe's own square is drawn
+    const x0=Math.max(0,(cx-R-2)*dpr|0),y0=Math.max(0,((H-cy-R-2)*dpr)|0),w=Math.ceil((2*R+4)*dpr),h=w;
+    gl.enable(gl.SCISSOR_TEST);gl.scissor(x0,y0,Math.min(w,c.width-x0),Math.min(h,c.height-y0));
+    gl.drawArrays(gl.TRIANGLE_STRIP,0,4)},
+   clear(){gl.clearColor(0,0,0,0);gl.disable(gl.SCISSOR_TEST);gl.clear(gl.COLOR_BUFFER_BIT)}};
+ }catch(e){console.warn('globe webgl',e);const c=document.getElementById('globegl');if(c)c.remove();return null}})();
+   // a 20° grid: half the lines of geoGraticule10, same calm look
  let rot=[-4,-40,0];
  const ease=d3.easeCubicInOut,cl=x=>Math.max(0,Math.min(1,x));
  const ACC={dark:{ch:'#ff4d55',uk:'#7c9dff',mc:'#e3b75a',il:'#7cc0f2',ae:'#3fcf8e'},light:{ch:'#c8102e',uk:'#1f4fd1',mc:'#8a6110',il:'#1765a8',ae:'#0a7a46'}};
  function colors(){const lt=document.documentElement.classList.contains('lt');
   C=lt?{bg:'#F6F4EF',land:'#dcd6ca',soon:'#cbc4b6',hover:'#bdb5a5',border:'#F6F4EF',grat:'rgba(20,20,20,.07)',rim:'rgba(20,20,20,.28)',ink:'#141414',inv:'#F6F4EF',mute:'#8c877d',acc:ACC.light}
      :{bg:'#0B0B0C',land:'#2b2b2f',soon:'#3a3a40',hover:'#4a4a52',border:'#0B0B0C',grat:'rgba(255,255,255,.06)',rim:'rgba(255,255,255,.22)',ink:'#F2F1ED',inv:'#0B0B0C',mute:'#8f8f96',acc:ACC.dark};dirty=true}
- function size(){dpr=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);dirty=true}
+ function size(){dpr=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);if(EG)EG.size();dirty=true}
  function slot(){const b=slotEl.getBoundingClientRect();return [b.left+b.width/2,b.top+b.height/2,b.width/2*0.96]}
  const vis=c=>d3.geoDistance(c,[-rot[0],-rot[1]])<1.45;
  function label(x,y,txt,strong){ctx.font=`600 13px Onest,system-ui,sans-serif`;const tw=ctx.measureText(txt).width;
@@ -954,24 +1016,40 @@ function makeGlobe(){
  function draw(){
   proj.precision(.7).scale(R).translate([cx,cy]).rotate(rot).clipExtent([[-2,-2],[W+2,H+2]]);
   ctx.clearRect(0,0,W,H);
-  ctx.beginPath();path(sphere);ctx.fillStyle=C.bg;ctx.fill();
-  ctx.beginPath();path(grat);ctx.strokeStyle=C.grat;ctx.lineWidth=1;ctx.stroke();
+  const real=EG&&EG.ready,A=real?ACC.dark:C.acc;
+  if(real){EG.draw();
+   // a thin halo of air around the planet
+   const g=ctx.createRadialGradient(cx,cy,R*.985,cx,cy,R*1.09);g.addColorStop(0,'rgba(110,160,255,.38)');g.addColorStop(.35,'rgba(90,140,255,.14)');g.addColorStop(1,'rgba(90,140,255,0)');
+   const TAU=Math.PI*2;ctx.beginPath();ctx.arc(cx,cy,R*1.09,0,TAU);ctx.moveTo(cx+R*.985,cy);ctx.arc(cx,cy,R*.985,0,TAU);ctx.fillStyle=g;ctx.fill('evenodd')}
+  else{if(EG)EG.clear();
+   ctx.beginPath();path(sphere);ctx.fillStyle=C.bg;ctx.fill();
+   ctx.beginPath();path(grat);ctx.strokeStyle=C.grat;ctx.lineWidth=1;ctx.stroke()}
   if(countries){
-   ctx.beginPath();path(landM);ctx.fillStyle=C.land;ctx.fill();
-   ctx.beginPath();path(soonM);ctx.fillStyle=C.soon;ctx.fill();
-   for(const f of nextF){ctx.beginPath();path(f);ctx.fillStyle=(hover===f||hl===f.next.id)?C.hover:C.soon;ctx.fill()}
-   if(hover&&!hover.reg&&!hover.next&&hover.geometry){ctx.beginPath();path(hover);ctx.fillStyle=C.hover;ctx.fill()}
-   ctx.beginPath();path(borders);ctx.strokeStyle=C.border;ctx.lineWidth=.6;ctx.stroke();
-   for(const f of active){ctx.beginPath();path(f);ctx.fillStyle=C.acc[f.reg]||C.ink;ctx.globalAlpha=(hover&&hover.reg===f.reg)||hl===f.reg?1:.85;ctx.fill();ctx.globalAlpha=1}
+   if(real){
+    const hv=f=>{ctx.beginPath();path(f);ctx.fillStyle='rgba(255,255,255,.2)';ctx.fill()};
+    for(const f of nextF)if(hover===f||hl===f.next.id)hv(f);
+    if(hover&&!hover.reg&&!hover.next&&hover.geometry)hv(hover);
+    ctx.beginPath();path(borders);ctx.strokeStyle='rgba(255,255,255,.2)';ctx.lineWidth=.6;ctx.stroke();
+    for(const f of active){const on=(hover&&hover.reg===f.reg)||hl===f.reg;ctx.beginPath();path(f);
+     ctx.fillStyle=A[f.reg]||C.ink;ctx.globalAlpha=on?.6:.32;ctx.fill();ctx.globalAlpha=1;ctx.strokeStyle=A[f.reg]||C.ink;ctx.lineWidth=on?2:1.3;ctx.stroke()}
+   }else{
+    ctx.beginPath();path(landM);ctx.fillStyle=C.land;ctx.fill();
+    ctx.beginPath();path(soonM);ctx.fillStyle=C.soon;ctx.fill();
+    for(const f of nextF){ctx.beginPath();path(f);ctx.fillStyle=(hover===f||hl===f.next.id)?C.hover:C.soon;ctx.fill()}
+    if(hover&&!hover.reg&&!hover.next&&hover.geometry){ctx.beginPath();path(hover);ctx.fillStyle=C.hover;ctx.fill()}
+    ctx.beginPath();path(borders);ctx.strokeStyle=C.border;ctx.lineWidth=.6;ctx.stroke();
+    for(const f of active){ctx.beginPath();path(f);ctx.fillStyle=C.acc[f.reg]||C.ink;ctx.globalAlpha=(hover&&hover.reg===f.reg)||hl===f.reg?1:.85;ctx.fill();ctx.globalAlpha=1}
+   }
    if(labelA>0.01){ctx.save();ctx.globalAlpha=labelA;
-    for(const n of Object.values(NEXT)){if(!vis(n.coord))continue;const [x,y]=proj(n.coord);ctx.beginPath();ctx.arc(x,y,4,0,7);ctx.strokeStyle=C.mute;ctx.lineWidth=1.5;ctx.stroke()}
+    const ring=real?'rgba(255,255,255,.75)':C.mute,edge=real?'#0B0B0C':C.bg;
+    for(const n of Object.values(NEXT)){if(!vis(n.coord))continue;const [x,y]=proj(n.coord);ctx.beginPath();ctx.arc(x,y,4,0,7);ctx.strokeStyle=ring;ctx.lineWidth=1.5;ctx.stroke()}
     for(const k of Object.keys(R_)){if(!vis(R_[k].coord))continue;const [x,y]=proj(R_[k].coord),on=hl===k||(hover&&hover.reg===k);
-     ctx.beginPath();ctx.arc(x,y,on?7:5,0,7);ctx.fillStyle=C.acc[k]||C.ink;ctx.fill();ctx.lineWidth=2;ctx.strokeStyle=C.bg;ctx.stroke()}
+     ctx.beginPath();ctx.arc(x,y,on?7:5,0,7);ctx.fillStyle=A[k]||C.ink;ctx.fill();ctx.lineWidth=2;ctx.strokeStyle=edge;ctx.stroke()}
     const lab=hl||(hover&&(hover.reg||hover.next&&hover.next.id));
     if(lab){const o=R_[lab]||NEXT[lab];if(o&&vis(o.coord)){const [x,y]=proj(o.coord);label(x,y,tr(R_[lab]?`${o.label} · ${o.name}`:`${o.label} · скоро`),!!R_[lab])}}
     ctx.restore()}
   }
-  ctx.beginPath();path(sphere);ctx.strokeStyle=C.rim;ctx.lineWidth=1;ctx.stroke();
+  if(!real){ctx.beginPath();path(sphere);ctx.strokeStyle=C.rim;ctx.lineWidth=1;ctx.stroke()}
  }
  function loop(t){
   if(!running)return;
@@ -985,6 +1063,7 @@ function makeGlobe(){
    raf=requestAnimationFrame(loop);return}
   if(spin){const p=cl((t-spin.t0)/spin.d);rot=spin.ir(ease(p));dirty=true;if(p>=1){const s=spin;spin=null;s.done()}}
   else if(auto){if(!t0)t0=t;const p=cl((t-t0)/3000);rot[0]=-4+12*d3.easeCubicOut(p);dirty=true;if(p>=1)auto=false}   // turns for at most 3 s, then rests
+  if(EG&&t-sunT>60000){sunT=t;EG.sun();dirty=true}   // the day/night line follows the real Sun
   if(uzT!=null){uz+=(uzT-uz)*0.22;dirty=true;if(Math.abs(uzT-uz)<0.01){uz=uzT;uzT=null}}
   const [sx,sy,sr]=slot(),key=sx+','+sy+','+sr+','+uz;if(key!==lastSlot){lastSlot=key;dirty=true}
   cx=sx;cy=sy;R=sr*uz;labelA=1;
