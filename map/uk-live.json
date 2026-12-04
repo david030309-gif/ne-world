@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:03:42.426Z",
+ "updated": "2026-12-04T16:02:10.192Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 5,
   "items": [
    {
     "id": "piccadilly",
@@ -20,7 +20,19 @@
     "status": "Не ходит на части линии",
     "cause": "нехватка персонала",
     "text": "Не ходит на части линии, нехватка персонала",
-    "reason": "Piccadilly Line: Severe delays between Acton Town and Heathrow Terminals due to an earlier trespasser on the track in the Hounslow Central area. Tickets are being accepted on London Buses and Elizabeth Line. NO SERVICE between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+    "reason": "Piccadilly Line: Severe delays between Acton Town and Heathrow Terminals due to an earlier trespasser on the track in the Hounslow Central area. Tickets are being accepted on London Buses and the Elizabeth Line. NO SERVICE between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "неисправность поезда",
+    "text": "Сильные задержки, неисправность поезда",
+    "reason": "District Line: Severe delays between Plaistow and Upminster while we fix a faulty train at Plaistow. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses and c2c services via any reasonable route."
    },
    {
     "id": "central",
@@ -28,11 +40,35 @@
     "bg": "#E32017",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "погода",
-    "text": "Сильные задержки, погода",
-    "reason": "Central Line: Severe delays between North Acton and Ealing Broadway and MINOR DELAYS between North Acton and West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Central Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Hammersmith and City Line: Minor delays while we fix a faulty train at Plaistow."
+   },
+   {
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Jubilee Line: Minor delays due to train cancellations."
    }
   ]
  },
@@ -63,17 +99,6 @@
     ]
    },
    {
-    "badge": "A4020",
-    "title": "Uxbridge Road (Ealing)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.346825,
-     51.50883
-    ]
-   },
-   {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -82,6 +107,17 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "A4020",
+    "title": "Uxbridge Road (Ealing)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.346825,
+     51.50883
     ]
    },
    {
@@ -96,14 +132,14 @@
     ]
    },
    {
-    "badge": "A1010",
-    "title": "High Road (Enfield,Haringey)",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.068175,
-     51.605584
+     0.058788,
+     51.554479
     ]
    }
   ]
