@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:51:50.553Z",
+ "updated": "2026-12-04T19:55:00.195Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 6,
+  "total": 4,
   "items": [
-   {
-    "id": "circle",
-    "name": "Circle",
-    "bg": "#FFD300",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "неисправность поезда",
-    "text": "Сильные задержки, неисправность поезда",
-    "reason": "Circle Line: Severe delays due to an earlier faulty train at Farringdon."
-   },
    {
     "id": "mildmay",
     "name": "Mildmay",
@@ -59,18 +47,6 @@
     "reason": "Central Line: Minor delays due to train cancellations."
    },
    {
-    "id": "hammersmith-city",
-    "name": "Hammersmith & City",
-    "bg": "#F3A9BB",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Hammersmith and City Line: Minor delays due to an earlier faulty train at Plaistow."
-   },
-   {
     "id": "jubilee",
     "name": "Jubilee",
     "bg": "#A0A5A9",
@@ -86,19 +62,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 12,
+  "total": 11,
   "items": [
-   {
-    "badge": "A406",
-    "title": "North Circular Road (Newham,Redbridge)",
-    "text": "Авария",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     0.067486,
-     51.551394
-    ]
-   },
    {
     "badge": "A4202",
     "title": "Park Lane (Westminster)",
@@ -122,17 +87,6 @@
     ]
    },
    {
-    "badge": "A107",
-    "title": "Mare Street (Hackney)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.055134,
-     51.54668
-    ]
-   },
-   {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -152,6 +106,28 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "A406",
+    "title": "North Circular Road (Newham,Redbridge)",
+    "text": "Авария",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.067486,
+     51.551394
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    }
   ]
