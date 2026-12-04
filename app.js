@@ -833,17 +833,70 @@ function ilTrains(m){
  const relay=(localStorage.getItem('nwRelay')||LIVE_RELAY||'').replace(/\/?$/,'/');
  const tick=()=>{if(ilMap!==m||!document.getElementById('lmap')){clearInterval(ilTrTimer);ilTrTimer=null;return}
   if(!ilTrOn||!relay||document.hidden)return;
-  fetch(relay+'?t=iltrains').then(r=>r.ok?r.json():Promise.reject()).then(j=>{if(ilMap!==m)return;
+  Promise.all([fetch(relay+'?t=iltrains').then(r=>r.ok?r.json():Promise.reject()),loadShabbat()]).then(([j])=>{if(ilMap!==m)return;
    if(ilTr)ilTr.remove();ilTr=L.layerGroup().addTo(m);
    const tm=x=>DTF('ru-RU',{timeZone:'Asia/Jerusalem',hour:'2-digit',minute:'2-digit'}).format(new Date(x));
    (j.v||[]).forEach(v=>{const to=heTo(v.l);
     L.marker([v.lat,v.lng],{icon:L.divIcon({className:'lic',html:`<span class="ltrain" style="--r:${(v.b||0)}deg"><i></i></span>`,iconSize:null}),zIndexOffset:700,title:to?'Поезд → '+to:'Поезд'})
      .bindPopup(`<div class="lpop"><small style="color:#5aa9ff">Поезд Israel Railways</small><b>${to?'→ '+esc(to):'Поезд'}</b><span>${v.s!=null?`${Math.round(v.s)} км/ч · `:''}положение на ${tm(v.at)}</span><span>Данные Минтранса Израиля через Open Bus (Ха-Садна), задержка 1–2 мин</span></div>`,{maxWidth:250}).addTo(ilTr)});
-   const n=$('#iltn');if(n){const shb=/^Сейчас шаббат/.test(shabbatLine());n.textContent=j.v&&j.v.length?`· ${j.v.length}`:shb?'· шаббат, не ходят':'· сейчас нет'}})
+   const n=$('#iltn');if(n){const shb=/^Сейчас шаббат/.test(shabbatLine());n.textContent=j.v&&j.v.length?`· ${j.v.length}`:shb?'· шаббат, не ходят':'· сейчас нет'}
+   ILNOW.tr=j.v&&j.v.length?`${j.v.length} в пути`:/^Сейчас шаббат/.test(shabbatLine())?'шаббат, не ходят':'сейчас не ходят';ilNowPaint()})
   .catch(()=>{const n=$('#iltn');if(n)n.textContent='· нет данных'})};
  const bt=$('#iltr');if(bt)bt.onclick=()=>{ilTrOn=!ilTrOn;bt.classList.toggle('on',ilTrOn);if(!ilTrOn&&ilTr){ilTr.remove();ilTr=null;$('#iltn').textContent=''}else tick()};
  clearInterval(ilTrTimer);tick();ilTrTimer=setInterval(tick,3e4)}
-function renderMapIL(){const news=ilPins();
+/* «Израиль сейчас» (04.12.2026, David: the Swiss idea — what is happening right now, on the map — for Israel too).
+   Weather warnings: official IMS RSS through our worker (?t=ilwarn), turned into Russian here. Roads: TomTom incidents through the
+   worker (?t=ilroads), only once David has put the free TomTom key into the worker's secrets. */
+const ILW_LV={Yellow:['Жёлтое','#e0b100'],Orange:['Оранжевое','#f08a24'],Red:['Красное','#e5484d']};
+const ILW_T=[[/SWIMMING DANGER/i,'опасно купаться'],[/HIGH SEA|ROUGH SEA|HIGH WAVES/i,'сильное волнение на море'],[/HEAT WAVE/i,'волна жары'],[/HEAT STRESS/i,'жара'],[/EXTREME TEMPERATURE/i,'экстремальная жара'],[/THUNDERSTORM/i,'грозы'],[/STRONG WIND|GALE/i,'сильный ветер'],[/FLOOD/i,'паводки'],[/HEAVY RAIN/i,'сильный дождь'],[/SNOW/i,'снег'],[/FROST/i,'заморозки'],[/FIRE/i,'пожароопасность'],[/DUST|SAND/i,'пыльная буря'],[/FOG/i,'туман'],[/COLD/i,'сильный холод']];
+const ILW_A=[['All of Israel','весь Израиль',null],['Mediterranean Sea','Средиземное море',[32.4,34.55]],['Sea of Galilee','Кинерет',[32.82,35.59]],['Kinneret','Кинерет',[32.82,35.59]],['Dead Sea','Мёртвое море',[31.5,35.45]],['Red Sea','Красное море',[29.5,34.95]],['Eilat','Эйлат',[29.56,34.95]],['Golan','Голаны',[33.0,35.75]],['Upper Galilee','Верхняя Галилея',[33.0,35.45]],['Lower Galilee','Нижняя Галилея',[32.72,35.4]],['Galilee','Галилея',[32.9,35.4]],['Carmel','Кармель',[32.7,35.03]],['Northern Coast','северное побережье',[32.8,34.98]],['Northern Valleys','северные долины',[32.6,35.35]],['Jordan Valley','Иорданская долина',[32.2,35.55]],['Judean Desert Margins','край Иудейской пустыни',[31.6,35.25]],['Judean Desert','Иудейская пустыня',[31.55,35.3]],['Eastern Samaria','восточная Самария',[32.15,35.4]],['Southern Samaria','южная Самария',[32.05,35.2]],['Samaria','Самария',[32.2,35.2]],['Center Mountains','горы центра',[31.8,35.15]],['Jerusalem','Иерусалим',[31.78,35.21]],['Coastal Plain','прибрежная равнина',[32.0,34.82]],['Shfela','Шфела',[31.75,34.9]],['North Western Negev','северо-западный Негев',[31.35,34.45]],['Western Negev','западный Негев',[31.25,34.5]],['Northern Negev','северный Негев',[31.25,34.8]],['Eastern Negev','восточный Негев',[31.0,35.1]],['Southern Negev','южный Негев',[30.3,34.9]],['Negev Mountain','горы Негева',[30.6,34.8]],['Negev','Негев',[30.8,34.8]],['Arava','Арава',[30.4,35.15]],['Center','центр',[32.05,34.85]],['North','север',[32.95,35.3]],['South','юг',[30.9,34.8]]];
+function ilWarnParse(w){const x=(w.d||w.t||'').replace(/\s+/g,' '),lv=(x.match(/\b(Yellow|Orange|Red)\b/)||[])[1];if(!lv)return null;
+ const ty=(ILW_T.find(([re])=>re.test(x))||[0,'погодное предупреждение'])[1];
+ const ar=(x.match(/ in (.+?)(?: on | from |\.|$)/)||[])[1]||'';let rest=ar;const areas=[];
+ for(const [en,ru,ll] of ILW_A.slice().sort((a,b)=>b[0].length-a[0].length)){const re=new RegExp('\\b'+en+'\\b','i');if(re.test(rest)){areas.push([ru,ll]);rest=rest.replace(re,'')}}
+ const now=new Date(),ref=new Date(Date.parse(w.at||'')||Date.now()),Y=ref.getFullYear(),dm=s=>{const [d,m]=s.split('/').map(Number);const y=[Y-1,Y,Y+1].sort((a,b)=>Math.abs(new Date(a,m-1,d)-ref)-Math.abs(new Date(b,m-1,d)-ref))[0];return [y,m,d]};   // the year closest to when IMS published it
+ const on=(x.match(/\b(?:on|from) (\d{1,2}\/\d{1,2})/)||[])[1],un=x.match(/until (?:(\d{1,2}\/\d{1,2}) )?(\d{1,2})(?::(\d\d))? ?LT/);
+ const fr=x.match(/from (?:(\d{1,2}\/\d{1,2}) )?(\d{1,2})(?::\d\d)? until/);
+ let end=null,txt='';
+ if(un&&(un[1]||on)){const [y,m,d]=dm(un[1]||on);end=new Date(`${y}-${String(m).padStart(2,'0')}-${String(d).padStart(2,'0')}T${String(un[2]).padStart(2,'0')}:${un[3]||'00'}:00+02:00`);
+  const f=fr&&(fr[1]||on);txt=(f?`с ${f.replace('/','.')}${fr&&fr[2]?' '+fr[2]+':00':''} `:'')+`до ${(un[1]||on).replace('/','.')} ${un[2]}:00`}
+ const pub=Date.parse(w.at||'');
+ if(end?end<now:!(pub&&now-pub<864e5))return null;
+ return {lv,ty,areas,txt,c:ILW_LV[lv][1],n:ILW_LV[lv][0]}}
+const ILR_K={1:'Авария',2:'Туман',3:'Опасно',4:'Дождь',5:'Гололёд',6:'Пробка',7:'Перекрыта полоса',8:'Дорога перекрыта',9:'Дорожные работы',10:'Ветер',11:'Подтопление',14:'Сломанная машина'};
+const ILR_E=[[/stationary traffic/i,'стоячая пробка'],[/queuing traffic/i,'очередь машин'],[/slow traffic/i,'медленное движение'],[/heavy traffic/i,'плотное движение'],[/road closed|closed/i,'перекрыто'],[/accident/i,'авария'],[/roadworks|road works/i,'дорожные работы'],[/lane closed|lanes? closed/i,'перекрыта полоса'],[/broken down/i,'сломанная машина']];
+const ilEv=e=>{const f=ILR_E.find(([re])=>re.test(e));return f?f[1]:e};
+let ilWl=null,ilRl=null,ILNOW={};
+function ilNowPaint(){const el=$('#ilnow');if(!el)return;const n=ILNOW;
+ const row=(k,t,v,go)=>`<button class="iln" ${go?`data-iljump="${go}"`:''}><span class="bd lbadge ${k}" style="transform:none">${t}</span><span>${v}</span></button>`;
+ el.innerHTML=row('k-train','Поезда',n.tr!=null?n.tr:'…')+row('k-road','Дороги',n.rd!=null?n.rd:'…','ilrl')+row('k-warn','Предупреждения',n.wr!=null?n.wr:'…','ilwl')+row('k-quake','Землетрясения',n.qk!=null?n.qk:'…','ilql');
+ el.querySelectorAll('[data-iljump]').forEach(b=>b.onclick=()=>{const t=document.getElementById(b.dataset.iljump);if(t)t.scrollIntoView({behavior:'smooth',block:'start'})})}
+function ilWarn(m){const relay=(localStorage.getItem('nwRelay')||LIVE_RELAY||'').replace(/\/?$/,'/');if(!relay)return;
+ fetch(relay+'?t=ilwarn').then(r=>r.ok?r.json():Promise.reject()).then(j=>{if(ilMap!==m)return;
+  const seen=new Set(),ws=(j.w||[]).map(ilWarnParse).filter(w=>w&&!seen.has(w.ty+w.areas.map(a=>a[0]).join())&&seen.add(w.ty+w.areas.map(a=>a[0]).join()));
+  if(ilWl)ilWl.remove();ilWl=L.layerGroup().addTo(m);
+  const RANK={Yellow:1,Orange:2,Red:3},byA={};
+  ws.forEach(w=>w.areas.filter(a=>a[1]).forEach(([ru,ll])=>{(byA[ru]=byA[ru]||{ll,ws:[]}).ws.push(w)}));
+  Object.entries(byA).forEach(([ru,a])=>{const top=a.ws.slice().sort((x,y)=>RANK[y.lv]-RANK[x.lv])[0];
+   L.marker(a.ll,{icon:L.divIcon({className:'lic',html:`<span class="lwarn" style="--c:${top.c}">!</span>`,iconSize:null}),zIndexOffset:600,title:ru})
+    .bindPopup(`<div class="lpop"><small>Погодные предупреждения · ${esc(ru)}</small>${a.ws.map(w=>`<b style="color:${w.c}">${esc(w.ty[0].toUpperCase()+w.ty.slice(1))}</b><span>${w.n} · ЦГМ Израиля${w.txt?' · '+esc(w.txt):''}</span>`).join('')}</div>`,{maxWidth:260}).addTo(ilWl)});
+  ILNOW.wr=ws.length?String(ws.length):'нет';ilNowPaint();
+  const l=$('#ilwlist');if(l)l.innerHTML=ws.length?ws.map(w=>`<div class="ev"><span class="lwarn" style="--c:${w.c};transform:none">!</span><span><b>${esc(w.ty[0].toUpperCase()+w.ty.slice(1))}</b><small>${esc(w.areas.map(a=>a[0]).join(', ')||'Израиль')}${w.txt?' · '+esc(w.txt):''}</small></span></div>`).join(''):'<p class="more2">Сейчас предупреждений нет.</p>'})
+ .catch(()=>{ILNOW.wr='нет данных';ilNowPaint();const l=$('#ilwlist');if(l)l.innerHTML='<p class="more2">Данные ЦГМ сейчас недоступны.</p>'})}
+function ilRoads(m){const relay=(localStorage.getItem('nwRelay')||LIVE_RELAY||'').replace(/\/?$/,'/');if(!relay)return;
+ fetch(relay+'?t=ilroads').then(r=>r.status===503?{need:1}:r.ok?r.json():Promise.reject()).then(j=>{if(ilMap!==m)return;
+  const l=$('#ilrlist');
+  if(j.need){ILNOW.rd='скоро';ilNowPaint();if(l)l.innerHTML='<p class="more2">Пробки, аварии и перекрытия появятся здесь совсем скоро.</p>';return}
+  const is=(j.i||[]).filter(i=>i.m>=2||[1,8].includes(i.k)).sort((a,b)=>(b.d||0)-(a.d||0));
+  if(ilRl)ilRl.remove();ilRl=L.layerGroup().addTo(m);
+  const lab=i=>ILR_K[i.k]||'Дорога',min=i=>i.d>=60?` · +${Math.round(i.d/60)} мин`:'';
+  is.forEach(i=>L.marker(i.ll,{icon:L.divIcon({className:'lic',html:`<span class="bd lbadge k-road">${esc(i.r||(i.k===1?'!':'·'))}</span>`,iconSize:null}),zIndexOffset:500,title:lab(i)})
+   .bindPopup(`<div class="lpop"><small style="color:#f08a5d">${lab(i)}${i.r?' · трасса '+esc(i.r):''}</small><b>${esc(i.e.map(ilEv).join(', ')||lab(i))}${min(i)}</b><span>${esc([i.f,i.to].filter(Boolean).join(' → '))}</span><span>Данные TomTom</span></div>`,{maxWidth:260}).addTo(ilRl));
+  const jam=is.filter(i=>i.k===6).length,oth=is.length-jam;
+  ILNOW.rd=is.length?`${jam?jam+' '+pl(jam,['пробка','пробки','пробок']):''}${jam&&oth?' · ':''}${oth?oth+' '+pl(oth,['событие','события','событий']):''}`:'свободно';ilNowPaint();
+  if(l)l.innerHTML=is.length?is.slice(0,10).map(i=>`<div class="ev"><span class="bd mcb k-road" style="--c:#c2410c">${esc(i.r||'!')}</span><span><b>${lab(i)}${min(i)}</b><small>${esc([i.f,i.to].filter(Boolean).join(' → ')||i.e.map(ilEv).join(', '))}</small></span></div>`).join(''):'<p class="more2">На дорогах свободно.</p>'})
+ .catch(()=>{ILNOW.rd='нет данных';ilNowPaint()})}
+function renderMapIL(){const news=ilPins();ILNOW={};
  $('#feed').innerHTML=`<section class="mapv mcmapv ilmapv">
   <div class="mapcard"><div class="mhead"><b>Израиль Live</b><span class="mlive"><i class="live"></i><span class="ilwx">${ilWxLine()}</span></span></div>
    <div class="mcfl">${Object.keys(ILF).map(k=>`<button class="${k===ilf?'on':''}" data-ilf="${k}">${k}</button>`).join('')}</div>
@@ -854,8 +907,11 @@ function renderMapIL(){const news=ilPins();
    <h1 class="h">Израиль Live</h1>
    <p class="ilshbp"><span class="ilshb">${shabbatLine()}</span></p>
    <div class="mstats ilwt">${ilTiles()}</div>
+   <h3>Израиль сейчас</h3><div class="ilnow" id="ilnow"></div>
+   <h3 id="ilwl">Погодные предупреждения</h3><div class="evl" id="ilwlist"><p class="more2">Загружаем данные ЦГМ…</p></div>
+   <h3 id="ilrl">Дороги</h3><div class="evl" id="ilrlist"><p class="more2">Загружаем…</p></div>
    <h3>Новости на карте</h3><div class="evl">${news.map(ilRow).join('')||'<p class="more2">Скоро добавим новые.</p>'}</div>
-   <h3>Землетрясения за 30 дней</h3><div class="evl" id="ilql"><p class="more2">Загружаем данные USGS…</p></div>
+   <h3 id="ilql">Землетрясения за 30 дней</h3><div class="evl" id="ilqlist"><p class="more2">Загружаем данные USGS…</p></div>
    <p class="msrc">Карта, железная дорога и лёгкое метро © OpenStreetMap · поезда live — данные Минтранса Израиля через Open Bus (Ха-Садна), задержка 1–2 мин · погода, море, воздух и UV — Open-Meteo · землетрясения — USGS · время шаббата рассчитано по закату (Open-Meteo) · новости — по источникам в каждой статье</p></div></section>`;
  document.querySelectorAll('[data-ilf]').forEach(b=>b.onclick=()=>{ilf=b.dataset.ilf;document.querySelectorAll('[data-ilf]').forEach(x=>x.classList.toggle('on',x===b));ilDraw()});
  document.querySelectorAll('[data-ilev]').forEach(b=>b.onclick=()=>{const m=ilMk[b.dataset.ilev];if(!m){ilf='Всё';document.querySelectorAll('[data-ilf]').forEach(x=>x.classList.toggle('on',x.dataset.ilf==='Всё'));ilDraw()}
@@ -873,12 +929,12 @@ function renderMapIL(){const news=ilPins();
   const up=()=>{m.getZoom()<=10?names.addTo(m):names.remove()};m.on('zoomend',up);up();
   m._wx=L.layerGroup().addTo(m);
   loadRail().then(j=>{if(ilMap!==m)return;(j.rail||[]).forEach(w=>L.polyline(w,{color:'#7d8aa3',weight:2,opacity:.8,interactive:false}).addTo(m));(j.lines||[]).forEach(l=>l.w.forEach(w=>L.polyline(w,{color:l.c,weight:4,opacity:.9}).bindTooltip(esc(l.n),{sticky:true}).addTo(m)))});
-  ilTrains(m);
+  ilTrains(m);ilWarn(m);ilRoads(m);ilNowPaint();
   const qLayer=L.layerGroup().addTo(m);let qOn=true;
   loadQuakes().then(qs=>{if(ilMap!==m)return;const n=$('#ilqn');if(n)n.textContent=qs.length?'· '+qs.length:'· 0';
    qs.forEach(q=>L.circleMarker(q.ll,{radius:4+q.m*3,color:'#fff',weight:1.5,fillColor:'#fff',fillOpacity:.12})
     .bindPopup(`<div class="lpop"><small>Землетрясение · USGS</small><b>Магнитуда ${q.m.toFixed(1)}</b><span>${DTF('ru-RU',{timeZone:'Asia/Jerusalem',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}).format(new Date(q.t))} · глубина ${Math.round(q.d)} км</span></div>`,{maxWidth:240}).addTo(qLayer));
-   const ql=$('#ilql');if(ql)ql.innerHTML=qs.length?qs.slice(0,6).map(q=>`<div class="ev"><span class="bd mcb" style="--c:#fff">M${q.m.toFixed(1)}</span><span><b>${DTF('ru-RU',{timeZone:'Asia/Jerusalem',day:'numeric',month:'long'}).format(new Date(q.t))}</b><small>глубина ${Math.round(q.d)} км · ${q.ll[0].toFixed(2)}, ${q.ll[1].toFixed(2)}</small></span></div>`).join(''):'<p class="more2">За 30 дней толчков сильнее M2 не было.</p>'});
+   ILNOW.qk=String(qs.length);ilNowPaint();const ql=$('#ilqlist');if(ql)ql.innerHTML=qs.length?qs.slice(0,6).map(q=>`<div class="ev"><span class="bd mcb" style="--c:#fff">M${q.m.toFixed(1)}</span><span><b>${DTF('ru-RU',{timeZone:'Asia/Jerusalem',day:'numeric',month:'long'}).format(new Date(q.t))}</b><small>глубина ${Math.round(q.d)} км · ${q.ll[0].toFixed(2)}, ${q.ll[1].toFixed(2)}</small></span></div>`).join(''):'<p class="more2">За 30 дней толчков сильнее M2 не было.</p>'});
   const qb=$('#ilq');if(qb)qb.onclick=()=>{qOn=!qOn;qb.classList.toggle('on',qOn);qOn?qLayer.addTo(m):qLayer.remove()};
   ilPaint();ilDraw();requestAnimationFrame(()=>{m.invalidateSize(false);m.fitBounds(ILB.all,{animate:false})})})
   .catch(e=>{console.error('map',e);const el=$('#lmap');if(el)el.innerHTML='<p class="more2" style="padding:20px">Карта не загрузилась.</p>'})}
@@ -887,7 +943,7 @@ function ilDraw(){if(!ilMap)return;if(ilLayer)ilLayer.remove();ilLayer=L.layerGr
  for(const p of ilPins()){const k=p.geo.join(),n=seen[k]=(seen[k]||0)+1,ll=[p.geo[0]+(n-1)*.004,p.geo[1]+(n-1)*.005];
   const mk=L.marker(ll,{icon:L.divIcon({className:'lic',html:`<span class="ldot" style="--c:${ilCol(p.cat)}"></span>`,iconSize:null}),title:p.title,zIndexOffset:400}).addTo(ilLayer);
   mk.bindPopup(`<div class="lpop">${pop(p)}</div>`,{maxWidth:260,minWidth:220});ilMk[p.id]=mk}}
-setInterval(()=>{if(location.hash==='#il-map'){ILW.t=0;loadILW().then(ilPaint)}},6e5);
+setInterval(()=>{if(location.hash==='#il-map'){ILW.t=0;loadILW().then(ilPaint);if(ilMap){ilWarn(ilMap);ilRoads(ilMap)}}},6e5);
 
 /* ---------- routing ----------
    Navigation memory: every page the reader opens goes on NAV with where they were on it (scroll, rubric, search).

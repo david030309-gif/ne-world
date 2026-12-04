@@ -29,6 +29,52 @@ export default {
     // Israel trains, live positions: open data of the Israeli Ministry of Transport (SIRI) as republished by the
     // Open Bus project of Hasadna (open-bus-stride-api.hasadna.org.il, no key). Only Israel Railways (operator 2),
     // newest position per train, line names from the same API. Cached 30 s, so Hasadna sees at most 2 requests a minute.
+    // Israel weather warnings: the official RSS of the Israel Meteorological Service (ims.gov.il, open, English edition).
+    // Parsed to JSON, cached 10 minutes.
+    if (url.searchParams.get('t') === 'ilwarn') {
+      const cache = caches.default, key = new Request('https://ne-live.cache/il-warn');
+      const hit = await cache.match(key);
+      if (hit) return new Response(hit.body, { headers: { ...cors, 'content-type': 'application/json', 'x-ne-live': 'cache' } });
+      const r = await fetch('https://ims.gov.il/sites/default/files/ims_data/rss/alert/rssAlert_general_country_en.xml', { headers: { 'User-Agent': 'Ne Globus live relay' } });
+      if (!r.ok) return new Response('ims ' + r.status, { status: 502, headers: cors });
+      const xml = await r.text(), un = t => (t || '').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+      const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m => {
+        const g = n => { const x = m[1].match(new RegExp('<' + n + '>([\\s\\S]*?)</' + n + '>')); return x ? un(x[1]) : ''; };
+        return { t: g('title'), d: g('description'), at: g('pubDate') };
+      });
+      const out = JSON.stringify({ at: new Date().toISOString(), w: items });
+      ctx.waitUntil(cache.put(key, new Response(out, { headers: { 'content-type': 'application/json', 'Cache-Control': 'public, max-age=600' } })));
+      return new Response(out, { headers: { ...cors, 'content-type': 'application/json', 'x-ne-live': 'fresh' } });
+    }
+    // Israel roads: jams, accidents, closures from TomTom Traffic (Incident Details v5). Needs the free TomTom key as the
+    // worker secret TOMTOM_KEY (Cloudflare → Workers → ne-world → Settings → Variables and Secrets); the key is never in
+    // the repository. TomTom allows at most 10,000 km² per request, so Israel is asked in 6 boxes; cached 15 minutes
+    // (≈ 580 requests a day at most, inside the free plan).
+    if (url.searchParams.get('t') === 'ilroads') {
+      if (!env.TOMTOM_KEY) return new Response(JSON.stringify({ need: 'key' }), { status: 503, headers: { ...cors, 'content-type': 'application/json' } });
+      const cache = caches.default, key = new Request('https://ne-live.cache/il-roads');
+      const hit = await cache.match(key);
+      if (hit) return new Response(hit.body, { headers: { ...cors, 'content-type': 'application/json', 'x-ne-live': 'cache' } });
+      const BOX = ['34.2,31.4,35.05,32.3', '35.0,31.4,35.6,32.3', '34.6,32.3,35.45,33.3', '35.4,32.5,35.9,33.35', '34.3,30.7,35.4,31.4', '34.8,29.45,35.2,30.2'];
+      const F = '{incidents{type,geometry{type,coordinates},properties{id,iconCategory,magnitudeOfDelay,events{description,code},from,to,length,delay,roadNumbers}}}';
+      const seen = new Set(), list = [];
+      for (const b of BOX) {
+        try {
+          const q = await fetch(`https://api.tomtom.com/traffic/services/5/incidentDetails?key=${env.TOMTOM_KEY}&bbox=${b}&fields=${encodeURIComponent(F)}&language=en-GB&timeValidityFilter=present`);
+          if (!q.ok) continue;
+          for (const i of (await q.json()).incidents || []) {
+            const p = i.properties || {}; if (seen.has(p.id)) continue; seen.add(p.id);
+            const c = i.geometry && i.geometry.coordinates; if (!c) continue;
+            const pt = i.geometry.type === 'Point' ? c : c[Math.floor(c.length / 2)];
+            list.push({ ll: [+pt[1].toFixed(5), +pt[0].toFixed(5)], k: p.iconCategory, m: p.magnitudeOfDelay, e: (p.events || []).map(x => x.description).filter(Boolean),
+              r: (p.roadNumbers || []).join(' / '), f: p.from || '', to: p.to || '', d: p.delay || 0, len: p.length || 0 });
+          }
+        } catch (e) {}
+      }
+      const out = JSON.stringify({ at: new Date().toISOString(), i: list });
+      ctx.waitUntil(cache.put(key, new Response(out, { headers: { 'content-type': 'application/json', 'Cache-Control': 'public, max-age=900' } })));
+      return new Response(out, { headers: { ...cors, 'content-type': 'application/json', 'x-ne-live': 'fresh' } });
+    }
     if (url.searchParams.get('t') === 'iltrains') {
       const cache = caches.default, key = new Request('https://ne-live.cache/il-trains');
       const hit = await cache.match(key);
