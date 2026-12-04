@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:31:19.771Z",
+ "updated": "2026-12-04T22:26:10.118Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 4,
   "items": [
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "проблема с путями",
-    "text": "Не ходит на части линии, проблема с путями",
-    "reason": "Central Line: No service between Northolt and West Ruislip and SEVERE DELAYS between Northolt and North Acton while the emergency services deal with a casualty on the track. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses, Elizabeth line, Great Western Railway and Chiltern Railways."
-   },
    {
     "id": "piccadilly",
     "name": "Piccadilly",
@@ -33,6 +21,30 @@
     "cause": "нехватка персонала",
     "text": "Не ходит на части линии, нехватка персонала",
     "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "происшествие с пассажиром",
+    "text": "Сильные задержки, происшествие с пассажиром",
+    "reason": "Central Line: Severe delays between North Acton and West Ruislip due to an earlier customer incident. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses, Elizabeth line, Great Western Railway and Chiltern Railways."
+   },
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "District Line: Minor delays between Earl's Court and Wimbledon westbound only due to train cancellations. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "mildmay",
@@ -108,14 +120,14 @@
     ]
    },
    {
-    "badge": "A107",
-    "title": "Mare Street (Hackney)",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.055134,
-     51.54668
+     0.058788,
+     51.554479
     ]
    }
   ]
