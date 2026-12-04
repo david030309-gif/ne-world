@@ -45,7 +45,7 @@ img{max-width:100%}
 #globe,#globegl{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;display:block;pointer-events:none;z-index:0}
 .pgrid{position:relative;z-index:1;display:grid;grid-template-columns:55fr 45fr;min-height:100vh;min-height:100dvh;max-width:1440px;margin:0 auto}
 .pglobe{position:relative;display:grid;place-items:center;padding:32px}
-#gslot{width:min(100%,calc(100vh - 96px),calc(100dvh - 96px),720px);aspect-ratio:1;touch-action:none;-webkit-user-select:none;user-select:none;cursor:grab}
+#gslot{width:min(100%,calc(100vh - 96px),calc(100dvh - 96px),720px);aspect-ratio:1;touch-action:pan-y;-webkit-user-select:none;user-select:none;cursor:grab}
 #gslot.drag{cursor:grabbing}#gslot.ptr{cursor:pointer}
 .zbtns{position:absolute;left:32px;bottom:32px;display:flex;flex-direction:column;border:1px solid var(--line)}
 .zbtns button{width:40px;height:40px;font-size:20px;line-height:1;color:var(--ink)}.zbtns button+button{border-top:1px solid var(--line)}.zbtns button:hover{color:var(--acc)}
@@ -64,7 +64,10 @@ img{max-width:100%}
 :root.lt .crow[data-r=ch]{--hl:#c8102e}:root.lt .crow[data-r=uk]{--hl:#1f4fd1}:root.lt .crow[data-r=mc]{--hl:#8a6110}:root.lt .crow[data-r=il]{--hl:#1765a8}:root.lt .crow[data-r=ae]{--hl:#0a7a46}
 .crow.next .cn b{color:var(--mut)}.soonl{font-size:13px;color:var(--mut)}
 .pfoot{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:28px;font-size:13px;color:var(--mut)}.pfoot a{min-height:32px;display:inline-flex;align-items:center}.pfoot a:hover{color:var(--ink)}
-#picker.flying .pside,#picker.flying .zbtns{opacity:0;transition:opacity .25s}
+#picker.flying .pside,#picker.flying .zbtns,#picker.flying .phint,#picker.flying .ph1,#picker.flying .brand{opacity:0;transition:opacity .25s}
+.phint{display:none}
+@keyframes phint{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+@media(prefers-reduced-motion:reduce){.phint svg{animation:none}}
 #veil{position:fixed;inset:0;background:var(--bg);opacity:0;pointer-events:none;z-index:4}
 #tip{position:fixed;z-index:5;pointer-events:none;background:var(--ink);color:var(--bg);padding:5px 9px;font:600 13px var(--sans);white-space:nowrap;transform:translate(-50%,-140%);opacity:0}
 #soon{position:fixed;z-index:6;left:32px;bottom:32px;width:min(360px,calc(100vw - 32px));background:var(--bg);border:1px solid var(--line);display:none}
@@ -75,10 +78,17 @@ img{max-width:100%}
 @media(max-width:900px){
  .pgrid{display:flex;flex-direction:column;min-height:0}
  .pside{display:contents}
- .brand,.ph1,.plead,.clist,.pfoot{margin-left:var(--pad);margin-right:var(--pad)}
- .brand{order:1;margin-top:18px;margin-bottom:14px}.ph1{order:2}.plead{order:3;font-size:15px;margin-bottom:4px}
- .pglobe{order:4;padding:8px var(--pad)}#gslot{width:min(100%,340px,calc(100svh - 300px));min-width:230px}
- .zbtns{left:auto;right:var(--pad);bottom:8px}
+ .brand,.ph1,.plead,.phint,.clist,.pfoot{margin-left:var(--pad);margin-right:var(--pad)}
+ /* phones (04.12.2026, David): the first screen is the Earth itself, a little wider than the phone; the list comes when you swipe down */
+ #picker{overflow-x:clip}
+ .brand{order:1;position:absolute;top:0;left:0;right:0;z-index:2;margin:0;padding:14px var(--pad)}
+ .pglobe{--gw:max(280px,min(128vw,calc(100svh - 250px)));order:2;display:block;padding:58px 0 18px;overflow:visible}
+ #gslot{width:var(--gw);margin-left:calc((100vw - var(--gw)) / 2)}
+ .ph1{order:3;font-size:30px;text-align:center;margin-top:0;margin-bottom:8px}
+ .plead{display:none}
+ .phint{order:4;display:flex;flex-direction:column;align-items:center;gap:6px;margin-bottom:34px;font-size:15px;line-height:1.4;color:var(--ink2);text-align:center}
+ .phint svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;animation:phint 1.8s ease-in-out infinite}
+ .zbtns{left:auto;right:var(--pad);bottom:0;background:var(--bg)}
  .clist{order:5}.pfoot{order:6;margin-bottom:24px}
  #soon{left:var(--pad);right:var(--pad);bottom:calc(var(--pad) + env(safe-area-inset-bottom,0px));width:auto}
 }
@@ -505,3 +515,27 @@ html.vt-back::view-transition-new(root){animation-name:vtInL}
 #soon .sm.fly .lg{transform:translate(-50%,-50%) scale(7);opacity:0}
 #soon .sm.fly video{opacity:1;transform:scale(1)}
 @media (prefers-reduced-motion:reduce){#soon .sm *{transition:none!important}}
+
+/* ---------- glass feed (04.12.2026, David) ----------
+   A blurred Earth stays behind the feed (img/earth/blur-day|night.webp, picked by the real Sun over the open country, glassBg in app.js);
+   each feed section and the article sit on a see-through panel. The picture is already blurred, so the panels need no backdrop-filter
+   (only the header has one). Map pages keep their own dark look. */
+#fbg{position:fixed;inset:0;z-index:0;pointer-events:none;background:#06070c url(img/earth/blur-night.webp) center/cover no-repeat}
+#fbg[data-t=day]{background-image:url(img/earth/blur-day.webp)}
+#fbg::after{content:'';position:absolute;inset:0;background:linear-gradient(rgba(6,8,14,.30),rgba(6,8,14,.55))}
+#fbg[data-t=day]::after{background:linear-gradient(rgba(6,8,14,.45),rgba(6,8,14,.68))}
+:root.lt #fbg{background-image:url(img/earth/blur-day.webp)}
+:root.lt #fbg::after{background:rgba(246,244,239,.62)}
+:root.onmap #fbg{display:none}
+#feedview{--glass:rgba(14,18,30,.52);--glassb:rgba(255,255,255,.11);--glass2:rgba(11,13,22,.84)}
+:root.lt #feedview{--glass:rgba(255,255,255,.68);--glassb:rgba(0,0,0,.07);--glass2:rgba(255,255,255,.9)}
+#feedview{background:transparent}
+#feedview #main,#feedview .foot{position:relative;z-index:1;background:transparent}
+:root:not(.onmap) #feedview #hd,:root:not(.onmap) #feedview #sub{background:rgba(10,13,24,.55);-webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4);border-color:var(--glassb)}
+:root.lt:not(.onmap) #feedview #hd,:root.lt:not(.onmap) #feedview #sub{background:rgba(246,244,239,.66)}
+:root:not(.onmap) #feed>section:not(.now):not(.mapv):not(.ukv):not(.ticket),:root:not(.onmap) #post{background:var(--glass);border:1px solid var(--glassb);border-radius:16px;padding:16px}
+:root:not(.onmap) #feed>section:not(.now):not(.mapv):not(.ukv):not(.ticket){margin-bottom:18px}
+:root:not(.onmap) #feed>section.now{border-radius:16px;overflow:hidden;border:1px solid var(--glassb)}
+:root:not(.onmap) #post{background:var(--glass2);padding:20px 18px 24px;margin-top:12px}
+@media(min-width:760px){:root:not(.onmap) #feed>section:not(.now):not(.mapv):not(.ukv):not(.ticket){padding:22px 24px}:root:not(.onmap) #post{padding:28px 32px 36px}}
+:root:not(.onmap) #feed .crs{margin-right:0;padding-right:0}

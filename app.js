@@ -901,7 +901,7 @@ function paint(v){v=v||parseHash(location.hash.slice(1));if(!v)return;
  $('#seg').innerHTML=tabs.map(([go,b,on])=>`<a href="#${go}" ${on?'aria-current="page" class="on"':''}>${b}</a>`).join('');
  const p=v.post&&(DATA[v.k]||[]).find(x=>x.id===location.hash.slice(1));
  $('#feed').hidden=!!p;$('#post').hidden=!p;$('#catw').hidden=!!p||v.map;document.documentElement.classList.toggle('onmap',!!v.map&&!p);document.documentElement.classList.toggle('dz',v.dz||v.k==='eho');
- applyTheme();$('#themeBtn').hidden=!!v.map&&!p;   // map pages are always dark: no theme switch there
+ applyTheme();glassBg();$('#themeBtn').hidden=!!v.map&&!p;   // map pages are always dark: no theme switch there
  if(p){renderPost(p,v.k);return}
  setMeta(v.dz?'Движ — ehoschweiz · Ne Alpy':v.map?`${MAPS[region].title} — ${r.name}`:r.title,r.desc,BASE);
  if(v.post&&LOADED[region]){document.title=tr('Новость не найдена')+' — '+r.name;$('#feed').innerHTML=`<h1 tabindex="-1" class="vh">Новость не найдена</h1><p class="empty">Этой новости больше нет на сайте. <a href="#${region}">Все новости ${esc(r.in)}</a></p>`;return}
@@ -933,6 +933,15 @@ const globe={};
  if(k==='stop'){gWant=false;GQ.length=0;return}
  if(k==='fly'){location.hash=a[0];return}
  if(k==='peek'||k==='wake'||k==='zoom')GQ.push([k,a])});
+// the point under the Sun right now as a unit vector (low-precision solar formulas, a fraction of a degree off)
+function SUNV(){const r=Math.PI/180,n=Date.now()/864e5-10957.5,L=(280.46+.9856474*n)%360,g=((357.528+.9856003*n)%360)*r,
+    l=(L+1.915*Math.sin(g)+.02*Math.sin(2*g))*r,e=(23.439-4e-7*n)*r,dec=Math.asin(Math.sin(e)*Math.sin(l)),
+    ra=Math.atan2(Math.cos(e)*Math.sin(l),Math.cos(l))/r,lon=(((ra-(280.46061837+360.98564736629*n))%360)+540)%360-180;
+    const a=lon*r;return [Math.cos(dec)*Math.cos(a),Math.cos(dec)*Math.sin(a),Math.sin(dec)]}
+// glass feed (04.12.2026, David): a blurred Earth behind the feed, by day or by night as it is now in the open country
+function glassBg(){const f=$('#fbg'),r=R[region];if(!f||!r||!r.coord)return;
+ const S=SUNV(),d=Math.PI/180,[lo,la]=r.coord,n=[Math.cos(la*d)*Math.cos(lo*d),Math.cos(la*d)*Math.sin(lo*d),Math.sin(la*d)];
+ f.dataset.t=n[0]*S[0]+n[1]*S[1]+n[2]*S[2]>-0.05?'day':'night'}
 function makeGlobe(){
  const veil=$('#veil'),cv=$('#globe'),ctx=cv.getContext('2d'),tip=$('#tip'),slotEl=$('#gslot'),pk=$('#picker');
  let landM=null,soonM=null,active=[],W=0,H=0,dpr=1,countries=null,borders=null,hover=null,running=false,auto=true,t0=0,uz=1,raf=0,flying=false,fly0=null,nextF=[],spin=null,hl=null,dirty=true,lastSlot='';
@@ -984,10 +993,7 @@ void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r
    .then(()=>big&&new Promise(r=>(window.requestIdleCallback||setTimeout)(r,{timeout:2500})))
    .then(()=>big&&Promise.all([load(0,'img/earth/day-4k.webp'),load(1,'img/earth/night-4k.webp')])).catch(()=>{});
   // the point under the Sun right now (low-precision solar formulas, a fraction of a degree off)
-  const sunNow=()=>{const r=Math.PI/180,n=Date.now()/864e5-10957.5,L=(280.46+.9856474*n)%360,g=((357.528+.9856003*n)%360)*r,
-    l=(L+1.915*Math.sin(g)+.02*Math.sin(2*g))*r,e=(23.439-4e-7*n)*r,dec=Math.asin(Math.sin(e)*Math.sin(l)),
-    ra=Math.atan2(Math.cos(e)*Math.sin(l),Math.cos(l))/r,lon=(((ra-(280.46061837+360.98564736629*n))%360)+540)%360-180;
-    const a=lon*r;return [Math.cos(dec)*Math.cos(a),Math.cos(dec)*Math.sin(a),Math.sin(dec)]};
+  const sunNow=SUNV;
   let S=sunNow();
   return {get ready(){return got[0]&&got[1]},sun(){S=sunNow()},
    size(){c.width=W*dpr;c.height=H*dpr},
@@ -1138,6 +1144,7 @@ void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r
  // two-finger pinch from the phone's own touch events (iPhone Safari and Android Chrome)
  const tmid=t=>{const a=t[0],b=t[1];return [(a.clientX+b.clientX)/2,(a.clientY+b.clientY)/2,Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)||1]};
  T_.addEventListener('touchstart',e=>{if(flying)return;
+  if(e.touches.length===1&&inSphere(e.touches[0])&&e.cancelable)e.preventDefault();   // a finger on the planet turns it; beside the planet the page scrolls
   if(e.touches.length>=2){e.preventDefault();const [mx,my,d]=tmid(e.touches);tpin={d,uz0:uz,mx,my,r0:rot.slice()};
    down=null;pinch=null;tps.clear();moved=true;auto=false;uzT=null;tip.style.opacity=0;hideSoon()}},{passive:false});
  T_.addEventListener('touchmove',e=>{if(!tpin){if(down&&e.cancelable)e.preventDefault();return}e.preventDefault();if(e.touches.length<2)return;
@@ -1243,6 +1250,7 @@ document.addEventListener('click',e=>{
   if(e.target.closest('[data-cgeo]')){chGeo();return}if(mn)return}
  if(e.target.closest('[data-retry]')){$('#feed').innerHTML='<p class="loading">Загружаем…</p>';route();return}
  const gz=e.target.closest('[data-gz]');if(gz){globe.zoom(+gz.dataset.gz);return}
+ const ph=e.target.closest('#phint');if(ph){const l=$('#choices');if(l)scrollTo({top:l.getBoundingClientRect().top+scrollY-12,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return}
  const nx=e.target.closest('[data-next]');if(nx){globe.peek(nx.dataset.next);return}
  const cr=e.target.closest('a.crow');if(cr&&!e.metaKey&&!e.ctrlKey){e.preventDefault();globe.fly(cr.dataset.r);return}
  const ch=e.target.closest('[data-chip]');if(ch){e.preventDefault();chip=ch.dataset.chip;if(ch.hasAttribute('data-clear')&&query){query='';$('#q').value='';$('#search').hidden=true;$('#searchBtn').setAttribute('aria-expanded','false')}shown=PAGE;if(location.hash.slice(1)!==region)location.hash=region;else{paint();scrollTo(0,0)}return}
