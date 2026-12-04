@@ -1,6 +1,45 @@
 {
  "mc": [
   {
+   "id": "mc-92",
+   "date": "2026-12-04T14:38:35+01:00",
+   "views": 0,
+   "city": "Ницца",
+   "cat": "Экономика",
+   "title": "В Ницце закрылась ассоциация Nicexpo, ярмарка Foire de Nice больше не пройдёт",
+   "paras": [
+    "Ассоциация Nicexpo, которая организовывала Foire de Nice с 1925 года, окончательно закрывается. Об этом она сообщила в заявлении на своём сайте 1 декабря, пишет France 3.",
+    "В заявлении назвали причинами изменения в отрасли, привычки потребителей, ослабевшие бизнес-модели и высокие инвестиции. По словам организаторов, всё это не позволило сохранить условия для работы.",
+    "80-я ярмарка открылась 7 марта 2026 года во Дворце выставок, на ней было 350 экспонентов и около 80 тысяч посетителей. Из трёх главных выставок ассоциации преемника нашла только ID Weekend, её возьмёт группа Nice-Matin.",
+    "Будет ли у ярмарки новый организатор, в публикации не говорится."
+   ],
+   "bullets": [
+    "Nicexpo сообщила о закрытии на своём сайте 1 декабря",
+    "Ярмарку проводили с 1925 года, в марте 2026 пришли 80 тысяч посетителей",
+    "Из трёх выставок Nicexpo продолжится только ID Weekend, её возьмёт группа Nice-Matin"
+   ],
+   "img": "img/mc/mc-92.jpg",
+   "src": {
+    "name": "France 3 Provence-Alpes-Côte d'Azur",
+    "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/350-exposants-80-000-visiteurs-la-foire-de-nice-disparait-pour-sa-81-edition-l-association-qui-l-organisait-a-fait-faillite-3460349.html"
+   },
+   "tg": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/350-exposants-80-000-visiteurs-la-foire-de-nice-disparait-pour-sa-81-edition-l-association-qui-l-organisait-a-fait-faillite-3460349.html",
+   "digest": false,
+   "london": false,
+   "urgent": false,
+   "lead": "Организатор Foire de Nice, ассоциация Nicexpo, объявила о полном закрытии, у 81-й ярмарки в 2027 году организатора нет.",
+   "for_you": "Если планировали стенд или поход на ярмарку весной 2027, проверяйте новые анонсы, прежней даты не будет.",
+   "geo": [
+    43.7102,
+    7.262
+   ],
+   "place": "Ницца",
+   "credit": {
+    "by": "Wikimedia Commons, Yusuke Kawasaki",
+    "lic": "CC BY 2.0"
+   }
+  },
+  {
    "id": "mc-91",
    "date": "2026-12-04T09:40:00+01:00",
    "views": 0,
@@ -2357,49 +2396,6 @@
     "lic": "CC BY-SA 2.0",
     "url": "https://commons.wikimedia.org/wiki/File:2014_Rallye_Monte_Carlo_-_S%C3%A9bastien_Ogier.jpg",
     "file": "File:2014 Rallye Monte Carlo - Sébastien Ogier.jpg"
-   }
-  },
-  {
-   "id": "mc-17",
-   "date": "2026-11-28T09:10:00+01:00",
-   "views": 0,
-   "city": "Монако",
-   "cat": "Тусовки",
-   "title": "Новый год в Jimmy'z: главная ночь в Монте-Карло",
-   "paras": [
-    "Jimmy'z Monte-Carlo, легендарный клуб внутри Sporting Monte-Carlo, устраивает новогоднюю вечеринку 31 декабря. Двери откроются в 23:00, за пультом — DJ Cerrone, обещают шоу и танцы до рассвета, сообщает Monte-Carlo SBM.",
-    "Клубу больше 50 лет. В этом сезоне там уже выступали Quavo и Bob Sinclar, а раньше играли Robin Schulz, Martin Solveig и Fatboy Slim. В 2025 году клуб обновили.",
-    "Дресс-код — элегантный. Цены на страницу события не вынесены, их стоит спросить при бронировании.",
-    "Столы на новогоднюю ночь лучше бронировать заранее: +377 98 06 70 68 или jimmyz@sbm.mc. Адрес: Sporting Monte-Carlo, 26 avenue Princesse Grace."
-   ],
-   "bullets": [
-    "31 декабря, с 23:00, DJ Cerrone",
-    "Дресс-код элегантный",
-    "Бронь: +377 98 06 70 68, jimmyz@sbm.mc"
-   ],
-   "img": "img/mc/mc-17.jpg",
-   "src": {
-    "name": "Monte-Carlo SBM",
-    "url": "https://www.montecarlosbm.com/en/agenda/new-year-at-jimmyz-monte-carlo"
-   },
-   "tg": "https://www.montecarlosbm.com/en/agenda/new-year-at-jimmyz-monte-carlo",
-   "digest": false,
-   "london": false,
-   "urgent": false,
-   "when": "31 декабря",
-   "pic": "Monte-Carlo Sporting",
-   "geo": [
-    43.7466,
-    7.4364
-   ],
-   "place": "Jimmy'z, Sporting Monte-Carlo",
-   "start": "2026-12-31T23:00:00+01:00",
-   "end": "2027-01-01T05:00:00+01:00",
-   "credit": {
-    "by": "Resilentos",
-    "lic": "CC BY 3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Monte_Carlo_Sporting_Club_in_2023.jpg",
-    "file": "File:Monte Carlo Sporting Club in 2023.jpg"
    }
   }
  ]
