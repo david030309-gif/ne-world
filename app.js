@@ -134,8 +134,10 @@ const kick=(p,tz)=>{const ru=p._ru?' · на русском':'';return p.urgent&
 const SMALL={sth:'t',rth:'t',eth:'t',cth:'m',tfth:'m',lth:'m'};
 const sized=(u,k)=>/^img\/[^?]+\.(jpe?g|png|webp)$/i.test(u||'')?'img/'+k+'/'+u.slice(4).replace(/\.\w+$/,'.webp'):u;
 const FALLBACK=`onerror="if(this.dataset.f){this.src=this.dataset.f;this.dataset.f=''}else this.parentNode.remove()"`;
+/* a small label on the photo, only where it is true (Blick / SRF style): video, an event with a date */
+const badge=p=>p.video?'<span class="pbadge pv">Видео</span>':p.start?'<span class="pbadge">Афиша</span>':'';
 function pic(p,cls,w,h,eager){
- if(p.img){const s=sized(p.img,SMALL[cls]||'m');return `<span class="${cls}"><img src="${esc(s)}"${s!==p.img?` data-f="${esc(p.img)}"`:''} alt="" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async" width="${w}" height="${h}" ${FALLBACK}></span>`}
+ if(p.img){const s=sized(p.img,SMALL[cls]||'m');return `<span class="${cls}">${/^(lth|tfth|cth|rth)$/.test(cls)?badge(p):''}<img src="${esc(s)}"${s!==p.img?` data-f="${esc(p.img)}"`:''} alt="" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async" width="${w}" height="${h}" ${FALLBACK}></span>`}
  return ''}
 const href=p=>'#'+p.id;
 function row(p){const tz=R[region].tz,b=fullBullets(p)[0];
@@ -150,6 +152,32 @@ function carousel(c,items){const tz=R[region].tz;
  return `<section class="tsec">${secHead(c)}<div class="crs">${items.map(p=>`<a class="ctile${p.img?'':' np'}" href="${href(p)}">${pic(p,'cth',480,360)}<span class="ctt">${T(p.title)}</span><span class="meta">${when(p.date,tz)}</span></a>`).join('')}</div></section>`}
 function brief(p){const tz=R[region].tz,bl=(p.paras||[]).map(x=>plain(x).replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&amp;/g,'&')).map(x=>x.length<=150?x:firstSentence(x)).filter(x=>x&&x.length>=15).slice(0,4);
  return `<a class="brief" href="${href(p)}"><span class="kick">Брифинг · ${when(p.date,tz)}</span><span class="bt">${T(p.title)}</span>${bl.length?`<ol class="bl">${bl.map(x=>`<li>${T(x)}</li>`).join('')}</ol>`:''}<span class="bmore">Читать брифинг<span aria-hidden="true"> →</span></span></a>`}
+/* home page rhythm (David, 04.12.2026, after Blick / SRF / BBC): big → small → list → data → big again */
+function hero(p,tz){const b=fullBullets(p)[0];
+ if(!p.img)return `<a class="lead" href="${href(p)}">${kick(p,tz)}<h2 class="ltt">${T(p.title)}</h2>${b?`<span class="lsum">${T(b)}</span>`:''}<span class="meta">${when(p.date,tz)}${p.src?' · '+esc(p.src.name):''}</span></a>`;
+ const s=sized(p.img,'m');
+ return `<a class="lead hero" href="${href(p)}"><span class="lth hero">${badge(p)}<img src="${esc(s)}"${s!==p.img?` data-f="${esc(p.img)}"`:''} alt="" fetchpriority="high" decoding="async" width="1200" height="800" ${FALLBACK}><span class="hcap">${kick(p,tz)}<h2 class="ltt">${T(p.title)}</h2></span></span>${b?`<span class="lsum">${T(b)}</span>`:''}<span class="meta">${when(p.date,tz)}${p.src?' · '+esc(p.src.name):''}</span></a>`}
+function shortList(c,items){const tz=R[region].tz;
+ return `<section class="tsec short">${secHead(c)}<ul class="sl">${items.map(p=>`<li><a href="${href(p)}"><span class="tlt">${T(p.title)}</span><span class="meta">${when(p.date,tz)}</span></a></li>`).join('')}</ul></section>`}
+/* «Самое читаемое»: real Telegram views, the last 7 days (only channels that have views: Ne Alpy, Ne Mayfair) */
+function popular(main,lead){const tz=R[region].tz,wk=main.filter(p=>p!==lead&&p.views>0&&Date.now()-new Date(p.date)<7*864e5).sort((a,b)=>b.views-a.views).slice(0,5);
+ if(wk.length<3)return '';
+ return `<section class="pop"><h2 class="sec">Самое читаемое за неделю</h2><ol>${wk.map((p,i)=>`<li><a href="${href(p)}"><span class="pn">${i+1}</span><span><span class="tlt">${T(p.title)}</span><span class="meta">${when(p.date,tz)} · ${views(p.views)} ${pl(p.views,['просмотр','просмотра','просмотров'])}</span></span></a></li>`).join('')}</ol></section>`}
+/* exchange rates of the local currency (ECB reference rates via Frankfurter, no key); the dirham is pegged to the dollar */
+const FXB={ch:['CHF','франк'],uk:['GBP','фунт'],mc:['EUR','евро'],il:['ILS','шекель'],ae:['AED','дирхам']},FXS={EUR:'€',USD:'$',GBP:'£',CHF:'CHF'};let FXC={};
+function fxBlock(){const b=FXB[region];if(!b)return '';return `<section class="fx" data-fx="${region}" hidden></section>`}
+async function fxFill(){const el=$('#feed [data-fx]');if(!el)return;const k=el.dataset.fx,[cur,nm]=FXB[k];
+ try{const base=cur==='AED'?'USD':cur,to=['EUR','USD','GBP','CHF'].filter(x=>x!==cur&&x!==base).concat(cur==='AED'?['USD']:[]);
+  const key=base+to;let d=FXC[key];
+  if(!d){d=await (await fetch(`https://api.frankfurter.dev/v1/latest?base=${base}&symbols=${[...new Set(to.filter(x=>x!==base))].join(',')}`)).json();FXC[key]=d}
+  const rate=x=>cur==='AED'?(x==='USD'?1/3.6725:d.rates[x]/3.6725):d.rates[x];
+  const list=['EUR','USD','GBP','CHF'].filter(x=>x!==cur).slice(0,3).map(x=>[x,rate(x)]).filter(([,v])=>v);
+  if(!list.length||!el.isConnected)return;
+  const f=v=>v.toLocaleString('ru-RU',{minimumFractionDigits:2,maximumFractionDigits:v<.1?4:2});
+  const dd=DTF('ru-RU',{day:'numeric',month:'long'}).format(new Date(d.date));
+  el.innerHTML=`<h2 class="sec">Курс · 1 ${nm}</h2><div class="fxr">${list.map(([x,v])=>`<span><b>${f(v)}</b> ${FXS[x]}</span>`).join('')}</div><span class="meta">По данным ЕЦБ на ${dd}${cur==='AED'?' · дирхам привязан к доллару':''}</span>`;el.hidden=false}catch(e){}}
+function bigCard(p){const tz=R[region].tz,b=fullBullets(p)[0];
+ return `<a class="bigc" href="${href(p)}">${pic(p,'tfth',720,480)}${kick(p,tz)}<span class="tft">${T(p.title)}</span>${b?`<span class="rs">${T(b)}</span>`:''}<span class="meta">${when(p.date,tz)}</span></a>`}
 const PAGE=24;let shown=PAGE;
 function dayLabel(iso,tz){const d=new Date(iso),k=x=>DTF('ru-RU',{timeZone:tz}).format(x);
  const dm=DTF('ru-RU',{timeZone:tz,day:'numeric',month:'long'}).format(d);
@@ -176,11 +204,11 @@ function renderFeed(){
   const pool=main.filter(p=>Date.now()-new Date(p.date)<3*864e5);
   const lead=[...(pool.length?pool:main)].filter(p=>p.img).sort((a,b)=>score(b)-score(a))[0]||main[0]||ps[0];
   const also=[...(pool.length>4?pool:main)].filter(p=>p!==lead).sort((a,b)=>score(b)-score(a)).slice(0,4);
-  const bl=fullBullets(lead).slice(0,3);
-  html+=`<section class="top"><a class="lead" href="${href(lead)}">${pic(lead,'lth',1200,800,true)}
-     ${kick(lead,tz)}<h2 class="ltt">${T(lead.title)}</h2>${bl.length?`<ul class="lb">${bl.map(x=>`<li>${T(x)}</li>`).join('')}</ul>`:''}<span class="meta">${when(lead.date,tz)}${lead.src?' · '+esc(lead.src.name):''}</span></a>
+  // the lead's own package: 1–2 more stories from its rubric right under it
+  const pkg=main.filter(p=>p!==lead&&!also.includes(p)&&p.cat&&p.cat===lead.cat&&Date.now()-new Date(p.date)<7*864e5).slice(0,2);
+  html+=`<section class="top"><div class="leadc">${hero(lead,tz)}${pkg.length?`<div class="pkg">${pkg.map(side).join('')}</div>`:''}</div>
     <aside class="also" aria-labelledby="alsoh"><h2 class="sec" id="alsoh">Также важно</h2>${also.map(side).join('')}</aside></section>`;
-  const sh=new Set([lead,...also]);
+  const sh=new Set([lead,...also,...pkg]);
   if(dig&&Date.now()-new Date(dig.date)<2*864e5)html+=brief(dig);
   if(region==='mc')html+=mcEventsStrip();
   const skip=new Set(['Главная',r.home,'Лондон','Главное за ночь',...(r.cities||[])]);
@@ -189,16 +217,19 @@ function renderFeed(){
    const items=main.filter(p=>p.cat===c&&!sh.has(p)&&Date.now()-new Date(p.date)<10*864e5).slice(0,4);
    if(items.length>=2){secs.push([c,items]);items.forEach(p=>sh.add(p))}}
   secs.sort((a,b)=>new Date(b[1][0].date)-new Date(a[1][0].date));
+  const pop=popular(main,lead),fx=fxBlock();
+  if(!secs.length)html+=pop+fx;
   if(secs.length<2)html+=`<section class="grp">${adSlot()}</section>`;
-  secs.forEach(([c,items],i)=>{html+=i%2?carousel(c,items):topic(c,items);if(i===1)html+=`<section class="grp">${adSlot()}</section>`});
+  secs.forEach(([c,items],i)=>{html+=i%3===0?topic(c,items):i%3===1?carousel(c,items):shortList(c,items);
+   if(i===0)html+=pop;if(i===1)html+=`<section class="grp">${adSlot()}</section>`;if(i===2||(i===secs.length-1&&i<2))html+=fx});
   rest=main.filter(p=>!sh.has(p));
   if(rest.length)html+=`<h2 class="feedh">Все новости</h2>`;
  }
  const vis=rest.slice(0,shown);
  const groups=[];for(const p of vis){const d=dayLabel(p.date,tz);let g=groups[groups.length-1];if(!g||g.d!==d){g={d,ps:[]};groups.push(g)}g.ps.push(p)}
- html+=groups.map(g=>`<section class="grp"><h2 class="day">${g.d}</h2>${g.ps.map(row).join('')}</section>`).join('');
+ if(groups.length)html+=`<section class="grp alln">${groups.map(g=>{const big=g.ps.length>2&&g.ps.find(p=>p.img);return `<h2 class="day">${g.d}</h2>${big?bigCard(big):''}${g.ps.filter(p=>p!==big).map(row).join('')}`}).join('')}</section>`;
  html+=rest.length>shown?`<div class="more"><button type="button" class="btn" data-more>Показать ещё ${Math.min(PAGE,rest.length-shown)} ${pl(Math.min(PAGE,rest.length-shown),['новость','новости','новостей'])}</button></div>`:others();
- feed.innerHTML=html;nowFilm();
+ feed.innerHTML=html;nowFilm();fxFill();
 }
 function renderChips(){const r=R[region],dz=/-dvizh$|^eho-/.test(location.hash.slice(1));
  let list=dz?DZF:r.chips;const on=dz?dzf:chip;
