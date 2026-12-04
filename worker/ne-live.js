@@ -1,4 +1,4 @@
-// Ne Globus live relay — a Cloudflare Worker (free plan).
+// Ne Globus live relay — a Cloudflare Worker (free plan). Secrets: TOMTOM_KEY (Israel roads).
 // The app cannot read t.me pages directly (the browser blocks cross-site reads), so this worker fetches the
 // PUBLIC preview page of our channels and hands it to the app with permission to read it.
 // No tokens, no logins, nothing stored. Each channel is fetched from Telegram at most once every 20 seconds.
