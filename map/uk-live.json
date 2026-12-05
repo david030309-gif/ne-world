@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:08:20.594Z",
+ "updated": "2026-12-05T22:52:18.290Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -10,30 +10,6 @@
   "ok": true,
   "total": 6,
   "items": [
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "погода",
-    "text": "Не ходит на части линии, погода",
-    "reason": "District Line: No service between Earl's Court and Kensington (Olympia). MINOR DELAYS on the rest of the line due to train cancellations."
-   },
-   {
-    "id": "northern",
-    "name": "Northern",
-    "bg": "#000000",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "проблема с электропитанием",
-    "text": "Не ходит на части линии, проблема с электропитанием",
-    "reason": "Northern Line: No service between Charing Cross and Battersea Power Station while we respond to a fire alert at Kennington. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line."
-   },
    {
     "id": "waterloo-city",
     "name": "Waterloo & City",
@@ -81,12 +57,36 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "District Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "northern",
+    "name": "Northern",
+    "bg": "#000000",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "пожарная тревога",
+    "text": "Небольшие задержки, пожарная тревога",
+    "reason": "Northern Line: Minor delays due to an earlier fire alert at Kennington."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 9,
+  "total": 8,
   "items": [
    {
     "badge": "A102",
