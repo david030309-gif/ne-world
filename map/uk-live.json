@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:15:45.253Z",
+ "updated": "2026-12-05T01:42:09.387Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,56 +8,32 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 1,
   "items": [
    {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
+    "id": "windrush",
+    "name": "Windrush",
+    "bg": "#DC241F",
     "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "нехватка персонала",
-    "text": "Не ходит на части линии, нехватка персонала",
-    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
+    "mode": "overground",
+    "severity": 5,
+    "status": "Частично закрыта",
     "cause": "погода",
-    "text": "Сильные задержки, погода",
-    "reason": "Central Line: Severe delays between North Acton and West Ruislip due to train cancellations. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "погода",
-    "text": "Сильные задержки, погода",
-    "reason": "District Line: Severe delays between Ealing Broadway and Turnham Green eastbound only due to train cancellations. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line."
+    "text": "Частично закрыта, погода",
+    "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 6,
   "items": [
    {
     "badge": "A102",
     "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
     "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
+    "severity": "Moderate",
+    "rank": 4,
     "ll": [
      -0.004133,
      51.506783
@@ -97,25 +73,25 @@
     ]
    },
    {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.15332,
-     51.504823
-    ]
-   },
-   {
-    "badge": "A107",
-    "title": "Mare Street (Hackney)",
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.055134,
-     51.54668
+     -0.214323,
+     51.465613
+    ]
+   },
+   {
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.058788,
+     51.554479
     ]
    }
   ]
@@ -177,10 +153,7 @@
     "area": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
     "county": "Cumberland",
     "river": "Derwent, Stonethwaite Beck",
-    "ll": [
-     -3.1482,
-     54.55941
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -199,7 +172,10 @@
     "area": "West Cornwall Rivers",
     "county": "Cornwall",
     "river": "River Hayle, Perrancoombe Stream, Bolingey Stream, Portreath Stream, Newlyn Coombe River",
-    "ll": null
+    "ll": [
+     -5.40613,
+     50.15847
+    ]
    },
    {
     "level": 3,
@@ -207,7 +183,10 @@
     "area": "Rivers Brathay, Rothay and Winster",
     "county": "Westmorland and Furness",
     "river": "River Brathay, River Rothay, River Winster",
-    "ll": null
+    "ll": [
+     -2.97249,
+     54.38244
+    ]
    }
   ]
  },
