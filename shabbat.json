@@ -17,7 +17,7 @@
     "Фото акций в пустыне и у Мёртвого моря во всю стену",
     "Каталог с манифестами группы и текстами Гробмана"
    ],
-   "img": null,
+   "img": "img/il/il-49.jpg",
    "src": {
     "name": "NEWSru.co.il",
     "url": "https://www.newsru.co.il/rest/4dec2026/meseum.html"
@@ -34,7 +34,13 @@
    "place": "Музей Израиля",
    "start": "2026-12-01T10:00:00+02:00",
    "end": "2027-06-30T17:00:00+03:00",
-   "when": "до 30 июня 2027"
+   "when": "до 30 июня 2027",
+   "credit": {
+    "by": "Godot13",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Islamic_Museum_(sign).jpg",
+    "file": "File:Jerusalem-2013-Islamic Museum (sign).jpg"
+   }
   },
   {
    "id": "il-48",
