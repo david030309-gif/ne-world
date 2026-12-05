@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:39:33.800Z",
+ "updated": "2026-12-05T09:34:19.706Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 6,
+  "total": 3,
   "items": [
-   {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "погода",
-    "text": "Не ходит на части линии, погода",
-    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
-   },
    {
     "id": "waterloo-city",
     "name": "Waterloo & City",
@@ -56,37 +44,13 @@
     "status": "Сильные задержки",
     "cause": "неисправность поезда",
     "text": "Сильные задержки, неисправность поезда",
-    "reason": "Northern Line: Severe delays due to an earlier faulty train at Clapham South. Tickets will be accepted on London Buses."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "District Line: Minor delays between Barking and Upminster while we fix a points failure at Upminster. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line."
+    "reason": "Northern Line: Severe delays due to an earlier faulty train at Clapham South. Tickets will be accepted on London Buses, London Trams, Thameslink and South Western Railway services via any reasonable route."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 6,
+  "total": 7,
   "items": [
    {
     "badge": "A102",
@@ -133,14 +97,14 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы",
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     -0.15332,
+     51.504823
     ]
    },
    {
@@ -158,10 +122,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 8,
+  "total": 7,
   "severe": 0,
   "warnings": 0,
-  "alerts": 8,
+  "alerts": 7,
   "items": [
    {
     "level": 3,
@@ -238,17 +202,6 @@
     "ll": [
      -5.40613,
      50.15847
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Brathay, Rothay and Winster",
-    "county": "Westmorland and Furness",
-    "river": "River Brathay, River Rothay, River Winster",
-    "ll": [
-     -2.97249,
-     54.38244
     ]
    }
   ]
