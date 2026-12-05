@@ -17,7 +17,7 @@
     "Подросток выпил в клубе и упал у Grimaldi Forum",
     "Владелец — LMDV Hospitality Дель Веккьо"
    ],
-   "img": null,
+   "img": "img/mc/mc-100.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/monaco-orders-15-day-twiga-closure-over-multiple-breaches-including-minors-fall/"
@@ -32,7 +32,13 @@
     7.4318
    ],
    "place": "Grimaldi Forum",
-   "pic": "Grimaldi Forum Monaco"
+   "pic": "Grimaldi Forum Monaco",
+   "credit": {
+    "by": "kajikawa",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Grimaldi_Forum_-_monaco_-_panoramio.jpg",
+    "file": "File:Grimaldi Forum - monaco - panoramio.jpg"
+   }
   },
   {
    "id": "mc-101",
@@ -84,7 +90,7 @@
     "10 рекомендаций выполнены, 12 — частично, 2 — нет",
     "Новые правила для чиновников и полиции"
    ],
-   "img": null,
+   "img": "img/mc/mc-102.jpg",
    "src": {
     "name": "News.mc",
     "url": "https://news.mc/2026/12/04/greco-finds-progress-on-anti-corruption-reforms-with-two-recommendations-still-outstanding-in-monaco/"
@@ -99,7 +105,13 @@
     7.4232
    ],
    "place": "Министерство государства",
-   "pic": "Palais du Gouvernement Monaco"
+   "pic": "Palais du Gouvernement Monaco",
+   "credit": {
+    "by": "Jean-Pierre Dalbéra from Paris, France",
+    "lic": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Le_rocher_de_Monaco_(33746809898).jpg",
+    "file": "File:Le rocher de Monaco (33746809898).jpg"
+   }
   },
   {
    "id": "mc-103",
@@ -117,7 +129,7 @@
     "Чотти подаёт иск о клевете",
     "С 2020 года город заплатил газете больше 3,5 млн €"
    ],
-   "img": null,
+   "img": "img/mc/mc-103.jpg",
    "src": {
     "name": "Nice Premium",
     "url": "https://www.nicepremium.fr/actualites/largent-public-nest-pas-un-du-eric-ciotti-sattaque-a-nice-matin-apres-une-enquete-sur-hugues-moutouh/"
@@ -132,7 +144,13 @@
     7.276
    ],
    "place": "Мэрия Ниццы",
-   "pic": "Hôtel de ville de Nice"
+   "pic": "Hôtel de ville de Nice",
+   "credit": {
+    "by": "Alexandre Bucquet",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ville_De_Nice_(65783823).jpeg",
+    "file": "File:Ville De Nice (65783823).jpeg"
+   }
   },
   {
    "id": "mc-99",
