@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:23:37.240Z",
+ "updated": "2026-12-05T18:06:09.423Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 6,
+  "total": 5,
   "items": [
    {
     "id": "waterloo-city",
@@ -35,18 +35,6 @@
     "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
    },
    {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "неисправность поезда",
-    "text": "Сильные задержки, неисправность поезда",
-    "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier faulty train in the Edgware Road area. MINOR DELAYS between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line."
-   },
-   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
@@ -59,34 +47,34 @@
     "reason": "Central Line: Minor delays due to train cancellations."
    },
    {
-    "id": "circle",
-    "name": "Circle",
-    "bg": "#FFD300",
-    "fg": "#111",
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Circle Line: Minor delays due to an earlier faulty train at Edgware Road."
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "District Line: Minor delays between High Street Kensington and Edgware Road due to train cancellations. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "hammersmith-city",
-    "name": "Hammersmith & City",
-    "bg": "#F3A9BB",
-    "fg": "#111",
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Hammersmith and City Line: Minor delays due to an earlier faulty train at Edgware Road."
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 11,
+  "total": 10,
   "items": [
    {
     "badge": "A102",
