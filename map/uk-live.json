@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:53:48.267Z",
+ "updated": "2026-12-05T19:42:05.202Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -10,6 +10,18 @@
   "ok": true,
   "total": 4,
   "items": [
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "погода",
+    "text": "Не ходит на части линии, погода",
+    "reason": "District Line: No service between Earl's Court and Kensington (Olympia) and SEVERE DELAYS between Earl's Court and Ealing Broadway due to train cancellations. MINOR DELAYS on the rest of the line."
+   },
    {
     "id": "waterloo-city",
     "name": "Waterloo & City",
@@ -45,18 +57,6 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "District Line: Minor delays between High Street Kensington and Edgware Road due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
