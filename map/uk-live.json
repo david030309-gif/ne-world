@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:06:09.423Z",
+ "updated": "2026-12-05T18:53:48.267Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 4,
   "items": [
    {
     "id": "waterloo-city",
@@ -57,24 +57,12 @@
     "cause": "погода",
     "text": "Небольшие задержки, погода",
     "reason": "District Line: Minor delays between High Street Kensington and Edgware Road due to train cancellations. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 11,
   "items": [
    {
     "badge": "A102",
@@ -85,6 +73,17 @@
     "ll": [
      -0.004133,
      51.506783
+    ]
+   },
+   {
+    "badge": "A1201",
+    "title": "Blackstock Road (Hackney,Haringey,Islington)",
+    "text": "Emergency service incidents, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     -0.103538,
+     51.564089
     ]
    },
    {
@@ -129,17 +128,6 @@
     "ll": [
      -0.033,
      51.475891
-    ]
-   },
-   {
-    "badge": "A40",
-    "title": "Westway (Westminster)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.174278,
-     51.520091
     ]
    }
   ]
