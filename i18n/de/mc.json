@@ -92,21 +92,6 @@
   "pl": "Saint-Jean-Cap-Ferrat",
   "src": "Виллу Филиппа Старка на Кап-Ферра продали за 44,5 млн €"
  },
- "mc-53": {
-  "t": "Proteste in der Innenstadt von Nizza zur Eröffnung des Weihnachtsmarkts verboten",
-  "p": [
-   "Am Samstag, 28. November, verbot die Präfektur der Alpes-Maritimes Demonstrationen und Umzüge in einem Teil der Innenstadt von Nizza von 8 bis 21 Uhr. Betroffen waren die Place Masséna, die Avenue Jean-Médecin, ein Abschnitt der Promenade des Anglais und angrenzende Strassen.",
-   "Grund waren Aufrufe zu einer nicht bewilligten Aktion in den sozialen Medien sowie Ausschreitungen bei früheren Samstagsprotesten gegen steigende Preise: Eine Woche zuvor waren rund 550 Menschen auf die Strasse gegangen, ein Teil versuchte, in eine Sperrzone vorzudringen. Die Behörden wollten die Händler am Eröffnungstag des Weihnachtsmarkts auf der Place Masséna schützen.",
-   "Wer an einer verbotenen Aktion teilnimmt, riskiert eine Busse von 135 €, Organisatoren drohen bis zu sechs Monate Haft und 7 500 €. Am selben Tag fand in Nizza dennoch eine Demonstration gegen die hohen Lebenshaltungskosten und gegen Gewalt an Frauen statt, die Polizei nahm fünf Personen fest."
-  ],
-  "b": [
-   "Busse für Teilnehmende: 135 €",
-   "Organisatoren: bis zu 6 Monate und 7 500 €",
-   "5 Personen festgenommen"
-  ],
-  "pl": "Place Masséna",
-  "src": "В центре Ниццы запретили протесты на открытие рождественского рынка"
- },
  "mc-47": {
   "t": "Eine Terrasse in Mareterra kostet doppelt so viel wie anderswo in Monaco",
   "p": [
@@ -266,21 +251,6 @@
   "pl": "Eisbahn im Port Hercule",
   "src": "Монако зажгло рождественские огни, а 4 декабря в порту откроется каток"
  },
- "mc-58": {
-  "t": "Bronze-Elefant von Bugatti erzielt 87 000 € an Monacos erster Auktion von beschlagnahmtem Vermögen",
-  "p": [
-   "Am 26. November wurden im Justizpalast von Monaco erstmals Vermögenswerte versteigert, die die Gerichte des Fürstentums Verurteilten entzogen hatten. Alle 71 Lose stammten aus einer einzigen eingezogenen Sammlung, die Versteigerung leitete ein Gerichtsvollzieher, Gebote wurden auch online über Drouot angenommen.",
-   "Das wichtigste Los war ein Bronze-Elefant des Bildhauers Rembrandt Bugatti: Bei einer Schätzung von 30 000–50 000 Euro ging er für 87 000 € weg. Insgesamt brachte die Auktion dem Staat mehr als 330 000 € ein. Veranstalter war die Verwaltungsstelle für beschlagnahmte und eingezogene Vermögenswerte (SGA), die mit einem Gesetz von 2022 geschaffen wurde; ihr Direktor Richard Dubant kündigt weitere Verkäufe an.",
-   "Die Dimensionen sind beeindruckend: Laut SGA verwaltete die Stelle per 25. November 85 Fälle und 321 Vermögenswerte im Wert von 434 Mio. €. Darunter sind 95 Bankkonten mit 227 Mio., 166 Mio. € an Einlagen, 16 Immobilien im Wert von 40 Mio. und 30 Autos im Wert von fast 19,4 Mio. €."
-  ],
-  "b": [
-   "Der Bugatti-Elefant erzielte 87 000 € statt der geschätzten 30 000–50 000.",
-   "Insgesamt wurden 71 Lose verkauft, der Erlös lag bei über 330 000 €.",
-   "Vermögenswerte von 434 Mio. € sind beschlagnahmt."
-  ],
-  "pl": "Justizpalast, Monaco-Ville",
-  "src": "Бронзовый слон Бугатти ушёл за 87 000 € на первом в Монако аукционе конфиската"
- },
  "mc-57": {
   "t": "Betrüger schreiben Einwohnern von Monaco im Namen der Polizei: Absenderadresse prüfen",
   "p": [
@@ -325,21 +295,6 @@
   ],
   "pl": "A8, Villeneuve-Loubet",
   "src": "На трассе A8 у Ниццы хотят сделать полосу только для автобусов"
- },
- "mc-54": {
-  "t": "Stimme, die sich zum Anschlag vom 14. Juli in Nizza bekannte, im Irak zu lebenslanger Haft verurteilt",
-  "p": [
-   "Ein Gericht in Bagdad hat am 30. November sieben Franzosen wegen Beteiligung am IS zu lebenslanger Haft verurteilt. Unter ihnen ist Adrien Guihal: Seine Stimme war in der Aufnahme zu hören, in der sich die Terrormiliz zum Anschlag auf der Promenade des Anglais am 14. Juli 2016 bekannte. Damals tötete ein Lastwagen 86 Menschen.",
-   "Guihal schloss sich 2015 den Dschihadisten an und befand sich seit Mai 2018 in kurdischem Gewahrsam in Syrien. Vor Gericht sagte er, er wolle nach Frankreich zurückkehren und habe sich von der Gruppe abgewandt. Auch Thomas Collange erhielt lebenslang.",
-   "Seit September haben irakische Gerichte bereits 45 der 47 Franzosen verurteilt, die 2025 aus Syrien dorthin überstellt worden waren. Frankreich holt Familien zurück, lehnt die Rücknahme der meisten Männer, denen eine aktive Rolle vorgeworfen wird, jedoch ab."
-  ],
-  "b": [
-   "Ein Gericht in Bagdad verhängte lebenslange Haftstrafen.",
-   "Der Anschlag von 2016 forderte 86 Todesopfer.",
-   "45 der 47 Franzosen sind verurteilt."
-  ],
-  "pl": "Promenade des Anglais",
-  "src": "Голос, взявший на себя теракт 14 июля в Ницце, получил пожизненный срок в Ираке"
  },
  "mc-62": {
   "t": "51 Wohnungen für Monegassen beim Odéon-Turm: Bau angekündigt, fertig aber erst 2031",
@@ -905,5 +860,64 @@
   ],
   "pl": "Staatsministerium",
   "src": "Совет Европы: Монако выполнило 10 из 24 антикоррупционных рекомендаций"
+ },
+ "mc-105": {
+  "t": "Monaco schreibt sein Urheberrechtsgesetz von 1948 neu",
+  "p": [
+   "Am Donnerstag, 3. Dezember, hat der Nationalrat von Monaco ein neues Urheberrechtsgesetz verabschiedet. Das bisherige Gesetz stammte aus dem Jahr 1948, an einem Ersatz wurde seit 2021 gearbeitet, schreibt news.mc.",
+   "Das Gesetz legt klarer fest, wem ein Werk gehört, wie Rechte an andere übertragen werden können und wie Urheber geschützt sind, wenn sie kommerzielle Verträge unterzeichnen. Erstmals führt das Fürstentum verwandte Schutzrechte ein: Geschützt sind nicht mehr nur Urheber, sondern auch ausübende Künstler und Produzenten.",
+   "Die Vergütungen wird ein neuer monegassischer Kulturverband einziehen, die bestehenden Verwertungsgesellschaften arbeiten weiter. Ein Teil der eingenommenen Gelder fliesst in die Förderung von Kunst und Kultur in Monaco. Innenminister Lionel Beffre bezeichnete das Gesetz als wichtigen Schutz für kreative Berufe."
+  ],
+  "b": [
+   "Das alte Gesetz galt seit 1948, das neue wurde seit 2021 vorbereitet.",
+   "Der Schutz gilt auch für ausübende Künstler und Produzenten.",
+   "Die Vergütungen zieht ein monegassischer Kulturverband ein."
+  ],
+  "pl": "Nationalrat",
+  "src": "Монако переписало закон об авторском праве 1948 года"
+ },
+ "mc-106": {
+  "t": "Lebende Schafe, ein Esel und ein Stier: Ciotti holt die Weihnachtskrippe mit Tieren nach Nizza zurück",
+  "p": [
+   "Der Bürgermeister von Nizza, Éric Ciotti, hat bei der Eröffnung des Weihnachtsdorfs am 26. November angekündigt, dass die lebende Krippe Lou Presèpi wieder mit echten Tieren gezeigt wird. Mehrere Jahre lang standen dort mechanische Figuren.",
+   "Die Krippe wird vom 23. bis 28. Dezember auf der Place Rossetti in der Altstadt aufgebaut, gegenüber der Kathedrale Sainte-Réparate. Ein Bauer bringt Schafe, einen Esel und einen Stier. Vorangetrieben wird die Idee vom stellvertretenden Bürgermeister für Tierschutz, Henri-Jean Servat: Er versichert, Tausende Einwohner von Nizza warteten darauf.",
+   "Der Verein Projet animaux zoopolis (PAZ) hält das Vorhaben für überholt und hat bei der Stadtverwaltung Unterlagen angefordert. Die Tierschützer wollen wissen, wie die Tiere gefüttert werden, wer sie nachts bewacht und ob sie danach in den Schlachthof kommen, schreibt L'Express."
+  ],
+  "b": [
+   "Die Krippe steht vom 23. bis 28. Dezember auf der Place Rossetti.",
+   "Schafe, ein Esel und ein Stier ersetzen die mechanischen Figuren.",
+   "Der Verein PAZ verlangt von der Stadtverwaltung Unterlagen."
+  ],
+  "pl": "Place Rossetti",
+  "src": "Живые овцы, осёл и бык: Чотти вернул в Ниццу рождественский вертеп с животными"
+ },
+ "mc-107": {
+  "t": "Stars of Monaco am Hafen eröffnet ein Zwischengeschoss mit 80 Plätzen und jeden Monat einem neuen Land",
+  "p": [
+   "Das Restaurant Stars of Monaco am Port Hercule, Nachfolger des legendären Stars'N'Bars, das seit 1993 besteht, eröffnet am 15. Dezember sein umgebautes Zwischengeschoss mit 80 Plätzen, berichtet news.mc.",
+   "Das Hauptkonzept heisst Stars Worldwide: Jeden Monat verwandelt sich das Obergeschoss in ein anderes Land, mit dessen Küche und Dekor. Zutritt gibt es nur mit Reservation. Die Einrichtung stammt vom lokalen Studio Reshape MC Design.",
+   "Daneben liegt ein Familienbereich gegenüber einem Kinderclub mit Betreuerin: Er ist täglich von 18 bis 21 Uhr geöffnet, mittwochs und am Wochenende zusätzlich von 12 bis 15 Uhr. Im Dezember basteln die Kinder Christbaumschmuck, danach sind Fasnachtsmasken und Mini-Formel-1-Helme geplant."
+  ],
+  "b": [
+   "Die Eröffnung ist am 15. Dezember.",
+   "Es gibt 80 Plätze und jeden Monat ein neues Land, nur mit Reservation.",
+   "Ein Kinderclub mit Betreuerin ist jeden Abend von 18 bis 21 Uhr geöffnet."
+  ],
+  "pl": "Stars of Monaco, Quai Antoine Ier",
+  "src": "Stars of Monaco в порту откроет антресоль на 80 мест, где каждый месяц будет новая страна"
+ },
+ "mc-103": {
+  "t": "Nizzas Bürgermeister Éric Ciotti gegen Nice-Matin: Verleumdungsklage und gekürzte Werbung",
+  "p": [
+   "Am 26. November erschien in Nice-Matin eine Recherche über die Beziehungen von Bürgermeister Éric Ciotti zu Hugues Moutouh, Präfekt der Alpes-Maritimes von 2023 bis 2025. Die Zeitung schreibt über Nachrichten auf Telegram und über Videos von Festnahmen, die Ciotti angeblich erhielt, bevor er sie im Netz veröffentlichte.",
+   "Ciotti kündigte am 1. Dezember an, eine Verleumdungsklage einzureichen, und bezeichnete die Artikel als Unsinn. Laut La Lettre haben Stadt und Metropole begonnen, Werbung aus Nice-Matin abzuziehen: Von drei Kampagnen wurde eine gestrichen — jene zur Wiedereröffnung des Museums MAMAC. Der Zeitung entgehen mehrere Zehntausend Euro.",
+   "Die Stadtverwaltung entgegnet, das Werbebudget sei 2026 ohnehin halbiert worden, und seit 2020 hätten die Stadt und ihre Einrichtungen Nice-Matin mehr als 3,5 Mio. € bezahlt. «Öffentliche Gelder gehören nicht der Presse», sagt der Bürgermeister. Die Redaktion beklagt, dass die Stadtverwaltung seit mehreren Tagen nicht auf Anfragen von Journalisten antwortet."
+  ],
+  "b": [
+   "Ciotti reicht eine Verleumdungsklage ein.",
+   "Seit 2020 hat die Stadt der Zeitung mehr als 3,5 Mio. € bezahlt."
+  ],
+  "pl": "Rathaus von Nizza",
+  "src": "Мэр Ниццы Эрик Чотти против Nice-Matin: иск о клевете и урезанная реклама"
  }
 }

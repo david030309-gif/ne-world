@@ -92,21 +92,6 @@
   "pl": "Saint-Jean-Cap-Ferrat",
   "src": "Виллу Филиппа Старка на Кап-Ферра продали за 44,5 млн €"
  },
- "mc-53": {
-  "t": "Manifestations interdites dans le centre de Nice pour l'ouverture du marché de Noël",
-  "p": [
-   "Le samedi 28 novembre, la préfecture des Alpes-Maritimes a interdit les manifestations et les cortèges dans une partie du centre de Nice de 8 h à 21 h. L'interdiction concernait la place Masséna, l'avenue Jean-Médecin, une portion de la promenade des Anglais et les rues voisines.",
-   "En cause : des appels à une action non déclarée sur les réseaux sociaux et des débordements lors des précédentes manifestations du samedi contre la hausse des prix. Une semaine plus tôt, environ 550 personnes étaient descendues dans la rue, et certaines avaient tenté de forcer l'accès à une zone fermée. Les autorités voulaient protéger les commerçants le jour de l'ouverture du marché de Noël place Masséna.",
-   "Participer à une manifestation interdite expose à une amende de 135 €, les organisateurs risquant jusqu'à six mois de prison et 7 500 €. Le même jour, une manifestation contre la vie chère et les violences faites aux femmes a malgré tout eu lieu à Nice ; la police a interpellé cinq personnes."
-  ],
-  "b": [
-   "Amende pour les participants : 135 €",
-   "Organisateurs : jusqu'à 6 mois et 7 500 €",
-   "5 personnes interpellées"
-  ],
-  "pl": "Place Masséna",
-  "src": "В центре Ниццы запретили протесты на открытие рождественского рынка"
- },
  "mc-47": {
   "t": "Une terrasse à Mareterra coûte deux fois plus cher qu'ailleurs à Monaco",
   "p": [
@@ -266,21 +251,6 @@
   "pl": "Patinoire du port Hercule",
   "src": "Монако зажгло рождественские огни, а 4 декабря в порту откроется каток"
  },
- "mc-58": {
-  "t": "Un éléphant en bronze de Bugatti adjugé 87 000 € lors de la première vente aux enchères de biens confisqués à Monaco",
-  "p": [
-   "Le 26 novembre, le palais de justice de Monaco a accueilli pour la première fois une vente aux enchères de biens confisqués par les tribunaux de la Principauté à des personnes condamnées. Les 71 lots provenaient tous d'une même collection saisie ; la vente était conduite par un commissaire de justice et les enchères étaient aussi possibles en ligne via Drouot.",
-   "Le lot phare était un éléphant en bronze du sculpteur Rembrandt Bugatti : estimé entre 30 000 et 50 000 euros, il a été adjugé 87 000 €. Au total, la vente a rapporté plus de 330 000 € à l'État. Elle était organisée par le Service de gestion des avoirs saisis et confisqués (SGA), créé par une loi de 2022 ; son directeur Richard Dubant promet de nouvelles ventes.",
-   "L'ampleur est impressionnante : selon le SGA, au 25 novembre, le service gère 85 dossiers et 321 actifs d'une valeur de 434 M€. Parmi eux, 95 comptes bancaires pour 227 M€, 166 M€ en dépôts, 16 biens immobiliers pour 40 M€ et 30 voitures pour près de 19,4 M€."
-  ],
-  "b": [
-   "L'éléphant de Bugatti a été adjugé 87 000 € au lieu des 30 000 à 50 000 estimés.",
-   "Au total, 71 lots ont été vendus pour plus de 330 000 €.",
-   "Des avoirs de 434 M€ sont sous saisie."
-  ],
-  "pl": "Palais de justice, Monaco-Ville",
-  "src": "Бронзовый слон Бугатти ушёл за 87 000 € на первом в Монако аукционе конфиската"
- },
  "mc-57": {
   "t": "Des escrocs écrivent aux habitants de Monaco au nom de la police : vérifiez l'adresse de l'expéditeur",
   "p": [
@@ -325,21 +295,6 @@
   ],
   "pl": "A8, Villeneuve-Loubet",
   "src": "На трассе A8 у Ниццы хотят сделать полосу только для автобусов"
- },
- "mc-54": {
-  "t": "La voix qui avait revendiqué l'attentat du 14 juillet à Nice condamnée à la perpétuité en Irak",
-  "p": [
-   "Le 30 novembre, un tribunal de Bagdad a condamné sept Français à la réclusion à perpétuité pour appartenance à l'État islamique. Parmi eux figure Adrien Guihal, dont la voix se faisait entendre dans l'enregistrement par lequel l'organisation avait revendiqué l'attentat de la promenade des Anglais du 14 juillet 2016. Un camion avait alors tué 86 personnes.",
-   "Adrien Guihal avait rejoint les djihadistes en 2015 et était détenu par les Kurdes en Syrie depuis mai 2018. Lors du procès, il a affirmé vouloir rentrer en France et s'être éloigné de l'organisation. Thomas Collange a lui aussi été condamné à perpétuité.",
-   "Depuis septembre, les tribunaux irakiens ont déjà condamné 45 des 47 Français transférés de Syrie en 2025. La France rapatrie les familles, mais refuse de reprendre la plupart des hommes accusés d'avoir joué un rôle actif."
-  ],
-  "b": [
-   "Un tribunal de Bagdad a prononcé des peines de perpétuité.",
-   "L'attentat de 2016 a fait 86 morts.",
-   "45 des 47 Français ont été condamnés."
-  ],
-  "pl": "Promenade des Anglais",
-  "src": "Голос, взявший на себя теракт 14 июля в Ницце, получил пожизненный срок в Ираке"
  },
  "mc-62": {
   "t": "51 logements pour les Monégasques près de la tour Odéon : chantier lancé, livraison seulement en 2031",
@@ -905,5 +860,64 @@
   ],
   "pl": "Ministère d’État",
   "src": "Совет Европы: Монако выполнило 10 из 24 антикоррупционных рекомендаций"
+ },
+ "mc-105": {
+  "t": "Monaco réécrit sa loi de 1948 sur le droit d'auteur",
+  "p": [
+   "Jeudi 3 décembre, le Conseil national de Monaco a voté une nouvelle loi sur le droit d'auteur. Le texte précédent datait de 1948, et son remplacement était en préparation depuis 2021, rapporte news.mc.",
+   "La loi précise qui est titulaire d'une œuvre, comment les droits peuvent être cédés à un tiers et comment les auteurs sont protégés lorsqu'ils signent des contrats commerciaux. Pour la première fois, la Principauté se dote de droits voisins : la protection s'étend non seulement aux auteurs, mais aussi aux artistes-interprètes et aux producteurs.",
+   "Les redevances seront perçues par une nouvelle association culturelle monégasque, tandis que les organismes de gestion des droits existants poursuivront leur activité. Une partie des sommes collectées servira à soutenir l'art et la culture à Monaco. Le ministre de l'Intérieur Lionel Beffre a qualifié la loi de protection importante pour les métiers de la création."
+  ],
+  "b": [
+   "L'ancienne loi était en vigueur depuis 1948, la nouvelle était en préparation depuis 2021.",
+   "La protection s'étend aux artistes-interprètes et aux producteurs.",
+   "Les redevances seront perçues par une association culturelle monégasque."
+  ],
+  "pl": "Conseil national",
+  "src": "Монако переписало закон об авторском праве 1948 года"
+ },
+ "mc-106": {
+  "t": "Moutons, âne et taureau vivants : Ciotti ramène à Nice la crèche de Noël avec des animaux",
+  "p": [
+   "Le maire de Nice, Éric Ciotti, a annoncé lors de l'inauguration du village de Noël, le 26 novembre, que la crèche vivante Lou Presèpi accueillerait de nouveau de vrais animaux. Pendant plusieurs années, elle était composée de figurines mécaniques.",
+   "La crèche sera installée place Rossetti, dans le Vieux-Nice, face à la cathédrale Sainte-Réparate, du 23 au 28 décembre. Un agriculteur amènera des moutons, un âne et un taureau. L'idée est portée par l'adjoint au maire chargé de la protection animale, Henri-Jean Servat, qui assure que des milliers de Niçois l'attendent.",
+   "L'association Projet animaux zoopolis (PAZ) juge l'initiative dépassée et a demandé des documents à la mairie. Les défenseurs des animaux veulent savoir comment les bêtes seront nourries, qui les surveillera la nuit et si elles ne finiront pas ensuite à l'abattoir, rapporte L'Express."
+  ],
+  "b": [
+   "La crèche sera installée place Rossetti du 23 au 28 décembre.",
+   "Des moutons, un âne et un taureau remplacent les figurines mécaniques.",
+   "L'association PAZ réclame des documents à la mairie."
+  ],
+  "pl": "Place Rossetti",
+  "src": "Живые овцы, осёл и бык: Чотти вернул в Ниццу рождественский вертеп с животными"
+ },
+ "mc-107": {
+  "t": "Au port, Stars of Monaco ouvre une mezzanine de 80 couverts avec un nouveau pays chaque mois",
+  "p": [
+   "Le restaurant Stars of Monaco, sur le port Hercule, héritier du légendaire Stars'N'Bars ouvert depuis 1993, inaugure le 15 décembre sa mezzanine réaménagée de 80 couverts, annonce news.mc.",
+   "Le concept phare s'appelle Stars Worldwide : chaque mois, l'étage se transforme en un autre pays, avec sa cuisine et son décor. L'accès se fait uniquement sur réservation. L'intérieur a été conçu par le studio local Reshape MC Design.",
+   "À côté, un espace familial fait face à un club enfants avec nounou : il est ouvert tous les jours de 18 h à 21 h, et aussi de 12 h à 15 h le mercredi et le week-end. En décembre, les enfants fabriquent des décorations de sapin ; suivront des masques de carnaval et des mini-casques de Formule 1."
+  ],
+  "b": [
+   "L'ouverture est prévue le 15 décembre.",
+   "La mezzanine compte 80 couverts, avec un nouveau pays chaque mois, uniquement sur réservation.",
+   "Un club enfants avec nounou est ouvert chaque soir de 18 h à 21 h."
+  ],
+  "pl": "Stars of Monaco, quai Antoine-Ier",
+  "src": "Stars of Monaco в порту откроет антресоль на 80 мест, где каждый месяц будет новая страна"
+ },
+ "mc-103": {
+  "t": "Le maire de Nice Éric Ciotti contre Nice-Matin : plainte en diffamation et publicité réduite",
+  "p": [
+   "Le 26 novembre, Nice-Matin a publié une enquête sur les relations du maire Éric Ciotti avec Hugues Moutouh, préfet des Alpes-Maritimes de 2023 à 2025. Le journal évoque des échanges sur Telegram et des vidéos d'interpellations qui seraient parvenues à Éric Ciotti avant qu'il ne les publie sur les réseaux.",
+   "Le 1er décembre, Éric Ciotti a annoncé qu'il portait plainte en diffamation et a qualifié les articles d'absurdités. Selon La Lettre, la mairie et la Métropole ont commencé à retirer leurs publicités de Nice-Matin : sur trois campagnes, une a été annulée — celle sur la réouverture du musée MAMAC. Le journal perd plusieurs dizaines de milliers d'euros.",
+   "La mairie répond que le budget publicitaire avait déjà été divisé par deux en 2026 et que, depuis 2020, la ville et ses structures ont versé plus de 3,5 M€ à Nice-Matin. « L'argent public n'est pas un dû », affirme le maire. La rédaction déplore que la mairie ne réponde plus aux journalistes depuis plusieurs jours."
+  ],
+  "b": [
+   "Éric Ciotti porte plainte en diffamation.",
+   "Depuis 2020, la ville a versé plus de 3,5 M€ au journal."
+  ],
+  "pl": "Mairie de Nice",
+  "src": "Мэр Ниццы Эрик Чотти против Nice-Matin: иск о клевете и урезанная реклама"
  }
 }

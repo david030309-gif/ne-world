@@ -92,21 +92,6 @@
   "pl": "Saint-Jean-Cap-Ferrat",
   "src": "Виллу Филиппа Старка на Кап-Ферра продали за 44,5 млн €"
  },
- "mc-53": {
-  "t": "Protests banned in central Nice for the Christmas market opening",
-  "p": [
-   "On Saturday 28 November, the Alpes-Maritimes prefecture banned demonstrations and marches in part of central Nice from 8 am to 9 pm. The ban covered Place Masséna, Avenue Jean-Médecin, a stretch of the Promenade des Anglais and nearby streets.",
-   "The reason was calls on social media for an unauthorised protest and unrest at previous Saturday protests against rising prices: a week earlier, about 550 people took to the streets, and some tried to force their way into a restricted area. The authorities wanted to protect traders on the opening day of the Christmas market on Place Masséna.",
-   "Taking part in a banned protest carries a €135 fine, while organisers face up to six months in prison and €7,500. On the same day, a demonstration against the high cost of living and violence against women did take place in Nice, and police detained five people."
-  ],
-  "b": [
-   "Fine for participants: €135",
-   "Organisers: up to 6 months and €7,500",
-   "5 people detained"
-  ],
-  "pl": "Place Masséna",
-  "src": "В центре Ниццы запретили протесты на открытие рождественского рынка"
- },
  "mc-47": {
   "t": "A terrace in Mareterra costs twice as much as anywhere else in Monaco",
   "p": [
@@ -266,21 +251,6 @@
   "pl": "Ice rink at Port Hercule",
   "src": "Монако зажгло рождественские огни, а 4 декабря в порту откроется каток"
  },
- "mc-58": {
-  "t": "Bugatti bronze elephant fetches €87,000 at Monaco's first auction of confiscated property",
-  "p": [
-   "On 26 November, Monaco's Palace of Justice held its first-ever auction of property that the principality's courts had confiscated from convicted offenders. All 71 lots came from a single seized collection; the sale was run by a court bailiff, with online bids accepted via Drouot.",
-   "The star lot was a bronze elephant by sculptor Rembrandt Bugatti: estimated at €30,000–50,000, it sold for €87,000. In total the auction brought the state more than €330,000. It was organised by the Seized and Confiscated Assets Management Service (SGA), created by a 2022 law; its director Richard Dubant promises more sales.",
-   "The scale is striking: according to the SGA, as of 25 November the service handles 85 cases and 321 assets worth €434 million. That includes 95 bank accounts worth €227 million, €166 million in deposits, 16 properties worth €40 million and 30 cars worth almost €19.4 million."
-  ],
-  "b": [
-   "The Bugatti elephant fetched €87,000 instead of the estimated 30,000–50,000.",
-   "In total 71 lots were sold, raising more than €330,000.",
-   "Assets worth €434 million are under seizure."
-  ],
-  "pl": "Palace of Justice, Monaco-Ville",
-  "src": "Бронзовый слон Бугатти ушёл за 87 000 € на первом в Монако аукционе конфиската"
- },
  "mc-57": {
   "t": "Scammers posing as police are emailing Monaco residents: check the sender's address",
   "p": [
@@ -325,21 +295,6 @@
   ],
   "pl": "A8, Villeneuve-Loubet",
   "src": "На трассе A8 у Ниццы хотят сделать полосу только для автобусов"
- },
- "mc-54": {
-  "t": "Voice that claimed the 14 July Nice attack gets life sentence in Iraq",
-  "p": [
-   "On 30 November a court in Baghdad sentenced seven French nationals to life imprisonment for taking part in ISIS. Among them is Adrien Guihal, whose voice was heard on the recording in which the group claimed the attack on the Promenade des Anglais on 14 July 2016. A truck killed 86 people that day.",
-   "Guihal left to join the jihadists in 2015 and had been held by Kurdish forces in Syria since May 2018. At his trial he said he wanted to return to France and had distanced himself from the group. Thomas Collange was also sentenced to life.",
-   "Since September, Iraqi courts have convicted 45 of the 47 French nationals transferred there from Syria in 2025. France repatriates families, but refuses to take back most of the men accused of playing an active role."
-  ],
-  "b": [
-   "A court in Baghdad handed down life sentences.",
-   "The 2016 attack claimed 86 lives.",
-   "45 of the 47 French nationals have been convicted."
-  ],
-  "pl": "Promenade des Anglais",
-  "src": "Голос, взявший на себя теракт 14 июля в Ницце, получил пожизненный срок в Ираке"
  },
  "mc-62": {
   "t": "51 flats for Monegasques by the Odéon tower: construction announced, but completion only in 2031",
@@ -905,5 +860,64 @@
   ],
   "pl": "Ministry of State",
   "src": "Совет Европы: Монако выполнило 10 из 24 антикоррупционных рекомендаций"
+ },
+ "mc-105": {
+  "t": "Monaco rewrites its 1948 copyright law",
+  "p": [
+   "On Thursday, 3 December, Monaco's National Council voted for a new copyright law. The previous law dated back to 1948, and work on a replacement had been under way since 2021, news.mc reports.",
+   "The law defines more clearly who owns a work, how rights can be transferred to someone else and how authors are protected when they sign commercial contracts. For the first time, the principality introduces neighbouring rights: protection now extends not only to authors but also to performers and producers.",
+   "Royalties will be collected by a new Monegasque cultural association, while the existing rights management organisations will continue to operate. Part of the money collected will go to supporting the arts and culture in Monaco. Interior Minister Lionel Beffre called the law an important safeguard for creative professions."
+  ],
+  "b": [
+   "The old law had been in force since 1948, and the new one was in preparation from 2021.",
+   "Protection now extends to performers and producers.",
+   "Royalties will be collected by a Monegasque cultural association."
+  ],
+  "pl": "National Council",
+  "src": "Монако переписало закон об авторском праве 1948 года"
+ },
+ "mc-106": {
+  "t": "Live sheep, a donkey and a bull: Ciotti brings back Nice's Christmas nativity scene with animals",
+  "p": [
+   "Nice mayor Éric Ciotti announced at the opening of the Christmas village on 26 November that the living nativity scene Lou Presèpi will once again feature real animals. For several years in a row it had used mechanical figures.",
+   "The nativity scene will be set up on Place Rossetti in the Old Town, opposite Sainte-Réparate Cathedral, from 23 to 28 December. A farmer will bring sheep, a donkey and a bull. The idea is being championed by deputy mayor for animal protection Henri-Jean Servat, who insists that thousands of Nice residents are looking forward to it.",
+   "The association Projet animaux zoopolis (PAZ) considers the plan outdated and has requested documents from the town hall. The animal rights activists want to know how the animals will be fed, who will guard them at night and whether they will be sent to the slaughterhouse afterwards, L'Express reports."
+  ],
+  "b": [
+   "The nativity scene will be on Place Rossetti from 23 to 28 December.",
+   "Sheep, a donkey and a bull will replace the mechanical figures.",
+   "The association PAZ is demanding documents from the town hall."
+  ],
+  "pl": "Place Rossetti",
+  "src": "Живые овцы, осёл и бык: Чотти вернул в Ниццу рождественский вертеп с животными"
+ },
+ "mc-107": {
+  "t": "Stars of Monaco at the port to open an 80-seat mezzanine with a new country every month",
+  "p": [
+   "Stars of Monaco, the restaurant at Port Hercule and successor to the legendary Stars'N'Bars, open since 1993, will unveil its redesigned 80-seat mezzanine on 15 December, news.mc reports.",
+   "The main concept is called Stars Worldwide: every month the upper floor turns into a different country, with its cuisine and décor. Entry is by reservation only. The interior was designed by local studio Reshape MC Design.",
+   "Next to it is a family area opposite a kids' club with a nanny: it is open every day from 18:00 to 21:00, and on Wednesdays and weekends also from 12:00 to 15:00. In December children make Christmas tree decorations; carnival masks and mini Formula 1 helmets are planned next."
+  ],
+  "b": [
+   "The opening is on 15 December.",
+   "The mezzanine has 80 seats and a new country every month, by reservation only.",
+   "A kids' club with a nanny is open every evening from 18:00 to 21:00."
+  ],
+  "pl": "Stars of Monaco, Quai Antoine Ier",
+  "src": "Stars of Monaco в порту откроет антресоль на 80 мест, где каждый месяц будет новая страна"
+ },
+ "mc-103": {
+  "t": "Nice mayor Éric Ciotti against Nice-Matin: a defamation suit and cut advertising",
+  "p": [
+   "On 26 November Nice-Matin published an investigation into the relationship between mayor Éric Ciotti and Hugues Moutouh, prefect of the Alpes-Maritimes from 2023 to 2025. The newspaper writes about Telegram messages and videos of arrests that allegedly reached Ciotti before he posted them online.",
+   "On 1 December Ciotti announced that he is filing a defamation suit and called the articles nonsense. According to La Lettre, the town hall and the Metropolis have begun pulling advertising from Nice-Matin: of three campaigns, one was cancelled — on the reopening of the MAMAC museum. The newspaper is losing several tens of thousands of euros.",
+   "The town hall replies that the advertising budget had already been halved in 2026, and that since 2020 the city and its bodies have paid Nice-Matin more than €3.5 million. \"Public money does not belong to the press,\" the mayor says. The newsroom complains that the town hall has not answered journalists for several days."
+  ],
+  "b": [
+   "Ciotti is filing a defamation suit.",
+   "Since 2020 the city has paid the newspaper more than €3.5 million."
+  ],
+  "pl": "Nice town hall",
+  "src": "Мэр Ниццы Эрик Чотти против Nice-Matin: иск о клевете и урезанная реклама"
  }
 }
