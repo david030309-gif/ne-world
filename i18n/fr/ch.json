@@ -503,20 +503,6 @@
   ],
   "src": "Швейцарские патроны нашли в России и у бразильского наркокартеля"
  },
- "ch-1068": {
-  "t": "Aldi rappelle des mini-filets de poulet pour cause de listeria",
-  "p": [
-   "Des listerias ont été détectées dans des mini-filets de blanc de poulet d'Aldi. Sont concernées les variétés <b>Mini-Classic, Mini-Curry et Mini-Paprika</b> en barquettes de 150 grammes, vendues dans toutes les succursales d'Aldi Suisse.",
-   "L'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) recommande de ne pas consommer ces produits. Aldi les a déjà retirés des rayons et a annoncé un rappel. Sont concernées les barquettes avec une date limite de consommation au 14.11, 17.11, 20.11, 24.11 et 30.11.2026.",
-   "Chez la plupart des gens, la listériose est bénigne ou ne provoque aucun symptôme. Elle est dangereuse pour les femmes enceintes, les nourrissons, les personnes âgées et les personnes immunodéprimées. L'OSAV conseille à ceux qui ont déjà mangé ces filets et ont des doutes de consulter un médecin."
-  ],
-  "b": [
-   "Des listerias ont été détectées dans des mini-filets de blanc de poulet d'Aldi",
-   "Sont concernées les variétés Mini-Classic, Mini-Curry et Mini-Paprika en barquettes de 150…",
-   "L'Office fédéral de la sécurité alimentaire et des affaires vétérinaires OSAV recommande de ne pas…"
-  ],
-  "src": "Aldi отзывает мини-филе из курицы из-за листерий"
- },
  "ch-1121": {
   "t": "Le Royaume-Uni met en garde contre un risque d'attentat sur les marchés de Noël, y compris en Suisse",
   "p": [
@@ -575,5 +561,19 @@
    "S'il n'y a pas de motifs, ou s'ils sont manifestement inventés, aucune procédure ne sera même ouverte."
   ],
   "src": "Швейцария ужесточает правила убежища"
+ },
+ "ch-1127": {
+  "t": "Le Conseil fédéral veut relever la franchise minimale de l'assurance maladie de 300 à 400 francs",
+  "p": [
+   "Ce serait la première hausse depuis 2004. Elle concerne environ 45% des adultes, ceux qui ont actuellement la franchise minimale. Pour les enfants, elle reste à zéro.",
+   "L'idée est que les gens consultent moins souvent un médecin pour des broutilles et que les primes baissent avec le temps. Un mécanisme est aussi proposé pour réviser automatiquement la franchise si la part des coûts payée par les assurés eux-mêmes sort de la fourchette de 13,5 à 14%.",
+   "Les organisations de consommateurs et le PS avertissent que les malades chroniques, les personnes âgées et les bas revenus seront les plus touchés. La décision n'est pas encore définitive: le Parlement doit maintenant se pencher sur la question, et un référendum peut être lancé contre la loi."
+  ],
+  "b": [
+   "Ce serait la première hausse depuis 2004.",
+   "Elle concerne environ 45% des adultes, ceux qui ont actuellement la franchise minimale.",
+   "Pour les enfants, elle reste à zéro."
+  ],
+  "src": "Федеральный совет хочет поднять минимальную франшизу страховки с 300 до 400 франков"
  }
 }

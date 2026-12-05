@@ -503,20 +503,6 @@
   ],
   "src": "Швейцарские патроны нашли в России и у бразильского наркокартеля"
  },
- "ch-1068": {
-  "t": "Aldi ruft Poulet-Minifilets wegen Listerien zurück",
-  "p": [
-   "In Mini-Pouletbrustfilets von Aldi wurden Listerien gefunden. Betroffen sind die Sorten <b>Mini-Classic, Mini-Curry und Mini-Paprika</b> in 150-Gramm-Packungen, die in allen Filialen von Aldi Suisse verkauft wurden.",
-   "Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen BLV rät, diese Produkte nicht zu essen. Aldi hat sie bereits aus den Regalen genommen und einen Rückruf gestartet. Betroffen sind Packungen mit Verbrauchsdatum 14.11., 17.11., 20.11., 24.11. und 30.11.2026.",
-   "Bei den meisten Menschen verläuft Listeriose mild oder ganz ohne Symptome. Gefährlich ist sie für Schwangere, Säuglinge, ältere Menschen und Personen mit geschwächtem Immunsystem. Wer diese Filets bereits gegessen hat und unsicher ist, sollte laut BLV einen Arzt aufsuchen."
-  ],
-  "b": [
-   "In Mini-Pouletbrustfilets von Aldi wurden Listerien gefunden",
-   "Betroffen sind die Sorten Mini-Classic, Mini-Curry und Mini-Paprika in 150…",
-   "Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen BLV rät, diese…"
-  ],
-  "src": "Aldi отзывает мини-филе из курицы из-за листерий"
- },
  "ch-1121": {
   "t": "Grossbritannien warnt vor Terrorgefahr auf Weihnachtsmärkten, auch in der Schweiz",
   "p": [
@@ -575,5 +561,19 @@
    "Gibt es keine Gründe oder sind sie offensichtlich vorgeschoben, wird gar kein Verfahren eröffnet."
   ],
   "src": "Швейцария ужесточает правила убежища"
+ },
+ "ch-1127": {
+  "t": "Bundesrat will die Mindestfranchise der Krankenkasse von 300 auf 400 Franken erhöhen",
+  "p": [
+   "Es wäre die erste Erhöhung seit 2004. Betroffen sind rund 45% der Erwachsenen, die heute die Mindestfranchise haben. Bei Kindern bleibt sie bei null.",
+   "Die Idee: Die Leute sollen seltener wegen Bagatellen zum Arzt gehen, und die Prämien sollen mit der Zeit sinken. Zudem wird ein Mechanismus vorgeschlagen, mit dem die Franchise automatisch überprüft wird, wenn der Kostenanteil der Versicherten selbst den Rahmen von 13,5 bis 14% verlässt.",
+   "Konsumentenorganisationen und die SP warnen, dass es chronisch Kranke, ältere Menschen und Personen mit tiefem Einkommen am stärksten trifft. Der Entscheid ist noch nicht definitiv: Als Nächstes befasst sich das Parlament mit der Frage, und gegen das Gesetz kann das Referendum ergriffen werden."
+  ],
+  "b": [
+   "Es wäre die erste Erhöhung seit 2004.",
+   "Betroffen sind rund 45% der Erwachsenen, die heute die Mindestfranchise haben.",
+   "Bei Kindern bleibt sie bei null."
+  ],
+  "src": "Федеральный совет хочет поднять минимальную франшизу страховки с 300 до 400 франков"
  }
 }

@@ -503,20 +503,6 @@
   ],
   "src": "Швейцарские патроны нашли в России и у бразильского наркокартеля"
  },
- "ch-1068": {
-  "t": "Aldi recalls chicken mini fillets over listeria",
-  "p": [
-   "Listeria has been found in Aldi's mini chicken breast fillets. The recall concerns the <b>Mini-Classic, Mini-Curry and Mini-Paprika</b> varieties in 150-gram packs, which were sold in all Aldi Suisse branches.",
-   "The Federal Food Safety and Veterinary Office (FSVO/BLV) advises against eating these products. Aldi has already taken them off the shelves and announced a recall. Packs with use-by dates of 14.11, 17.11, 20.11, 24.11 and 30.11.2026 are affected.",
-   "For most people, listeriosis is mild or causes no symptoms at all. It is dangerous for pregnant women, babies, the elderly and people with weakened immune systems. Anyone who has already eaten these fillets and is concerned is advised by the BLV to see a doctor."
-  ],
-  "b": [
-   "Listeria has been found in Aldi's mini chicken breast fillets",
-   "The recall concerns the Mini-Classic, Mini-Curry and Mini-Paprika varieties in 150…",
-   "The Federal Food Safety and Veterinary Office BLV advises against eating these…"
-  ],
-  "src": "Aldi отзывает мини-филе из курицы из-за листерий"
- },
  "ch-1121": {
   "t": "Britain warns of terror risk at Christmas markets, including in Switzerland",
   "p": [
@@ -575,5 +561,19 @@
    "If there are no grounds, or they are clearly made up, a case will not even be opened."
   ],
   "src": "Швейцария ужесточает правила убежища"
+ },
+ "ch-1127": {
+  "t": "Federal Council wants to raise the minimum health insurance deductible from 300 to 400 francs",
+  "p": [
+   "It would be the first increase since 2004. It affects about 45% of adults, those who currently have the minimum deductible. For children it stays at zero.",
+   "The idea is that people go to the doctor less often over minor things and that premiums fall over time. A mechanism is also proposed to review the deductible automatically if the share of costs paid by insured people themselves moves outside the range of 13.5 to 14%.",
+   "Consumer groups and the SP warn that the chronically ill, older people and those on low incomes will be hit hardest. The decision is not final yet: parliament will consider the matter next, and a referendum can be called against the law."
+  ],
+  "b": [
+   "It would be the first increase since 2004.",
+   "It affects about 45% of adults, those who currently have the minimum deductible.",
+   "For children it stays at zero."
+  ],
+  "src": "Федеральный совет хочет поднять минимальную франшизу страховки с 300 до 400 франков"
  }
 }
