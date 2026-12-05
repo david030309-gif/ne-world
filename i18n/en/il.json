@@ -730,5 +730,51 @@
    "The strike has not yet been approved; negotiations are under way."
   ],
   "src": "Водители автобусов грозят остановить все линии страны с 1 января"
+ },
+ "il-52": {
+  "t": "Mandate runs out on Sunday: Eisenkot may announce a government even without the ultra-Orthodox",
+  "p": [
+   "The deadline for Yashar party leader Gadi Eisenkot to tell President Isaac Herzog whether he has managed to form a government expires on Sunday. The law allows him to ask for another 14 days. According to Israeli TV channels, Eisenkot plans to declare on Saturday evening or on Sunday that he has a coalition.",
+   "In the 27 October election his bloc won 48 seats, Netanyahu's outgoing coalition 53 and the two Arab parties 19. Eisenkot therefore needs votes from outside: talks are under way with United Torah Judaism and, separately, with six Beyachad MKs who have split from Bennett. The bloc also includes Lieberman's Yisrael Beytenu, Lapid's Yesh Atid and Golan's Democrats.",
+   "According to media reports, the draft agreement with the ultra-Orthodox is a new Basic Law on service: deferrals will go to those who genuinely study in a yeshiva, the criteria will be set by a commission headed by reserve Maj. Gen. Eliezer Shkedi, and civilian service options will be created for Jews and Arabs. If the number of Haredi conscripts does not rise within a year, Eisenkot has reportedly promised to dissolve the government and call an election.",
+   "Netanyahu has again proposed a unity government: freezing the judicial overhaul and setting up a state commission of inquiry into 7 October headed by an agreed judge. Eisenkot called this an attempt to mislead the public. Yashar also complains that Netanyahu's people are phoning relatives of its MKs; Likud has not commented."
+  ],
+  "b": [
+   "The mandate expires on Sunday, with a possible 14-day extension",
+   "Eisenkot's bloc has 48 seats, Netanyahu's coalition 53",
+   "The draft deal with the Haredim includes a new Basic Law on service"
+  ],
+  "pl": "Knesset",
+  "src": "Срок мандата истекает в воскресенье: Айзенкот может объявить о правительстве и без ультраортодоксов"
+ },
+ "il-51": {
+  "t": "Volunteer doctors treat the homeless on the streets of Tel Aviv: patient numbers up 45%",
+  "p": [
+   "Twice a week the organisation Street Medicine Tel Aviv goes on rounds in south Tel Aviv: doctors, nurses and medical students treat homeless people free of charge right where they live, for example in the car park under the overpass by HaHagana station. Most often it is wounds, burns and skin ulcers.",
+   "In 2025 the team helped 684 people, up from 471 a year earlier, a rise of 45%. Each round now sees an average of 9.2 patients instead of 5.7. According to the organisation's founder, social worker Ronni-Li Sne, homelessness has grown since 7 October and the start of the war. About 95% of her patients are Israeli Jews.",
+   "Official estimates put the number of homeless people in Israel at about 4,000, around 1,200 of them in Tel Aviv, but Sne believes the real figure may be several times higher. The organisation has been working since 2020, receives no state funding and relies on donations and more than 60 volunteers. Over five years it has helped 1,550 people.",
+   "The Health Ministry says it values the work of civil society organisations. It runs the Levinsky clinic in Tel Aviv and, together with the municipality, refers people to free detox, while the ministry's mobile street clinics operate in Jerusalem, Haifa and Beersheba."
+  ],
+  "b": [
+   "In 2025 there were 684 patients, 45% more than in 2024",
+   "Official figures put Tel Aviv's homeless population at about 1,200",
+   "The organisation lives on donations and has more than 60 volunteers"
+  ],
+  "pl": "South Tel Aviv",
+  "src": "Врачи-волонтёры лечат бездомных прямо на улицах Тель-Авива: пациентов стало на 45% больше"
+ },
+ "il-50": {
+  "t": "Germany allows Israel to sell bonds in the European Union again",
+  "p": [
+   "On 3 December the German financial regulator BaFin approved the base prospectus for Israeli government bonds. Without such approval from an EU regulator, Israel Bonds, the company that sells Israel's debt securities, cannot offer them to investors in the European Union.",
+   "This role used to be played by the Central Bank of Ireland; in 2025 it passed to Luxembourg, and in September 2026 Luxembourg withdrew too. In both cases the decisions followed public pressure, with critics arguing that the bonds finance the war in Gaza. EUobserver estimates that Israel raises about 2 billion euros a year in Europe through the scheme.",
+   "To switch regulators, Israel raised the minimum bond denomination to 1,000 euros. The approval is valid for one year, and the bonds can be sold in Germany, Austria, France and the Netherlands. BaFin stressed that it checks only formal requirements and does not assess the moral or political side."
+  ],
+  "b": [
+   "BaFin has approved Israel's bond prospectus for one year",
+   "Sales are possible in Germany, Austria, France and the Netherlands",
+   "The minimum denomination is now 1,000 euros"
+  ],
+  "src": "Германия разрешила Израилю снова продавать облигации в Евросоюзе"
  }
 }

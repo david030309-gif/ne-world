@@ -730,5 +730,51 @@
    "La grève n'est pas encore validée, les négociations continuent."
   ],
   "src": "Водители автобусов грозят остановить все линии страны с 1 января"
+ },
+ "il-52": {
+  "t": "Le mandat expire dimanche : Eisenkot pourrait annoncer un gouvernement même sans les ultra-orthodoxes",
+  "p": [
+   "Le délai accordé au chef du parti Yashar, Gadi Eisenkot, pour indiquer au président Isaac Herzog s'il a réussi à former un gouvernement expire dimanche. La loi lui permet de demander 14 jours supplémentaires. Selon les chaînes de télévision israéliennes, Eisenkot compte annoncer samedi soir ou dimanche qu'il dispose d'une coalition.",
+   "Aux élections du 27 octobre, son bloc a obtenu 48 sièges, la coalition sortante de Netanyahou 53 et les deux partis arabes 19. Eisenkot a donc besoin de voix extérieures : des négociations sont en cours avec le Judaïsme unifié de la Torah et, séparément, avec six députés de Beyachad qui ont rompu avec Bennett. Le bloc comprend aussi Israël Beytenou de Lieberman, Yesh Atid de Lapid et les Démocrates de Golan.",
+   "Selon les médias, le projet d'accord avec les ultra-orthodoxes est une nouvelle loi fondamentale sur le service : les reports iront à ceux qui étudient réellement dans une yeshiva, les critères seront fixés par une commission présidée par le général de division de réserve Eliezer Shkedi, et des formes de service civil seront créées pour les Juifs et les Arabes. Si le nombre de conscrits haredim n'augmente pas en un an, Eisenkot aurait promis de dissoudre le gouvernement et de convoquer des élections.",
+   "Netanyahou a de nouveau proposé un gouvernement d'union : geler la réforme judiciaire et créer une commission d'enquête d'État sur le 7 octobre présidée par un juge choisi d'un commun accord. Eisenkot y a vu une tentative de tromper l'opinion. Chez Yashar, on se plaint aussi que des proches de Netanyahou appellent des membres de la famille de ses députés ; le Likoud n'a pas commenté."
+  ],
+  "b": [
+   "Le mandat expire dimanche, une prolongation de 14 jours est possible",
+   "Le bloc d'Eisenkot compte 48 sièges, la coalition de Netanyahou 53",
+   "Le projet d'accord avec les haredim prévoit une nouvelle loi fondamentale sur le service"
+  ],
+  "pl": "Knesset",
+  "src": "Срок мандата истекает в воскресенье: Айзенкот может объявить о правительстве и без ультраортодоксов"
+ },
+ "il-51": {
+  "t": "Des médecins bénévoles soignent les sans-abri dans les rues de Tel-Aviv : 45 % de patients en plus",
+  "p": [
+   "Deux fois par semaine, l'association Street Medicine Tel Aviv fait sa tournée dans le sud de Tel-Aviv : médecins, infirmiers et étudiants en médecine soignent gratuitement les sans-abri là où ils vivent, par exemple sur le parking sous le pont routier près de la gare HaHagana. Il s'agit le plus souvent de plaies, de brûlures et d'ulcères cutanés.",
+   "En 2025, l'équipe a aidé 684 personnes, contre 471 un an plus tôt, soit une hausse de 45 %. Chaque tournée compte désormais en moyenne 9,2 patients au lieu de 5,7. Selon la fondatrice de l'association, la travailleuse sociale Ronni-Li Sne, le nombre de sans-abri a augmenté depuis le 7 octobre et le début de la guerre. Environ 95 % de ses patients sont des Juifs israéliens.",
+   "Selon les estimations officielles, Israël compte environ 4 000 sans-abri, dont quelque 1 200 à Tel-Aviv, mais Sne estime qu'ils pourraient être en réalité plusieurs fois plus nombreux. L'association fonctionne depuis 2020, ne reçoit aucun financement public et vit de dons et de plus de 60 bénévoles. En cinq ans, elle a aidé 1 550 personnes.",
+   "Le ministère de la Santé dit apprécier le travail des associations. Il gère la clinique Levinsky à Tel-Aviv et oriente, avec la municipalité, les personnes vers des cures de désintoxication gratuites, tandis que ses cliniques de rue mobiles opèrent à Jérusalem, Haïfa et Beer-Sheva."
+  ],
+  "b": [
+   "En 2025, 684 patients, soit 45 % de plus qu'en 2024",
+   "Selon les chiffres officiels, Tel-Aviv compte environ 1 200 sans-abri",
+   "L'association vit de dons et compte plus de 60 bénévoles"
+  ],
+  "pl": "Sud de Tel-Aviv",
+  "src": "Врачи-волонтёры лечат бездомных прямо на улицах Тель-Авива: пациентов стало на 45% больше"
+ },
+ "il-50": {
+  "t": "L'Allemagne autorise de nouveau Israël à vendre des obligations dans l'Union européenne",
+  "p": [
+   "Le 3 décembre, le régulateur financier allemand BaFin a approuvé le prospectus de base des obligations d'État israéliennes. Sans une telle approbation d'un régulateur de l'UE, Israel Bonds, la société qui vend les titres de dette d'Israël, ne peut pas les proposer aux investisseurs de l'Union européenne.",
+   "Ce rôle revenait auparavant à la Banque centrale d'Irlande ; en 2025, elle l'a transmis au Luxembourg, qui s'est à son tour retiré en septembre 2026. Dans les deux cas, ces décisions ont suivi une pression de l'opinion : les critiques affirmaient que les obligations financent la guerre à Gaza. Selon EUobserver, Israël lève par ce mécanisme environ 2 milliards d'euros par an en Europe.",
+   "Pour changer de régulateur, Israël a relevé la valeur nominale minimale des obligations à 1 000 euros. L'approbation est valable un an, et les titres peuvent être vendus en Allemagne, en Autriche, en France et aux Pays-Bas. La BaFin a souligné qu'elle ne vérifie que les exigences formelles et n'évalue pas l'aspect moral ou politique."
+  ],
+  "b": [
+   "La BaFin a approuvé le prospectus obligataire d'Israël pour un an",
+   "Les ventes sont possibles en Allemagne, en Autriche, en France et aux Pays-Bas",
+   "La valeur nominale minimale est désormais de 1 000 euros"
+  ],
+  "src": "Германия разрешила Израилю снова продавать облигации в Евросоюзе"
  }
 }
