@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:26:24.692Z",
+ "updated": "2026-12-05T15:07:58.451Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 7,
+  "total": 6,
   "items": [
    {
     "id": "waterloo-city",
@@ -35,30 +35,6 @@
     "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
    },
    {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "погода",
-    "text": "Сильные задержки, погода",
-    "reason": "District Line: Severe delays between Earl's Court and Ealing Broadway due to an earlier trespasser at Barking. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "hammersmith-city",
-    "name": "Hammersmith & City",
-    "bg": "#F3A9BB",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "погода",
-    "text": "Сильные задержки, погода",
-    "reason": "Hammersmith and City Line: Severe delays due to train cancellations. Tickets will be accepted on London Buses, Mildmay Line, DLR, Elizabeth Line, C2C and South Western Railway services via any reasonable route."
-   },
-   {
     "id": "circle",
     "name": "Circle",
     "bg": "#FFD300",
@@ -71,6 +47,30 @@
     "reason": "Circle Line: Minor delays anti-clockwise due to train cancellations. GOOD SERVICE clockwise."
    },
    {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "District Line: Minor delays between Barking and Upminster due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Hammersmith and City Line: Minor delays due to train cancellations."
+   },
+   {
     "id": "metropolitan",
     "name": "Metropolitan",
     "bg": "#9B0056",
@@ -80,26 +80,25 @@
     "status": "Небольшие задержки",
     "cause": "погода",
     "text": "Небольшие задержки, погода",
-    "reason": "Metropolitan Line: Minor delays between Rickmansworth and Chesham due to train cancellations. The next southbound train will be at 14:56. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "northern",
-    "name": "Northern",
-    "bg": "#000000",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Northern Line: Minor delays due to an earlier faulty train at Clapham South."
+    "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 11,
+  "total": 12,
   "items": [
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.15332,
+     51.504823
+    ]
+   },
    {
     "badge": "A400",
     "title": "Charing Cross Road (Camden,Westminster)",
@@ -153,17 +152,6 @@
     "ll": [
      -0.033,
      51.475891
-    ]
-   },
-   {
-    "badge": "A40",
-    "title": "Westway (Westminster)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.174278,
-     51.520091
     ]
    }
   ]
