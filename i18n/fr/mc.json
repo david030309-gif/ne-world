@@ -1,4 +1,21 @@
 {
+ "mc-104": {
+  "t": "À partir du 13 décembre, Nice perd trois TGV, dont le dernier train au départ de Paris",
+  "p": [
+   "À partir du 13 décembre, la gare de Nice-Ville comptera trois TGV de moins par jour. France 3 en détaille deux.",
+   "Le dernier Paris-Nice partait jusqu'ici de la gare de Lyon à 17h22 et arrivait à Nice peu après 23h. Il partira désormais à 15h22. Selon SNCF Voyageurs, ce nouvel horaire est compatible avec les créneaux des travaux de nuit ; après le passage à un horaire plus tardif, la fréquentation à Nice avait augmenté de 30 %.",
+   "Le Nice-Nancy via Dijon et Strasbourg est supprimé définitivement. Il sera remplacé par un Ouigo entre Marseille et Strasbourg. La SNCF explique que l'essentiel des voyageurs de ce train venaient de Lyon ou s'y rendaient, et promet de compenser dès janvier avec une liaison Lyon-Nice.",
+   "Les voyageurs réguliers sont mécontents. Certains paient environ 7000 euros par an pour leur abonnement et disent ne pas pouvoir quitter le travail à 15h. Le Paris-Nice retrouvera son horaire tardif l'été, indique la SNCF. La grille 2027 conserve cinq allers-retours quotidiens."
+  ],
+  "b": [
+   "Le train au départ de Paris quitte désormais la gare de Lyon à 15h22 au lieu de 17h22.",
+   "Le Nice-Nancy est supprimé définitivement, remplacé par un Ouigo Marseille-Strasbourg.",
+   "La SNCF invoque les travaux de nuit sur la Côte d'Azur.",
+   "Les voyageurs réguliers se plaignent de ne pas pouvoir attraper le train plus matinal."
+  ],
+  "pl": "Gare de Nice-Ville",
+  "src": "С 13 декабря из Ниццы уйдут три TGV, включая последний поезд из Парижа"
+ },
  "mc-74": {
   "t": "Un ancien aide-soignant de l'hôpital Pasteur à Nice condamné à 12 ans pour le viol de deux patientes",
   "p": [
@@ -248,22 +265,6 @@
   "w": "4 décembre – 7 mars",
   "pl": "Patinoire du port Hercule",
   "src": "Монако зажгло рождественские огни, а 4 декабря в порту откроется каток"
- },
- "mc-30": {
-  "t": "De Nice à Marseille dès 10 euros : les cars Paco démarrent le 15 janvier",
-  "p": [
-   "La start-up française Paco, cofondée notamment par d'anciens salariés de BlaBlaCar Bus, lance le 15 janvier 2027 des cars interurbains à bas prix au départ de la Côte d'Azur, rapporte Nice Mag. Cela tombe bien : BlaBlaCar Bus quitte la région en janvier, et Flixbus ne sera plus la seule option.",
-   "Depuis l'aéroport de Nice, les cars desserviront Cannes, Marseille, Toulouse, Montpellier, Béziers, Bordeaux et Montauban, avec aussi une ligne directe vers l'aéroport de Marseille. Depuis Cannes, on pourra rejoindre Marseille, l'aéroport de Nice et le Sud-Ouest.",
-   "Paco ne possède pas ses propres cars : les trajets sont assurés par des transporteurs régionaux. Les prix dépendent de la demande.",
-   "Les billets sont en vente sur le site de Paco depuis le 3 novembre, selon l'AFP. Paris ne fait pas encore partie du réseau, mais doit être ajoutée plus tard."
-  ],
-  "b": [
-   "Aéroport de Nice → Marseille : ~3 h 10, dès 9,99 €",
-   "Cannes → Marseille : ~2 h 15, dès 5,49 €",
-   "Bagage cabine et valise inclus, prises et toilettes à bord"
-  ],
-  "pl": "Aéroport de Nice",
-  "src": "Из Ниццы в Марсель от 10 евро: с 15 января запускаются автобусы Paco"
  },
  "mc-58": {
   "t": "Un éléphant en bronze de Bugatti adjugé 87 000 € lors de la première vente aux enchères de biens confisqués à Monaco",

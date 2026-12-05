@@ -1,4 +1,21 @@
 {
+ "mc-104": {
+  "t": "From 13 December, Nice loses three TGVs, including the last train from Paris",
+  "p": [
+   "From 13 December, Nice-Ville station will see three fewer TGVs a day. France 3 describes two of them in detail.",
+   "The last Paris-Nice train used to leave Gare de Lyon at 17:22 and arrive in Nice shortly after 23:00. It will now depart at 15:22. According to SNCF Voyageurs, the new time fits with the windows for night-time engineering works, and passenger numbers in Nice had risen by 30 percent after the train was moved to a later slot.",
+   "The Nice-Nancy service via Dijon and Strasbourg is cancelled for good. It will be replaced by a Ouigo between Marseille and Strasbourg. SNCF explains that most passengers on this train were travelling to and from Lyon, and promises to make up for it with a Lyon-Nice service from January.",
+   "Regular passengers are unhappy. Some pay around 7,000 euros a year for a season ticket and say they cannot leave work by 3 pm. The Paris-Nice train will return to its late slot in summer, SNCF says. The 2027 timetable keeps five daily return services."
+  ],
+  "b": [
+   "The train from Paris now leaves Gare de Lyon at 15:22 instead of 17:22.",
+   "The Nice-Nancy service is cancelled for good and replaced by a Ouigo Marseille-Strasbourg.",
+   "SNCF points to night-time engineering works on the Côte d'Azur.",
+   "Regular passengers complain that they cannot make the earlier train."
+  ],
+  "pl": "Nice-Ville station",
+  "src": "С 13 декабря из Ниццы уйдут три TGV, включая последний поезд из Парижа"
+ },
  "mc-74": {
   "t": "Former Pasteur Hospital care assistant in Nice gets 12 years for raping two patients",
   "p": [
@@ -248,22 +265,6 @@
   "w": "4 December – 7 March",
   "pl": "Ice rink at Port Hercule",
   "src": "Монако зажгло рождественские огни, а 4 декабря в порту откроется каток"
- },
- "mc-30": {
-  "t": "Nice to Marseille from €10: Paco buses launch on 15 January",
-  "p": [
-   "French start-up Paco, whose founders include former BlaBlaCar Bus staff, will launch cheap intercity coaches from the Côte d'Azur on 15 January 2027, Nice Mag reports. The timing is good: BlaBlaCar Bus is pulling out of the region in January, and Flixbus will no longer be the only option.",
-   "From Nice airport, coaches will run to Cannes, Marseille, Toulouse, Montpellier, Béziers, Bordeaux and Montauban, and there will also be a direct line to Marseille airport. From Cannes, passengers will be able to travel to Marseille, Nice airport and the south-west.",
-   "Paco has no coaches of its own; the services are operated by regional carriers. Fares depend on demand.",
-   "Tickets have been on sale on the Paco website since 3 November, according to AFP. Paris is not yet on the network; it is due to be added later."
-  ],
-  "b": [
-   "Nice airport → Marseille: ~3 h 10 min, from €9.99",
-   "Cannes → Marseille: ~2 h 15 min, from €5.49",
-   "Hand luggage and a suitcase included, with sockets and a toilet on board"
-  ],
-  "pl": "Nice airport",
-  "src": "Из Ниццы в Марсель от 10 евро: с 15 января запускаются автобусы Paco"
  },
  "mc-58": {
   "t": "Bugatti bronze elephant fetches €87,000 at Monaco's first auction of confiscated property",

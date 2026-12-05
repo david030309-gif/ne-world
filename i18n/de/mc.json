@@ -1,4 +1,21 @@
 {
+ "mc-104": {
+  "t": "Ab 13. Dezember fallen in Nizza drei TGV weg, darunter der letzte Zug aus Paris",
+  "p": [
+   "Ab 13. Dezember halten am Bahnhof Nice-Ville drei TGV pro Tag weniger. France 3 beschreibt zwei davon ausführlich.",
+   "Der letzte Zug Paris-Nizza fuhr bisher um 17:22 Uhr am Gare de Lyon ab und kam kurz nach 23:00 Uhr in Nizza an. Künftig fährt er um 15:22 Uhr. Laut SNCF Voyageurs passt die neue Zeit zu den Zeitfenstern für nächtliche Bauarbeiten; nach der Verlegung auf die spätere Zeit hatten die Fahrgastzahlen in Nizza um 30 Prozent zugenommen.",
+   "Die Verbindung Nizza-Nancy über Dijon und Strassburg wird endgültig gestrichen. Ersetzt wird sie durch einen Ouigo zwischen Marseille und Strassburg. Die SNCF erklärt, der Hauptstrom auf diesem Zug sei von und nach Lyon gegangen, und verspricht, dies ab Januar mit einer Verbindung Lyon-Nizza auszugleichen.",
+   "Pendler sind verärgert. Manche zahlen rund 7000 Euro pro Jahr für ein Abonnement und sagen, sie könnten nicht schon um 15 Uhr die Arbeit verlassen. Der Zug Paris-Nizza kehre im Sommer zur späten Abfahrtszeit zurück, schreibt die SNCF. Im Fahrplan 2027 bleiben fünf tägliche Hin- und Rückfahrten."
+  ],
+  "b": [
+   "Der Zug aus Paris fährt jetzt um 15:22 Uhr statt um 17:22 Uhr am Gare de Lyon ab.",
+   "Die Verbindung Nizza-Nancy entfällt endgültig, stattdessen fährt ein Ouigo Marseille-Strassburg.",
+   "Die SNCF verweist auf nächtliche Bauarbeiten an der Côte d'Azur.",
+   "Pendler klagen, dass sie den früheren Zug nicht erreichen können."
+  ],
+  "pl": "Bahnhof Nice-Ville",
+  "src": "С 13 декабря из Ниццы уйдут три TGV, включая последний поезд из Парижа"
+ },
  "mc-74": {
   "t": "Ehemaliger Pflegehelfer des Pasteur-Spitals in Nizza erhält 12 Jahre für zwei Vergewaltigungen von Patientinnen",
   "p": [
@@ -248,22 +265,6 @@
   "w": "4. Dezember – 7. März",
   "pl": "Eisbahn im Port Hercule",
   "src": "Монако зажгло рождественские огни, а 4 декабря в порту откроется каток"
- },
- "mc-30": {
-  "t": "Von Nizza nach Marseille ab 10 Euro: Ab 15. Januar fahren Paco-Busse",
-  "p": [
-   "Das französische Start-up Paco, zu dessen Gründern auch ehemalige Mitarbeiter von BlaBlaCar Bus gehören, startet am 15. Januar 2027 günstige Fernbusse ab der Côte d'Azur, berichtet Nice Mag. Das passt: BlaBlaCar Bus zieht sich im Januar von hier zurück, und Flixbus ist dann nicht mehr die einzige Option.",
-   "Ab dem Flughafen Nizza fahren die Busse nach Cannes, Marseille, Toulouse, Montpellier, Béziers, Bordeaux und Montauban, ausserdem gibt es eine Direktlinie zum Flughafen Marseille. Ab Cannes geht es nach Marseille, zum Flughafen Nizza und in den Südwesten.",
-   "Eigene Busse hat Paco nicht, die Fahrten übernehmen regionale Busunternehmen. Die Preise richten sich nach der Nachfrage.",
-   "Tickets sind laut AFP seit 3. November auf der Website von Paco erhältlich. Paris ist noch nicht im Netz, soll aber später dazukommen."
-  ],
-  "b": [
-   "Flughafen Nizza → Marseille: ca. 3 Std. 10 Min., ab 9,99 €",
-   "Cannes → Marseille: ca. 2 Std. 15 Min., ab 5,49 €",
-   "Handgepäck und Koffer inbegriffen, an Bord Steckdosen und WC"
-  ],
-  "pl": "Flughafen Nizza",
-  "src": "Из Ниццы в Марсель от 10 евро: с 15 января запускаются автобусы Paco"
  },
  "mc-58": {
   "t": "Bronze-Elefant von Bugatti erzielt 87 000 € an Monacos erster Auktion von beschlagnahmtem Vermögen",
