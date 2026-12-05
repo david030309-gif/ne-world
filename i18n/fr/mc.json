@@ -90,21 +90,6 @@
   "pl": "Place Masséna",
   "src": "В центре Ниццы запретили протесты на открытие рождественского рынка"
  },
- "mc-48": {
-  "t": "Jusqu'au 4 décembre, le tunnel de l'A500 et l'accès à Monaco depuis l'A8 fermés la nuit",
-  "p": [
-   "Du lundi 30 novembre au vendredi 4 décembre, VINCI Autoroutes mène des travaux de nuit sur l'A8 et l'A500. En règle générale, de 20 h 30 à 5 h 30, le tunnel de Monaco sur l'A500, l'échangeur de Monaco (sortie 56) et l'échangeur de La Turbie – Laghet (sortie 57) sont fermés. La première nuit, le 30 novembre, le tunnel en direction de l'A8 reste ouvert.",
-   "Déviation : pour entrer sur l'autoroute ou en sortir, passer par Roquebrune-Cap-Martin / Monaco-Est (sortie 58) ; on peut descendre vers Monaco et Nice par La Turbie. Les poids lourds sont déviés par Nice-Est (sortie 55).",
-   "Près de Nice aussi, des fermetures nocturnes : les accès de Saint-Laurent-du-Var et de Villeneuve-Loubet sont fermés la nuit jusqu'au 4 décembre de 21 h à 5 h, l'échangeur de Nice-Nord du 1er au 4 décembre. Si vous rentrez tard de l'aéroport ou d'Italie, prévoyez quelques minutes de plus."
-  ],
-  "b": [
-   "Du 30 novembre au 4 décembre, la nuit de 20 h 30 à 5 h 30",
-   "Tunnel de l'A500 et sorties 56 et 57 fermés",
-   "Déviation par la sortie 58 ou La Turbie"
-  ],
-  "pl": "Échangeur de Monaco, A8",
-  "src": "До 4 декабря ночью закрыт туннель A500 и въезд в Монако с трассы A8"
- },
  "mc-47": {
   "t": "Une terrasse à Mareterra coûte deux fois plus cher qu'ailleurs à Monaco",
   "p": [
@@ -119,21 +104,6 @@
   ],
   "pl": "Mareterra",
   "src": "Терраса в Мареттерре стоит вдвое дороже, чем где-либо ещё в Монако"
- },
- "mc-46": {
-  "t": "Monaco s'impose 3-1 à Lyon et met fin à sa série sans victoire en Ligue 1",
-  "p": [
-   "Dimanche soir, Monaco s'est imposé 3-1 sur la pelouse de Lyon. Les Lyonnais ont ouvert le score par Keito Nakamura, mais Mathis Abline a ensuite égalisé, Vanderson a donné l'avantage à son équipe sur une passe de Takumi Minamino, et Folarin Balogun a lobé le gardien dans le temps additionnel.",
-   "C'est la première victoire en championnat de l'équipe de Filipe Luís depuis le 18 septembre : Monaco restait sur six matchs consécutifs sans victoire. Un but lyonnais inscrit par Nicolás Tagliafico a été refusé.",
-   "Le prochain match se joue à domicile : samedi 5 décembre, Angers se déplace au stade Louis-II."
-  ],
-  "b": [
-   "Lyon – Monaco 1-3",
-   "Buts : Abline, Vanderson, Balogun",
-   "Prochain match : Angers à domicile, le 5 décembre"
-  ],
-  "pl": "Stade Louis-II",
-  "src": "«Монако» обыграл «Лион» 3:1 и прервал серию без побед в Лиге 1"
  },
  "mc-45": {
   "t": "Formule E à Monaco : la billetterie de l'E-Prix 2027 ouvre le 9 décembre",
@@ -211,22 +181,6 @@
   "w": "26 novembre – 3 janvier",
   "pl": "Jardin Albert-Ier",
   "src": "В Ницце открылась рождественская деревня — до 3 января"
- },
- "mc-37": {
-  "t": "Esplanade des Pêcheurs : Monaco doit toujours 210 millions d'euros à un promoteur",
-  "p": [
-   "Le 18 novembre, le Tribunal suprême de Monaco n'a pas annulé les décisions de 2018 et 2020 par lesquelles l'État a perdu son litige avec la société Caroli Immo autour du projet de l'Esplanade des Pêcheurs. Avec les intérêts, la somme atteint 210 millions d'euros, et les décisions restent exécutoires.",
-   "Le tribunal a accepté d'examiner la demande de l'État de réviser ces décisions, mais a reporté sa réponse jusqu'à la fin de l'affaire pénale menée en parallèle. On ignore quand elle se terminera.",
-   "Le groupe Caroli a déclaré qu'il continuerait à réclamer l'exécution. Selon ses calculs, chaque mois de retard coûte environ 1,5 million d'euros au Trésor. C'est la position d'une des parties ; le gouvernement n'y a pas répondu publiquement.",
-   "Pour les habitants, c'est l'une des affaires judiciaires les plus coûteuses de la Principauté : elle porte sur l'argent du budget, qui finance les chantiers, le logement et les programmes sociaux."
-  ],
-  "b": [
-   "Décision du Tribunal suprême le 18 novembre",
-   "Montant avec intérêts : environ 210 millions d'euros",
-   "Révision reportée à la fin de l'affaire pénale"
-  ],
-  "pl": "Esplanade des Pêcheurs",
-  "src": "Эспланада Рыбаков: Монако по-прежнему должно 210 млн € застройщику"
  },
  "mc-32": {
   "t": "Automobilistes de Monaco : renouvelez l'immatriculation avant le 31 décembre",
@@ -400,21 +354,6 @@
   ],
   "pl": "Avenue de l'Annonciade, Monaco",
   "src": "51 квартира для монегасков у башни Одеон: стройку объявили, но сдадут только в 2031-м"
- },
- "mc-61": {
-  "t": "Pogačar revient de blessure, mais Michael Matthews le bat sur le port de Monaco",
-  "p": [
-   "Dimanche 29 novembre, lors de l'événement cycliste caritatif BeKing au port Hercule, l'Australien Michael Matthews a remporté la course principale. Il a attaqué dans le dernier des 30 tours et a tenu Tadej Pogačar derrière lui, le Norvégien Tobias Halland Johannessen terminant troisième.",
-   "Pour Pogačar, qui vit à Monaco, c'était la première course depuis sa chute d'août et son abandon sur la Vuelta. Matthews, d'ailleurs, n'a jamais manqué un BeKing. Chez les femmes, Demi Vollering s'est imposée — moins de 24 heures après avoir reçu son deuxième Vélo d'Or ; dans le final, la coureuse locale Tiffany Cromwell s'est échappée avec elle.",
-   "L'après-midi, plus de 150 enfants ont roulé sur le même parcours aux côtés des pros, parmi lesquels Mark Cavendish et Peter Sagan, tous deux avec leurs fils. C'était la sixième édition de BeKing : l'idée est née de Claudia Morandini et Matteo Trentin pendant le confinement de 2021."
-  ],
-  "b": [
-   "Vainqueur : Michael Matthews, Pogačar deuxième",
-   "Chez les femmes : Demi Vollering",
-   "Plus de 150 enfants ont roulé avec Cavendish et Sagan"
-  ],
-  "pl": "Port Hercule, Monaco",
-  "src": "Погачар вернулся после травмы, но в порту Монако его обыграл Майкл Мэтьюс"
  },
  "mc-60": {
   "t": "Le Canada courtise les entreprises de Monaco et promet mille milliards de dollars d'investissements en cinq ans",
@@ -921,5 +860,49 @@
   "w": "Du 23 au 31 décembre",
   "pl": "Salle Garnier",
   "src": "«Парижская жизнь» без цензуры: Кристиан Лакруа ставит Оффенбаха в Опере Монте-Карло"
+ },
+ "mc-100": {
+  "t": "Le Twiga de Monte-Carlo fermé 15 jours : mineurs, alcool et musique après l’heure",
+  "p": [
+   "Le ministre d’État Christophe Mirman a signé le 1er décembre un arrêté de fermeture du club Twiga Monte-Carlo pour 15 jours, publié le 4 décembre au Journal de Monaco. Le gouvernement avait pris la décision dès le 25 novembre.",
+   "La goutte d’eau a été la nuit du 18 octobre : la police a trouvé dans le club des adolescents non accompagnés d’adultes, et un mineur qui avait bu à l’intérieur, fortement alcoolisé, a chuté au pied du Grimaldi Forum. Vers 4 heures du matin, police, pompiers et un médecin sont intervenus auprès de lui. Le club avait auparavant fait l’objet de trois plaintes pour nuisances sonores : en mai et en septembre, de la musique était diffusée sans l’autorisation requise, et cette nuit d’octobre l’établissement est resté ouvert au-delà de l’horaire autorisé.",
+   "Le Twiga a été fondé à l’origine par Flavio Briatore ; depuis février 2025, le club appartient au groupe LMDV Hospitality de Leonardo Maria Del Vecchio. Les 15 jours courent à partir de la notification officielle, si bien que la date exacte de réouverture n’est pas encore connue, pas plus que l’on ne sait si la fermeture concerne aussi le restaurant Vesta."
+  ],
+  "b": [
+   "Le club est fermé 15 jours sur ordre du gouvernement.",
+   "Un adolescent a bu dans le club et a chuté près du Grimaldi Forum.",
+   "Le propriétaire est LMDV Hospitality de Del Vecchio."
+  ],
+  "pl": "Grimaldi Forum",
+  "src": "Twiga в Монте-Карло закрывают на 15 дней: несовершеннолетние, алкоголь и музыка после закрытия"
+ },
+ "mc-101": {
+  "t": "Un litige à 210 M€ : la justice monégasque gèle l’affaire Caroli en attendant le verdict pour corruption",
+  "p": [
+   "Le Tribunal suprême de Monaco a suspendu la révision de deux anciennes décisions, de 2018 et 2020, relatives au projet de l’esplanade des Pêcheurs, au pied du Rocher. La décision est datée du 18 novembre et a été publiée le 4 décembre. En 2020, le tribunal avait condamné l’État à verser à la société Caroli Immo près de 137 M€ plus les intérêts (la société réclamait plus de 423 M€).",
+   "En 2024, l’État a demandé l’annulation de ces décisions, qui font l’objet d’une affaire pénale. Sont mis en cause l’ancien président du Tribunal suprême Didier Linotte et Thierry Lacoste, ancien avocat du prince Albert II. Tous deux sont présumés innocents et rejettent les soupçons. L’État et le prince lui-même se sont constitués parties civiles.",
+   "Caroli estime qu’avec les intérêts, la dette atteint 210 M€ et que chaque mois de retard coûte environ 1,5 M€ au Trésor. La société prévient que le procès pénal pourrait durer 5 à 10 ans et a déjà saisi la Cour européenne des droits de l’homme."
+  ],
+  "b": [
+   "Avec les intérêts, la dette s’élève à environ 210 M€.",
+   "Chaque mois de retard coûte environ 1,5 M€.",
+   "L’affaire attend un verdict pénal."
+  ],
+  "pl": "Esplanade des Pêcheurs",
+  "src": "Спор на 210 млн €: суд Монако заморозил дело Caroli до приговора по коррупции"
+ },
+ "mc-102": {
+  "t": "Conseil de l’Europe : Monaco a mis en œuvre 10 des 24 recommandations anticorruption",
+  "p": [
+   "Le Groupe d’États contre la corruption du Conseil de l’Europe (GRECO) a adopté le 20 novembre à Strasbourg son premier rapport sur la mise en œuvre de ses recommandations par Monaco. Bilan : 10 sur 24 sont pleinement mises en œuvre, 12 partiellement, et deux n’ont pas encore été traitées.",
+   "En deux ans, la Principauté a adopté deux stratégies anticorruption, l’une pour les hauts responsables, l’autre pour la police. Elle a renforcé les déclarations de revenus et d’intérêts ainsi que les règles sur les cadeaux et invitations, rendu les marchés publics plus transparents et introduit de nouvelles règles déontologiques et des formations pour les policiers.",
+   "Le gouvernement promet de poursuivre les réformes. Le rapport ne fixe aucun délai pour les points restants. Le sujet est d’autant plus sensible que Monaco cherche à sortir de la liste noire de l’UE en matière de blanchiment."
+  ],
+  "b": [
+   "10 recommandations mises en œuvre, 12 partiellement, 2 pas du tout.",
+   "De nouvelles règles pour les responsables publics et la police."
+  ],
+  "pl": "Ministère d’État",
+  "src": "Совет Европы: Монако выполнило 10 из 24 антикоррупционных рекомендаций"
  }
 }

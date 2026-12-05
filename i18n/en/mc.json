@@ -90,21 +90,6 @@
   "pl": "Place Masséna",
   "src": "В центре Ниццы запретили протесты на открытие рождественского рынка"
  },
- "mc-48": {
-  "t": "A500 tunnel and A8 access to Monaco closed at night until 4 December",
-  "p": [
-   "From Monday 30 November to Friday 4 December, VINCI Autoroutes is carrying out night works on the A8 and A500. Typically from 8:30 pm to 5:30 am, the Monaco tunnel on the A500, the Monaco interchange (exit 56) and the La Turbie – Laghet interchange (exit 57) are closed. On the first night, 30 November, the tunnel towards the A8 is still open.",
-   "Diversion: to join or leave the motorway, use Roquebrune-Cap-Martin / Monaco-Est (exit 58); you can drive down to Monaco and Nice via La Turbie. Lorries are diverted via Nice-Est (exit 55).",
-   "There are also night closures near Nice: the Saint-Laurent-du-Var and Villeneuve-Loubet slip roads are closed at night until 4 December from 9 pm to 5 am, and the Nice-Nord interchange from 1 to 4 December. If you are driving late from the airport or from Italy, allow a few extra minutes."
-  ],
-  "b": [
-   "30 November – 4 December, nights from 8:30 pm to 5:30 am",
-   "A500 tunnel and exits 56 and 57 closed",
-   "Diversion via exit 58 or La Turbie"
-  ],
-  "pl": "Monaco interchange, A8",
-  "src": "До 4 декабря ночью закрыт туннель A500 и въезд в Монако с трассы A8"
- },
  "mc-47": {
   "t": "A terrace in Mareterra costs twice as much as anywhere else in Monaco",
   "p": [
@@ -119,21 +104,6 @@
   ],
   "pl": "Mareterra",
   "src": "Терраса в Мареттерре стоит вдвое дороже, чем где-либо ещё в Монако"
- },
- "mc-46": {
-  "t": "Monaco beat Lyon 3–1 to end their winless run in Ligue 1",
-  "p": [
-   "On Sunday evening Monaco won 3–1 away at Lyon. The hosts took the lead through Keito Nakamura, but Mathis Abline then equalised, Vanderson put the team ahead from a Takumi Minamino pass, and Folarin Balogun lobbed the goalkeeper in stoppage time.",
-   "It is Filipe Luís's side's first league win since 18 September: before this, Monaco had gone six matches in a row without a victory. A Lyon goal scored by Nicolás Tagliafico was disallowed.",
-   "The next match is at home: on Saturday, 5 December, Angers visit the Stade Louis II."
-  ],
-  "b": [
-   "Lyon 1–3 Monaco",
-   "Goals: Abline, Vanderson, Balogun",
-   "Next: Angers at home, 5 December"
-  ],
-  "pl": "Stade Louis II",
-  "src": "«Монако» обыграл «Лион» 3:1 и прервал серию без побед в Лиге 1"
  },
  "mc-45": {
   "t": "Formula E in Monaco: tickets for the 2027 E-Prix go on sale on 9 December",
@@ -211,22 +181,6 @@
   "w": "26 November – 3 January",
   "pl": "Jardin Albert I",
   "src": "В Ницце открылась рождественская деревня — до 3 января"
- },
- "mc-37": {
-  "t": "Esplanade des Pêcheurs: Monaco still owes €210 million to a developer",
-  "p": [
-   "On 18 November Monaco's Supreme Court did not overturn the 2018 and 2020 rulings under which the state lost its dispute with Caroli Immo over the project on the Esplanade des Pêcheurs. With interest, the sum comes to as much as €210 million, and the rulings remain enforceable.",
-   "The court agreed to consider the state's request to review the rulings, but deferred its answer until the end of a parallel criminal case. It is not known when that case will end.",
-   "The Caroli group said it would keep pressing for enforcement. By its calculations, every month of delay costs the treasury about €1.5 million. This is the position of one side in the dispute; the government has not responded to it publicly.",
-   "For residents, this is one of the principality's most expensive legal sagas: it concerns budget money that pays for construction, housing and social programmes."
-  ],
-  "b": [
-   "Supreme Court ruling on 18 November",
-   "Total with interest about €210 million",
-   "Review deferred until the criminal case ends"
-  ],
-  "pl": "Esplanade des Pêcheurs",
-  "src": "Эспланада Рыбаков: Монако по-прежнему должно 210 млн € застройщику"
  },
  "mc-32": {
   "t": "Monaco car owners: vehicle registration must be renewed by 31 December",
@@ -400,21 +354,6 @@
   ],
   "pl": "Avenue de l'Annonciade, Monaco",
   "src": "51 квартира для монегасков у башни Одеон: стройку объявили, но сдадут только в 2031-м"
- },
- "mc-61": {
-  "t": "Pogačar returns from injury, but Michael Matthews beats him in Monaco's port",
-  "p": [
-   "On Sunday 29 November, Australian Michael Matthews won the main race at the BeKing charity cycling event in Port Hercule. He attacked on the last of 30 laps and held off Tadej Pogačar, with Norway's Tobias Halland Johannessen third.",
-   "For Pogačar, who lives in Monaco, it was his first race since his crash in August and his withdrawal from the Vuelta. Matthews, incidentally, has never missed a BeKing. The women's race was won by Demi Vollering — less than a day after she received her second Vélo d'Or; local rider Tiffany Cromwell went clear with her in the finale.",
-   "In the afternoon, more than 150 children rode the same course alongside the pros — among them Mark Cavendish and Peter Sagan, both with their sons. This was the sixth BeKing: the idea came from Claudia Morandini and Matteo Trentin during the 2021 lockdown."
-  ],
-  "b": [
-   "Winner: Michael Matthews, Pogačar second",
-   "Women's race: Demi Vollering",
-   "150+ children rode with Cavendish and Sagan"
-  ],
-  "pl": "Port Hercule, Monaco",
-  "src": "Погачар вернулся после травмы, но в порту Монако его обыграл Майкл Мэтьюс"
  },
  "mc-60": {
   "t": "Canada woos Monaco business, promising a trillion dollars of investment over five years",
@@ -921,5 +860,49 @@
   "w": "23–31 December",
   "pl": "Salle Garnier",
   "src": "«Парижская жизнь» без цензуры: Кристиан Лакруа ставит Оффенбаха в Опере Монте-Карло"
+ },
+ "mc-100": {
+  "t": "Twiga in Monte-Carlo to close for 15 days: minors, alcohol and music after hours",
+  "p": [
+   "On 1 December Minister of State Christophe Mirman signed an order closing the Twiga Monte-Carlo club for 15 days; the Journal de Monaco published it on 4 December. The government took the decision on 25 November.",
+   "The last straw was the night of 18 October: police found unaccompanied teenagers in the club, and a minor who had been drinking inside became heavily intoxicated and fell at the foot of the Grimaldi Forum. At around 4 a.m. police, firefighters and a doctor were called out to him. Before that the club had drawn three noise complaints: in May and September music was played without the required permit, and on that October night the venue stayed open longer than allowed.",
+   "Twiga was originally founded by Flavio Briatore; since February 2025 the club has belonged to Leonardo Maria Del Vecchio's LMDV Hospitality group. The 15 days run from the official notification, so the exact reopening date is not yet known, nor is it clear whether the closure also affects the Vesta restaurant."
+  ],
+  "b": [
+   "The club is closed for 15 days by government order.",
+   "A teenager drank in the club and fell near the Grimaldi Forum.",
+   "The owner is Del Vecchio's LMDV Hospitality."
+  ],
+  "pl": "Grimaldi Forum",
+  "src": "Twiga в Монте-Карло закрывают на 15 дней: несовершеннолетние, алкоголь и музыка после закрытия"
+ },
+ "mc-101": {
+  "t": "A €210 million dispute: Monaco court freezes the Caroli case pending a corruption verdict",
+  "p": [
+   "Monaco's Supreme Court has suspended the review of two earlier rulings, from 2018 and 2020, on the Fishermen's Esplanade project below the Rock. The decision is dated 18 November and was published on 4 December. In 2020 the court ordered the state to pay the company Caroli Immo almost €137 million plus interest (the company had asked for more than €423 million).",
+   "In 2024 the state demanded that these rulings be overturned because they are the subject of a criminal case. Charges have been brought against former Supreme Court president Didier Linotte and Thierry Lacoste, former lawyer to Prince Albert II. Both are presumed innocent and reject the suspicions. The state and the Prince personally have joined the proceedings as civil parties.",
+   "Caroli says that with interest the debt has grown to €210 million and that every month of delay costs the treasury about €1.5 million. The company warns that the criminal trial could last 5–10 years and has already applied to the European Court of Human Rights."
+  ],
+  "b": [
+   "With interest, the debt is about €210 million.",
+   "Every month of delay costs about €1.5 million.",
+   "The case is waiting for a criminal verdict."
+  ],
+  "pl": "Fishermen's Esplanade",
+  "src": "Спор на 210 млн €: суд Монако заморозил дело Caroli до приговора по коррупции"
+ },
+ "mc-102": {
+  "t": "Council of Europe: Monaco has implemented 10 of 24 anti-corruption recommendations",
+  "p": [
+   "On 20 November in Strasbourg, the Council of Europe's anti-corruption body GRECO adopted its first report on how Monaco is implementing its recommendations. The result: 10 of 24 have been implemented in full, 12 in part, and two have not yet been addressed.",
+   "Over two years the principality has adopted two anti-corruption strategies, one for senior officials and one for the police. It has tightened declarations of income and interests and the rules on gifts and invitations, made public procurement more transparent, and introduced new ethics rules and training for police officers.",
+   "The government promises to continue the reforms. The report sets no deadlines for the remaining points. The issue is especially sensitive now, as Monaco seeks removal from the EU's money-laundering blacklist."
+  ],
+  "b": [
+   "10 recommendations implemented, 12 in part, 2 not at all.",
+   "New rules for officials and the police."
+  ],
+  "pl": "Ministry of State",
+  "src": "Совет Европы: Монако выполнило 10 из 24 антикоррупционных рекомендаций"
  }
 }
