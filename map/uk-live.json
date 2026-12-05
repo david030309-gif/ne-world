@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:54:22.913Z",
+ "updated": "2026-12-05T16:35:18.846Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 6,
+  "total": 7,
   "items": [
    {
     "id": "waterloo-city",
@@ -78,15 +78,27 @@
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line."
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Metropolitan Line: Minor delays between Rickmansworth and Amersham/Chesham while we fix a points failure at Amersham and MINOR DELYAS between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "northern",
+    "name": "Northern",
+    "bg": "#000000",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "происшествие с пассажиром",
+    "text": "Небольшие задержки, происшествие с пассажиром",
+    "reason": "Northern Line: Minor delays due to an earlier customer incident."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 12,
+  "total": 11,
   "items": [
    {
     "badge": "A102",
