@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:42:38.089Z",
+ "updated": "2026-12-05T04:38:59.198Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,32 @@
  },
  "lines": {
   "ok": true,
-  "total": 1,
+  "total": 3,
   "items": [
+   {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "погода",
+    "text": "Не ходит на части линии, погода",
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "waterloo-city",
+    "name": "Waterloo & City",
+    "bg": "#95CDBA",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 4,
+    "status": "Закрыта (плановые работы)",
+    "cause": "погода",
+    "text": "Закрыта (плановые работы), погода",
+    "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
+   },
    {
     "id": "windrush",
     "name": "Windrush",
@@ -73,17 +97,6 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
-    ]
-   },
-   {
     "badge": "A118",
     "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
@@ -92,6 +105,17 @@
     "ll": [
      0.058788,
      51.554479
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    }
   ]
