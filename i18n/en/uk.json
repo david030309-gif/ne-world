@@ -1,4 +1,19 @@
 {
+ "uk-229": {
+  "t": "London councils warn that the tax on expensive homes will be almost impossible to collect",
+  "p": [
+   "Four London boroughs, Kensington and Chelsea, Westminster, Wandsworth and Richmond, say they will not be ready in time for the new tax on homes worth more than £2 million. It starts in April 2028. According to the Evening Standard, councils will only find out which homes fall under the tax six months before it begins.",
+   "The rate depends on the value of the home. The surcharge will be £2,500 a year for homes worth £2 million to £2.5 million and up to £7,500 for homes worth £5 million or more, with the amounts then rising in line with inflation. The leader of Kensington and Chelsea, Elizabeth Campbell, called collecting the tax “practically impossible” and warned of disputes over property valuations.",
+   "These four boroughs will pay more than half of the total, around £275 million a year. Last year two thirds of all sales of such properties took place in London. The Ministry of Housing replied that councils have had two years to prepare and that their costs will be covered in full.",
+   "Councils will have to collect the tax on expensive homes, and they are already saying they are not ready."
+  ],
+  "b": [
+   "According to the Evening Standard, councils will only find out which homes fall under the tax six months before it begins.",
+   "The rate depends on the value of the home.",
+   "These four boroughs will pay more than half of the total, around £275 million a year."
+  ],
+  "src": "Лондонские советы предупредили, что налог на дорогие дома почти невозможно собрать"
+ },
  "uk-228": {
   "t": "Moscow summons British ambassador over 'transcript' of Burnham–Macron call",
   "p": [
@@ -506,21 +521,6 @@
    "Another 80 officers are currently suspended, at a cost of £4.5…"
   ],
   "src": "В Шотландии 11 полицейских, осуждённых за преступления, до сих пор получают зарплату"
- },
- "uk-181": {
-  "t": "From 30 November students need to show more money in the bank for a UK visa",
-  "p": [
-   "The Home Office is raising the financial requirement for student visas. For London the amount will rise from £1,529 to £1,570 a month, and for the rest of the UK from £1,171 to £1,203. A maximum of 9 months is counted, which comes to £14,130 and £10,827.",
-   "The new amounts apply to applications made on or after 30 November, according to the rule changes in HC 584. Applications submitted earlier will be assessed under the old rules.",
-   "This does not affect those who have lived in Britain on a visa for 12 months or more. Nationals of a number of countries on the gov.uk list, including Kazakhstan, are also exempt.",
-   "<b>Those applying at the end of November will have to show £369 more for 9 months in London and £288 more in other cities.</b>"
-  ],
-  "b": [
-   "The Home Office is raising the financial requirement for student visas",
-   "For London the amount will rise from £1,529 to £1,570 a month, for the rest of the UK…",
-   "A maximum of 9 months is counted, which comes to £14,130 and £10,827"
-  ],
-  "src": "С 30 ноября студентам для британской визы нужно показать на счёте больше денег"
  },
  "uk-220": {
   "t": "Britain moves to ban ticket resale at a mark-up",

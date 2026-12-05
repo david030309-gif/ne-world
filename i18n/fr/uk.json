@@ -1,4 +1,19 @@
 {
+ "uk-229": {
+  "t": "Les arrondissements de Londres préviennent que la taxe sur les maisons de luxe sera presque impossible à percevoir",
+  "p": [
+   "Quatre arrondissements de Londres, Kensington et Chelsea, Westminster, Wandsworth et Richmond, affirment qu’ils ne seront pas prêts à temps pour la nouvelle taxe sur les maisons de plus de 2 millions de livres. Elle entre en vigueur en avril 2028. Selon l’Evening Standard, les arrondissements ne sauront quelles maisons sont concernées que six mois avant son lancement.",
+   "Le montant dépend de la valeur du logement. La surtaxe sera de 2 500 £ par an pour les maisons valant de 2 à 2,5 millions de livres et pourra atteindre 7 500 £ pour celles à partir de 5 millions, les montants augmentant ensuite avec l’inflation. La dirigeante de Kensington et Chelsea, Elizabeth Campbell, a qualifié la perception de cette taxe de « pratiquement impossible » et a mis en garde contre des litiges sur l’évaluation des biens.",
+   "Ces quatre arrondissements paieront plus de la moitié du total, environ 275 millions de livres par an. L’an dernier, deux tiers de toutes les ventes de ce type de biens ont eu lieu à Londres. Le ministère du Logement a répondu que les arrondissements avaient eu deux ans pour se préparer et que leurs frais seraient entièrement couverts.",
+   "Ce sont les arrondissements qui devront percevoir la taxe sur les maisons de luxe, et ils disent déjà ne pas être prêts."
+  ],
+  "b": [
+   "Selon l’Evening Standard, les arrondissements ne sauront quelles maisons sont concernées que six mois avant son lancement.",
+   "Le montant dépend de la valeur du logement.",
+   "Ces quatre arrondissements paieront plus de la moitié du total, environ 275 millions de livres par an."
+  ],
+  "src": "Лондонские советы предупредили, что налог на дорогие дома почти невозможно собрать"
+ },
  "uk-228": {
   "t": "Moscou convoque l'ambassadeur britannique au sujet d'une « transcription » d'un échange entre Burnham et Macron",
   "p": [
@@ -506,21 +521,6 @@
    "80 autres policiers sont actuellement suspendus, ce qui coûte 4,5…"
   ],
   "src": "В Шотландии 11 полицейских, осуждённых за преступления, до сих пор получают зарплату"
- },
- "uk-181": {
-  "t": "Dès le 30 novembre, les étudiants doivent justifier de plus d'argent sur leur compte pour un visa britannique",
-  "p": [
-   "Le Home Office relève l'exigence financière pour le visa étudiant. Pour Londres, le montant passera de 1529 £ à 1570 £ par mois, et pour le reste du Royaume-Uni de 1171 £ à 1203 £. Le calcul porte sur 9 mois au maximum, soit 14 130 £ et 10 827 £.",
-   "Les nouveaux montants s'appliquent aux demandes déposées à partir du 30 novembre, selon les modifications du règlement HC 584. Les demandes antérieures seront examinées selon les anciennes règles.",
-   "Les personnes qui vivent au Royaume-Uni avec un visa depuis 12 mois ou plus ne sont pas concernées. Les ressortissants de plusieurs pays figurant sur la liste de gov.uk, dont le Kazakhstan, sont aussi exemptés.",
-   "<b>Ceux qui déposent leur demande fin novembre devront justifier, pour 9 mois, de 369 £ de plus à Londres et de 288 £ de plus dans les autres villes.</b>"
-  ],
-  "b": [
-   "Le Home Office relève l'exigence financière pour le visa étudiant",
-   "Pour Londres, le montant passera de 1529 £ à 1570 £ par mois, pour le reste du Royaume-Uni…",
-   "Le calcul porte sur 9 mois au maximum, soit 14 130 £ et 10 827 £"
-  ],
-  "src": "С 30 ноября студентам для британской визы нужно показать на счёте больше денег"
  },
  "uk-220": {
   "t": "Le Royaume-Uni veut interdire la revente de billets avec majoration",

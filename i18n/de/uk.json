@@ -1,4 +1,19 @@
 {
+ "uk-229": {
+  "t": "Londoner Bezirke warnen: Steuer auf teure Häuser kaum einzutreiben",
+  "p": [
+   "Vier Londoner Bezirke – Kensington and Chelsea, Westminster, Wandsworth und Richmond – erklären, sie würden mit den Vorbereitungen für die neue Steuer auf Häuser im Wert von über 2 Mio. £ nicht rechtzeitig fertig. Sie gilt ab April 2028. Laut Evening Standard erfahren die Bezirke erst ein halbes Jahr vor dem Start, welche Häuser unter die Steuer fallen.",
+   "Der Satz hängt vom Wert des Hauses ab. Der Zuschlag beträgt 2500 £ pro Jahr für Häuser im Wert von 2 bis 2,5 Mio. £ und bis zu 7500 £ für Häuser ab 5 Mio. £; danach steigen die Beträge mit der Inflation. Die Vorsitzende von Kensington and Chelsea, Elizabeth Campbell, nannte das Eintreiben der Steuer «praktisch unmöglich» und warnte vor Streit um die Bewertung der Immobilien.",
+   "Diese vier Bezirke werden mehr als die Hälfte der gesamten Summe zahlen, rund 275 Mio. £ pro Jahr. Im vergangenen Jahr entfielen zwei Drittel aller Verkäufe solcher Immobilien auf London. Das Wohnbauministerium entgegnete, die Bezirke hätten zwei Jahre Zeit zur Vorbereitung gehabt, und die Kosten würden ihnen vollständig erstattet.",
+   "Die Steuer auf teure Häuser müssen die Bezirke eintreiben – und sie sagen schon jetzt, dass sie nicht bereit sind."
+  ],
+  "b": [
+   "Laut Evening Standard erfahren die Bezirke erst ein halbes Jahr vor dem Start, welche Häuser unter die Steuer fallen.",
+   "Der Satz hängt vom Wert des Hauses ab.",
+   "Diese vier Bezirke werden mehr als die Hälfte der gesamten Summe zahlen, rund 275 Mio. £ pro Jahr."
+  ],
+  "src": "Лондонские советы предупредили, что налог на дорогие дома почти невозможно собрать"
+ },
  "uk-228": {
   "t": "Moskau bestellt britischen Botschafter wegen «Transkript» eines Gesprächs zwischen Burnham und Macron ein",
   "p": [
@@ -506,21 +521,6 @@
    "Weitere 80 Polizisten sind derzeit vom Dienst suspendiert, ihr Unterhalt kostet 4,5…"
   ],
   "src": "В Шотландии 11 полицейских, осуждённых за преступления, до сих пор получают зарплату"
- },
- "uk-181": {
-  "t": "Ab 30. November müssen Studierende für ein britisches Visum mehr Geld auf dem Konto nachweisen",
-  "p": [
-   "Das Home Office erhöht die finanziellen Anforderungen für das Studentenvisum. Für London steigt der Betrag von £1529 auf £1570 pro Monat, für das übrige Grossbritannien von £1171 auf £1203. Gerechnet wird mit maximal 9 Monaten, also £14 130 bzw. £10 827.",
-   "Die neuen Beträge gelten für Anträge, die am 30. November oder später gestellt werden, wie aus den Regeländerungen HC 584 hervorgeht. Frühere Anträge werden nach den alten Regeln geprüft.",
-   "Wer seit 12 Monaten oder länger mit Visum in Grossbritannien lebt, ist nicht betroffen. Ausgenommen sind auch Bürger einiger Länder von der Liste auf gov.uk, darunter Kasachstan.",
-   "<b>Wer Ende November einen Antrag stellt, muss für 9 Monate in London £369 und in anderen Städten £288 mehr nachweisen.</b>"
-  ],
-  "b": [
-   "Das Home Office erhöht die finanziellen Anforderungen für das Studentenvisum",
-   "Für London steigt der Betrag von £1529 auf £1570 pro Monat, für das übrige Grossbritannien…",
-   "Gerechnet wird mit maximal 9 Monaten, also £14 130 bzw. £10 827"
-  ],
-  "src": "С 30 ноября студентам для британской визы нужно показать на счёте больше денег"
  },
  "uk-220": {
   "t": "Grossbritannien will Weiterverkauf von Tickets mit Aufschlag verbieten",
