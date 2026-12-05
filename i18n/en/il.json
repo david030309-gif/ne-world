@@ -686,5 +686,49 @@
    "After the news, the Tel Aviv stock exchange rose and the shekel strengthened."
   ],
   "src": "Партию «Беяхад» покинул Беннет, шесть депутатов ведут переговоры с Айзенкотом сами"
+ },
+ "il-49": {
+  "t": "Israel Museum opens exhibition on Leviathan, a group of 1970s immigrant artists",
+  "p": [
+   "Since 1 December the Israel Museum in Jerusalem has been showing “Reverse Sky”, an exhibition devoted to the Leviathan group, an association of artists that stood out in Israeli art in the 1970s and 80s.",
+   "The group included Mikhail Grobman, Avraham Ofek and Shmuel Ackerman; Boris Yukhvets and Lena Zaidel joined later. Most members had immigrated in the 1970s, and back in the 1960s Grobman had been part of Moscow's unofficial art scene. Leviathan combined Jewish themes with contemporary art, and its actions sparked a debate in the press over what art should be: universal or distinctly one's own, national.",
+   "The exhibition features wall-sized photographs of the group's performances in the Judean Desert and by the Dead Sea, drawings, paintings and prints from those years, as well as a scroll several metres long that Ackerman recreated especially for the show. The curator is Galia Bar Or. A catalogue with texts by Grobman and the group's manifestos accompanies the exhibition."
+  ],
+  "b": [
+   "The exhibition runs until 30 June 2027.",
+   "Wall-sized photos of actions in the desert and by the Dead Sea.",
+   "A catalogue with the group's manifestos and texts by Grobman."
+  ],
+  "w": "until 30 June 2027",
+  "pl": "Israel Museum",
+  "src": "В Музее Израиля открылась выставка «Левиафана» — группы художников-репатриантов 70-х"
+ },
+ "il-48": {
+  "t": "Why Israel copes so badly with floods: a Ben-Gurion University study",
+  "p": [
+   "After a week of heavy downpours, Ben-Gurion University published a policy paper on why the country suffers so much from floods. The author, Nadav Bahar of the National Institute for Climate and Environmental Policy, names four reasons: climate change, rapid construction that leaves the ground nowhere to absorb water, fragmented management and years of underfunding.",
+   "Weather forecasts come from the Meteorological Service, while rainwater is handled by three ministries at once — Finance, Environmental Protection and Agriculture — plus the Planning Administration, Netivei Israel, Israel Railways, 11 drainage authorities and the municipalities. There is no single body responsible for the water's entire path. Drainage is still under the Agriculture Ministry, based on a 1957 decision.",
+   "In 2025 the State Comptroller put the necessary investment in drainage at 7 billion shekels, while 1.5 billion was allocated for 2022–2026. Bahar points out that 2026 is an El Niño year, and that the major floods of 1987, 1994 and 1997 also fell in such years. He cites Nahariya as an example: within three years it built reservoirs and bypass channels."
+  ],
+  "b": [
+   "Three ministries and dozens of agencies are responsible for rainwater.",
+   "7 billion shekels are needed, 1.5 billion have been allocated.",
+   "The author proposes enshrining the budget in law and appointing a single responsible body."
+  ],
+  "src": "Почему Израиль плохо справляется с наводнениями: исследование Университета Бен-Гуриона"
+ },
+ "il-47": {
+  "t": "Bus drivers threaten to halt every line in the country from 1 January",
+  "p": [
+   "The bus drivers' organisation within the Histadrut Leumit labour federation has launched a “2027 without buses” campaign and issued an ultimatum to the Finance Ministry. If the government does not find around 1 billion shekels by 31 December to solve the sector's problems, buses across the country could stop from 1 January 2027.",
+   "According to the drivers' representatives, the country is short of around 5,000 drivers. As a result, operators cancel trips, timetables fall apart and buses run overcrowded. About 60,000 people hold a bus licence, but only around 17,000 work in the profession, and 60% of them have less than 10 years' experience.",
+   "The drivers are demanding higher wages, permanent funding for a project protecting them from attacks by passengers, rest areas and toilets at terminal stops, and written agreements with deadlines. They fear that the National Public Transport Authority's plan to improve working conditions, which is awaiting Finance Ministry approval, will get lost during the change of government. No final decision on a strike has been taken yet, and negotiations are continuing."
+  ],
+  "b": [
+   "Ultimatum to the Finance Ministry: around 1 billion shekels by 31 December.",
+   "The country is short of around 5,000 drivers.",
+   "The strike has not yet been approved; negotiations are under way."
+  ],
+  "src": "Водители автобусов грозят остановить все линии страны с 1 января"
  }
 }

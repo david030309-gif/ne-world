@@ -686,5 +686,49 @@
    "Nach der Nachricht stieg die Börse in Tel Aviv, der Schekel legte zu."
   ],
   "src": "Партию «Беяхад» покинул Беннет, шесть депутатов ведут переговоры с Айзенкотом сами"
+ },
+ "il-49": {
+  "t": "Israel-Museum zeigt Ausstellung über «Leviathan», eine Gruppe eingewanderter Künstler der 70er-Jahre",
+  "p": [
+   "Im Israel-Museum in Jerusalem läuft seit dem 1. Dezember die Ausstellung «Umgekehrter Himmel» über die Gruppe «Leviathan». Die Künstlervereinigung prägte die israelische Kunst der 1970er- und 80er-Jahre sichtbar mit.",
+   "Zur Gruppe gehörten Michail Grobman, Avraham Ofek und Shmuel Ackerman, später kamen Boris Juchwez und Lena Zaidel dazu. Die meisten Mitglieder waren in den 70er-Jahren eingewandert, Grobman hatte schon in den 60er-Jahren zum Kreis der inoffiziellen Moskauer Kunst gehört. «Leviathan» verband jüdische Themen mit zeitgenössischer Kunst, und seine Aktionen lösten in der Presse eine Debatte darüber aus, wie Kunst sein soll: universell oder eigen, national.",
+   "Zu sehen sind wandgrosse Fotografien der Performances der Gruppe in der Judäischen Wüste und am Toten Meer, Zeichnungen, Gemälde und Grafiken aus jener Zeit sowie eine mehrere Meter lange Schriftrolle, die Ackerman eigens für die Ausstellung neu geschaffen hat. Kuratorin ist Galia Bar Or. Zur Ausstellung erscheint ein Katalog mit Texten von Grobman und den Manifesten der Gruppe."
+  ],
+  "b": [
+   "Die Ausstellung ist bis zum 30. Juni 2027 geöffnet.",
+   "Wandgrosse Fotos der Aktionen in der Wüste und am Toten Meer.",
+   "Ein Katalog mit den Manifesten der Gruppe und Texten von Grobman."
+  ],
+  "w": "bis 30. Juni 2027",
+  "pl": "Israel-Museum",
+  "src": "В Музее Израиля открылась выставка «Левиафана» — группы художников-репатриантов 70-х"
+ },
+ "il-48": {
+  "t": "Warum Israel so schlecht mit Überschwemmungen zurechtkommt: eine Studie der Ben-Gurion-Universität",
+  "p": [
+   "Nach einer Woche mit heftigen Regenfällen hat die Ben-Gurion-Universität ein Analysepapier dazu veröffentlicht, warum das Land so stark unter Überschwemmungen leidet. Der Autor, Nadav Bahar vom Nationalen Institut für Klima- und Umweltpolitik, nennt vier Gründe: den Klimawandel, die rasche Bebauung, durch die der Boden das Wasser nicht mehr aufnehmen kann, eine zersplitterte Verwaltung und jahrelange Unterfinanzierung.",
+   "Die Wetterprognosen liefert der Meteorologische Dienst, um das Regenwasser kümmern sich gleich drei Ministerien – Finanzen, Umwelt und Landwirtschaft –, dazu die Planungsbehörde, Netivei Israel, die Israelischen Eisenbahnen, 11 Entwässerungsbehörden und die Gemeinden. Eine einzige Stelle, die für den ganzen Weg des Wassers zuständig wäre, gibt es nicht. Die Entwässerung liegt aufgrund eines Beschlusses von 1957 noch immer beim Landwirtschaftsministerium.",
+   "Der Staatskontrolleur bezifferte 2025 die nötigen Investitionen in die Entwässerung auf 7 Milliarden Schekel, für 2022–2026 wurden 1,5 Milliarden bereitgestellt. Bahar erinnert daran, dass 2026 ein El-Niño-Jahr ist und auch die grossen Überschwemmungen von 1987, 1994 und 1997 in solche Jahre fielen. Als Vorbild nennt er Naharija, das innerhalb von drei Jahren Rückhaltebecken und Umleitungskanäle gebaut hat."
+  ],
+  "b": [
+   "Für das Regenwasser sind drei Ministerien und Dutzende Behörden zuständig.",
+   "Nötig wären 7 Milliarden Schekel, bereitgestellt wurden 1,5 Milliarden.",
+   "Der Autor schlägt vor, das Budget gesetzlich festzuschreiben und eine einzige zuständige Stelle zu bestimmen."
+  ],
+  "src": "Почему Израиль плохо справляется с наводнениями: исследование Университета Бен-Гуриона"
+ },
+ "il-47": {
+  "t": "Busfahrer drohen, ab 1. Januar alle Linien im Land stillzulegen",
+  "p": [
+   "Die Organisation der Busfahrer im Gewerkschaftsbund Histadrut Leumit hat die Kampagne «2027 ohne Busse» gestartet und dem Finanzministerium ein Ultimatum gestellt. Findet die Regierung bis zum 31. Dezember nicht rund 1 Milliarde Schekel, um die Probleme der Branche zu lösen, könnten ab dem 1. Januar 2027 im ganzen Land die Busse stillstehen.",
+   "Laut den Vertretern der Fahrer fehlen im Land rund 5000 Busfahrer. Deshalb streichen die Unternehmen Fahrten, die Fahrpläne geraten durcheinander und die Busse sind überfüllt. Rund 60 000 Personen haben einen Busführerschein, doch nur etwa 17 000 arbeiten im Beruf, und 60 % von ihnen haben weniger als 10 Jahre Erfahrung.",
+   "Die Fahrer fordern höhere Löhne, eine dauerhafte Finanzierung des Projekts zum Schutz vor Angriffen von Fahrgästen, Ruheräume und Toiletten an den Endhaltestellen sowie schriftliche Vereinbarungen mit Fristen. Sie befürchten, dass der Plan der Behörde für den öffentlichen Verkehr zur Verbesserung der Arbeitsbedingungen, der auf die Genehmigung des Finanzministeriums wartet, beim Regierungswechsel untergeht. Über einen Streik ist noch nicht endgültig entschieden, die Verhandlungen gehen weiter."
+  ],
+  "b": [
+   "Ultimatum an das Finanzministerium: rund 1 Milliarde Schekel bis zum 31. Dezember.",
+   "Im Land fehlen rund 5000 Busfahrer.",
+   "Der Streik ist noch nicht beschlossen, die Verhandlungen laufen."
+  ],
+  "src": "Водители автобусов грозят остановить все линии страны с 1 января"
  }
 }

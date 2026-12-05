@@ -686,5 +686,49 @@
    "Après l'annonce, la Bourse de Tel-Aviv a progressé et le shekel s'est raffermi."
   ],
   "src": "Партию «Беяхад» покинул Беннет, шесть депутатов ведут переговоры с Айзенкотом сами"
+ },
+ "il-49": {
+  "t": "Le Musée d'Israël consacre une exposition à « Léviathan », un groupe d'artistes immigrés des années 70",
+  "p": [
+   "Depuis le 1er décembre, le Musée d'Israël à Jérusalem présente l'exposition « Ciel inversé », consacrée au groupe « Léviathan », un collectif d'artistes qui a marqué l'art israélien des années 1970 et 1980.",
+   "Le groupe réunissait Mikhaïl Grobman, Avraham Ofek et Shmuel Ackerman, rejoints plus tard par Boris Youkhvets et Lena Zaidel. La plupart de ses membres avaient immigré dans les années 70, et Grobman faisait déjà partie, dans les années 60, du cercle de l'art non officiel moscovite. « Léviathan » mêlait thèmes juifs et art contemporain, et ses actions ont suscité dans la presse un débat sur ce que devait être l'art : universel ou propre, national.",
+   "L'exposition montre des photographies des performances du groupe dans le désert de Judée et au bord de la mer Morte, agrandies à la taille d'un mur, des dessins, peintures et gravures de l'époque, ainsi qu'un rouleau de plusieurs mètres qu'Ackerman a recréé spécialement pour l'exposition. La commissaire est Galia Bar Or. Un catalogue réunissant des textes de Grobman et les manifestes du groupe accompagne l'exposition."
+  ],
+  "b": [
+   "L'exposition est ouverte jusqu'au 30 juin 2027.",
+   "Des photos murales des actions dans le désert et au bord de la mer Morte.",
+   "Un catalogue avec les manifestes du groupe et des textes de Grobman."
+  ],
+  "w": "jusqu'au 30 juin 2027",
+  "pl": "Musée d'Israël",
+  "src": "В Музее Израиля открылась выставка «Левиафана» — группы художников-репатриантов 70-х"
+ },
+ "il-48": {
+  "t": "Pourquoi Israël gère si mal les inondations : une étude de l'université Ben-Gourion",
+  "p": [
+   "Après une semaine de fortes pluies, l'université Ben-Gourion a publié une note d'analyse expliquant pourquoi le pays subit si durement les inondations. Son auteur, Nadav Bahar, de l'Institut national de politique climatique et environnementale, avance quatre raisons : le changement climatique, une urbanisation rapide qui empêche le sol d'absorber l'eau, une gestion fragmentée et des années de sous-financement.",
+   "Les prévisions météo relèvent du Service météorologique, tandis que l'eau de pluie dépend de trois ministères à la fois — Finances, Environnement et Agriculture —, auxquels s'ajoutent l'Autorité de planification, Netivei Israel, les Chemins de fer israéliens, 11 autorités de drainage et les municipalités. Aucun organisme unique n'est responsable de tout le parcours de l'eau. Le drainage relève toujours du ministère de l'Agriculture, en vertu d'une décision de 1957.",
+   "En 2025, le contrôleur de l'État a estimé les investissements nécessaires dans le drainage à 7 milliards de shekels, alors que 1,5 milliard a été alloué pour 2022–2026. Bahar rappelle que 2026 est une année El Niño et que les grandes inondations de 1987, 1994 et 1997 sont elles aussi survenues lors de telles années. Il cite en exemple Nahariya, qui a construit en trois ans des réservoirs et des canaux de dérivation."
+  ],
+  "b": [
+   "Trois ministères et des dizaines d'organismes sont responsables de l'eau de pluie.",
+   "Il faudrait 7 milliards de shekels, 1,5 milliard a été alloué.",
+   "L'auteur propose d'inscrire le budget dans la loi et de désigner un organisme unique responsable."
+  ],
+  "src": "Почему Израиль плохо справляется с наводнениями: исследование Университета Бен-Гуриона"
+ },
+ "il-47": {
+  "t": "Les chauffeurs de bus menacent d'arrêter toutes les lignes du pays dès le 1er janvier",
+  "p": [
+   "L'organisation des chauffeurs de bus au sein de la confédération syndicale Histadrout Leumit a lancé la campagne « 2027 sans bus » et posé un ultimatum au ministère des Finances. Si le gouvernement ne trouve pas environ 1 milliard de shekels d'ici le 31 décembre pour régler les problèmes du secteur, les bus pourraient s'arrêter dans tout le pays à partir du 1er janvier 2027.",
+   "Selon les représentants des chauffeurs, il manque environ 5000 conducteurs dans le pays. Les transporteurs annulent donc des trajets, les horaires ne sont plus respectés et les bus circulent bondés. Environ 60 000 personnes ont le permis bus, mais seules quelque 17 000 exercent le métier, et 60 % d'entre elles ont moins de 10 ans d'expérience.",
+   "Les chauffeurs réclament des hausses de salaire, un financement permanent du projet de protection contre les agressions de passagers, des espaces de repos et des toilettes aux terminus, ainsi que des accords écrits assortis d'échéances. Ils craignent que le plan de l'Autorité des transports publics visant à améliorer les conditions de travail, en attente de l'approbation du ministère des Finances, ne se perde lors du changement de gouvernement. La grève n'a pas encore été définitivement décidée, les négociations se poursuivent."
+  ],
+  "b": [
+   "Ultimatum au ministère des Finances : environ 1 milliard de shekels d'ici le 31 décembre.",
+   "Il manque environ 5000 chauffeurs dans le pays.",
+   "La grève n'est pas encore validée, les négociations continuent."
+  ],
+  "src": "Водители автобусов грозят остановить все линии страны с 1 января"
  }
 }
