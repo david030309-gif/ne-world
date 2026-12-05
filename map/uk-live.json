@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:48:49.361Z",
+ "updated": "2026-12-05T08:39:33.800Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 6,
   "items": [
-   {
-    "id": "northern",
-    "name": "Northern",
-    "bg": "#000000",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "неисправность поезда",
-    "text": "Не ходит на части линии, неисправность поезда",
-    "reason": "Northern Line: No service between Stockwell and Morden while we fix a faulty train at Clapham South. Tickets will be accepted on London Buses. MINOR DELAYS on the rest of the line."
-   },
    {
     "id": "piccadilly",
     "name": "Piccadilly",
@@ -57,6 +45,42 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+   },
+   {
+    "id": "northern",
+    "name": "Northern",
+    "bg": "#000000",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "неисправность поезда",
+    "text": "Сильные задержки, неисправность поезда",
+    "reason": "Northern Line: Severe delays due to an earlier faulty train at Clapham South. Tickets will be accepted on London Buses."
+   },
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "District Line: Minor delays between Barking and Upminster while we fix a points failure at Upminster. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
