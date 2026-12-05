@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:28:32.714Z",
+ "updated": "2026-12-05T21:19:48.950Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -20,7 +20,7 @@
     "status": "Не ходит на части линии",
     "cause": "погода",
     "text": "Не ходит на части линии, погода",
-    "reason": "District Line: No service between Earl's Court and Kensington (Olympia), SEVERE DELAYS between Turnham Green and Ealing Broadway and MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line."
+    "reason": "District Line: No service between Earl's Court and Kensington (Olympia). MINOR DELAYS on the rest of the line due to train cancellations."
    },
    {
     "id": "waterloo-city",
@@ -62,7 +62,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 11,
+  "total": 10,
   "items": [
    {
     "badge": "A102",
@@ -73,17 +73,6 @@
     "ll": [
      -0.004133,
      51.506783
-    ]
-   },
-   {
-    "badge": "A1201",
-    "title": "Blackstock Road (Hackney,Haringey,Islington)",
-    "text": "Emergency service incidents, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.103538,
-     51.564089
     ]
    },
    {
@@ -128,6 +117,17 @@
     "ll": [
      -0.033,
      51.475891
+    ]
+   },
+   {
+    "badge": "A40",
+    "title": "Westway (Westminster)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.174278,
+     51.520091
     ]
    }
   ]
