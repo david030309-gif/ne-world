@@ -17,7 +17,7 @@
     "Защита распространяется на исполнителей и продюсеров",
     "Гонорары соберёт монегасская культурная ассоциация"
    ],
-   "img": null,
+   "img": "img/mc/mc-105.jpg",
    "src": {
     "name": "news.mc",
     "url": "https://news.mc/2026/12/04/new-copyright-law-strengthens-protection-for-creative-talent/"
@@ -33,7 +33,13 @@
     43.7307,
     7.4228
    ],
-   "place": "Национальный совет"
+   "place": "Национальный совет",
+   "credit": {
+    "by": "shi zhao",
+    "lic": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:National_Council_of_Provinces_of_South_Africa.jpg",
+    "file": "File:National Council of Provinces of South Africa.jpg"
+   }
   },
   {
    "id": "mc-106",
@@ -52,7 +58,7 @@
     "Овцы, осёл и бык вместо механических фигур",
     "Ассоциация PAZ требует от мэрии документы"
    ],
-   "img": null,
+   "img": "img/mc/mc-106.jpg",
    "src": {
     "name": "L'Express / Orange",
     "url": "https://actu.orange.fr/france/une-vision-depassee-de-la-condition-animale-la-creche-de-noel-avec-des-animaux-vivants-d-eric-ciotti-a-nice-contestee-par-une-association-l-express-via-6medias-CNT000002uax2n.html"
@@ -67,7 +73,13 @@
     43.6976,
     7.2759
    ],
-   "place": "Площадь Россетти"
+   "place": "Площадь Россетти",
+   "credit": {
+    "by": "Patrice Semeria",
+    "lic": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:NIKAIA-rossetti_PlW.jpg",
+    "file": "File:NIKAIA-rossetti PlW.jpg"
+   }
   },
   {
    "id": "mc-107",
@@ -86,7 +98,7 @@
     "80 мест, новая страна каждый месяц, только по брони",
     "Детский клуб с няней каждый вечер с 18 до 21"
    ],
-   "img": null,
+   "img": "img/mc/mc-107.jpg",
    "src": {
     "name": "news.mc",
     "url": "https://news.mc/2026/12/04/new-80-seat-dining-space-set-to-open-at-stars-of-monaco/"
@@ -101,7 +113,13 @@
     43.7357,
     7.4228
    ],
-   "place": "Stars of Monaco, набережная Антуана I"
+   "place": "Stars of Monaco, набережная Антуана I",
+   "credit": {
+    "by": "Zairon",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monaco_Quai_Antoine_Ier.jpg",
+    "file": "File:Monaco Quai Antoine Ier.jpg"
+   }
   },
   {
    "id": "mc-104",
