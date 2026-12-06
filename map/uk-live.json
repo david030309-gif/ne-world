@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:16:26.484Z",
+ "updated": "2026-12-06T11:05:13.409Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -10,18 +10,6 @@
   "ok": true,
   "total": 9,
   "items": [
-   {
-    "id": "hammersmith-city",
-    "name": "Hammersmith & City",
-    "bg": "#F3A9BB",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "пожарная тревога",
-    "text": "Не ходит на части линии, пожарная тревога",
-    "reason": "Hammersmith and City Line: No service between Liverpool Street and Barking and MINOR DELAYS on the rest of the line while we respond to a fire alert in the Bromley-by-Bow area. Tickets will be accepted on London Buses, DLR, Elizabeth line and c2c services."
-   },
    {
     "id": "waterloo-city",
     "name": "Waterloo & City",
@@ -95,6 +83,18 @@
     "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
    },
    {
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "пожарная тревога",
+    "text": "Сильные задержки, пожарная тревога",
+    "reason": "Hammersmith and City Line: Severe delays due an earlier fire alert in the Bromley-by-Bow area. Tickets will be accepted on London Buses, DLR, Elizabeth line and c2c services."
+   },
+   {
     "id": "circle",
     "name": "Circle",
     "bg": "#FFD300",
@@ -122,7 +122,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 9,
   "items": [
    {
     "badge": "A102",
