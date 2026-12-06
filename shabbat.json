@@ -117,7 +117,7 @@
     "Около 88 тыс. шекелей за метр без балконов",
     "Пентхаус в том же доме выставлен за 50 млн"
    ],
-   "img": null,
+   "img": "img/il/il-64.jpg",
    "src": {
     "name": "Globes",
     "url": "https://en.globes.co.il/en/article-foreign-resident-buys-jerusalem-penthouse-for-over-nis-17m-1001566407"
@@ -131,7 +131,13 @@
     35.2155
    ],
    "place": "Тальбия, Иерусалим",
-   "pic": "Talbiya Jerusalem"
+   "pic": "Talbiya Jerusalem",
+   "credit": {
+    "by": "אורי מ.",
+    "lic": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sun_Grove_Talbiya_Jerusalem.jpg",
+    "file": "File:Sun Grove Talbiya Jerusalem.jpg"
+   }
   },
   {
    "id": "il-65",
