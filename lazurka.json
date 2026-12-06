@@ -17,7 +17,7 @@
     "Ferrari спонсор предоставил для катания детей на Телетоне",
     "Причина столкновения и состояние пассажира пока не известны"
    ],
-   "img": null,
+   "img": "img/mc/mc-114.jpg",
    "src": {
     "name": "News.mc",
     "url": "https://news.mc/2026/12/06/ferrari-wrecked-in-collision-with-van-inside-monacos-fairmont-tunnel/"
@@ -33,7 +33,13 @@
     43.7399,
     7.4296
    ],
-   "place": "Туннель Fairmont"
+   "place": "Туннель Fairmont",
+   "credit": {
+    "by": "Fabio Visconti",
+    "lic": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tunnel_stradale_sotto_l%27hotel_Fairmont,_Monaco.jpg",
+    "file": "File:Tunnel stradale sotto l'hotel Fairmont, Monaco.jpg"
+   }
   },
   {
    "id": "mc-113",
@@ -52,7 +58,7 @@
     "Использовать — длинный отпуск, деньги или неполная неделя перед пенсией",
     "Нужен договор на уровне отрасли или компании, участие добровольное"
    ],
-   "img": null,
+   "img": "img/mc/mc-113.jpg",
    "src": {
     "name": "News.mc",
     "url": "https://news.mc/2026/12/05/new-law-allows-employees-to-save-leave-and-overtime/"
@@ -68,7 +74,13 @@
     43.731,
     7.4226
    ],
-   "place": "Национальный совет, Монако-Вилль"
+   "place": "Национальный совет, Монако-Вилль",
+   "credit": {
+    "by": "shi zhao",
+    "lic": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:National_Council_of_Provinces_of_South_Africa.jpg",
+    "file": "File:National Council of Provinces of South Africa.jpg"
+   }
   },
   {
    "id": "mc-112",
@@ -83,7 +95,7 @@
     "Такое подтверждение нужно, чтобы пенсия или выплата супругу продолжала приходить. В Монако работают тысячи жителей Лигурии, и многие получают пенсию отсюда."
    ],
    "bullets": [],
-   "img": null,
+   "img": "img/mc/mc-112.jpg",
    "src": {
     "name": "News.mc",
     "url": "https://news.mc/2026/12/06/monte-carlo-diary-proof-of-life-now-in-italian/"
@@ -99,7 +111,13 @@
     43.7316,
     7.4208
    ],
-   "place": "Социальные кассы, Монако"
+   "place": "Социальные кассы, Монако",
+   "credit": {
+    "by": "AkesiPona",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monaco-Ville.jpg",
+    "file": "File:Monaco-Ville.jpg"
+   }
   },
   {
    "id": "mc-111",
