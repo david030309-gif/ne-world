@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:18:55.808Z",
+ "updated": "2026-12-06T19:21:14.144Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 8,
+  "total": 7,
   "items": [
    {
     "id": "central",
@@ -20,7 +20,7 @@
     "status": "Не ходит на части линии",
     "cause": "проблема с путями",
     "text": "Не ходит на части линии, проблема с путями",
-    "reason": "Central Line: No service between White City and Leytonstone and SEVERE DELAYS on the rest of the line while emergency services deal with a casualty on the track. Tickets will be accepted on London Buses, Elizabeth line, Chiltern Railways and Greater Anglia services."
+    "reason": "Central Line: No service between Liverpool Street and Woodford / Newbury Park and SEVERE DELAYS on the rest of the line while emergency services deal with a casualty on the track. Tickets will be accepted on London Buses, Elizabeth line, Chiltern Railways and Greater Anglia services."
    },
    {
     "id": "waterloo-city",
@@ -93,24 +93,12 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
-   },
-   {
-    "id": "victoria",
-    "name": "Victoria",
-    "bg": "#0098D4",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Victoria Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 7,
   "items": [
    {
     "badge": "A4202",
@@ -157,17 +145,6 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
-    ]
-   },
-   {
     "badge": "A219",
     "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы",
@@ -176,6 +153,17 @@
     "ll": [
      -0.214323,
      51.465613
+    ]
+   },
+   {
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.058788,
+     51.554479
     ]
    }
   ]
