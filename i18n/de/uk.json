@@ -492,21 +492,6 @@
   ],
   "src": "Цены на жильё в Британии в ноябре упали сильнее обычного"
  },
- "uk-183": {
-  "t": "Im Thameslink-Tunnel im Zentrum Londons ist Beton herabgestürzt, Züge stehen still",
-  "p": [
-   "Am Sonntagmorgen, 15. November, fielen von der Decke des Snow-Hill-Tunnels zwischen Farringdon und Blackfriars Betonbrocken herab. Die Trümmer beschädigten die Fahrleitung. Von Verletzten ist nichts bekannt, die Ursache wird noch nicht genannt.",
-   "Beide Gleise sind mindestens bis 18.30 Uhr gesperrt, schreibt ianVisits unter Berufung auf Thameslink. Ingenieure von Network Rail prüfen das Gewölbe auf weitere lose Stücke. Züge von Cambridge nach Brighton wenden in King's Cross, nach Bedford fahren nur zwei Züge pro Stunde, der Abschnitt zwischen Luton und St Albans sowie die Schleife über Sutton und Wimbledon sind eingestellt.",
-   "Thameslink-Tickets gelten in Zügen von Great Northern, Southern und South Western Railway, in der U-Bahn zwischen den Bahnhöfen und in Bussen.",
-   "<b>Thameslink rät, eine Stunde mehr Reisezeit einzuplanen, zu den Flughäfen Gatwick und Luton anderthalb Stunden.</b>"
-  ],
-  "b": [
-   "Am Sonntagmorgen, 15. November, fielen von der Decke des Snow-Hill-Tunnels zwischen Farringdon…",
-   "Die Trümmer beschädigten die Fahrleitung",
-   "Von Verletzten ist nichts bekannt, die Ursache wird noch nicht genannt"
-  ],
-  "src": "В тоннеле Thameslink в центре Лондона обрушился бетон, поезда стоят"
- },
  "uk-220": {
   "t": "Grossbritannien will Weiterverkauf von Tickets mit Aufschlag verbieten",
   "p": [
@@ -590,5 +575,20 @@
    "Der Kreml behauptet, eine Aufnahme eines Gesprächs zwischen Premierminister Andy Burnham und Präsident… zu besitzen"
   ],
   "src": "Москва вызвала посла Британии из-за «стенограммы» разговора Бёрнема и Макрона"
+ },
+ "uk-231": {
+  "t": "Selenskyj in Grossbritannien eingetroffen",
+  "p": [
+   "Der ukrainische Präsident ist in Grossbritannien eingetroffen. Heute trifft er ukrainische Piloten, die von Briten, Kanadiern und Amerikanern gemeinsam ausgebildet werden.",
+   "Morgen, am 7. Dezember, ist London Gastgeber des Gipfels der Krim-Plattform — eines grossen Treffens von Abgeordneten aus verschiedenen Ländern, bei dem es darum geht, wie die Krim an die Ukraine zurückgegeben werden kann. Erwartet werden rund 70 Gäste.",
+   "Welche Beschlüsse vorbereitet werden, ist noch nicht bekannt.",
+   "Ne Mayfair | NEWS"
+  ],
+  "b": [
+   "Der ukrainische Präsident ist in Grossbritannien eingetroffen.",
+   "Heute trifft er ukrainische Piloten, die von Briten, Kanadiern und Amerikanern gemeinsam ausgebildet werden.",
+   "Erwartet werden rund 70 Gäste."
+  ],
+  "src": "Зеленский прилетел в Британию"
  }
 }

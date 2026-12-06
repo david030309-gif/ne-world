@@ -492,21 +492,6 @@
   ],
   "src": "Цены на жильё в Британии в ноябре упали сильнее обычного"
  },
- "uk-183": {
-  "t": "Concrete falls in Thameslink tunnel in central London, trains halted",
-  "p": [
-   "On Sunday morning, 15 November, chunks of concrete fell from the roof of the Snow Hill tunnel between Farringdon and Blackfriars. The debris damaged the overhead lines. No injuries have been reported, and no cause has yet been given.",
-   "Both lines are closed until at least 18:30, ianVisits reports, citing Thameslink. Network Rail engineers are checking the vault for other loose pieces. Trains from Cambridge to Brighton are being turned back at King's Cross, only two trains an hour are running to Bedford, and the section between Luton and St Albans and the loop via Sutton and Wimbledon are suspended.",
-   "Thameslink tickets are being accepted on Great Northern, Southern and South Western Railway trains, on the Underground between stations and on buses.",
-   "<b>Thameslink advises allowing an extra hour for journeys, and an extra hour and a half to Gatwick and Luton airports.</b>"
-  ],
-  "b": [
-   "On Sunday morning, 15 November, chunks of concrete fell from the roof of the Snow Hill tunnel…",
-   "The debris damaged the overhead lines",
-   "No injuries have been reported, and no cause has yet been given"
-  ],
-  "src": "В тоннеле Thameslink в центре Лондона обрушился бетон, поезда стоят"
- },
  "uk-220": {
   "t": "Britain moves to ban ticket resale at a mark-up",
   "p": [
@@ -590,5 +575,20 @@
    "The Kremlin claims to have a recording of a conversation between Prime Minister Andy Burnham and President…"
   ],
   "src": "Москва вызвала посла Британии из-за «стенограммы» разговора Бёрнема и Макрона"
+ },
+ "uk-231": {
+  "t": "Zelensky arrives in Britain",
+  "p": [
+   "The President of Ukraine has arrived in Britain. Today he is meeting Ukrainian pilots who are being trained to fly jointly by the British, Canadians and Americans.",
+   "Tomorrow, 7 December, London hosts the Crimea Platform summit — a large gathering of lawmakers from various countries to discuss how to return Crimea to Ukraine. Around 70 guests are expected.",
+   "What decisions are being prepared is not yet known.",
+   "Ne Mayfair | NEWS"
+  ],
+  "b": [
+   "The President of Ukraine has arrived in Britain.",
+   "Today he is meeting Ukrainian pilots who are being trained to fly jointly by the British, Canadians and Americans.",
+   "Around 70 guests are expected."
+  ],
+  "src": "Зеленский прилетел в Британию"
  }
 }

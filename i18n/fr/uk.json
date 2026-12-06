@@ -492,21 +492,6 @@
   ],
   "src": "Цены на жильё в Британии в ноябре упали сильнее обычного"
  },
- "uk-183": {
-  "t": "Chute de béton dans un tunnel Thameslink au centre de Londres, les trains à l'arrêt",
-  "p": [
-   "Dimanche matin 15 novembre, des morceaux de béton sont tombés de la voûte du tunnel de Snow Hill, entre Farringdon et Blackfriars. Les débris ont endommagé la caténaire. Aucun blessé n'est signalé, et la cause n'a pas encore été communiquée.",
-   "Les deux voies sont fermées au moins jusqu'à 18 h 30, écrit ianVisits en citant Thameslink. Les ingénieurs de Network Rail vérifient que d'autres morceaux ne se sont pas détachés de la voûte. Les trains de Cambridge vers Brighton font demi-tour à King's Cross, seuls deux trains par heure circulent vers Bedford, et le tronçon entre Luton et St Albans ainsi que la boucle par Sutton et Wimbledon sont interrompus.",
-   "Les billets Thameslink sont acceptés dans les trains de Great Northern, Southern et South Western Railway, dans le métro entre les gares et dans les bus.",
-   "<b>Thameslink conseille de prévoir une heure de trajet en plus, et une heure et demie pour les aéroports de Gatwick et Luton.</b>"
-  ],
-  "b": [
-   "Dimanche matin 15 novembre, des morceaux de béton sont tombés de la voûte du tunnel de Snow Hill…",
-   "Les débris ont endommagé la caténaire",
-   "Aucun blessé n'est signalé, et la cause n'a pas encore été communiquée"
-  ],
-  "src": "В тоннеле Thameslink в центре Лондона обрушился бетон, поезда стоят"
- },
  "uk-220": {
   "t": "Le Royaume-Uni veut interdire la revente de billets avec majoration",
   "p": [
@@ -590,5 +575,20 @@
    "Le Kremlin affirme détenir l'enregistrement d'une conversation entre le Premier ministre Andy Burnham et le président…"
   ],
   "src": "Москва вызвала посла Британии из-за «стенограммы» разговора Бёрнема и Макрона"
+ },
+ "uk-231": {
+  "t": "Zelensky est arrivé au Royaume-Uni",
+  "p": [
+   "Le président ukrainien est arrivé au Royaume-Uni. Il rencontre aujourd'hui des pilotes ukrainiens formés conjointement par des Britanniques, des Canadiens et des Américains.",
+   "Demain, 7 décembre, Londres accueille le sommet de la Plateforme de Crimée — une grande réunion de parlementaires de différents pays consacrée aux moyens de rendre la Crimée à l'Ukraine. Environ 70 invités sont attendus.",
+   "On ignore encore quelles décisions sont en préparation.",
+   "Ne Mayfair | NEWS"
+  ],
+  "b": [
+   "Le président ukrainien est arrivé au Royaume-Uni.",
+   "Il rencontre aujourd'hui des pilotes ukrainiens formés conjointement par des Britanniques, des Canadiens et des Américains.",
+   "Environ 70 invités sont attendus."
+  ],
+  "src": "Зеленский прилетел в Британию"
  }
 }
