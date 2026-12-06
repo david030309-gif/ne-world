@@ -89,21 +89,6 @@
   "pl": "Nationwide",
   "src": "Ханука в этом году начинается в пятницу: первую свечу зажигают до шаббатних"
  },
- "il-2": {
-  "t": "Cabinet lets international force into Gaza: a pilot for now, with one task",
-  "p": [
-   "On Sunday evening the security cabinet authorised the first, pilot contingent of the International Stabilization Force (ISF) to enter the Gaza Strip. According to the Foreign Ministry's wording, it has a single task: disarming Hamas.",
-   "That is noticeably narrower than the mandate the UN Security Council gave the force in November 2025, which also covered border security and training local police. Israel stresses there will be no reconstruction of Gaza before disarmament.",
-   "The decision followed lengthy pressure from Washington and the Board of Peace, which oversees Trump's plan. The cabinet had already approved in July a base for the force near Rafah and a first group of about 200 troops from friendly countries, but things went no further. No start date for the operation or composition of the pilot group has been announced yet."
-  ],
-  "b": [
-   "Pilot contingent of the ISF",
-   "One task: disarming Hamas",
-   "No timeline announced yet"
-  ],
-  "pl": "Gaza Strip",
-  "src": "Кабинет пустил международные силы в Газу: пока пилот и одна задача"
- },
  "il-4": {
   "t": "High Court: give children without status back access to affordable health insurance",
   "p": [
@@ -118,53 +103,6 @@
   ],
   "pl": "Supreme Court, Jerusalem",
   "src": "БАГАЦ: детям без статуса вернуть доступную медстраховку"
- },
- "il-1": {
-  "t": "Netanyahu and Eisenkot meet at the Kirya: rotation on the table, but no deal",
-  "p": [
-   "On Sunday, Prime Minister Benjamin Netanyahu and Yashar party leader Gadi Eisenkot met at the Kirya base in Tel Aviv. The meeting began with a security briefing and then moved on to the main issue: a possible national unity government.",
-   "The evening before, Netanyahu said he was ready to serve second as prime minister in a rotation, letting Eisenkot go first. Eisenkot responded by giving Likud 24 hours to reach an agreement.",
-   "After the meeting, both parties issued a joint statement calling the talks businesslike, but no one is speaking of a breakthrough. According to Israeli media, serious differences remain and no new meetings of the negotiating teams are planned. Eisenkot reportedly said he remains loyal to his partners in his bloc, and that Likud could join after the government is formed, on its terms.",
-   "In parallel, Yashar is negotiating with Naftali Bennett's party Beyachad, where the main point of contention is the conscription of the ultra-Orthodox. Bennett is the only one in Eisenkot's bloc who supports an alliance with Likud."
-  ],
-  "b": [
-   "Netanyahu is ready to go second in a rotation",
-   "No breakthrough, no new meetings scheduled",
-   "Eisenkot is sticking with his bloc"
-  ],
-  "pl": "Kirya, Tel Aviv",
-  "src": "Нетаньяху и Айзенкот встретились в Кирье: ротация на столе, но договорённости нет"
- },
- "il-6": {
-  "t": "Finance Ministry looks for ways to replace taxes that AI may \"eat up\"",
-  "p": [
-   "The Finance Ministry's chief economist, Samuel Abramzon, has prepared an interim report on what will happen to the budget if AI starts replacing workers on a large scale. Most state revenue comes from taxes on wages and social security contributions, and high-tech workers pay more than a third of all taxes.",
-   "The share of Israeli companies using AI rose from 28% to 39% in a year. In the EU the figure is about 20%. Amid a wave of layoffs in high-tech, the ministry fears that work will be done by software and services from abroad, with no one paying taxes on it in Israel.",
-   "The report rejects a separate AI tax, as it could deter investors. Instead, it proposes shifting the burden from labour to passive income: taxes on undeveloped land, on stock options and capital gains, a higher levy on certain luxury goods and VAT on foreign digital services, the so-called \"Netflix tax\", which subscribers themselves will most likely end up paying.",
-   "Meanwhile, the Employment Service reports that the number of unemployed high-tech workers has more than doubled in three years. The sector employs 435,000 people and accounts for almost 20% of GDP."
-  ],
-  "b": [
-   "39% of companies use AI",
-   "There will be no separate AI tax",
-   "A \"Netflix tax\" is possible"
-  ],
-  "pl": "Israel",
-  "src": "Минфин ищет, чем заменить налоги, которые «съест» искусственный интеллект"
- },
- "il-8": {
-  "t": "Haifa fourth for new immigrants: 1,321 people in a year",
-  "p": [
-   "In 2026, 1,321 new immigrants chose Haifa as their home. That puts the city fourth in the country.",
-   "In total, 78,605 new immigrants have come to Israel since 7 October 2023. More than a third of those who arrived this year are young people aged 18 to 35.",
-   "Haifa had another milestone this month: on 20 November the city held its first-ever marathon, with about 10,000 people at the start. And since 29 November, parking offences in the city have been recorded by cameras."
-  ],
-  "b": [
-   "1,321 new immigrants in 2026",
-   "78,605 since October 2023",
-   "Parking fines now issued by camera"
-  ],
-  "pl": "Haifa",
-  "src": "Хайфа на четвёртом месте по репатриантам: 1321 человек за год"
  },
  "il-10": {
   "t": "Petrol to fall to 7.61 shekels from 1 December even though the tax discount has ended",
@@ -901,5 +839,85 @@
    "Its valuation in August was $500 million."
   ],
   "src": "F5 покупает израильскую кибер-компанию Zenity за 900 млн долларов"
+ },
+ "il-61": {
+  "t": "Police warn of flooding over the next three days: up to 100 mm of rain in central Israel",
+  "p": [
+   "On Sunday, 6 December, the Israel Police issued a warning that heavy downpours are expected in the centre of the country over the next three days. According to the updated forecast, around 100 mm of rain could fall on the coastal plain, in the Shfela, Jerusalem, Gush Dan and the Sharon.",
+   "The highest risk of flooding is in the southern coastal plain, in areas near the Gaza Strip border, in the Shfela and in Gush Dan. In the Sorek, Lachish and Shikma river basins, water may spill onto roads, and flash floods are possible in stream beds near the Dead Sea from Sunday to Monday.",
+   "Police are asking people not to drive or walk into flooded stretches of road, not to go down into underground car parks or basements, and not to use lifts to underground floors during flooding, and to avoid hiking in riverbeds. Information on road closures is available on 110 and through the police chatbot; the emergency number is 100.",
+   "On Sunday afternoon a waterspout was seen off the coast near Tel Aviv. This occasionally happens off the eastern Mediterranean coast in November and December; no injuries or damage were reported."
+  ],
+  "b": [
+   "About 100 mm of rain is expected in central Israel over three days.",
+   "Do not drive onto flooded roads or into underground car parks.",
+   "Road closures: call 110; emergencies: 100."
+  ],
+  "pl": "Central Israel",
+  "src": "Полиция предупреждает о наводнениях на ближайшие три дня: до 100 мм дождя в центре страны"
+ },
+ "il-62": {
+  "t": "Nutrilon baby formula to cost 9% more from January",
+  "p": [
+   "Teva, which supplies Nutrilon formula to the Israeli market, has announced that prices for the brand's baby food will rise by 9% from the start of 2027.",
+   "Teva attributes the increase to higher purchase prices and says only part of the additional costs is being passed on to customers.",
+   "The increase will not apply to special formulas: Nutrilon AR for babies who often spit up, and Nutrilon Pepti for children with cow's milk protein allergy.",
+   "Other things in Israel are also getting more expensive from 1 January: electricity (by 2.17%), bus fares and vehicle inspections."
+  ],
+  "b": [
+   "Prices rise by 9% from January 2027.",
+   "According to Teva, the reason is higher purchase prices.",
+   "Nutrilon AR and Pepti will not get more expensive."
+  ],
+  "pl": "Israel",
+  "src": "Детская смесь Nutrilon с января подорожает на 9%"
+ },
+ "il-63": {
+  "t": "Spain's MatHolding buys Netafim: the inventor of drip irrigation valued at $1.2 billion",
+  "p": [
+   "The Spanish family company MatHolding has signed a binding agreement with Mexico's Orbia to buy a controlling stake in Netafim. The deal values the Israeli company at $1.2 billion, Globes reports.",
+   "MatHolding will receive 70% of the shares, while Kibbutz Hatzerim, where Netafim was founded in 1965, will increase its stake from 20% to 30%. The deal is expected to close by mid-2027, after regulatory approval.",
+   "Orbia bought 80% of Netafim in 2018 at a valuation of around $1.9 billion, so the current price is roughly a third lower. The business is doing well, however: in 2025 revenue grew by 5.5% to $1.1 billion, and by a further 7.3% in the first nine months of 2026.",
+   "Netafim operates in more than 100 countries and has 21 factories and about 4,500 employees. Barcelona-based MatHolding already owns the Israeli valve makers Dorot and A.R.I."
+  ],
+  "b": [
+   "MatHolding takes 70% and Kibbutz Hatzerim 30%.",
+   "The valuation is a third lower than when Orbia bought in 2018.",
+   "The deal is due to close by mid-2027."
+  ],
+  "pl": "Kibbutz Hatzerim",
+  "src": "Испанская MatHolding покупает Netafim: изобретателя капельного орошения оценили в 1,2 млрд долларов"
+ },
+ "il-64": {
+  "t": "Talbiyeh apartment sells for NIS 17.35 million to a buyer living abroad",
+  "p": [
+   "A 198 sq m apartment on the fifth floor of the new Talbiya Residences project on Mordechai Zvi Mane Street in Jerusalem's Talbiyeh neighbourhood has been sold for NIS 17.35 million, Globes reports. The buyer is a foreign resident.",
+   "Excluding two balconies (24 sq m), that is about NIS 88,000 per square metre. A few weeks ago, a second-floor apartment of about 210 sq m in the same building sold for NIS 16.8 million, and a 512 sq m penthouse with a view of the Old City is on the market for NIS 50 million.",
+   "Talbiyeh is one of the city's most expensive neighbourhoods: buildings there are no taller than 3–4 storeys, and a third of the deals near this building exceeded NIS 10 million. Older apartments cost NIS 50,000–60,000 per square metre, and those in new projects from NIS 90,000.",
+   "According to the developer, most buyers in the project are religious Jews from the US. Appraisers say a view of the Old City adds 20–25% to the price."
+  ],
+  "b": [
+   "198 sq m for NIS 17.35 million.",
+   "About NIS 88,000 per square metre excluding balconies.",
+   "A penthouse in the same building is listed for NIS 50 million."
+  ],
+  "pl": "Talbiyeh, Jerusalem",
+  "src": "Квартира в Тальбие ушла за 17,35 млн шекелей: покупатель живёт за границей"
+ },
+ "il-65": {
+  "t": "Two thirds of new cars in November were Chinese, while Japanese brands saw their biggest fall in a decade",
+  "p": [
+   "In November, Chinese cars made up about 67% of all new vehicles delivered to buyers in Israel, the fourth month in a row above 60%. From January to November around 142,000 were sold, 45.9% more than a year earlier and more than in 2020–2024 combined, Globes reports.",
+   "Sales of Japanese cars fell by 21% over the same period, the steepest drop in a decade. Toyota and Lexus sold 33,593 cars (−8.1%), and the Hyundai group 49,348 (−10.1%).",
+   "Chery became the country's largest car group with 66,133 vehicles and a share of about 22%, led by its Jaecoo and Omoda brands. Chinese brands account for 73% of electric cars, but Tesla is the top seller.",
+   "Advanced urban self-driving systems may arrive in Israel in 2027: Tesla is already testing FSD on the roads with Transport Ministry permission, and XPeng promises to start selling its system in the first quarter."
+  ],
+  "b": [
+   "Chinese cars took 67% of sales in November.",
+   "Japanese brands are down 21% over 11 months.",
+   "Chery is the largest car group, with about 22% of the market."
+  ],
+  "pl": "Israel",
+  "src": "Две трети новых машин в ноябре — китайские, японские марки упали сильнее всего за десять лет"
  }
 }

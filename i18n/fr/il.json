@@ -89,21 +89,6 @@
   "pl": "Tout le pays",
   "src": "Ханука в этом году начинается в пятницу: первую свечу зажигают до шаббатних"
  },
- "il-2": {
-  "t": "Le cabinet autorise la force internationale à entrer à Gaza : un pilote pour l'instant, avec une seule mission",
-  "p": [
-   "Dimanche soir, le cabinet de sécurité a autorisé le premier contingent, à titre pilote, de la Force internationale de stabilisation (ISF) à entrer dans la bande de Gaza. Selon la formulation du ministère des Affaires étrangères, sa mission est unique : le désarmement du Hamas.",
-   "C'est nettement plus restreint que le mandat confié à cette force par le Conseil de sécurité de l'ONU en novembre 2025, qui portait aussi sur la sécurité des frontières et la formation de la police locale. Israël souligne qu'il n'y aura pas de reconstruction de Gaza avant le désarmement.",
-   "La décision a été prise après de longues pressions de Washington et du « Conseil de la paix », qui supervise le plan Trump. Le cabinet avait déjà approuvé en juillet une base de la force près de Rafah et un premier groupe d'environ 200 militaires de pays amis, mais rien n'avait suivi. Ni la date de début de l'opération ni la composition du groupe pilote n'ont encore été annoncées."
-  ],
-  "b": [
-   "Contingent pilote de l'ISF",
-   "Une seule mission : désarmer le Hamas",
-   "Aucun calendrier annoncé pour l'instant"
-  ],
-  "pl": "Bande de Gaza",
-  "src": "Кабинет пустил международные силы в Газу: пока пилот и одна задача"
- },
  "il-4": {
   "t": "La Cour suprême ordonne de rendre aux enfants sans statut l'accès à une assurance santé abordable",
   "p": [
@@ -118,53 +103,6 @@
   ],
   "pl": "Cour suprême, Jérusalem",
   "src": "БАГАЦ: детям без статуса вернуть доступную медстраховку"
- },
- "il-1": {
-  "t": "Netanyahou et Eisenkot se rencontrent à la Kirya : la rotation sur la table, mais pas d'accord",
-  "p": [
-   "Dimanche, le Premier ministre Benjamin Netanyahou et le chef du parti Yashar, Gadi Eisenkot, se sont rencontrés sur la base de la Kirya, à Tel Aviv. La réunion a commencé par un briefing sécuritaire avant d'aborder l'essentiel : un éventuel gouvernement d'union nationale.",
-   "La veille au soir, Netanyahou s'était dit prêt à être Premier ministre en second, dans le cadre d'une rotation, et à laisser Eisenkot passer en premier. Eisenkot a répondu en donnant 24 heures au Likoud pour parvenir à un accord.",
-   "Après la rencontre, les deux partis ont publié un communiqué commun qualifiant l'entretien de constructif, mais personne ne parle de percée. Selon les médias israéliens, de sérieuses divergences subsistent et aucune nouvelle réunion des équipes de négociation n'est prévue. Eisenkot aurait déclaré rester fidèle à ses partenaires de bloc, le Likoud pouvant rejoindre le gouvernement une fois celui-ci formé, selon ses principes.",
-   "Parallèlement, Yashar négocie avec le parti de Naftali Bennett, Beyachad ; le principal point de désaccord y est la conscription des ultraorthodoxes. Bennett est le seul du bloc d'Eisenkot à soutenir une alliance avec le Likoud."
-  ],
-  "b": [
-   "Netanyahou prêt à passer en second dans une rotation",
-   "Pas de percée, aucune nouvelle réunion prévue",
-   "Eisenkot reste fidèle à son bloc"
-  ],
-  "pl": "Kirya, Tel Aviv",
-  "src": "Нетаньяху и Айзенкот встретились в Кирье: ротация на столе, но договорённости нет"
- },
- "il-6": {
-  "t": "Le ministère des Finances cherche à remplacer les impôts que l'intelligence artificielle risque de « manger »",
-  "p": [
-   "L'économiste en chef du ministère des Finances, Samuel Abramzon, a préparé un rapport intermédiaire sur ce qu'il adviendrait du budget si l'IA commençait à remplacer massivement les travailleurs. L'essentiel des recettes de l'État provient de l'impôt sur les salaires et des cotisations sociales, et les salariés de la high-tech paient plus d'un tiers de tous les impôts.",
-   "La part des entreprises israéliennes qui utilisent l'IA est passée de 28% à 39% en un an. Dans l'UE, ce chiffre tourne autour de 20%. Sur fond de vague de licenciements dans la high-tech, le ministère craint que le travail soit effectué par des logiciels et des services basés à l'étranger, sans que personne ne paie d'impôts dessus en Israël.",
-   "Le rapport écarte une taxe spécifique sur l'IA, qui pourrait faire fuir les investisseurs. Il propose plutôt de déplacer la charge du travail vers les revenus passifs : impôts sur les terrains non bâtis, sur les stock-options et les plus-values, taxe majorée sur certains produits de luxe et TVA sur les services numériques étrangers, la fameuse « taxe Netflix », que paieront très probablement les abonnés eux-mêmes.",
-   "Le service de l'emploi indique de son côté que le nombre de chômeurs issus de la high-tech a plus que doublé en trois ans. Le secteur emploie 435 000 personnes et représente près de 20% du PIB."
-  ],
-  "b": [
-   "39% des entreprises utilisent l'IA",
-   "Pas de taxe spécifique sur l'IA",
-   "Une « taxe Netflix » est possible"
-  ],
-  "pl": "Israël",
-  "src": "Минфин ищет, чем заменить налоги, которые «съест» искусственный интеллект"
- },
- "il-8": {
-  "t": "Haïfa quatrième pour les nouveaux immigrants : 1321 personnes en un an",
-  "p": [
-   "En 2026, 1321 nouveaux immigrants ont choisi de s’installer à Haïfa. La ville se classe ainsi quatrième du pays.",
-   "Au total, 78 605 nouveaux immigrants sont arrivés en Israël depuis le 7 octobre 2023. Plus d’un tiers des arrivants de cette année sont des jeunes de 18 à 35 ans.",
-   "Haïfa a connu un autre événement ce mois-ci : le 20 novembre s’est tenu le premier marathon de l’histoire de la ville, avec environ 10 000 personnes au départ. Et depuis le 29 novembre, les infractions de stationnement y sont relevées par caméras."
-  ],
-  "b": [
-   "1321 nouveaux immigrants en 2026",
-   "78 605 depuis octobre 2023",
-   "Le stationnement désormais verbalisé par caméra"
-  ],
-  "pl": "Haïfa",
-  "src": "Хайфа на четвёртом месте по репатриантам: 1321 человек за год"
  },
  "il-10": {
   "t": "L’essence baisse à 7,61 shekels au 1er décembre malgré la fin de la remise fiscale",
@@ -901,5 +839,85 @@
    "Sa valorisation en août était de 500 millions de dollars."
   ],
   "src": "F5 покупает израильскую кибер-компанию Zenity за 900 млн долларов"
+ },
+ "il-61": {
+  "t": "La police met en garde contre des inondations pour les trois prochains jours : jusqu'à 100 mm de pluie dans le centre du pays",
+  "p": [
+   "Dimanche 6 décembre, la police israélienne a émis un avertissement : de fortes averses sont attendues dans le centre du pays au cours des trois prochains jours. Selon les prévisions actualisées, environ 100 mm de pluie pourraient tomber sur la plaine côtière, dans la Shéphélah, à Jérusalem, dans le Goush Dan et dans le Sharon.",
+   "Le risque d'inondation le plus élevé concerne le sud de la plaine côtière, les secteurs proches de la frontière avec la bande de Gaza, la Shéphélah et le Goush Dan. Dans les bassins des rivières Sorek, Lakhish et Shikma, l'eau pourrait déborder sur les routes, et des crues subites sont possibles dans les lits des oueds près de la mer Morte de dimanche à lundi.",
+   "La police demande de ne pas s'engager, ni en voiture ni à pied, sur les tronçons de route inondés, de ne pas descendre dans les parkings souterrains ou les caves et de ne pas prendre les ascenseurs vers les niveaux souterrains pendant les inondations, ainsi que de renoncer aux randonnées dans les lits de rivière. Les fermetures de routes sont communiquées au 110 et via le chatbot de la police ; le numéro d'urgence est le 100.",
+   "Dimanche après-midi, une trombe marine a été observée au large de Tel-Aviv. Le phénomène se produit parfois sur la côte orientale de la Méditerranée en novembre et décembre ; aucun blessé ni dégât n'a été signalé."
+  ],
+  "b": [
+   "Environ 100 mm de pluie sont attendus dans le centre du pays en trois jours.",
+   "Ne vous engagez pas sur les routes inondées ni dans les parkings souterrains.",
+   "Fermetures de routes au 110, urgences au 100."
+  ],
+  "pl": "Centre du pays",
+  "src": "Полиция предупреждает о наводнениях на ближайшие три дня: до 100 мм дождя в центре страны"
+ },
+ "il-62": {
+  "t": "Le lait infantile Nutrilon augmentera de 9 % en janvier",
+  "p": [
+   "Teva, qui distribue les laits Nutrilon sur le marché israélien, a annoncé que les prix des aliments pour bébés de cette marque augmenteront de 9 % début 2027.",
+   "Teva explique cette hausse par l'augmentation des prix d'achat et affirme ne répercuter qu'une partie des coûts supplémentaires sur les consommateurs.",
+   "La hausse ne concernera pas les laits spéciaux : Nutrilon AR pour les nourrissons sujets aux régurgitations et Nutrilon Pepti pour les enfants allergiques aux protéines de lait de vache.",
+   "D'autres prix augmentent aussi en Israël au 1er janvier : l'électricité (de 2,17 %), le bus et le contrôle technique des voitures."
+  ],
+  "b": [
+   "Hausse de 9 % à partir de janvier 2027.",
+   "Selon Teva, la cause est la hausse des prix d'achat.",
+   "Nutrilon AR et Pepti ne seront pas plus chers."
+  ],
+  "pl": "Israël",
+  "src": "Детская смесь Nutrilon с января подорожает на 9%"
+ },
+ "il-63": {
+  "t": "L'espagnol MatHolding rachète Netafim : l'inventeur de l'irrigation goutte-à-goutte valorisé à 1,2 milliard de dollars",
+  "p": [
+   "La société familiale espagnole MatHolding a signé avec le mexicain Orbia un accord contraignant pour l'acquisition d'une participation majoritaire dans Netafim. L'opération valorise l'entreprise israélienne à 1,2 milliard de dollars, rapporte Globes.",
+   "MatHolding obtiendra 70 % des actions, tandis que le kibboutz Hatzerim, où Netafim a été fondée en 1965, portera sa part de 20 % à 30 %. La transaction devrait être finalisée d'ici la mi-2027, après le feu vert des régulateurs.",
+   "Orbia avait acquis 80 % de Netafim en 2018 sur la base d'une valorisation d'environ 1,9 milliard de dollars : le prix actuel est donc inférieur d'environ un tiers. L'entreprise se porte pourtant bien : en 2025, son chiffre d'affaires a progressé de 5,5 %, à 1,1 milliard de dollars, puis encore de 7,3 % sur les neuf premiers mois de 2026.",
+   "Netafim est présente dans plus de 100 pays et compte 21 usines et environ 4500 salariés. Basé à Barcelone, MatHolding possède déjà en Israël les fabricants de vannes Dorot et A.R.I."
+  ],
+  "b": [
+   "MatHolding prend 70 %, le kibboutz Hatzerim 30 %.",
+   "La valorisation est inférieure d'un tiers à celle du rachat par Orbia en 2018.",
+   "La transaction doit être finalisée d'ici la mi-2027."
+  ],
+  "pl": "Kibboutz Hatzerim",
+  "src": "Испанская MatHolding покупает Netafim: изобретателя капельного орошения оценили в 1,2 млрд долларов"
+ },
+ "il-64": {
+  "t": "Un appartement à Talbiyeh vendu 17,35 millions de shekels à un acheteur résidant à l'étranger",
+  "p": [
+   "Dans le quartier de Talbiyeh, à Jérusalem, un appartement de 198 m² situé au cinquième étage du nouveau projet Talbiya Residences, rue Mordechaï-Zvi-Mane, a été vendu 17,35 millions de shekels, rapporte Globes. L'acheteur est un résident étranger.",
+   "Sans les deux balcons (24 m²), cela représente environ 88 000 shekels le mètre carré. Il y a quelques semaines, dans le même immeuble, un appartement d'environ 210 m² au deuxième étage est parti pour 16,8 millions, et un penthouse de 512 m² avec vue sur la Vieille Ville est proposé à 50 millions.",
+   "Talbiyeh est l'un des quartiers les plus chers de la ville : les immeubles n'y dépassent pas 3–4 étages, et un tiers des transactions à proximité de cet immeuble a dépassé 10 millions de shekels. Les appartements anciens se vendent 50 000–60 000 shekels le mètre carré, ceux des projets neufs à partir de 90 000.",
+   "Selon le promoteur, la plupart des acheteurs du projet sont des Juifs religieux venus des États-Unis. Les experts estiment qu'une vue sur la Vieille Ville ajoute 20–25 % au prix."
+  ],
+  "b": [
+   "198 m² pour 17,35 millions de shekels.",
+   "Environ 88 000 shekels le mètre carré hors balcons.",
+   "Un penthouse du même immeuble est proposé à 50 millions."
+  ],
+  "pl": "Talbiyeh, Jérusalem",
+  "src": "Квартира в Тальбие ушла за 17,35 млн шекелей: покупатель живёт за границей"
+ },
+ "il-65": {
+  "t": "Deux tiers des voitures neuves en novembre étaient chinoises, les marques japonaises enregistrent leur plus forte baisse en dix ans",
+  "p": [
+   "En novembre, les voitures chinoises ont représenté environ 67 % de l'ensemble des véhicules neufs livrés aux acheteurs en Israël, le quatrième mois consécutif au-dessus de 60 %. De janvier à novembre, environ 142 000 ont été vendues, soit 45,9 % de plus qu'un an plus tôt et davantage que sur l'ensemble des années 2020–2024, rapporte Globes.",
+   "Sur la même période, les ventes de voitures japonaises ont chuté de 21 %, la plus forte baisse depuis une décennie. Toyota et Lexus ont vendu 33 593 voitures (−8,1 %), le groupe Hyundai 49 348 (−10,1 %).",
+   "Chery est devenu le premier groupe automobile du pays avec 66 133 véhicules et une part d'environ 22 %, porté par ses marques Jaecoo et Omoda. Les marques chinoises représentent 73 % des voitures électriques, mais c'est Tesla qui arrive en tête des ventes.",
+   "Des systèmes avancés de conduite autonome en ville pourraient arriver en Israël en 2027 : Tesla teste déjà le FSD sur les routes avec l'autorisation du ministère des Transports, et XPeng promet de commencer à vendre son système au premier trimestre."
+  ],
+  "b": [
+   "Les voitures chinoises ont représenté 67 % des ventes en novembre.",
+   "Les marques japonaises reculent de 21 % sur 11 mois.",
+   "Chery est le premier groupe automobile, avec environ 22 % du marché."
+  ],
+  "pl": "Israël",
+  "src": "Две трети новых машин в ноябре — китайские, японские марки упали сильнее всего за десять лет"
  }
 }
