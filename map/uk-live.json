@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:41:15.889Z",
+ "updated": "2026-12-06T08:32:56.452Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -107,16 +107,16 @@
     "reason": "Hammersmith and City Line: Minor delays due to train cancellations."
    },
    {
-    "id": "northern",
-    "name": "Northern",
-    "bg": "#000000",
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
     "fg": "#fff",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "пожарная тревога",
-    "text": "Небольшие задержки, пожарная тревога",
-    "reason": "Northern Line: Minor delays due to an earlier fire alert at Tooting Broadway."
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -169,17 +169,6 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
-    ]
-   },
-   {
     "badge": "A219",
     "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы",
@@ -188,6 +177,17 @@
     "ll": [
      -0.214323,
      51.465613
+    ]
+   },
+   {
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.058788,
+     51.554479
     ]
    }
   ]
