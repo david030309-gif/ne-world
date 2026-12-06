@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:45:54.477Z",
+ "updated": "2026-12-06T14:28:46.371Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -90,9 +90,9 @@
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Central Line: Minor delays due to train cancellations."
    }
   ]
  },
@@ -104,11 +104,22 @@
     "badge": "A102",
     "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
     "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
+    "severity": "Serious",
+    "rank": 6,
     "ll": [
      -0.004133,
      51.506783
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    },
    {
@@ -153,17 +164,6 @@
     "ll": [
      -0.15332,
      51.504823
-    ]
-   },
-   {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
     ]
    }
   ]
