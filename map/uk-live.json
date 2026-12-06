@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:16:33.639Z",
+ "updated": "2026-12-06T01:29:12.424Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 6,
+  "total": 1,
   "items": [
-   {
-    "id": "waterloo-city",
-    "name": "Waterloo & City",
-    "bg": "#95CDBA",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 4,
-    "status": "Закрыта (плановые работы)",
-    "cause": "погода",
-    "text": "Закрыта (плановые работы), погода",
-    "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-   },
    {
     "id": "windrush",
     "name": "Windrush",
@@ -33,67 +21,19 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
-   },
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Central Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "District Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Metropolitan Line: Minor delays between Moor Park and Amersham/Chesham due to train cancellations. After the 23:48 departure from Amersham, the next southbound train will be at 00:29. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "northern",
-    "name": "Northern",
-    "bg": "#000000",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "пожарная тревога",
-    "text": "Небольшие задержки, пожарная тревога",
-    "reason": "Northern Line: Minor delays due to an earlier fire alert at Kennington."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 7,
   "items": [
    {
     "badge": "A102",
     "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
     "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
+    "severity": "Moderate",
+    "rank": 4,
     "ll": [
      -0.004133,
      51.506783
@@ -122,17 +62,6 @@
     ]
    },
    {
-    "badge": "A40",
-    "title": "Westway (Westminster)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.174278,
-     51.520091
-    ]
-   },
-   {
     "badge": "A4202",
     "title": "Park Lane (Westminster)",
     "text": "Мероприятие",
@@ -152,6 +81,17 @@
     "ll": [
      0.058788,
      51.554479
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    }
   ]
