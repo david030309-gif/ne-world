@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:05:13.409Z",
+ "updated": "2026-12-06T11:50:08.496Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 9,
+  "total": 10,
   "items": [
    {
     "id": "waterloo-city",
@@ -107,6 +107,18 @@
     "reason": "Circle Line: Minor delays due to train cancellations."
    },
    {
+    "id": "elizabeth",
+    "name": "Elizabeth",
+    "bg": "#6950A1",
+    "fg": "#fff",
+    "mode": "elizabeth-line",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Minor delays between Paddington and Heathrow Terminals/ Reading due to an earlier operational incident at Hayes & Harlington. GOOD SERVICE on the rest of the line."
+   },
+   {
     "id": "metropolitan",
     "name": "Metropolitan",
     "bg": "#9B0056",
@@ -122,8 +134,19 @@
  },
  "roads": {
   "ok": true,
-  "total": 9,
+  "total": 8,
   "items": [
+   {
+    "badge": "A501",
+    "title": "Marylebone Road (Westminster)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     -0.157028,
+     51.522226
+    ]
+   },
    {
     "badge": "A102",
     "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
@@ -133,17 +156,6 @@
     "ll": [
      -0.004133,
      51.506783
-    ]
-   },
-   {
-    "badge": "A501",
-    "title": "Marylebone Road (Westminster)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.157028,
-     51.522226
     ]
    },
    {
