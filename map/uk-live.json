@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:32:19.666Z",
+ "updated": "2026-12-06T06:24:37.217Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,20 @@
  },
  "lines": {
   "ok": true,
-  "total": 7,
+  "total": 8,
   "items": [
+   {
+    "id": "northern",
+    "name": "Northern",
+    "bg": "#000000",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Northern Line: No service between Kennington and Morden, southbound only and MINOR DELAYS on the rest of the line while we deal with a track fire at Tooting Broadway. Tickets are being accepted on London Buses. Also, Tooting Broadway station is closed."
+   },
    {
     "id": "waterloo-city",
     "name": "Waterloo & City",
@@ -98,7 +110,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 5,
+  "total": 6,
   "items": [
    {
     "badge": "A102",
@@ -109,6 +121,17 @@
     "ll": [
      -0.004133,
      51.506783
+    ]
+   },
+   {
+    "badge": "A501",
+    "title": "Marylebone Road (Westminster)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.157028,
+     51.522226
     ]
    },
    {
