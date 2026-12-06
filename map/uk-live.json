@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:32:51.807Z",
+ "updated": "2026-12-06T03:29:54.102Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -26,7 +26,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 6,
+  "total": 5,
   "items": [
    {
     "badge": "A102",
@@ -59,17 +59,6 @@
     "ll": [
      -0.033,
      51.475891
-    ]
-   },
-   {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.15332,
-     51.504823
     ]
    },
    {
