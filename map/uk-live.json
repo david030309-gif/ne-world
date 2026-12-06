@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:45:38.795Z",
+ "updated": "2026-12-06T22:29:21.557Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -20,7 +20,7 @@
     "status": "Не ходит на части линии",
     "cause": "проблема с путями",
     "text": "Не ходит на части линии, проблема с путями",
-    "reason": "Central Line: For the rest of the day, no service between White City and Woodford / Newbury Park and SEVERE DELAYS on the rest of the line while emergency services deal with a casualty on the track. Tickets will be accepted on London Buses, Elizabeth line, Chiltern Railways and Greater Anglia services."
+    "reason": "Central Line: For the rest of the day, no service between White City and Woodford / Hainault via Newbury Park while emergency services deal with a casualty on the track. SEVERE DELAYS between White City and Ealing Broadway / West Ruislip and between Woodford and Epping / Hainault via Grange Hill. Tickets are being accepted on London Buses. Please use other routes where possible."
    },
    {
     "id": "waterloo-city",
@@ -98,19 +98,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 7,
+  "total": 8,
   "items": [
-   {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.15332,
-     51.504823
-    ]
-   },
    {
     "badge": "A102",
     "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
@@ -145,6 +134,28 @@
     ]
    },
    {
+    "badge": "A406",
+    "title": "Southend Road (Waltham Forest)",
+    "text": "Авария",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.029896,
+     51.608374
+    ]
+   },
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.15332,
+     51.504823
+    ]
+   },
+   {
     "badge": "A118",
     "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
@@ -153,17 +164,6 @@
     "ll": [
      0.058788,
      51.554479
-    ]
-   },
-   {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
     ]
    }
   ]
