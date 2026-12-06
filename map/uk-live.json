@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:17:34.834Z",
+ "updated": "2026-12-06T16:09:59.027Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 7,
+  "total": 8,
   "items": [
    {
     "id": "waterloo-city",
@@ -93,12 +93,24 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "victoria",
+    "name": "Victoria",
+    "bg": "#0098D4",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Victoria Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 9,
+  "total": 8,
   "items": [
    {
     "badge": "A102",
@@ -170,10 +182,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "severe": 0,
   "warnings": 0,
-  "alerts": 3,
+  "alerts": 2,
   "items": [
    {
     "level": 3,
@@ -195,17 +207,6 @@
     "ll": [
      -1.5665,
      51.73606
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "West Cornwall Rivers",
-    "county": "Cornwall",
-    "river": "River Hayle, Perrancoombe Stream, Bolingey Stream, Portreath Stream, Newlyn Coombe River",
-    "ll": [
-     -5.40613,
-     50.15847
     ]
    }
   ]
