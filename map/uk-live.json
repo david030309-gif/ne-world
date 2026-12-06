@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:28:46.371Z",
+ "updated": "2026-12-06T15:17:34.834Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -98,7 +98,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 9,
   "items": [
    {
     "badge": "A102",
@@ -112,6 +112,17 @@
     ]
    },
    {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.15332,
+     51.504823
+    ]
+   },
+   {
     "badge": "A219",
     "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы",
@@ -120,17 +131,6 @@
     "ll": [
      -0.214323,
      51.465613
-    ]
-   },
-   {
-    "badge": "A501",
-    "title": "Marylebone Road (Westminster)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.157028,
-     51.522226
     ]
    },
    {
@@ -156,14 +156,14 @@
     ]
    },
    {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.15332,
-     51.504823
+     0.058788,
+     51.554479
     ]
    }
   ]
