@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:16:27.292Z",
+ "updated": "2026-12-06T23:58:22.601Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -98,7 +98,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 7,
   "items": [
    {
     "badge": "A102",
@@ -134,17 +134,6 @@
     ]
    },
    {
-    "badge": "A406",
-    "title": "Southend Road (Waltham Forest)",
-    "text": "Авария",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.029896,
-     51.608374
-    ]
-   },
-   {
     "badge": "A4202",
     "title": "Park Lane (Westminster)",
     "text": "Мероприятие",
@@ -153,6 +142,17 @@
     "ll": [
      -0.15332,
      51.504823
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    },
    {
