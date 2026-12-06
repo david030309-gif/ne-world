@@ -1065,7 +1065,7 @@ void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r
  vec2 du=vec2((lonw-DB.x)/(DB.z-DB.x),(DB.y-lat)/(DB.y-DB.w));
  if(DO>0.&&du.x>0.&&du.x<1.&&du.y>0.&&du.y<1.){float e=DO*smoothstep(0.,.04,min(min(du.x,1.-du.x),min(du.y,1.-du.y)));
   vec3 dd=texture2D(DD,du).rgb,dn=texture2D(DN,du).rgb;float bl=dot(dn,vec3(.3,.59,.11));
-  d=mix(d,dd,e);nl=mix(nl,vec3(.195+.16*pow(clamp((bl-.1)/.55,0.,1.),.9)),e);}
+  float wat=smoothstep(0.,.05,dd.b-max(dd.r,dd.g))*(1.-smoothstep(.1,.2,dot(dd,vec3(.3,.59,.11))));d=mix(d,mix(dd,d,wat),e);nl=mix(nl,vec3(.195+.16*pow(clamp((bl-.1)/.55,0.,1.),.9)),e);}
  float s=dot(n,S),day=smoothstep(-.10,.10,s);
  float g=dot(d,vec3(.3,.59,.11));d=mix(vec3(g),d,.88)*(.42+.72*clamp(s+.15,0.,1.));
  float l=dot(nl,vec3(.3,.59,.11));float li=pow(clamp((l-.195)/.16,0.,1.),.8);
