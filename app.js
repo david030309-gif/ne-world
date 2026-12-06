@@ -1037,7 +1037,7 @@ function glassBg(){const f=$('#fbg'),r=R[region];if(!f||!r||!r.coord)return;
 function makeGlobe(){
  const veil=$('#veil'),cv=$('#globe'),ctx=cv.getContext('2d'),tip=$('#tip'),slotEl=$('#gslot'),pk=$('#picker');
  let landM=null,soonM=null,active=[],W=0,H=0,dpr=1,countries=null,borders=null,hover=null,running=false,auto=true,t0=0,uz=1,raf=0,flying=false,fly0=null,nextF=[],spin=null,hl=null,dirty=true,lastSlot='';
- let cx=0,cy=0,R=100,labelA=1,C={},wasMv=false,sunT=0,beatT=0;const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ let cx=0,cy=0,R=100,labelA=1,C={},wasMv=false,sunT=0,beatT=0,detT=0;const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const proj=d3.geoOrthographic().clipAngle(90),path=d3.geoPath(proj,ctx);
  const sphere={type:'Sphere'},grat=d3.geoGraticule().step([20,20])();
  // Real Earth (WebGL, since 04.12.2026): NASA Blue Marble on the day side, city lights (Black Marble) on the night side,
@@ -1051,7 +1051,7 @@ function makeGlobe(){
   const pr=gl.createProgram();
   gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}'));
   gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,`#extension GL_OES_standard_derivatives:enable
-precision highp float;uniform sampler2D D,N;uniform vec2 C,V;uniform float R,dpr,lam,phi;uniform vec3 S;
+precision highp float;uniform sampler2D D,N,DD,DN;uniform vec2 C,V;uniform float R,dpr,lam,phi,DO;uniform vec3 S;uniform vec4 DB;
 void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r2=x*x+y*y;if(r2>1.)discard;
  float z=sqrt(1.-r2),cp=cos(phi),sp=sin(phi);
  float xw=z*cp+y*sp,zw=y*cp-z*sp,yw=x;           /* inverse of d3's rotate([lam,phi,0]) + orthographic */
@@ -1060,6 +1060,12 @@ void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r
  float ua=fract(lon/6.2831853+.5),ub=fract(lon/6.2831853)-.5;float u=fwidth(ua)<=fwidth(ub)+1e-6?ua:ub;   /* no seam at 180° */
  vec2 uv=vec2(u,.5-lat/3.1415927);
  vec3 d=texture2D(D,uv).rgb,nl=texture2D(N,uv).rgb;
+ /* close up: NASA GIBS tiles of the place on screen (500 m), faded in over the 4k picture */
+ float lonw=lon-6.2831853*floor((lon+3.1415927)/6.2831853);
+ vec2 du=vec2((lonw-DB.x)/(DB.z-DB.x),(DB.y-lat)/(DB.y-DB.w));
+ if(DO>0.&&du.x>0.&&du.x<1.&&du.y>0.&&du.y<1.){float e=DO*smoothstep(0.,.04,min(min(du.x,1.-du.x),min(du.y,1.-du.y)));
+  vec3 dd=texture2D(DD,du).rgb,dn=texture2D(DN,du).rgb;float bl=dot(dn,vec3(.3,.59,.11));
+  d=mix(d,dd,e);nl=mix(nl,vec3(.195+.16*pow(clamp((bl-.1)/.55,0.,1.),.9)),e);}
  float s=dot(n,S),day=smoothstep(-.10,.10,s);
  float g=dot(d,vec3(.3,.59,.11));d=mix(vec3(g),d,.88)*(.42+.72*clamp(s+.15,0.,1.));
  float l=dot(nl,vec3(.3,.59,.11));float li=pow(clamp((l-.195)/.16,0.,1.),.8);
@@ -1072,9 +1078,9 @@ void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r
   gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))throw gl.getProgramInfoLog(pr);gl.useProgram(pr);
   gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
   const ap=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(ap);gl.vertexAttribPointer(ap,2,gl.FLOAT,false,0,0);
-  const U={};['D','N','C','V','R','dpr','lam','phi','S'].forEach(k=>U[k]=gl.getUniformLocation(pr,k));
-  gl.uniform1i(U.D,0);gl.uniform1i(U.N,1);
-  const tex=[gl.createTexture(),gl.createTexture()],got=[0,0];
+  const U={};['D','N','DD','DN','DB','DO','C','V','R','dpr','lam','phi','S'].forEach(k=>U[k]=gl.getUniformLocation(pr,k));
+  gl.uniform1i(U.D,0);gl.uniform1i(U.N,1);gl.uniform1i(U.DD,2);gl.uniform1i(U.DN,3);gl.uniform1f(U.DO,0);
+  const tex=[gl.createTexture(),gl.createTexture(),gl.createTexture(),gl.createTexture()],got=[0,0];
   const load=(i,src)=>new Promise((ok,no)=>{const im=new Image();im.decoding='async';im.onload=()=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,tex[i]);
     gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);
     gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
@@ -1087,11 +1093,38 @@ void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r
   // the point under the Sun right now (low-precision solar formulas, a fraction of a degree off)
   const sunNow=SUNV;
   let S=sunNow();
-  return {get ready(){return got[0]&&got[1]},sun(){S=sunNow()},
+  /* sharp close-ups (06.12.2026, David: «when you zoom in it is blurry»): when the globe rests zoomed in, the visible area is
+     cut from NASA GIBS (BlueMarble_NextGeneration by day, VIIRS_Black_Marble by night; public, CORS, 512 px tiles, 288°/2^level
+     per tile, levels up to 7 ≈ 500 m), stitched into one 2048 px picture and blended in over the 4k Earth. */
+  const GB='https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/',DET={key:'',on:0,to:0,b:[0,0,0,0],job:0};
+  const cvD=document.createElement('canvas'),cvN=document.createElement('canvas');cvD.width=cvD.height=cvN.width=cvN.height=2048;
+  const tile=u=>new Promise((ok,no)=>{const im=new Image();im.crossOrigin='anonymous';im.decoding='async';im.onload=()=>ok(im);im.onerror=no;im.src=u});
+  const up=(i,cv)=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,tex[i]);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,cv);gl.generateMipmap(gl.TEXTURE_2D);
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE)};
+  function detail(){
+   if(!(got[0]&&got[1])||uz<1.6||!navigator.onLine){DET.to=0;return}
+   const lo=[],la=[];let dayV=0,nightV=0;const r0=Math.PI/180;for(let i=0;i<=10;i++)for(let j=0;j<=10;j++){const x=W*i/10,y=H*j/10;if(Math.hypot(x-cx,y-cy)>=R*.995)continue;const p=proj.invert([x,y]);if(p){lo.push(p[0]);la.push(p[1]);
+    const s=Math.cos(p[1]*r0)*Math.cos(p[0]*r0)*S[0]+Math.cos(p[1]*r0)*Math.sin(p[0]*r0)*S[1]+Math.sin(p[1]*r0)*S[2];if(s>-.12)dayV=1;if(s<.12)nightV=1}}
+   if(lo.length<4){DET.to=0;return}
+   let a=Math.min(...lo),b=Math.max(...lo);const c=Math.min(...la),d=Math.max(...la);if(b-a>180){DET.to=0;return}   // across the date line: skip
+   const need=(b-a)/(Math.min(W,2*R)*dpr);let L=Math.max(3,Math.min(7,Math.ceil(Math.log2(288/(512*need)))));
+   let td,x0,x1,y0,y1;for(;;){td=288/2**L;x0=Math.floor((a+180)/td);x1=Math.floor((b+180)/td);y0=Math.max(0,Math.floor((90-d)/td));y1=Math.floor((90-c)/td);if((x1-x0+1)*(y1-y0+1)<=24||L<=3)break;L--}
+   const key=[L,x0,x1,y0,y1,dayV,nightV].join();if(key===DET.key){DET.to=1;return}
+   const job=++DET.job,nx=x1-x0+1,ny=y1-y0+1,cw=2048/nx,ch=2048/ny,xD=cvD.getContext('2d'),xN=cvN.getContext('2d'),jobs=[];
+   // only the side of the planet that is on screen: by day the night tiles are not needed, and the other way round
+   xD.fillStyle='#08101e';xD.fillRect(0,0,2048,2048);xN.fillStyle='#000';xN.fillRect(0,0,2048,2048);
+   for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){const X=(x-x0)*cw,Y=(y-y0)*ch;
+    if(dayV)jobs.push(tile(`${GB}BlueMarble_NextGeneration/default/2004-08-01/500m/${L}/${y}/${x}.jpeg`).then(im=>xD.drawImage(im,X,Y,cw,ch)));
+    if(nightV)jobs.push(tile(`${GB}VIIRS_Black_Marble/default/2016-01-01/500m/${L}/${y}/${x}.png`).then(im=>xN.drawImage(im,X,Y,cw,ch)))}
+   Promise.all(jobs).then(()=>{if(job!==DET.job)return;up(2,cvD);up(3,cvN);DET.key=key;
+     const r=Math.PI/180;DET.b=[(-180+x0*td)*r,(90-y0*td)*r,(-180+(x1+1)*td)*r,(90-(y1+1)*td)*r];DET.on=0;DET.to=1;dirty=true}).catch(e=>console.warn('globe detail',e&&e.type||e))}
+  return {get ready(){return got[0]&&got[1]},sun(){S=sunNow()},detail,
+   fade(){const t=DET.to;if(DET.on===t)return false;DET.on=t>DET.on?Math.min(t,DET.on+.08):Math.max(t,DET.on-.15);return true},
    size(){c.width=W*dpr;c.height=H*dpr},
    draw(){gl.viewport(0,0,c.width,c.height);gl.disable(gl.SCISSOR_TEST);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
     gl.uniform2f(U.C,cx,cy);gl.uniform2f(U.V,W,H);gl.uniform1f(U.R,R);gl.uniform1f(U.dpr,dpr);
-    gl.uniform1f(U.lam,rot[0]*Math.PI/180);gl.uniform1f(U.phi,rot[1]*Math.PI/180);gl.uniform3f(U.S,S[0],S[1],S[2]);
+    gl.uniform1f(U.lam,rot[0]*Math.PI/180);gl.uniform1f(U.phi,rot[1]*Math.PI/180);gl.uniform3f(U.S,S[0],S[1],S[2]);gl.uniform4f(U.DB,DET.b[0],DET.b[1],DET.b[2],DET.b[3]);gl.uniform1f(U.DO,DET.on);
     // only the globe's own square is drawn
     const x0=Math.max(0,(cx-R-2)*dpr|0),y0=Math.max(0,((H-cy-R-2)*dpr)|0),w=Math.ceil((2*R+4)*dpr),h=w;
     gl.enable(gl.SCISSOR_TEST);gl.scissor(x0,y0,Math.min(w,c.width-x0),Math.min(h,c.height-y0));
@@ -1171,7 +1204,8 @@ void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r
   if(uzT!=null){uz+=(uzT-uz)*0.22;dirty=true;if(Math.abs(uzT-uz)<0.01){uz=uzT;uzT=null}}
   const [sx,sy,sr]=slot(),key=sx+','+sy+','+sr+','+uz;if(key!==lastSlot){lastSlot=key;dirty=true}
   cx=sx;cy=sy;R=sr*uz;labelA=1;
-  const mv=!!(down||pinch||tpin||spin||uzT!=null||auto);if(wasMv&&!mv)dirty=true;wasMv=mv;   // one sharp redraw once the globe stops
+  const mv=!!(down||pinch||tpin||spin||uzT!=null||auto);if(wasMv&&!mv){dirty=true;detT=t}wasMv=mv;   // one sharp redraw once the globe stops
+  if(EG){if(mv)detT=0;else if(detT&&t-detT>250){detT=0;EG.detail()}if(EG.fade())dirty=true}   // sharp NASA tiles for the close-up
   if(dirty){dirty=false;draw()}
   raf=requestAnimationFrame(loop);
  }
@@ -1222,7 +1256,7 @@ void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r
   if(flying||tpin)return;
   if(e.pointerType==='touch'&&down&&!tps.size)tps.set(e.pointerId,[e.clientX,e.clientY]);
   if(tps.has(e.pointerId))tps.set(e.pointerId,[e.clientX,e.clientY]);
-  if(pinch&&tps.size>=2){const [mx,my,d]=mid(),k=75/R;uz=Math.max(1,Math.min(6,pinch.uz0*d/pinch.d));
+  if(pinch&&tps.size>=2){const [mx,my,d]=mid(),k=75/R;uz=Math.max(1,Math.min(10,pinch.uz0*d/pinch.d));
    rot=[pinch.r0[0]+(mx-pinch.mx)*k,Math.max(-80,Math.min(80,pinch.r0[1]-(my-pinch.my)*k)),0];dirty=true;return}
   if(down){const dx=e.clientX-down[0],dy=e.clientY-down[1];if(Math.abs(dx)+Math.abs(dy)>4){moved=true;hideSoon()}
    const k=75/R;rot=[down[2]+dx*k,Math.max(-80,Math.min(80,down[3]-dy*k)),0];dirty=true;tip.style.opacity=0;return}
@@ -1246,7 +1280,7 @@ void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r
   if(e.touches.length>=2){e.preventDefault();const [mx,my,d]=tmid(e.touches);tpin={d,uz0:uz,mx,my,r0:rot.slice()};
    down=null;pinch=null;tps.clear();moved=true;auto=false;uzT=null;tip.style.opacity=0;hideSoon()}},{passive:false});
  T_.addEventListener('touchmove',e=>{if(!tpin){if(down&&e.cancelable)e.preventDefault();return}e.preventDefault();if(e.touches.length<2)return;
-  const [mx,my,d]=tmid(e.touches),k=75/R;uz=Math.max(1,Math.min(6,tpin.uz0*d/tpin.d));
+  const [mx,my,d]=tmid(e.touches),k=75/R;uz=Math.max(1,Math.min(10,tpin.uz0*d/tpin.d));
   rot=[tpin.r0[0]+(mx-tpin.mx)*k,Math.max(-80,Math.min(80,tpin.r0[1]-(my-tpin.my)*k)),0];dirty=true},{passive:false});
  const tend=e=>{if(!tpin)return;if(e.touches.length<2){tpin=null;tps.clear();
   if(e.touches.length===1){const t=e.touches[0];down=[t.clientX,t.clientY,rot[0],rot[1]];moved=true}else{down=null;T_.classList.remove('drag')}}};
@@ -1254,7 +1288,7 @@ void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r
  ['gesturestart','gesturechange','gestureend'].forEach(t=>T_.addEventListener(t,e=>e.preventDefault(),{passive:false}));
  T_.addEventListener('pointerleave',e=>{if(e.pointerType!=='mouse')return;hover=null;dirty=true;tip.style.opacity=0;syncList()});
  // the mouse wheel scrolls the page; zoom only with Ctrl/⌘ + wheel (or pinch, or the +/− buttons)
- T_.addEventListener('wheel',e=>{if(flying||!(e.ctrlKey||e.metaKey)||!inSphere(e))return;e.preventDefault();auto=false;uz=Math.max(1,Math.min(6,uz*(e.deltaY<0?1.08:.93)));dirty=true},{passive:false});
+ T_.addEventListener('wheel',e=>{if(flying||!(e.ctrlKey||e.metaKey)||!inSphere(e))return;e.preventDefault();auto=false;uz=Math.max(1,Math.min(10,uz*(e.deltaY<0?1.08:.93)));dirty=true;detT=performance.now()},{passive:false});
  addEventListener('resize',()=>{if(running)size()});
  colors();
  fetch('world-110m.json').then(r=>r.json()).then(w=>{
@@ -1275,7 +1309,7 @@ void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r
         stop(){running=false;cancelAnimationFrame(raf);flying=false;fly0=null},
         repaint(){colors()},
         wake(){auto=true;t0=0;dirty=true},   // a short turn of the globe, used when the welcome screen hands over
-        zoom(d){auto=false;uzT=Math.max(1,Math.min(6,(uzT||uz)*(d>0?1.4:1/1.4)))},
+        zoom(d){auto=false;uzT=Math.max(1,Math.min(10,(uzT||uz)*(d>0?1.4:1/1.4)))},
         hl(k){hl=k;dirty=true;syncList()},
         peek(k){const n=NEXT[k];if(!n||!countries)return;auto=false;uzT=n.zoom||2.5;hideSoon();hover=null;hl=k;tip.style.opacity=0;syncList();
           spin={t0:performance.now(),d:matchMedia('(prefers-reduced-motion: reduce)').matches?1:800,ir:d3.interpolate(rot.slice(),[-n.coord[0],-n.coord[1],0]),done(){openSoon(n)}}},
