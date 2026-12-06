@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:24:37.217Z",
+ "updated": "2026-12-06T07:41:15.889Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 8,
+  "total": 9,
   "items": [
-   {
-    "id": "northern",
-    "name": "Northern",
-    "bg": "#000000",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "проблема с путями",
-    "text": "Не ходит на части линии, проблема с путями",
-    "reason": "Northern Line: No service between Kennington and Morden, southbound only and MINOR DELAYS on the rest of the line while we deal with a track fire at Tooting Broadway. Tickets are being accepted on London Buses. Also, Tooting Broadway station is closed."
-   },
    {
     "id": "waterloo-city",
     "name": "Waterloo & City",
@@ -105,6 +93,30 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate."
+   },
+   {
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Hammersmith and City Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "northern",
+    "name": "Northern",
+    "bg": "#000000",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "пожарная тревога",
+    "text": "Небольшие задержки, пожарная тревога",
+    "reason": "Northern Line: Minor delays due to an earlier fire alert at Tooting Broadway."
    }
   ]
  },
