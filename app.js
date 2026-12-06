@@ -1065,7 +1065,7 @@ void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r
  vec2 du=vec2((lonw-DB.x)/(DB.z-DB.x),(DB.y-lat)/(DB.y-DB.w));
  if(DO>0.&&du.x>0.&&du.x<1.&&du.y>0.&&du.y<1.){float e=DO*smoothstep(0.,.04,min(min(du.x,1.-du.x),min(du.y,1.-du.y)));
   vec3 dd=texture2D(DD,du).rgb,dn=texture2D(DN,du).rgb;float bl=dot(dn,vec3(.3,.59,.11));
-  float wat=smoothstep(0.,.05,dd.b-max(dd.r,dd.g))*(1.-smoothstep(.1,.2,dot(dd,vec3(.3,.59,.11))));d=mix(d,mix(dd,d,wat),e);nl=mix(nl,vec3(.195+.16*pow(clamp((bl-.1)/.55,0.,1.),.9)),e);}
+  d=mix(d,dd,e);nl=mix(nl,vec3(.195+.16*pow(clamp((bl-.1)/.55,0.,1.),.9)),e);}
  float s=dot(n,S),day=smoothstep(-.10,.10,s);
  float g=dot(d,vec3(.3,.59,.11));d=mix(vec3(g),d,.88)*(.42+.72*clamp(s+.15,0.,1.));
  float l=dot(nl,vec3(.3,.59,.11));float li=pow(clamp((l-.195)/.16,0.,1.),.8);
@@ -1094,7 +1094,7 @@ void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r
   const sunNow=SUNV;
   let S=sunNow();
   /* sharp close-ups (06.12.2026, David: «when you zoom in it is blurry»): when the globe rests zoomed in, the visible area is
-     cut from NASA GIBS (BlueMarble_NextGeneration by day, VIIRS_Black_Marble by night; public, CORS, 512 px tiles, 288°/2^level
+     cut from NASA GIBS (BlueMarble_ShadedRelief_Bathymetry by day: blue sea, relief, VIIRS_Black_Marble by night; public, CORS, 512 px tiles, 288°/2^level
      per tile, levels up to 7 ≈ 500 m), stitched into one 2048 px picture and blended in over the 4k Earth. */
   const GB='https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/',DET={key:'',on:0,to:0,b:[0,0,0,0],job:0};
   const cvD=document.createElement('canvas'),cvN=document.createElement('canvas');cvD.width=cvD.height=cvN.width=cvN.height=2048;
@@ -1115,7 +1115,7 @@ void main(){vec2 q=gl_FragCoord.xy/dpr;float x=(q.x-C.x)/R,y=(C.y-(V.y-q.y))/R,r
    // only the side of the planet that is on screen: by day the night tiles are not needed, and the other way round
    xD.fillStyle='#08101e';xD.fillRect(0,0,2048,2048);xN.fillStyle='#000';xN.fillRect(0,0,2048,2048);
    for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){const X=(x-x0)*cw,Y=(y-y0)*ch;
-    if(dayV)jobs.push(tile(`${GB}BlueMarble_NextGeneration/default/2004-08-01/500m/${L}/${y}/${x}.jpeg`).then(im=>xD.drawImage(im,X,Y,cw,ch)));
+    if(dayV)jobs.push(tile(`${GB}BlueMarble_ShadedRelief_Bathymetry/default/2004-08-01/500m/${L}/${y}/${x}.jpeg`).then(im=>xD.drawImage(im,X,Y,cw,ch)));
     if(nightV)jobs.push(tile(`${GB}VIIRS_Black_Marble/default/2016-01-01/500m/${L}/${y}/${x}.png`).then(im=>xN.drawImage(im,X,Y,cw,ch)))}
    Promise.all(jobs).then(()=>{if(job!==DET.job)return;up(2,cvD);up(3,cvN);DET.key=key;
      const r=Math.PI/180;DET.b=[(-180+x0*td)*r,(90-y0*td)*r,(-180+(x1+1)*td)*r,(90-(y1+1)*td)*r];DET.on=0;DET.to=1;dirty=true}).catch(e=>console.warn('globe detail',e&&e.type||e))}
