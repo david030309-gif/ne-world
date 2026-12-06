@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:34:41.480Z",
+ "updated": "2026-12-06T18:18:55.808Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -20,7 +20,7 @@
     "status": "Не ходит на части линии",
     "cause": "проблема с путями",
     "text": "Не ходит на части линии, проблема с путями",
-    "reason": "Central Line: No service between Woodford/Newbury Park and Leytonstone while we remove an obstruction from the track at Leytonstone. MINOR DELAYS on the rest of the line due to train cancellations."
+    "reason": "Central Line: No service between White City and Leytonstone and SEVERE DELAYS on the rest of the line while emergency services deal with a casualty on the track. Tickets will be accepted on London Buses, Elizabeth line, Chiltern Railways and Greater Anglia services."
    },
    {
     "id": "waterloo-city",
@@ -113,17 +113,6 @@
   "total": 8,
   "items": [
    {
-    "badge": "A102",
-    "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.004133,
-     51.506783
-    ]
-   },
-   {
     "badge": "A4202",
     "title": "Park Lane (Westminster)",
     "text": "Мероприятие",
@@ -132,6 +121,17 @@
     "ll": [
      -0.15332,
      51.504823
+    ]
+   },
+   {
+    "badge": "A102",
+    "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.004133,
+     51.506783
     ]
    },
    {
