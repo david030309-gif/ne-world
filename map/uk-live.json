@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:32:56.452Z",
+ "updated": "2026-12-06T09:25:00.053Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 9,
+  "total": 8,
   "items": [
    {
     "id": "waterloo-city",
@@ -45,18 +45,6 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "DISTRICT LINE: Sunday 6 December, no service between Turnham Green and Richmond. There will also be no MILDMAY LINE service between Willesden Junction and Richmond. Replacement bus service R operates between Willesden Junction and Richmond via Acton Central (The Vale), South Acton (Acton Lane), Turnham Green Station, Chiswick Park (Chiswick High Road), Gunnersbury and Kew Gardens (Royal Botanic Gardens)."
-   },
-   {
-    "id": "elizabeth",
-    "name": "Elizabeth",
-    "bg": "#6950A1",
-    "fg": "#fff",
-    "mode": "elizabeth-line",
-    "severity": 5,
-    "status": "Частично закрыта",
-    "cause": "погода",
-    "text": "Частично закрыта, погода",
-    "reason": "ELIZABETH LINE: Sunday 6 December, until 0900, no service between West Drayton and Slough. Replacement bus service W1 operates between Hayes & Harlington and Slough via West Drayton and Langley (not serving Iver)."
    },
    {
     "id": "lioness",
@@ -122,7 +110,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 6,
+  "total": 7,
   "items": [
    {
     "badge": "A102",
@@ -169,6 +157,17 @@
     ]
    },
    {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.15332,
+     51.504823
+    ]
+   },
+   {
     "badge": "A219",
     "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы",
@@ -178,26 +177,15 @@
      -0.214323,
      51.465613
     ]
-   },
-   {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
-    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 6,
+  "total": 5,
   "severe": 0,
   "warnings": 0,
-  "alerts": 6,
+  "alerts": 5,
   "items": [
    {
     "level": 3,
@@ -241,17 +229,6 @@
     "ll": [
      -1.5665,
      51.73606
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
-    "county": "Cumberland",
-    "river": "Derwent, Stonethwaite Beck",
-    "ll": [
-     -3.1482,
-     54.55941
     ]
    },
    {
