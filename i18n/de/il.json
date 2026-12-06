@@ -853,5 +853,53 @@
   ],
   "pl": "Knesset",
   "src": "Последний день мандата: Айзенкот собирается объявить о правительстве, харедим ещё не ответили"
+ },
+ "il-60": {
+  "t": "Sechs Abgeordnete Bennetts wechseln zu Eisenkots Jaschar, die Partei zieht mit dem Likud gleich",
+  "p": [
+   "Sechs Abgeordnete der früheren Bejachad gaben am Samstagabend bekannt, dass sie sich Jaschar anschliessen. Sie trennten sich von Bennett, nachdem dieser erklärt hatte, er sei gegen eine Minderheitsregierung mit Unterstützung der Vereinigten Liste. Bennett bleibt der einzige Abgeordnete seiner Fraktion, Lapid hat in Jesch Atid wieder fünf Mandate.",
+   "Laut Ynet behält Karine Turner das Verkehrsressort, Liran Avisar-Ben-Horin könnte Israels erste Finanzministerin werden und Eitan Ginzburg Gesundheitsminister. Die Fusion muss der Geschäftsordnungsausschuss der Knesset genehmigen, eine Abstimmung im Plenum ist nicht nötig.",
+   "Eisenkot will Präsident Herzog nicht um eine Verlängerung seines Mandats bitten. Die Rabbiner von Degel HaTorah haben noch nicht geantwortet, gestritten wird über die Regeln für den Militärdienst. Ob die Ultraorthodoxen in die Regierung eintreten, ist noch offen."
+  ],
+  "b": [
+   "Jaschar hat nun 27 Mandate, der Likud ebenfalls 27.",
+   "Karine Turner bleibt laut Ynet Verkehrsministerin.",
+   "Eitan Ginzburg soll Gesundheitsminister werden.",
+   "Eisenkots Mandat läuft um Mitternacht ab, eine Antwort von Degel HaTorah steht noch aus."
+  ],
+  "src": "Шестеро депутатов Беннета слились с «Яшар» Айзенкота, партия сравнялась с «Ликудом»"
+ },
+ "il-59": {
+  "t": "In Jerusalem fährt die Stadtbahnlinie L4 bis nach Gilo",
+  "pl": "Jerusalem, Gilo und Jaffa-Strasse",
+  "p": [
+   "Laut Times of Israel eröffnet die Stadt am Freitag einen neuen Abschnitt des Stadtbahnnetzes. Die neue Linie L4 verbindet das südwestliche Quartier Gilo mit dem Zentralen Busbahnhof, der Innenstadt, dem Regierungsviertel und dem Campus der Hebräischen Universität in Givat Ram.",
+   "Die Strecke beginnt an der Station HaTurim an der Jaffa-Strasse. Die Linie hat 22 Stationen, davon 12 neue. Den Abschnitt zwischen Gonenim und HaTurim teilt sie mit der Linie L3, dort werden die Züge deshalb häufiger fahren.",
+   "Jerusalems Bürgermeister Mosche Lion bezeichnete die Eröffnung in einer Mitteilung als Revolution für die Lebensqualität der Bewohner. Die Linie L3 ist seit einigen Monaten in Betrieb, die Blaue Linie soll bis 2030 fertig sein.",
+   "Baukosten und Tarife werden im Artikel nicht genannt. Am Mittwochmorgen standen die bestehenden Linien wegen einer Kommunikationsstörung beim Rathaus fünf Stunden still."
+  ],
+  "b": [
+   "Die Linie führt von der Station HaTurim an der Jaffa-Strasse bis ins Quartier Gilo.",
+   "Die Strecke ist 10 Kilometer lang und hat 22 Stationen, davon 12 neue.",
+   "Zehn Stationen zwischen Gonenim und HaTurim teilt sie mit der Linie L3, dort fahren die Züge häufiger.",
+   "Die Blaue Linie soll bis 2030 fertiggestellt sein."
+  ],
+  "src": "В Иерусалиме открылась линия лёгкого метро L4 до района Гило"
+ },
+ "il-58": {
+  "t": "F5 kauft das israelische Cyber-Unternehmen Zenity für 900 Millionen Dollar",
+  "p": [
+   "F5 kauft das israelische Unternehmen Zenity für 900 Millionen Dollar. Laut Globes werden 750 Millionen in bar und 150 Millionen in F5-Aktien bezahlt.",
+   "Zenity wurde vor fünf Jahren gegründet und befasst sich mit der Sicherheit von KI-Agenten in Organisationen. Im August nahm es Geld bei einer Bewertung von rund 500 Millionen Dollar auf, die Bewertung hat sich also in vier Monaten fast verdoppelt.",
+   "Die Gründer Ben Kliger und Michael Bargury besitzen je 10 Prozent des Unternehmens und erhalten je rund 100 Millionen Dollar in bar sowie Aktien. Rund 15 Prozent hält der Fonds Vertex. Laut PitchBook hat das Unternehmen insgesamt 185 Millionen Dollar aufgenommen.",
+   "Wann die Transaktion abgeschlossen wird, nennt der Artikel nicht."
+  ],
+  "b": [
+   "750 Millionen Dollar in bar und 150 Millionen in F5-Aktien.",
+   "Die Gründer von Zenity halten je 10 Prozent der Anteile.",
+   "Das Unternehmen beschäftigt 260 Mitarbeitende.",
+   "Im August lag die Bewertung bei 500 Millionen Dollar."
+  ],
+  "src": "F5 покупает израильскую кибер-компанию Zenity за 900 млн долларов"
  }
 }

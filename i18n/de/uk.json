@@ -507,21 +507,6 @@
   ],
   "src": "В тоннеле Thameslink в центре Лондона обрушился бетон, поезда стоят"
  },
- "uk-182": {
-  "t": "In Schottland beziehen 11 verurteilte Polizisten weiterhin Lohn",
-  "p": [
-   "Das räumte die Chefin von Police Scotland, Jo Farrell, in einem Brief an den Justizausschuss des schottischen Parlaments ein, berichtet die BBC. Acht der elf wurden wegen Gewalt gegen Frauen und Mädchen verurteilt.",
-   "Weitere 80 Polizisten sind derzeit vom Dienst suspendiert, ihr Unterhalt kostet 4,5 Mio. Pfund pro Jahr. Laut Farrell sind langsame Disziplinarverfahren und lange Gerichtsprozesse schuld. Selbst bei unwiderlegbaren Beweisen kann ein solcher Beamter nach geltenden Regeln nicht rasch entlassen werden.",
-   "In diesem Jahr stellten sich in Schottland bereits mehrere Polizisten als Vergewaltiger heraus, und im Oktober wurde bekannt, dass 45 aktive Beamte wegen Vorwürfen der Gewalt gegen Frauen suspendiert sind.",
-   "<b>Farrell nannte die Lage inakzeptabel und fordert neue Regeln. Der Ausschuss berät diese Woche über eine beschleunigte Entlassung verurteilter Polizisten.</b>"
-  ],
-  "b": [
-   "Das räumte die Chefin von Police Scotland, Jo Farrell, in einem Brief an den Justizausschuss…",
-   "Acht der elf wurden wegen Gewalt gegen Frauen und Mädchen verurteilt",
-   "Weitere 80 Polizisten sind derzeit vom Dienst suspendiert, ihr Unterhalt kostet 4,5…"
-  ],
-  "src": "В Шотландии 11 полицейских, осуждённых за преступления, до сих пор получают зарплату"
- },
  "uk-220": {
   "t": "Grossbritannien will Weiterverkauf von Tickets mit Aufschlag verbieten",
   "p": [
@@ -595,5 +580,15 @@
    "Vorerst ist das eine Vereinbarung und kein geöffnetes Visum: Bewerben kann man sich noch nicht."
   ],
   "src": "Визы для молодых европейцев в Британию будут разыгрывать по жребию"
+ },
+ "uk-230": {
+  "t": "Moskau bestellt den britischen Botschafter wegen eines «Protokolls» eines Gesprächs zwischen Burnham und Macron ein",
+  "p": [
+   "Am 4. Dezember bestellte das russische Aussenministerium den britischen Botschafter Nigel Casey ein, ebenso den Botschafter Frankreichs. Der Kreml behauptet, eine Aufnahme eines Gesprächs zwischen Premierminister Andy Burnham und Präsident… zu besitzen"
+  ],
+  "b": [
+   "Der Kreml behauptet, eine Aufnahme eines Gesprächs zwischen Premierminister Andy Burnham und Präsident… zu besitzen"
+  ],
+  "src": "Москва вызвала посла Британии из-за «стенограммы» разговора Бёрнема и Макрона"
  }
 }

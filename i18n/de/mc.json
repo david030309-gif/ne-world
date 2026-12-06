@@ -247,23 +247,6 @@
   "pl": "Allianz Riviera",
   "src": "«Ницца» примет «Ланс» на «Альянц Ривьере» 12 декабря"
  },
- "mc-22": {
-  "t": "Monaco hat die Weihnachtsbeleuchtung eingeschaltet, am 4. Dezember öffnet im Hafen die Eisbahn",
-  "p": [
-   "Am Freitag, 27. November, hat Monaco die Festbeleuchtung eingeschaltet. Die Zeremonie leitete Bürgermeister Georges Marsan. Im ganzen Fürstentum leuchten fast hundert Bäume und mehr als 20 Kilometer Lichterketten, berichtet Monaco Life.",
-   "Neue Installationen empfangen alle, die aus Richtung Cap-d'Ail und Jardin Exotique ankommen. In den Strassen, auch in der Rue Caroline, wurden riesige Postkarten als Fotomotive aufgestellt. Im Parc Princesse Antoinette steht nun ein leuchtendes Züglein zur Erinnerung an die Kindereisenbahn, die dort einst fuhr. Der Park ist täglich bis 18:00 Uhr geöffnet.",
-   "Am Freitag, 4. Dezember, öffnet im Port Hercule das Weihnachtsdorf «Verzauberter Wald» mit Essen und Unterhaltung für Familien. Am Abend nach der Eröffnung nimmt die Eisbahn den Betrieb auf.",
-   "Beleuchtung und Weihnachtsdorf bleiben bis 3. Januar, die Eisbahn bis 7. März. Der Eintritt kostet 8 € inklusive Schlittschuhmiete, Kinder unter fünf Jahren laufen gratis."
-  ],
-  "b": [
-   "Beleuchtung und Weihnachtsdorf bis 3. Januar",
-   "Eisbahn im Port Hercule: 4. Dezember – 7. März",
-   "Eisbahn 8 € mit Schlittschuhen, unter 5 Jahren gratis"
-  ],
-  "w": "4. Dezember – 7. März",
-  "pl": "Eisbahn im Port Hercule",
-  "src": "Монако зажгло рождественские огни, а 4 декабря в порту откроется каток"
- },
  "mc-57": {
   "t": "Betrüger schreiben Einwohnern von Monaco im Namen der Polizei: Absenderadresse prüfen",
   "p": [
@@ -916,5 +899,21 @@
   ],
   "pl": "Rathaus von Nizza",
   "src": "Мэр Ниццы Эрик Чотти против Nice-Matin: иск о клевете и урезанная реклама"
+ },
+ "mc-111": {
+  "t": "Tsunami-Übung in Nizza: Ein Teil der Bewohner erhielt keinen FR-Alert",
+  "pl": "Nizza",
+  "p": [
+   "Die Präfektur der Alpes-Maritimes hielt am 30. November an der Küste von Nizza und Cannes eine Tsunami-Alarmübung ab. Die Sirenen heulten 1 Minute 41 Sekunden lang, Handys in der Übungszone erhielten eine FR-Alert-Push-Nachricht mit dem Hinweis, dass nichts zu tun sei.",
+   "Wie France 3 berichtet, erhielt ein Teil der Bewohner nichts. Eine von ihnen, eine Nanny aus dem Quartier Magnan in Nizza, wohnt am Rand der Zone und hörte die Sirene bei geschlossenen Fenstern nicht. Laut Präfektur gibt es zwei mögliche Gründe: Die Person war ausserhalb des gewählten Gebiets oder ausserhalb des 15-minütigen Sendefensters.",
+   "Die Präfektur erinnert daran, dass die FR-Alert-Zone von der tatsächlichen Gefahr abhängt und an eine Adresse oder einen Radius gebunden sein kann. Bei einem Erdbeben etwa würde sie anhand der Daten von Observatorien festgelegt. Bei einem echten Alarm sollte man die Nummern 17, 15, 18 und 112 nicht blockieren und keine Gerüchte verbreiten."
+  ],
+  "b": [
+   "Die Übung fand am 30. November von 14 bis 16 Uhr statt, die Sirenen heulten 1 Minute 41 Sekunden.",
+   "Die FR-Alert-Nachricht wurde auf Französisch und Englisch verschickt, die Menschen mussten nichts tun.",
+   "Laut Präfektur waren die Betroffenen ausserhalb der Übungszone oder des 15-minütigen Sendefensters.",
+   "Die Alarmzone folgt nicht den Gemeindegrenzen und hängt von der Gefahr ab."
+  ],
+  "src": "Учения по цунами в Ницце, часть жителей не получила FR-Alert"
  }
 }

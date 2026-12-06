@@ -247,23 +247,6 @@
   "pl": "Allianz Riviera",
   "src": "«Ницца» примет «Ланс» на «Альянц Ривьере» 12 декабря"
  },
- "mc-22": {
-  "t": "Monaco a allumé ses illuminations de Noël, une patinoire ouvre au port le 4 décembre",
-  "p": [
-   "Vendredi 27 novembre, Monaco a allumé ses illuminations de fêtes. La cérémonie a été menée par le maire Georges Marsan. Près d'une centaine d'arbres et plus de 20 kilomètres de guirlandes brillent dans toute la Principauté, rapporte Monaco Life.",
-   "De nouvelles installations accueillent ceux qui arrivent par Cap-d'Ail et le Jardin Exotique. Dans les rues, notamment rue Caroline, des cartes postales géantes ont été installées pour les photos. Au parc Princesse Antoinette, un petit train lumineux rend hommage au train pour enfants qui y circulait autrefois. Le parc est ouvert tous les jours jusqu'à 18h00.",
-   "Vendredi 4 décembre, le village de Noël «La Forêt enchantée» ouvre au port Hercule, avec de quoi manger et des animations pour les familles. La patinoire ouvrira le soir après l'inauguration.",
-   "Les illuminations et le village dureront jusqu'au 3 janvier, la patinoire jusqu'au 7 mars. L'accès à la glace coûte 8 € location de patins comprise, les enfants de moins de cinq ans patinent gratuitement."
-  ],
-  "b": [
-   "Illuminations et village jusqu'au 3 janvier",
-   "Patinoire du port Hercule : 4 décembre – 7 mars",
-   "Patinoire 8 € avec patins, gratuit pour les moins de 5 ans"
-  ],
-  "w": "4 décembre – 7 mars",
-  "pl": "Patinoire du port Hercule",
-  "src": "Монако зажгло рождественские огни, а 4 декабря в порту откроется каток"
- },
  "mc-57": {
   "t": "Des escrocs écrivent aux habitants de Monaco au nom de la police : vérifiez l'adresse de l'expéditeur",
   "p": [
@@ -916,5 +899,21 @@
   ],
   "pl": "Mairie de Nice",
   "src": "Мэр Ниццы Эрик Чотти против Nice-Matin: иск о клевете и урезанная реклама"
+ },
+ "mc-111": {
+  "t": "Exercice tsunami à Nice : une partie des habitants n'a pas reçu FR-Alert",
+  "pl": "Nice",
+  "p": [
+   "Le 30 novembre, la préfecture des Alpes-Maritimes a organisé un exercice d'alerte au tsunami sur le littoral de Nice et de Cannes. Les sirènes ont retenti pendant 1 minute 41 secondes, et les téléphones situés dans la zone de l'exercice ont reçu une notification FR-Alert précisant qu'aucune action n'était requise.",
+   "Selon France 3, une partie des habitants n'a rien reçu. L'une d'elles, nounou dans le quartier de Magnan à Nice, habite en bordure de la zone et n'a pas entendu la sirène, fenêtres fermées. Selon la préfecture, deux raisons sont possibles : la personne se trouvait hors du périmètre retenu ou hors de la fenêtre de diffusion de 15 minutes.",
+   "La préfecture rappelle que la zone FR-Alert dépend de la menace réelle et peut être définie par une adresse ou un rayon. Pour un séisme, par exemple, elle serait déterminée à partir des données des observatoires. En cas de véritable alerte, il ne faut pas encombrer le 17, le 15, le 18 et le 112, ni propager de rumeurs."
+  ],
+  "b": [
+   "L'exercice a eu lieu le 30 novembre de 14 h à 16 h, les sirènes ont retenti 1 minute 41 secondes.",
+   "Le message FR-Alert a été envoyé en français et en anglais, aucune action n'était demandée.",
+   "Selon la préfecture, les personnes concernées étaient hors de la zone de l'exercice ou de la fenêtre de 15 minutes.",
+   "La zone d'alerte ne suit pas les limites des communes et dépend de la menace."
+  ],
+  "src": "Учения по цунами в Ницце, часть жителей не получила FR-Alert"
  }
 }

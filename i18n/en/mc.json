@@ -247,23 +247,6 @@
   "pl": "Allianz Riviera",
   "src": "«Ницца» примет «Ланс» на «Альянц Ривьере» 12 декабря"
  },
- "mc-22": {
-  "t": "Monaco switches on its Christmas lights, and an ice rink opens at the port on 4 December",
-  "p": [
-   "On Friday, 27 November, Monaco switched on its festive lights. The ceremony was led by Mayor Georges Marsan. Almost a hundred trees and more than 20 kilometres of garlands are lit up across the Principality, Monaco Life reports.",
-   "New installations greet those arriving from Cap-d'Ail and the Jardin Exotique. Giant postcards for photos have been set up in the streets, including on Rue Caroline. In the Parc Princesse Antoinette, an illuminated little train has appeared in memory of the children's train that once ran there. The park is open every day until 18:00.",
-   "On Friday, 4 December, the Christmas village «Enchanted Forest» opens at Port Hercule, with food and entertainment for families. The ice rink will open in the evening after the opening.",
-   "The lights and the village will stay until 3 January, the ice rink until 7 March. Admission to the ice costs €8 including skate hire, and children under five skate for free."
-  ],
-  "b": [
-   "Lights and village until 3 January",
-   "Ice rink at Port Hercule: 4 December – 7 March",
-   "Ice rink €8 with skates, free for under-5s"
-  ],
-  "w": "4 December – 7 March",
-  "pl": "Ice rink at Port Hercule",
-  "src": "Монако зажгло рождественские огни, а 4 декабря в порту откроется каток"
- },
  "mc-57": {
   "t": "Scammers posing as police are emailing Monaco residents: check the sender's address",
   "p": [
@@ -916,5 +899,21 @@
   ],
   "pl": "Nice town hall",
   "src": "Мэр Ниццы Эрик Чотти против Nice-Matin: иск о клевете и урезанная реклама"
+ },
+ "mc-111": {
+  "t": "Tsunami drill in Nice: some residents did not get the FR-Alert",
+  "pl": "Nice",
+  "p": [
+   "On 30 November the Alpes-Maritimes prefecture held a tsunami alert exercise on the coast of Nice and Cannes. Sirens sounded for 1 minute 41 seconds, and phones in the exercise zone received an FR-Alert push message noting that no action was required.",
+   "According to France 3, some residents received nothing. One of them, a nanny from the Magnan district of Nice, lives at the edge of the zone and did not hear the siren with her windows closed. According to the prefecture, there are two possible reasons: the person was outside the selected area or outside the 15-minute broadcast window.",
+   "The prefecture points out that the FR-Alert zone depends on the actual threat and can be tied to an address or a radius. For an earthquake, for example, it would be set using data from observatories. In a real alert, people should not tie up the 17, 15, 18 and 112 lines or spread rumours."
+  ],
+  "b": [
+   "The drill took place on 30 November from 2 to 4 pm, with sirens sounding for 1 minute 41 seconds.",
+   "The FR-Alert message was sent in French and English, and people did not need to do anything.",
+   "According to the prefecture, those affected were outside the exercise zone or the 15-minute broadcast window.",
+   "The alert zone does not follow municipal boundaries and depends on the threat."
+  ],
+  "src": "Учения по цунами в Ницце, часть жителей не получила FR-Alert"
  }
 }

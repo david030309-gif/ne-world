@@ -507,21 +507,6 @@
   ],
   "src": "В тоннеле Thameslink в центре Лондона обрушился бетон, поезда стоят"
  },
- "uk-182": {
-  "t": "En Écosse, 11 policiers condamnés pour des délits touchent toujours leur salaire",
-  "p": [
-   "La cheffe de Police Scotland, Jo Farrell, l'a reconnu dans une lettre à la commission de la justice du Parlement écossais, rapporte la BBC. Huit des onze ont été condamnés pour des violences envers des femmes et des filles.",
-   "80 autres policiers sont actuellement suspendus, ce qui coûte 4,5 millions de livres par an. Selon Farrell, la faute en revient à la lenteur des procédures disciplinaires et des procès. Même avec des preuves irréfutables, un tel agent ne peut pas être licencié rapidement selon les règles actuelles.",
-   "Cette année, plusieurs policiers écossais se sont déjà révélés être des violeurs, et en octobre on a appris que 45 agents en service étaient suspendus pour des accusations de violences envers des femmes.",
-   "<b>Farrell a qualifié la situation d'inacceptable et demande une révision des règles. La commission examinera cette semaine le licenciement accéléré des policiers condamnés.</b>"
-  ],
-  "b": [
-   "La cheffe de Police Scotland, Jo Farrell, l'a reconnu dans une lettre à la commission de la justice…",
-   "Huit des onze ont été condamnés pour des violences envers des femmes et des filles",
-   "80 autres policiers sont actuellement suspendus, ce qui coûte 4,5…"
-  ],
-  "src": "В Шотландии 11 полицейских, осуждённых за преступления, до сих пор получают зарплату"
- },
  "uk-220": {
   "t": "Le Royaume-Uni veut interdire la revente de billets avec majoration",
   "p": [
@@ -595,5 +580,15 @@
    "Pour l'instant, il s'agit d'un accord et non d'un visa ouvert : impossible de postuler dès maintenant."
   ],
   "src": "Визы для молодых европейцев в Британию будут разыгрывать по жребию"
+ },
+ "uk-230": {
+  "t": "Moscou convoque l'ambassadeur britannique à cause de la « transcription » d'un échange entre Burnham et Macron",
+  "p": [
+   "Le 4 décembre, le ministère russe des Affaires étrangères a convoqué l'ambassadeur britannique Nigel Casey, ainsi que l'ambassadeur de France. Le Kremlin affirme détenir l'enregistrement d'une conversation entre le Premier ministre Andy Burnham et le président…"
+  ],
+  "b": [
+   "Le Kremlin affirme détenir l'enregistrement d'une conversation entre le Premier ministre Andy Burnham et le président…"
+  ],
+  "src": "Москва вызвала посла Британии из-за «стенограммы» разговора Бёрнема и Макрона"
  }
 }

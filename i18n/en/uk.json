@@ -507,21 +507,6 @@
   ],
   "src": "В тоннеле Thameslink в центре Лондона обрушился бетон, поезда стоят"
  },
- "uk-182": {
-  "t": "In Scotland, 11 police officers convicted of crimes are still being paid",
-  "p": [
-   "Police Scotland's chief constable Jo Farrell admitted this in a letter to the Scottish Parliament's justice committee, the BBC reports. Eight of the eleven were convicted of violence against women and girls.",
-   "Another 80 officers are currently suspended, at a cost of £4.5m a year. According to Farrell, slow disciplinary procedures and lengthy court cases are to blame. Even with irrefutable evidence, such an officer cannot be dismissed quickly under the current rules.",
-   "Several police officers in Scotland have already turned out to be rapists this year, and in October it emerged that 45 serving officers had been suspended over allegations of violence against women.",
-   "<b>Farrell called the situation unacceptable and is asking for the rules to be updated. The committee will discuss fast-track dismissal of convicted officers this week.</b>"
-  ],
-  "b": [
-   "Police Scotland's chief constable Jo Farrell admitted this in a letter to the justice committee…",
-   "Eight of the eleven were convicted of violence against women and girls",
-   "Another 80 officers are currently suspended, at a cost of £4.5…"
-  ],
-  "src": "В Шотландии 11 полицейских, осуждённых за преступления, до сих пор получают зарплату"
- },
  "uk-220": {
   "t": "Britain moves to ban ticket resale at a mark-up",
   "p": [
@@ -595,5 +580,15 @@
    "For now this is an agreement, not an open visa: you cannot apply yet."
   ],
   "src": "Визы для молодых европейцев в Британию будут разыгрывать по жребию"
+ },
+ "uk-230": {
+  "t": "Moscow summons the British ambassador over a 'transcript' of a Burnham–Macron conversation",
+  "p": [
+   "On 4 December the Russian Foreign Ministry summoned British Ambassador Nigel Casey, and the French ambassador as well. The Kremlin claims to have a recording of a conversation between Prime Minister Andy Burnham and President…"
+  ],
+  "b": [
+   "The Kremlin claims to have a recording of a conversation between Prime Minister Andy Burnham and President…"
+  ],
+  "src": "Москва вызвала посла Британии из-за «стенограммы» разговора Бёрнема и Макрона"
  }
 }

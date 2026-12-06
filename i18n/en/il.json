@@ -853,5 +853,53 @@
   ],
   "pl": "Knesset",
   "src": "Последний день мандата: Айзенкот собирается объявить о правительстве, харедим ещё не ответили"
+ },
+ "il-60": {
+  "t": "Six of Bennett's MKs merge with Eisenkot's Yashar, putting the party level with Likud",
+  "p": [
+   "Six MKs from the former Beyachad announced on Saturday evening that they are joining Yashar. They broke with Bennett after he said he opposed a minority government backed by the Joint List. Bennett remains the only MK in his faction, and Lapid is back to five seats in Yesh Atid.",
+   "According to Ynet, Karine Turner will keep the transport portfolio, Liran Avisar-Ben-Horin could become Israel's first woman finance minister, and Eitan Ginzburg health minister. The merger must be approved by the Knesset House Committee; no plenary vote is needed.",
+   "Eisenkot does not want to ask President Herzog to extend his mandate. The Degel HaTorah rabbis have not yet given an answer; the dispute centres on the framework for military conscription. Whether the Haredim will join the government is still unknown."
+  ],
+  "b": [
+   "Yashar now has 27 seats, and so does Likud.",
+   "According to Ynet, Karine Turner remains transport minister.",
+   "Eitan Ginzburg is set to become health minister.",
+   "Eisenkot's mandate expires at midnight, and Degel HaTorah has not answered yet."
+  ],
+  "src": "Шестеро депутатов Беннета слились с «Яшар» Айзенкота, партия сравнялась с «Ликудом»"
+ },
+ "il-59": {
+  "t": "Jerusalem opens light rail line L4 to Gilo",
+  "pl": "Jerusalem, Gilo and Jaffa Road",
+  "p": [
+   "According to the Times of Israel, the city is opening a new section of the light rail network on Friday. The new L4 line links the south-western neighbourhood of Gilo with the Central Bus Station, the city centre, the government complex and the Hebrew University campus at Givat Ram.",
+   "The route runs from HaTurim station on Jaffa Road. The line has 22 stations, 12 of them new. It shares the section between Gonenim and HaTurim with the L3 line, so trains there will run more often.",
+   "Jerusalem Mayor Moshe Lion said in a statement that the launch was a revolution in residents' quality of life. The L3 line started running a few months ago, and the Blue Line is due to be completed by 2030.",
+   "The article does not give the construction cost or the fares. On Wednesday morning the existing lines were halted for five hours because of a communications failure near City Hall."
+  ],
+  "b": [
+   "The line runs from HaTurim station on Jaffa Road to the Gilo neighbourhood.",
+   "The route is 10 kilometres long, with 22 stations in total, 12 of them new.",
+   "The ten stations between Gonenim and HaTurim are shared with the L3 line, where trains will run more often.",
+   "The Blue Line is promised to be completed by 2030."
+  ],
+  "src": "В Иерусалиме открылась линия лёгкого метро L4 до района Гило"
+ },
+ "il-58": {
+  "t": "F5 buys Israeli cyber company Zenity for $900 million",
+  "p": [
+   "F5 is buying Israel's Zenity for $900 million. According to Globes, $750 million will be paid in cash and $150 million in F5 shares.",
+   "Zenity was founded five years ago and works on the security of AI agents in organisations. In August it raised money at a valuation of around $500 million, which means its valuation almost doubled in four months.",
+   "Founders Ben Kliger and Michael Bargury each own 10 percent of the company and will receive about $100 million each in cash plus shares. The Vertex fund holds about 15 percent. According to PitchBook, the company has raised $185 million in total.",
+   "The article does not say when the deal will close."
+  ],
+  "b": [
+   "$750 million in cash and $150 million in F5 shares.",
+   "Zenity's founders each hold a 10 percent stake.",
+   "The company employs 260 people.",
+   "Its valuation in August was $500 million."
+  ],
+  "src": "F5 покупает израильскую кибер-компанию Zenity за 900 млн долларов"
  }
 }
