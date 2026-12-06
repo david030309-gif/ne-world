@@ -214,22 +214,6 @@
   "pl": "Jardin Albert I",
   "src": "В Ницце открылась рождественская деревня — до 3 января"
  },
- "mc-32": {
-  "t": "Autobesitzer in Monaco: Die Fahrzeugzulassung muss bis 31. Dezember erneuert werden",
-  "p": [
-   "Wer ein Auto mit monegassischen Kontrollschildern besitzt, muss jetzt die Zulassung für 2027 erneuern. Die Erneuerung ist seit dem 1. September möglich, die Frist läuft am 31. Dezember ab, erinnert die Regierung von Monaco auf gouv.mc.",
-   "Eine Vignette fürs Kontrollschild wird nicht mehr ausgegeben. Nach der Zahlung schickt der Service des Titres de Circulation eine Bescheinigung auf Sicherheitspapier. Sie muss im Auto mitgeführt und bei Verkehrskontrollen der Polizei vorgezeigt werden.",
-   "Auch Elektroautos werden jedes Jahr erneuert, allerdings gratis. Von den 55 452 im Fürstentum zugelassenen Autos sind 5729 vollelektrisch. Ausserdem kann man seit Mitte November ein Wunschkennzeichen aus Buchstaben bestellen: 10 000 € pro Buchstabe und weitere 2500 € pro Jahr, schreibt Connexion.",
-   "Am einfachsten geht die Erneuerung online über das persönliche Konto bei MonGuichet. Wer Hilfe braucht: Der Dienst empfängt im Espace Honoré II (Halle B, 6. Stock) Montag bis Freitag von 9:30 bis 17:00 Uhr, E-Mail circulation@gouv.mc."
-  ],
-  "b": [
-   "Frist: 31. Dezember 2026",
-   "Online über MonGuichet, für Elektroautos gratis",
-   "Büro: Espace Honoré II, Mo–Fr 9:30–17:00"
-  ],
-  "pl": "Espace Honoré II",
-  "src": "Автовладельцам Монако: продлить регистрацию машины нужно до 31 декабря"
- },
  "mc-27": {
   "t": "OGC Nizza empfängt Lens am 12. Dezember in der Allianz Riviera",
   "p": [
@@ -246,21 +230,6 @@
   "w": "12. Dezember",
   "pl": "Allianz Riviera",
   "src": "«Ницца» примет «Ланс» на «Альянц Ривьере» 12 декабря"
- },
- "mc-57": {
-  "t": "Betrüger schreiben Einwohnern von Monaco im Namen der Polizei: Absenderadresse prüfen",
-  "p": [
-   "Die Polizei von Monaco (Sûreté Publique) warnte am 30. November vor einer neuen Betrugswelle. Die Betroffenen erhalten E-Mails im Stil der Polizei: Angeblich sei auf ihren Namen eine Adressänderung registriert worden, und sie müssten dringend die angegebene Nummer anrufen. Ziel ist es, an Bankkartennummern und Codes zu gelangen.",
-   "Manche erhalten zuerst einen Anruf von einem «Ermittler» und danach eine E-Mail der «Direction de la Sûreté Publique» von der Adresse dossiers@gov.mc. Das wichtigste Erkennungsmerkmal der Fälschung ist die Domain: Echte Behörden in Monaco verwenden Adressen auf @gouv.mc, die Betrüger dagegen @gov.mc, ohne «u».",
-   "Die Polizei rät, sofort aufzulegen, nichts preiszugeben, keine Links oder Anhänge zu öffnen und verdächtige E-Mails an cyber@gouv.mc weiterzuleiten und dann zu löschen. Monaco ist nicht zum ersten Mal Ziel solcher Angriffe: Im Dezember 2023 gab es innerhalb von zwei Tagen rund 1 500 betrügerische Anrufe an über 600 Nummern."
-  ],
-  "b": [
-   "Echte E-Mails kommen von @gouv.mc, gefälschte von @gov.mc.",
-   "Kartendaten und Codes nie am Telefon nennen.",
-   "Verdächtige E-Mails an cyber@gouv.mc weiterleiten."
-  ],
-  "pl": "Sûreté Publique, Monaco",
-  "src": "Мошенники пишут жителям Монако от имени полиции: проверьте адрес отправителя"
  },
  "mc-56": {
   "t": "Ehemaliger Bürgermeister von Nizza Christian Estrosi und seine Frau kommen vor Gericht",
@@ -306,21 +275,6 @@
   ],
   "pl": "Avenue de l'Annonciade, Monaco",
   "src": "51 квартира для монегасков у башни Одеон: стройку объявили, но сдадут только в 2031-м"
- },
- "mc-60": {
-  "t": "Kanada wirbt um Monacos Wirtschaft: eine Billion Dollar Investitionen in fünf Jahren",
-  "p": [
-   "Am 18. November erklärte die kanadische Botschafterin in Frankreich und Monaco, Nathalie Drouin, im Hotel Novotel Monte-Carlo lokalen Unternehmern, dass Ottawa in den nächsten fünf Jahren Investitionen von 1 Billion kanadischen Dollar anziehen will. Organisiert hatte das Treffen die Handelskammer Monaco zusammen mit der Botschaft.",
-   "Kanada wird als Tor nach Nordamerika mit neuen Steuervorteilen präsentiert. Für Firmen aus Monaco wurden vier passende Nischen genannt: die «blaue» Meereswirtschaft, saubere Technologien, künstliche Intelligenz und Vermögensverwaltung — also genau das, wovon das Fürstentum lebt.",
-   "Anwälte von Dentons, Buchhalter und Banker von Desjardins gaben praktische Tipps: frühzeitig lokale Anwälte und Revisoren engagieren, gleich die passende Gesellschaftsform wählen, die kanadischen Bankvorschriften beachten und nicht am Startkapital sparen. Quebec gilt als bequemster Einstieg für Französischsprachige — das Recht dort ist aber bereits nordamerikanisch."
-  ],
-  "b": [
-   "Kanadas Ziel: 1 Billion CAD Investitionen in 5 Jahren",
-   "Nischen: Meer, Cleantech, KI, Vermögensverwaltung",
-   "Quebec als Tor für Französischsprachige"
-  ],
-  "pl": "Novotel Monte-Carlo, Monaco",
-  "src": "Канада зовёт бизнес из Монако: обещает триллион долларов инвестиций за пять лет"
  },
  "mc-64": {
   "t": "Von Nizza mit dem Bus zum Skifahren für 14 €: Fahrten nach Auron und Isola 2000 ab 5. Dezember",
@@ -915,5 +869,46 @@
    "Die Alarmzone folgt nicht den Gemeindegrenzen und hängt von der Gefahr ab."
   ],
   "src": "Учения по цунами в Ницце, часть жителей не получила FR-Alert"
+ },
+ "mc-114": {
+  "t": "Ferrari vom Benefiz-Telethon kollidiert im Fairmont-Tunnel mit Lieferwagen",
+  "pl": "Fairmont-Tunnel",
+  "p": [
+   "Am Sonntag, 6. Dezember, ist im Tunnel unter dem Hotel Fairmont in Monaco ein Ferrari in einen Lieferwagen geprallt. Einer der Sponsoren hatte das Auto für den Telethon zur Verfügung gestellt: Damit wurden Kinder mitgenommen, um Geld für den Kampf gegen seltene Krankheiten zu sammeln.",
+   "Polizei, Feuerwehr und Rettungsdienst rückten aus. Nach ersten Angaben von News.mc könnte ein Passagier auf dem Rücksitz des Ferrari nach dem Aufprall das Bewusstsein verloren haben, sein Zustand ist jedoch offiziell nicht bestätigt. Ob Kinder im Auto sassen, ist noch unklar, ebenso die Unfallursache.",
+   "Das Portal erinnert daran, dass es auf diesem Tunnelabschnitt, bekannt von der Grand-Prix-Strecke, schon früher zu Unfällen gekommen ist."
+  ],
+  "b": [
+   "Der Unfall ereignete sich am 6. Dezember im Fairmont-Tunnel.",
+   "Ein Sponsor stellte den Ferrari für Kinderfahrten am Telethon zur Verfügung.",
+   "Die Unfallursache und der Zustand des Passagiers sind noch unbekannt."
+  ],
+  "src": "Ferrari с благотворительного Телетона столкнулась с фургоном в туннеле Fairmont"
+ },
+ "mc-113": {
+  "t": "In Monaco lassen sich Ferien und Überstunden ansparen: Nationalrat verabschiedet Gesetz über das «Zeitsparkonto»",
+  "pl": "Nationalrat, Monaco-Ville",
+  "p": [
+   "Der Nationalrat von Monaco hat am 3. Dezember ein Gesetz verabschiedet, das Angestellten in der Privatwirtschaft erlaubt, Zeit auf einem besonderen Konto zurückzulegen. Einzahlen lassen sich Ferientage über 24 Arbeitstage hinaus, nicht bezogene freie Tage, Überstunden und ein Teil der Boni, einschliesslich des 13. Monatslohns.",
+   "Das Angesparte kann später als längerer Urlaub bezogen, in Geld ausbezahlt oder für eine schrittweise Verkürzung der Arbeitszeit vor der Pensionierung genutzt werden. Automatisch gilt nichts: Nötig ist ein Gesamtarbeitsvertrag oder eine betriebliche Vereinbarung, und die Teilnahme ist für Angestellte freiwillig.",
+   "Sozial- und Gesundheitsminister Christophe Robino bezeichnete das Gesetz als Ergebnis des Dialogs zwischen Arbeitgebern und Angestellten. In Frankreich gibt es ein solches Instrument bereits, und die Regierung hofft, dass es Firmen in Monaco hilft, ihr Personal zu halten."
+  ],
+  "b": [
+   "Ansparen lassen sich Ferien über 24 Tage hinaus, freie Tage, Überstunden und Boni.",
+   "Nutzen lässt es sich als langer Urlaub, als Geld oder als kürzere Woche vor der Pensionierung.",
+   "Nötig ist ein Branchen- oder Firmenvertrag, die Teilnahme ist freiwillig."
+  ],
+  "src": "В Монако можно будет копить отпуск и сверхурочные: Национальный совет принял закон о «сберегательном счёте времени»"
+ },
+ "mc-112": {
+  "t": "Monegassische Pensionskasse schickt italienischen Witwen und Ehefrauen von Rentnern Formulare auf Italienisch",
+  "pl": "Caisses Sociales, Monaco",
+  "p": [
+   "Die Sozialkassen von Monaco (Caisses Sociales) ziehen die Lebensbescheinigungen zurück, die kürzlich an Ehepartner von Rentnern im westlichen Ligurien verschickt wurden. Die Formulare waren nur auf Französisch, und viele verstanden nicht, was sie eintragen sollten.",
+   "Das Problem brachte das Grenzgängerbüro der Gewerkschaft CGIL in Ventimiglia zur Sprache, die italienische Presse berichtete am 3. Dezember darüber. Nun schicken die Kassen neue Formulare auf Italienisch.",
+   "Die Bescheinigung ist nötig, damit die Rente oder die Leistung an den Ehepartner weiterhin ausbezahlt wird. In Monaco arbeiten Tausende Einwohner Liguriens, und viele beziehen von hier ihre Rente."
+  ],
+  "b": [],
+  "src": "Пенсионная касса Монако пришлёт итальянским вдовам и жёнам пенсионеров бланки на итальянском"
  }
 }

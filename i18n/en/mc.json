@@ -214,22 +214,6 @@
   "pl": "Jardin Albert I",
   "src": "В Ницце открылась рождественская деревня — до 3 января"
  },
- "mc-32": {
-  "t": "Monaco car owners: vehicle registration must be renewed by 31 December",
-  "p": [
-   "Owners of cars with Monaco number plates need to renew their registration for 2027. Renewal opened on 1 September, and the deadline is 31 December, the Monaco government reminds residents on gouv.mc.",
-   "Number-plate stickers are no longer issued. After payment, the Vehicle Documents Service sends a certificate on secure paper. It must be kept in the car and shown to the police at roadside checks.",
-   "Electric cars must also be renewed every year, but free of charge. Of the 55,452 vehicles registered in the principality, 5,729 are fully electric. Separately, since mid-November it has been possible to order a personalised plate made of letters: €10,000 per letter plus €2,500 a year, Connexion reports.",
-   "The easiest way to renew is online via a MonGuichet personal account. If you need help, the service receives visitors at Espace Honoré II (Hall B, 6th floor) Monday to Friday from 9:30 to 17:00; email circulation@gouv.mc."
-  ],
-  "b": [
-   "Deadline: 31 December 2026",
-   "Online via MonGuichet, free for electric cars",
-   "Office: Espace Honoré II, Mon–Fri 9:30–17:00"
-  ],
-  "pl": "Espace Honoré II",
-  "src": "Автовладельцам Монако: продлить регистрацию машины нужно до 31 декабря"
- },
  "mc-27": {
   "t": "OGC Nice host Lens at the Allianz Riviera on 12 December",
   "p": [
@@ -246,21 +230,6 @@
   "w": "12 December",
   "pl": "Allianz Riviera",
   "src": "«Ницца» примет «Ланс» на «Альянц Ривьере» 12 декабря"
- },
- "mc-57": {
-  "t": "Scammers posing as police are emailing Monaco residents: check the sender's address",
-  "p": [
-   "Monaco's police (Sûreté Publique) warned on 30 November of a new wave of fraud. People are receiving emails styled like official police correspondence, claiming that a change of address has been registered in their name and that they must urgently call the number given. The goal is to obtain bank card numbers and codes.",
-   "Some first get a call from an \"investigator\", followed by an email from the \"Direction de la Sûreté Publique\" sent from dossiers@gov.mc. The key sign of a fake is the domain: genuine Monaco government addresses end in @gouv.mc, while the scammers use @gov.mc, without the \"u\".",
-   "Police advise hanging up immediately, giving out no information, not opening links or attachments, and forwarding suspicious emails to cyber@gouv.mc before deleting them. This is not the first such attack on Monaco: in December 2023 there were around 1,500 fraudulent calls to more than 600 numbers in two days."
-  ],
-  "b": [
-   "Genuine emails come from @gouv.mc, fake ones from @gov.mc.",
-   "Never give card details or codes over the phone.",
-   "Forward suspicious emails to cyber@gouv.mc."
-  ],
-  "pl": "Sûreté Publique, Monaco",
-  "src": "Мошенники пишут жителям Монако от имени полиции: проверьте адрес отправителя"
  },
  "mc-56": {
   "t": "Former Nice mayor Christian Estrosi and his wife to stand trial",
@@ -306,21 +275,6 @@
   ],
   "pl": "Avenue de l'Annonciade, Monaco",
   "src": "51 квартира для монегасков у башни Одеон: стройку объявили, но сдадут только в 2031-м"
- },
- "mc-60": {
-  "t": "Canada woos Monaco business, promising a trillion dollars of investment over five years",
-  "p": [
-   "On 18 November at the Novotel Monte-Carlo, Canada's ambassador to France and Monaco, Nathalie Drouin, told local entrepreneurs that Ottawa aims to attract CAD 1 trillion in investment over the next five years. The meeting was organised by the Monaco Chamber of Commerce together with the embassy.",
-   "Canada is being pitched as a gateway to North America with new tax incentives. Four suitable niches were named for Monaco companies: the ocean's blue economy, clean technology, artificial intelligence and wealth management — exactly what the Principality lives on.",
-   "Lawyers from Dentons, accountants and bankers from Desjardins gave practical advice: hire local lawyers and auditors early, choose the company structure from the outset, take Canadian banking rules into account and don't skimp on start-up capital. Quebec was named the easiest entry point for French speakers — though the law there is already North American."
-  ],
-  "b": [
-   "Canada's goal: CAD 1 trillion of investment in 5 years",
-   "Niches: ocean, clean tech, AI, wealth management",
-   "Quebec as the gateway for French speakers"
-  ],
-  "pl": "Novotel Monte-Carlo, Monaco",
-  "src": "Канада зовёт бизнес из Монако: обещает триллион долларов инвестиций за пять лет"
  },
  "mc-64": {
   "t": "From Nice to the slopes by bus for €14: services to Auron and Isola 2000 from 5 December",
@@ -915,5 +869,46 @@
    "The alert zone does not follow municipal boundaries and depends on the threat."
   ],
   "src": "Учения по цунами в Ницце, часть жителей не получила FR-Alert"
+ },
+ "mc-114": {
+  "t": "Ferrari from charity Telethon collides with van in the Fairmont tunnel",
+  "pl": "Fairmont tunnel",
+  "p": [
+   "On Sunday, 6 December, a Ferrari crashed into a van in the tunnel beneath the Fairmont hotel in Monaco. The car had been lent by one of the sponsors for the Telethon: it was used to give children rides to raise money for the fight against rare diseases.",
+   "Police, firefighters and an ambulance arrived at the scene. According to initial reports from News.mc, a passenger in the back seat of the Ferrari may have lost consciousness after the impact, but his condition has not been officially confirmed. It is not yet known whether there were children in the car, nor what caused the crash.",
+   "The outlet notes that there have been accidents before on this stretch of the tunnel, known from the Grand Prix circuit."
+  ],
+  "b": [
+   "The crash happened on 6 December in the Fairmont tunnel.",
+   "A sponsor provided the Ferrari to give children rides at the Telethon.",
+   "The cause of the collision and the passenger's condition are not yet known."
+  ],
+  "src": "Ferrari с благотворительного Телетона столкнулась с фургоном в туннеле Fairmont"
+ },
+ "mc-113": {
+  "t": "Monaco employees will be able to save up leave and overtime: National Council passes “time savings account” law",
+  "pl": "National Council, Monaco-Ville",
+  "p": [
+   "On 3 December Monaco's National Council passed a law allowing private-sector employees to set time aside in a special account. They can deposit holiday days beyond 24 working days, unused days off, overtime hours and part of their bonuses, including the 13th-month salary.",
+   "The saved time can later be taken as extended leave, paid out in cash, or used to gradually shorten the working day before retirement. Nothing kicks in automatically: a collective agreement or an in-company agreement is required, and participation is voluntary for employees.",
+   "Christophe Robino, Minister of Social Affairs and Health, called the law the result of dialogue between employers and employees. France already has such a mechanism, and the government hopes it will help Monaco firms retain staff."
+  ],
+  "b": [
+   "Employees can save leave beyond 24 days, days off, overtime and bonuses.",
+   "It can be used as extended leave, cash or a shorter week before retirement.",
+   "An industry or company agreement is required, and participation is voluntary."
+  ],
+  "src": "В Монако можно будет копить отпуск и сверхурочные: Национальный совет принял закон о «сберегательном счёте времени»"
+ },
+ "mc-112": {
+  "t": "Monaco pension fund to send Italian widows and pensioners' wives forms in Italian",
+  "pl": "Caisses Sociales, Monaco",
+  "p": [
+   "Monaco's social security funds (Caisses Sociales) are withdrawing the “proof of life” forms recently sent to pensioners' spouses in western Liguria. The forms were in French only, and many did not understand what to fill in.",
+   "The issue was raised by the CGIL trade union's cross-border workers' office in Ventimiglia, and the Italian press reported on it on 3 December. The funds will now send new forms in Italian.",
+   "The confirmation is needed for a pension or a spouse's benefit to keep being paid. Thousands of Ligurian residents work in Monaco, and many receive their pension from here."
+  ],
+  "b": [],
+  "src": "Пенсионная касса Монако пришлёт итальянским вдовам и жёнам пенсионеров бланки на итальянском"
  }
 }

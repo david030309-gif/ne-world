@@ -214,22 +214,6 @@
   "pl": "Jardin Albert-Ier",
   "src": "В Ницце открылась рождественская деревня — до 3 января"
  },
- "mc-32": {
-  "t": "Automobilistes de Monaco : renouvelez l'immatriculation avant le 31 décembre",
-  "p": [
-   "Les propriétaires de voitures immatriculées à Monaco doivent renouveler leur immatriculation pour 2027. Le renouvellement est ouvert depuis le 1er septembre et la date limite est le 31 décembre, rappelle le gouvernement de Monaco sur gouv.mc.",
-   "La vignette à apposer sur la plaque n'est plus délivrée. Après paiement, le Service des Titres de Circulation envoie un certificat sur papier sécurisé. Il doit être conservé dans le véhicule et présenté à la police lors des contrôles routiers.",
-   "Les voitures électriques doivent aussi être renouvelées chaque année, mais gratuitement. Sur les 55 452 véhicules immatriculés dans la Principauté, 5729 sont entièrement électriques. Par ailleurs, depuis la mi-novembre, on peut commander une plaque personnalisée composée de lettres : 10 000 € par lettre et 2500 € de plus par an, écrit Connexion.",
-   "Le plus simple est de renouveler en ligne via son espace personnel MonGuichet. Pour obtenir de l'aide, le service reçoit à l'Espace Honoré II (hall B, 6e étage) du lundi au vendredi de 9h30 à 17h00, courriel circulation@gouv.mc."
-  ],
-  "b": [
-   "Date limite : 31 décembre 2026",
-   "En ligne via MonGuichet, gratuit pour les voitures électriques",
-   "Bureau : Espace Honoré II, lun–ven 9h30–17h00"
-  ],
-  "pl": "Espace Honoré II",
-  "src": "Автовладельцам Монако: продлить регистрацию машины нужно до 31 декабря"
- },
  "mc-27": {
   "t": "L'OGC Nice reçoit Lens à l'Allianz Riviera le 12 décembre",
   "p": [
@@ -246,21 +230,6 @@
   "w": "12 décembre",
   "pl": "Allianz Riviera",
   "src": "«Ницца» примет «Ланс» на «Альянц Ривьере» 12 декабря"
- },
- "mc-57": {
-  "t": "Des escrocs écrivent aux habitants de Monaco au nom de la police : vérifiez l'adresse de l'expéditeur",
-  "p": [
-   "La police monégasque (Sûreté Publique) a mis en garde le 30 novembre contre une nouvelle vague d'escroqueries. Des courriels aux couleurs de la police affirment qu'un changement d'adresse a été enregistré au nom du destinataire et qu'il doit appeler d'urgence le numéro indiqué. Le but : obtenir des numéros de carte bancaire et des codes.",
-   "Certains reçoivent d'abord l'appel d'un « enquêteur », puis un courriel de la « Direction de la Sûreté Publique » envoyé depuis dossiers@gov.mc. Le principal indice de la fraude est le domaine : les adresses des vrais services de l'État monégasque se terminent par @gouv.mc, celles des escrocs par @gov.mc, sans le « u ».",
-   "La police conseille de raccrocher immédiatement, de ne rien communiquer, de n'ouvrir ni liens ni pièces jointes, de transférer les courriels suspects à cyber@gouv.mc puis de les supprimer. Ce n'est pas la première attaque de ce type à Monaco : en décembre 2023, environ 1 500 appels frauduleux avaient visé plus de 600 numéros en deux jours."
-  ],
-  "b": [
-   "Les vrais courriels viennent de @gouv.mc, les faux de @gov.mc.",
-   "Ne jamais donner ses données de carte ni ses codes par téléphone.",
-   "Transférer tout courriel suspect à cyber@gouv.mc."
-  ],
-  "pl": "Sûreté Publique, Monaco",
-  "src": "Мошенники пишут жителям Монако от имени полиции: проверьте адрес отправителя"
  },
  "mc-56": {
   "t": "L'ancien maire de Nice Christian Estrosi et son épouse seront jugés",
@@ -306,21 +275,6 @@
   ],
   "pl": "Avenue de l'Annonciade, Monaco",
   "src": "51 квартира для монегасков у башни Одеон: стройку объявили, но сдадут только в 2031-м"
- },
- "mc-60": {
-  "t": "Le Canada courtise les entreprises de Monaco et promet mille milliards de dollars d'investissements en cinq ans",
-  "p": [
-   "Le 18 novembre, au Novotel Monte-Carlo, l'ambassadrice du Canada en France et à Monaco, Nathalie Drouin, a expliqué aux entrepreneurs locaux qu'Ottawa veut attirer 1 000 milliards de dollars canadiens d'investissements au cours des cinq prochaines années. La rencontre était organisée par la Chambre de commerce de Monaco avec l'ambassade.",
-   "Le Canada se présente comme une porte d'entrée vers l'Amérique du Nord, avec de nouveaux avantages fiscaux. Quatre créneaux ont été cités pour les entreprises monégasques : l'économie bleue de l'océan, les technologies propres, l'intelligence artificielle et la gestion de fortune — précisément ce qui fait vivre la Principauté.",
-   "Les avocats de Dentons, des comptables et les banquiers de Desjardins ont donné des conseils pratiques : recruter tôt des avocats et des auditeurs locaux, choisir d'emblée la structure de la société, tenir compte des règles bancaires canadiennes et ne pas lésiner sur le capital de départ. Le Québec a été présenté comme l'entrée la plus commode pour les francophones — mais le droit y est déjà nord-américain."
-  ],
-  "b": [
-   "Objectif du Canada : 1 000 milliards de CAD d'investissements en 5 ans",
-   "Créneaux : océan, technologies propres, IA, gestion de fortune",
-   "Le Québec, porte d'entrée pour les francophones"
-  ],
-  "pl": "Novotel Monte-Carlo, Monaco",
-  "src": "Канада зовёт бизнес из Монако: обещает триллион долларов инвестиций за пять лет"
  },
  "mc-64": {
   "t": "De Nice au ski en bus pour 14 € : liaisons vers Auron et Isola 2000 dès le 5 décembre",
@@ -915,5 +869,46 @@
    "La zone d'alerte ne suit pas les limites des communes et dépend de la menace."
   ],
   "src": "Учения по цунами в Ницце, часть жителей не получила FR-Alert"
+ },
+ "mc-114": {
+  "t": "Une Ferrari du Téléthon percute une camionnette dans le tunnel du Fairmont",
+  "pl": "Tunnel du Fairmont",
+  "p": [
+   "Dimanche 6 décembre, une Ferrari a percuté une camionnette dans le tunnel situé sous l'hôtel Fairmont à Monaco. La voiture avait été prêtée par l'un des sponsors pour le Téléthon : elle servait à faire faire des tours aux enfants afin de récolter des fonds pour la lutte contre les maladies rares.",
+   "La police, les pompiers et une ambulance se sont rendus sur place. Selon les premières informations de News.mc, un passager assis à l'arrière de la Ferrari aurait perdu connaissance après le choc, mais son état n'a pas été officiellement confirmé. On ignore encore si des enfants se trouvaient dans la voiture, tout comme la cause de l'accident.",
+   "Le média rappelle que des accidents se sont déjà produits sur ce tronçon du tunnel, connu pour le circuit du Grand Prix."
+  ],
+  "b": [
+   "L'accident s'est produit le 6 décembre dans le tunnel du Fairmont.",
+   "Un sponsor avait mis la Ferrari à disposition pour des tours en voiture avec des enfants lors du Téléthon.",
+   "La cause de la collision et l'état du passager ne sont pas encore connus."
+  ],
+  "src": "Ferrari с благотворительного Телетона столкнулась с фургоном в туннеле Fairmont"
+ },
+ "mc-113": {
+  "t": "À Monaco, il sera possible d'épargner congés et heures supplémentaires : le Conseil national adopte la loi sur le « compte épargne-temps »",
+  "pl": "Conseil national, Monaco-Ville",
+  "p": [
+   "Le 3 décembre, le Conseil national de Monaco a adopté une loi permettant aux salariés du secteur privé de mettre du temps de côté sur un compte spécial. Ils peuvent y placer les jours de congé au-delà de 24 jours ouvrables, les jours de repos non pris, les heures supplémentaires et une partie des primes, y compris le 13e mois.",
+   "Le temps accumulé pourra ensuite être pris sous forme de congé long, versé en argent ou servir à réduire progressivement le temps de travail avant la retraite. Rien ne s'applique automatiquement : il faut une convention collective ou un accord d'entreprise, et la participation est facultative pour le salarié.",
+   "Christophe Robino, ministre des Affaires sociales et de la Santé, a présenté la loi comme le fruit du dialogue entre employeurs et salariés. Un tel dispositif existe déjà en France, et le gouvernement espère qu'il aidera les entreprises monégasques à fidéliser leur personnel."
+  ],
+  "b": [
+   "On peut épargner les congés au-delà de 24 jours, les jours de repos, les heures supplémentaires et les primes.",
+   "Ce temps peut servir à un long congé, être converti en argent ou permettre une semaine réduite avant la retraite.",
+   "Un accord de branche ou d'entreprise est nécessaire, et la participation est facultative."
+  ],
+  "src": "В Монако можно будет копить отпуск и сверхурочные: Национальный совет принял закон о «сберегательном счёте времени»"
+ },
+ "mc-112": {
+  "t": "Les Caisses sociales de Monaco enverront aux veuves et épouses de retraités italiens des formulaires en italien",
+  "pl": "Caisses sociales, Monaco",
+  "p": [
+   "Les Caisses sociales de Monaco retirent les certificats de vie récemment envoyés aux conjoints de retraités en Ligurie occidentale. Les formulaires n'étaient rédigés qu'en français, et beaucoup ne comprenaient pas ce qu'il fallait y inscrire.",
+   "Le problème a été soulevé par le bureau d'aide aux frontaliers du syndicat CGIL à Vintimille, et la presse italienne s'en est fait l'écho le 3 décembre. Les caisses enverront désormais de nouveaux formulaires en italien.",
+   "Ce certificat est nécessaire pour que la pension ou la prestation au conjoint continue d'être versée. Des milliers d'habitants de Ligurie travaillent à Monaco, et beaucoup y touchent leur retraite."
+  ],
+  "b": [],
+  "src": "Пенсионная касса Монако пришлёт итальянским вдовам и жёнам пенсионеров бланки на итальянском"
  }
 }
