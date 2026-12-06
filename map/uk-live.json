@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:39:25.798Z",
+ "updated": "2026-12-06T13:45:54.477Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 8,
+  "total": 7,
   "items": [
    {
     "id": "waterloo-city",
@@ -93,18 +93,6 @@
     "cause": "погода",
     "text": "Небольшие задержки, погода",
     "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "hammersmith-city",
-    "name": "Hammersmith & City",
-    "bg": "#F3A9BB",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "пожарная тревога",
-    "text": "Небольшие задержки, пожарная тревога",
-    "reason": "Hammersmith and City Line: Minor delays due an earlier fire alert in the Bromley-by-Bow area."
    }
   ]
  },
@@ -182,22 +170,11 @@
  },
  "floods": {
   "ok": true,
-  "total": 4,
+  "total": 3,
   "severe": 0,
   "warnings": 0,
-  "alerts": 4,
+  "alerts": 3,
   "items": [
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper Bristol Avon area",
-    "county": "Gloucestershire, South Gloucestershire, Wiltshire",
-    "river": "Bristol River Avon",
-    "ll": [
-     -2.05331,
-     51.53083
-    ]
-   },
    {
     "level": 3,
     "label": "Может подняться вода",
