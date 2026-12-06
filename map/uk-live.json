@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:21:14.144Z",
+ "updated": "2026-12-06T20:13:25.656Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -112,6 +112,17 @@
     ]
    },
    {
+    "badge": "A101",
+    "title": "Rotherhithe Tunnel (Tower Hamlets)",
+    "text": "Авария",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.042259,
+     51.510684
+    ]
+   },
+   {
     "badge": "A102",
     "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -142,17 +153,6 @@
     "ll": [
      -0.033,
      51.475891
-    ]
-   },
-   {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
     ]
    },
    {
