@@ -2,7 +2,7 @@
  "mc": [
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-110.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -32,11 +32,17 @@
     7.4155
    ],
    "place": "Стадион «Луи II»",
-   "tg": "https://monacolife.net/football-matthis-abline-the-hero-in-monaco-comeback-win/"
+   "tg": "https://monacolife.net/football-matthis-abline-the-hero-in-monaco-comeback-win/",
+   "credit": {
+    "by": "Валерий Дед",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monaco_Stade_Louis-II_1.jpg",
+    "file": "File:Monaco Stade Louis-II 1.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-109.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -66,11 +72,17 @@
     7.1926
    ],
    "place": "«Альянц Ривьера»",
-   "tg": "https://www.dailymercato.com/news/mercato-ogc-nice-cyril-hanouna-ineos-vente-club-50-60-millions-economies"
+   "tg": "https://www.dailymercato.com/news/mercato-ogc-nice-cyril-hanouna-ineos-vente-club-50-60-millions-economies",
+   "credit": {
+    "by": "Mirasol",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Allianz_inauguration.jpg",
+    "file": "File:Allianz inauguration.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-108.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -100,7 +112,13 @@
     7.2982
    ],
    "place": "Мон-Борон, Ницца",
-   "tg": "https://www.monaco-tribune.com/en/2026/05/in-pictures-sean-connerys-former-james-bond-villa-in-nice-is-back-on-the-market-for-e18-5-million/"
+   "tg": "https://www.monaco-tribune.com/en/2026/05/in-pictures-sean-connerys-former-james-bond-villa-in-nice-is-back-on-the-market-for-e18-5-million/",
+   "credit": {
+    "by": "Tangopaso",
+    "lic": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Nice_and_Mont-Boron.jpg",
+    "file": "File:Nice and Mont-Boron.jpg"
+   }
   },
   {
    "id": "mc-105",
