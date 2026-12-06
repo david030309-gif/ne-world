@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:13:25.656Z",
+ "updated": "2026-12-06T20:57:45.959Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -101,6 +101,17 @@
   "total": 7,
   "items": [
    {
+    "badge": "A406",
+    "title": "North Circular Road (Redbridge)",
+    "text": "Авария",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     0.060485,
+     51.559353
+    ]
+   },
+   {
     "badge": "A4202",
     "title": "Park Lane (Westminster)",
     "text": "Мероприятие",
@@ -109,17 +120,6 @@
     "ll": [
      -0.15332,
      51.504823
-    ]
-   },
-   {
-    "badge": "A101",
-    "title": "Rotherhithe Tunnel (Tower Hamlets)",
-    "text": "Авария",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.042259,
-     51.510684
     ]
    },
    {
