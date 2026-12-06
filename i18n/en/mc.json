@@ -1,4 +1,49 @@
 {
+ "mc-110": {
+  "t": "Abline scores twice, the second in the 89th minute: Monaco come from behind against Angers and climb to third",
+  "p": [
+   "On Saturday, 5 December, at the Stade Louis II, Monaco were already behind in the 6th minute: Angers' Amine El Ouazzani headed in from a corner. Matthis Abline equalised in the 25th minute, also with a header.",
+   "The hosts kept up the pressure, but Folarin Balogun's goal in the 76th minute was ruled out for offside after a VAR check. Abline won it again: in the 89th minute he volleyed home a pass from Stanis Idumbo.",
+   "It is Monaco's second league win in a row after the trip to Lyon. The team has 23 points and sits third, while leaders PSG have pulled clear (32 points). Aleksandr Golovin missed the match with a calf injury. The next game is on 13 December in Rennes."
+  ],
+  "b": [
+   "Monaco beat Angers 2-1, with both goals from Matthis Abline (25th and 89th minutes).",
+   "Balogun's goal was disallowed after VAR.",
+   "Monaco are third with 23 points, and Golovin is injured."
+  ],
+  "pl": "Stade Louis II",
+  "src": "Аблин забил дважды, второй раз на 89-й: «Монако» отыгрался против «Анже» и поднялся на третье место"
+ },
+ "mc-109": {
+  "t": "OGC Nice is still for sale: Ineos has not found a buyer, and the club must save up to €60m",
+  "p": [
+   "Billionaire Jim Ratcliffe's British group Ineos put OGC Nice up for sale back in May 2025 through the bank Lazard. The asking price started at around €250m, was then lowered to roughly €150m and cut further, but spring talks with an American fund collapsed in June 2026.",
+   "At the end of November, L'Équipe confirmed that the \"beautiful Ligue 1 club\" mentioned by TV presenter Cyril Hanouna is Nice. Last winter he put the club in touch with American investors, but Ineos did not accept that project. President Maurice Cohen is blunt: the club is still for sale.",
+   "Ineos bought Nice in 2019 for about €100m. Now, without the TV rights money it used to receive, the club needs to find €50–60m in savings by the end of the season, which almost certainly means selling players in winter and summer."
+  ],
+  "b": [
+   "The sale has been under way since May 2025, and the price has fallen from about €250m to about €150m and lower.",
+   "Ineos bought the club in 2019 for about €100m.",
+   "The club needs to save €50–60m by the end of the season."
+  ],
+  "pl": "Allianz Riviera",
+  "src": "«Ниццу» всё ещё продают: Ineos не нашёл покупателя, а клубу нужно сэкономить до 60 млн €"
+ },
+ "mc-108": {
+  "t": "Sean Connery's villa on Mont Boron is back on the market, for €18.5m instead of €35m",
+  "p": [
+   "Le Roc Fleuri on the Mont Boron hill in Nice is the former home of Sean Connery and his wife, the Nice-born artist Micheline Roquebrune. The couple lived here in the 1970s and 80s, and in 1983 the villa was a location for the Bond film \"Never Say Never Again\".",
+   "The price has swung widely: in 2020 the villa was listed for €30m, in May 2025 for €23.5m. In spring 2026 the owner tried to raise it to €35m, but in May, as Monaco Tribune reported, went back to €18.5m. The sale is handled by Century 21 Lafage, and according to the agent interest has grown since the price cut.",
+   "For that money you get more than 1,000 m² over six floors, a 5,000 m² garden, a pool and a view of the Baie des Anges. The current owner has spent more than €10m on renovations. For comparison, in neighbouring Monaco the average square metre cost €57,569 in 2025."
+  ],
+  "b": [
+   "It is Sean Connery's former home, where \"Never Say Never Again\" (1983) was filmed.",
+   "The price was €30m in 2020 and €23.5m in 2025, and is now €18.5m.",
+   "It has more than 1,000 m², a 5,000 m² garden, a pool and a view of the Baie des Anges."
+  ],
+  "pl": "Mont Boron, Nice",
+  "src": "Вилла Шона Коннери на Мон-Борон снова продаётся — за 18,5 млн € вместо 35"
+ },
  "mc-104": {
   "t": "From 13 December, Nice loses three TGVs, including the last train from Paris",
   "p": [
@@ -137,21 +182,6 @@
   "pl": "Auditorium Rainier III",
   "src": "Григорий Соколов играет в Монако 17 декабря"
  },
- "mc-41": {
-  "t": "Monaco v Angers at the Stade Louis II on Saturday, 5 December",
-  "p": [
-   "After a run of away games in the Conference League, Monaco return home in the French league: on Saturday, 5 December, the team host Angers at the Stade Louis II. Kick-off is at 20:45.",
-   "Ligue 1 points are what the club needs most right now: Monaco have won four European matches in a row, but their league results have been more modest so far. Goalkeeper Lukáš Hrádecký said plainly the day before that the team needs wins and points in the league."
-  ],
-  "b": [
-   "Sat, 5 December, 20:45",
-   "Stade Louis II, Fontvieille",
-   "Ligue 1"
-  ],
-  "w": "5 December",
-  "pl": "Stade Louis II",
-  "src": "«Монако» — «Анже» на «Луи II» в субботу, 5 декабря"
- },
  "mc-40": {
   "t": "Conference League: Monaco host Lincoln Red Imps on 17 December",
   "p": [
@@ -216,23 +246,6 @@
   "w": "12 December",
   "pl": "Allianz Riviera",
   "src": "«Ницца» примет «Ланс» на «Альянц Ривьере» 12 декабря"
- },
- "mc-25": {
-  "t": "Grand Christmas parade to make its way along Avenue Jean-Médecin",
-  "p": [
-   "On Sunday, 6 December, Nice's main shopping street, Avenue Jean-Médecin, becomes the stage for the Grande Parade de Noël, a big illuminated Christmas procession. It is announced in Timenjoy's December listings.",
-   "More than 200 musicians, dancers, DJs, giant costumed characters, acrobats and carnival performers take part in the parade. According to the tourist office, the procession runs from 17:00 to 18:30, although the time may still change. It is free to watch straight from the pavement.",
-   "Nearby, in the Jardin Albert I, the Christmas village is already open: more than 60 chalets with gifts and seasonal food, plus a Father Christmas hut. According to the town hall, it is open from 26 November to 3 January.",
-   "It is best to arrive early for the parade to get a spot at the edge of the pavement. Check the time on nice.fr."
-  ],
-  "b": [
-   "6 December, Avenue Jean-Médecin, around 17:00–18:30",
-   "Free entry",
-   "Village in the Jardin Albert I until 3 January"
-  ],
-  "w": "6 December",
-  "pl": "Avenue Jean-Médecin",
-  "src": "Большой рождественский парад пройдёт по авеню Жан-Медсен"
  },
  "mc-22": {
   "t": "Monaco switches on its Christmas lights, and an ice rink opens at the port on 4 December",
@@ -725,22 +738,6 @@
   ],
   "pl": "Quai des États-Unis, Nice",
   "src": "В Ницце ищут американского туриста, пропавшего после 13 ноября"
- },
- "mc-98": {
-  "t": "Auron and Isola 2000 open their slopes on 5 December, the other resorts on 19 December",
-  "p": [
-   "According to France 3, the Auron and Isola 2000 resorts in the Mercantour massif will open some of their slopes this Saturday, 5 December. The department's other resorts, including Valberg, will start the season on Saturday 19 December.",
-   "The last natural snowfall was on 25 November. With the colder weather the resorts have switched on their snow cannons; according to the source, the artificial snow should last the whole season. The article does not give the depth of the snow cover.",
-   "Around 400 seasonal workers, who have come from various regions of France and even from Tahiti, are getting ready for the season. The article does not give lift pass prices."
-  ],
-  "b": [
-   "Auron and Isola 2000 open some slopes on Saturday 5 December.",
-   "Valberg and the department's other resorts open on 19 December.",
-   "The last snowfall was on 25 November; snow cannons are now running.",
-   "Around 400 seasonal workers are employed this season."
-  ],
-  "pl": "Isola 2000",
-  "src": "Auron и Isola 2000 открывают трассы 5 декабря, остальные станции 19 декабря"
  },
  "mc-93": {
   "t": "Monaco introduces a 15% minimum tax for large multinational groups",

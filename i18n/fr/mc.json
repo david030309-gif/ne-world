@@ -1,4 +1,49 @@
 {
+ "mc-110": {
+  "t": "Abline marque deux fois, la seconde à la 89e : Monaco renverse Angers et monte à la troisième place",
+  "p": [
+   "Samedi 5 décembre, au stade Louis-II, Monaco était mené dès la 6e minute : Amine El Ouazzani, d'Angers, a repris de la tête un corner. Matthis Abline a égalisé à la 25e minute, lui aussi de la tête.",
+   "Les Monégasques ont ensuite poussé, mais le but de Folarin Balogun à la 76e minute a été annulé pour hors-jeu après recours à la VAR. C'est encore Abline qui a offert la victoire : à la 89e minute, il a repris de volée un centre de Stanis Idumbo.",
+   "C'est la deuxième victoire de suite de Monaco en championnat, après le déplacement à Lyon. L'équipe compte 23 points et occupe la troisième place, tandis que le leader, le PSG, a pris le large (32 points). Aleksandr Golovine a manqué le match en raison d'une blessure au mollet. Prochain rendez-vous le 13 décembre à Rennes."
+  ],
+  "b": [
+   "Monaco bat Angers 2-1, les deux buts sont signés Matthis Abline (25e et 89e minutes).",
+   "Le but de Balogun a été annulé après la VAR.",
+   "Monaco est troisième avec 23 points, Golovine est blessé."
+  ],
+  "pl": "Stade Louis-II",
+  "src": "Аблин забил дважды, второй раз на 89-й: «Монако» отыгрался против «Анже» и поднялся на третье место"
+ },
+ "mc-109": {
+  "t": "L'OGC Nice toujours à vendre : Ineos ne trouve pas d'acheteur et le club doit économiser jusqu'à 60 M€",
+  "p": [
+   "Le groupe britannique Ineos du milliardaire Jim Ratcliffe a mis l'OGC Nice en vente dès mai 2025, par l'intermédiaire de la banque Lazard. La valorisation de départ tournait autour de 250 M€, avant d'être ramenée à environ 150 M€ puis encore abaissée, mais les négociations du printemps avec un fonds américain ont échoué en juin 2026.",
+   "Fin novembre, L'Équipe a confirmé que le « beau club de Ligue 1 » évoqué par l'animateur Cyril Hanouna est bien Nice. L'hiver dernier, il avait mis le club en relation avec des investisseurs américains, mais Ineos n'a pas retenu ce projet. Le président Maurice Cohen le dit sans détour : le club est toujours à vendre.",
+   "Ineos avait racheté Nice en 2019 pour environ 100 M€. Privé des anciens revenus des droits télé, le club doit désormais trouver 50 à 60 M€ d'économies d'ici la fin de la saison, ce qui passera presque certainement par des ventes de joueurs cet hiver et cet été."
+  ],
+  "b": [
+   "La vente est en cours depuis mai 2025, et le prix est passé d'environ 250 M€ à environ 150 M€, voire moins.",
+   "Ineos a racheté le club en 2019 pour environ 100 M€.",
+   "Le club doit économiser 50 à 60 M€ d'ici la fin de la saison."
+  ],
+  "pl": "Allianz Riviera",
+  "src": "«Ниццу» всё ещё продают: Ineos не нашёл покупателя, а клубу нужно сэкономить до 60 млн €"
+ },
+ "mc-108": {
+  "t": "La villa de Sean Connery au mont Boron de nouveau en vente, à 18,5 M€ au lieu de 35",
+  "p": [
+   "Le Roc Fleuri, sur la colline du mont Boron à Nice, est l'ancienne maison de Sean Connery et de son épouse, l'artiste niçoise Micheline Roquebrune. Le couple y a vécu dans les années 1970 et 1980, et en 1983 la villa a servi de décor au James Bond « Jamais plus jamais ».",
+   "Le prix a beaucoup varié : en 2020, la villa était affichée à 30 M€, en mai 2025 à 23,5 M€. Au printemps 2026, le propriétaire a tenté de la remonter à 35 M€, avant de revenir en mai, comme l'a écrit Monaco Tribune, à 18,5 M€. La vente est confiée à Century 21 Lafage et, selon l'agent, l'intérêt a augmenté depuis la baisse de prix.",
+   "Pour ce prix : plus de 1 000 m² sur six niveaux, un jardin de 5 000 m², une piscine et une vue sur la baie des Anges. L'actuel propriétaire a investi plus de 10 M€ dans les travaux. À titre de comparaison, dans la principauté voisine de Monaco, le mètre carré s'est vendu en moyenne 57 569 € en 2025."
+  ],
+  "b": [
+   "C'est l'ancienne maison de Sean Connery, où a été tourné « Jamais plus jamais » (1983).",
+   "Le prix était de 30 M€ en 2020, de 23,5 M€ en 2025 et il est désormais de 18,5 M€.",
+   "La villa offre plus de 1 000 m², un jardin de 5 000 m², une piscine et une vue sur la baie des Anges."
+  ],
+  "pl": "Mont Boron, Nice",
+  "src": "Вилла Шона Коннери на Мон-Борон снова продаётся — за 18,5 млн € вместо 35"
+ },
  "mc-104": {
   "t": "À partir du 13 décembre, Nice perd trois TGV, dont le dernier train au départ de Paris",
   "p": [
@@ -137,21 +182,6 @@
   "pl": "Auditorium Rainier III",
   "src": "Григорий Соколов играет в Монако 17 декабря"
  },
- "mc-41": {
-  "t": "Monaco – Angers au stade Louis-II, samedi 5 décembre",
-  "p": [
-   "Après une série de déplacements en Ligue Conférence, Monaco retrouve son public en championnat de France : le samedi 5 décembre, l'équipe reçoit Angers au stade Louis-II. Coup d'envoi à 20h45.",
-   "Ce sont les points en Ligue 1 dont le club a le plus besoin en ce moment : en Coupe d'Europe, Monaco a gagné quatre matchs d'affilée, mais en championnat les résultats sont jusqu'ici plus modestes. Le gardien Lukáš Hrádecký a dit franchement la veille que l'équipe avait besoin de victoires et de points en championnat."
-  ],
-  "b": [
-   "Sam. 5 décembre, 20h45",
-   "Stade Louis-II, Fontvieille",
-   "Ligue 1"
-  ],
-  "w": "5 décembre",
-  "pl": "Stade Louis-II",
-  "src": "«Монако» — «Анже» на «Луи II» в субботу, 5 декабря"
- },
  "mc-40": {
   "t": "Ligue Conference : Monaco reçoit Lincoln Red Imps le 17 décembre",
   "p": [
@@ -216,23 +246,6 @@
   "w": "12 décembre",
   "pl": "Allianz Riviera",
   "src": "«Ницца» примет «Ланс» на «Альянц Ривьере» 12 декабря"
- },
- "mc-25": {
-  "t": "La Grande Parade de Noël défilera sur l'avenue Jean-Médecin",
-  "p": [
-   "Le dimanche 6 décembre, la principale artère commerçante de Nice, l'avenue Jean-Médecin, servira de scène à la Grande Parade de Noël, un grand défilé lumineux. Elle est annoncée dans l'agenda de décembre de Timenjoy.",
-   "Plus de 200 musiciens, danseurs, DJ, grosses têtes, acrobates et artistes de carnaval participent à la parade. Selon l'office de tourisme, le défilé a lieu de 17h00 à 18h30, mais l'horaire peut encore changer. On peut y assister gratuitement depuis le trottoir.",
-   "Tout près, dans le jardin Albert-Ier, le village de Noël est déjà ouvert : plus de 60 chalets de cadeaux et de spécialités de saison, et la maison du Père Noël. Selon la mairie, il est ouvert du 26 novembre au 3 janvier.",
-   "Mieux vaut arriver en avance pour se placer au bord du trottoir. Vérifiez l'horaire sur nice.fr."
-  ],
-  "b": [
-   "6 décembre, avenue Jean-Médecin, vers 17h00–18h30",
-   "Entrée libre",
-   "Village au jardin Albert-Ier jusqu'au 3 janvier"
-  ],
-  "w": "6 décembre",
-  "pl": "Avenue Jean-Médecin",
-  "src": "Большой рождественский парад пройдёт по авеню Жан-Медсен"
  },
  "mc-22": {
   "t": "Monaco a allumé ses illuminations de Noël, une patinoire ouvre au port le 4 décembre",
@@ -725,22 +738,6 @@
   ],
   "pl": "Quai des États-Unis, Nice",
   "src": "В Ницце ищут американского туриста, пропавшего после 13 ноября"
- },
- "mc-98": {
-  "t": "Auron et Isola 2000 ouvrent leurs pistes le 5 décembre, les autres stations le 19 décembre",
-  "p": [
-   "Selon France 3, les stations d'Auron et d'Isola 2000, dans le massif du Mercantour, ouvriront une partie de leurs pistes dès ce samedi 5 décembre. Les autres stations du département, dont Valberg, lanceront la saison le samedi 19 décembre.",
-   "La dernière chute de neige naturelle remonte au 25 novembre. Avec la baisse des températures, les stations ont mis en marche les canons à neige ; selon la source, la neige de culture devrait tenir toute la saison. L'article ne précise pas l'épaisseur du manteau neigeux.",
-   "Environ 400 saisonniers, venus de différentes régions de France et même de Tahiti, préparent la saison. Le reportage ne donne pas le prix des forfaits."
-  ],
-  "b": [
-   "Auron et Isola 2000 ouvrent une partie de leurs pistes le samedi 5 décembre.",
-   "Valberg et les autres stations du département ouvriront le 19 décembre.",
-   "La dernière chute de neige date du 25 novembre, les canons à neige tournent désormais.",
-   "Environ 400 saisonniers travaillent cette saison."
-  ],
-  "pl": "Isola 2000",
-  "src": "Auron и Isola 2000 открывают трассы 5 декабря, остальные станции 19 декабря"
  },
  "mc-93": {
   "t": "Monaco instaure un impôt minimum de 15 % pour les grands groupes internationaux",

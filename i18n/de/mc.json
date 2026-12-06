@@ -1,4 +1,49 @@
 {
+ "mc-110": {
+  "t": "Abline trifft doppelt, das zweite Mal in der 89. Minute: Monaco dreht das Spiel gegen Angers und springt auf Platz drei",
+  "p": [
+   "Am Samstag, 5. Dezember, lag Monaco im Stade Louis II schon in der 6. Minute zurück: Amine El Ouazzani von Angers köpfte nach einem Eckball ein. Den Ausgleich erzielte Matthis Abline in der 25. Minute, ebenfalls per Kopf.",
+   "Danach drückten die Gastgeber, doch das Tor von Folarin Balogun in der 76. Minute wurde nach VAR-Überprüfung wegen Abseits aberkannt. Den Sieg brachte erneut Abline: In der 89. Minute verwertete er einen Pass von Stanis Idumbo per Volley.",
+   "Es ist Monacos zweiter Ligasieg in Folge nach dem Auswärtsspiel in Lyon. Das Team hat 23 Punkte und liegt auf Rang drei, Tabellenführer PSG hat sich abgesetzt (32 Punkte). Alexander Golowin verpasste die Partie wegen einer Wadenverletzung. Das nächste Spiel findet am 13. Dezember in Rennes statt."
+  ],
+  "b": [
+   "Monaco schlägt Angers 2:1, beide Tore erzielt Matthis Abline (25. und 89. Minute).",
+   "Baloguns Tor wird nach VAR aberkannt.",
+   "Monaco ist mit 23 Punkten Dritter, Golowin ist verletzt."
+  ],
+  "pl": "Stade Louis II",
+  "src": "Аблин забил дважды, второй раз на 89-й: «Монако» отыгрался против «Анже» и поднялся на третье место"
+ },
+ "mc-109": {
+  "t": "OGC Nizza steht weiter zum Verkauf: Ineos findet keinen Käufer, und der Klub muss bis zu 60 Mio. € einsparen",
+  "p": [
+   "Der britische Konzern Ineos des Milliardärs Jim Ratcliffe hat OGC Nizza bereits im Mai 2025 über die Bank Lazard zum Verkauf gestellt. Zu Beginn wurde der Klub auf rund 250 Mio. € taxiert, dann senkte man den Preis auf etwa 150 Mio. und weiter, doch die Gespräche mit einem amerikanischen Fonds im Frühjahr scheiterten im Juni 2026.",
+   "Ende November bestätigte L'Équipe: Der «schöne Klub der Ligue 1», von dem Fernsehmoderator Cyril Hanouna gesprochen hatte, ist Nizza. Im vergangenen Winter hatte er den Klub mit amerikanischen Investoren zusammengebracht, doch Ineos lehnte dieses Projekt ab. Präsident Maurice Cohen sagt es offen: Der Klub steht weiterhin zum Verkauf.",
+   "Ineos hatte Nizza 2019 für rund 100 Mio. € gekauft. Ohne die früheren Einnahmen aus den TV-Rechten muss der Klub nun bis Saisonende 50–60 Mio. € einsparen, und das bedeutet fast sicher Spielerverkäufe im Winter und im Sommer."
+  ],
+  "b": [
+   "Der Verkauf läuft seit Mai 2025, der Preis ist von rund 250 auf etwa 150 Mio. € und darunter gefallen.",
+   "Ineos hat den Klub 2019 für rund 100 Mio. € gekauft.",
+   "Bis Saisonende müssen 50–60 Mio. € eingespart werden."
+  ],
+  "pl": "Allianz Riviera",
+  "src": "«Ниццу» всё ещё продают: Ineos не нашёл покупателя, а клубу нужно сэкономить до 60 млн €"
+ },
+ "mc-108": {
+  "t": "Die Villa von Sean Connery auf dem Mont Boron steht wieder zum Verkauf – für 18,5 statt 35 Mio. €",
+  "p": [
+   "Le Roc Fleuri auf dem Hügel Mont Boron in Nizza ist das frühere Zuhause von Sean Connery und seiner Frau, der aus Nizza stammenden Malerin Micheline Roquebrune. Das Paar lebte hier in den 1970er- und 80er-Jahren, und 1983 wurde in der Villa der Bond-Film «Sag niemals nie» gedreht.",
+   "Der Preis schwankte stark: 2020 wurde die Villa für 30 Mio. € angeboten, im Mai 2025 für 23,5 Mio. Im Frühjahr 2026 versuchte der Eigentümer, den Preis auf 35 Mio. anzuheben, kehrte aber im Mai, wie Monaco Tribune berichtete, zu 18,5 Mio. € zurück. Den Verkauf betreut Century 21 Lafage, und nach der Preissenkung ist das Interesse laut dem Makler gestiegen.",
+   "Für dieses Geld gibt es mehr als 1000 m² auf sechs Etagen, einen Garten von 5000 m², einen Pool und Blick auf die Engelsbucht. Der jetzige Besitzer hat mehr als 10 Mio. € in die Renovation gesteckt. Zum Vergleich: Im benachbarten Monaco kostete der Quadratmeter 2025 im Schnitt 57 569 €."
+  ],
+  "b": [
+   "Es ist das frühere Haus von Sean Connery, hier wurde «Sag niemals nie» (1983) gedreht.",
+   "Der Preis lag 2020 bei 30 Mio. €, 2025 bei 23,5 Mio. und jetzt bei 18,5 Mio.",
+   "Die Villa hat mehr als 1000 m², einen Garten von 5000 m², einen Pool und Blick auf die Engelsbucht."
+  ],
+  "pl": "Mont Boron, Nizza",
+  "src": "Вилла Шона Коннери на Мон-Борон снова продаётся — за 18,5 млн € вместо 35"
+ },
  "mc-104": {
   "t": "Ab 13. Dezember fallen in Nizza drei TGV weg, darunter der letzte Zug aus Paris",
   "p": [
@@ -137,21 +182,6 @@
   "pl": "Auditorium Rainier III",
   "src": "Григорий Соколов играет в Монако 17 декабря"
  },
- "mc-41": {
-  "t": "Monaco – Angers im Stade Louis II am Samstag, 5. Dezember",
-  "p": [
-   "Nach einer Auswärtsserie in der Conference League kehrt Monaco in der französischen Meisterschaft nach Hause zurück: Am Samstag, 5. Dezember, empfängt das Team im Stade Louis II Angers. Anpfiff ist um 20:45 Uhr.",
-   "Punkte in der Ligue 1 braucht der Club derzeit am dringendsten: Im Europacup hat Monaco vier Spiele in Folge gewonnen, in der Meisterschaft sind die Resultate bisher bescheidener. Torhüter Lukáš Hrádecký sagte am Vortag offen, das Team brauche Siege und Punkte in der Liga."
-  ],
-  "b": [
-   "Sa, 5. Dezember, 20:45 Uhr",
-   "Stade Louis II, Fontvieille",
-   "Ligue 1"
-  ],
-  "w": "5. Dezember",
-  "pl": "Stade Louis II",
-  "src": "«Монако» — «Анже» на «Луи II» в субботу, 5 декабря"
- },
  "mc-40": {
   "t": "Conference League: Monaco empfängt am 17. Dezember Lincoln Red Imps",
   "p": [
@@ -216,23 +246,6 @@
   "w": "12. Dezember",
   "pl": "Allianz Riviera",
   "src": "«Ницца» примет «Ланс» на «Альянц Ривьере» 12 декабря"
- },
- "mc-25": {
-  "t": "Grosse Weihnachtsparade zieht über die Avenue Jean-Médecin",
-  "p": [
-   "Am Sonntag, 6. Dezember, wird die wichtigste Einkaufsstrasse von Nizza, die Avenue Jean-Médecin, zur Bühne für die Grande Parade de Noël, einen grossen leuchtenden Weihnachtsumzug. Angekündigt ist er im Dezember-Programm von Timenjoy.",
-   "An der Parade wirken mehr als 200 Musiker, Tänzerinnen, DJs, Grossfiguren, Akrobaten und Karnevalskünstler mit. Laut Tourismusbüro dauert der Umzug von 17:00 bis 18:30 Uhr, die Zeit kann sich aber noch ändern. Zuschauen kann man gratis direkt vom Trottoir aus.",
-   "Gleich daneben, im Jardin Albert I, hat bereits das Weihnachtsdorf geöffnet: mehr als 60 Chalets mit Geschenken und saisonalem Essen sowie ein Haus des Weihnachtsmanns. Laut Stadtverwaltung ist es vom 26. November bis 3. Januar geöffnet.",
-   "Für die Parade kommt man am besten früh, um einen Platz am Trottoirrand zu bekommen. Die Zeit sollte man auf nice.fr überprüfen."
-  ],
-  "b": [
-   "6. Dezember, Avenue Jean-Médecin, etwa 17:00–18:30",
-   "Eintritt frei",
-   "Weihnachtsdorf im Jardin Albert I bis 3. Januar"
-  ],
-  "w": "6. Dezember",
-  "pl": "Avenue Jean-Médecin",
-  "src": "Большой рождественский парад пройдёт по авеню Жан-Медсен"
  },
  "mc-22": {
   "t": "Monaco hat die Weihnachtsbeleuchtung eingeschaltet, am 4. Dezember öffnet im Hafen die Eisbahn",
@@ -725,22 +738,6 @@
   ],
   "pl": "Quai des États-Unis, Nizza",
   "src": "В Ницце ищут американского туриста, пропавшего после 13 ноября"
- },
- "mc-98": {
-  "t": "Auron und Isola 2000 öffnen die Pisten am 5. Dezember, die übrigen Stationen am 19. Dezember",
-  "p": [
-   "Wie France 3 berichtet, öffnen die Skistationen Auron und Isola 2000 im Mercantour-Massiv bereits an diesem Samstag, dem 5. Dezember, einen Teil ihrer Pisten. Die übrigen Stationen des Departements, darunter Valberg, starten am Samstag, 19. Dezember, in die Saison.",
-   "Der letzte natürliche Schneefall war am 25. November. Wegen der Abkühlung laufen in den Stationen die Schneekanonen; der Kunstschnee soll laut der Quelle die ganze Saison halten. Die Schneehöhe wird im Artikel nicht genannt.",
-   "Rund 400 Saisonangestellte, die aus verschiedenen Regionen Frankreichs und sogar aus Tahiti angereist sind, bereiten die Saison vor. Preise für die Skilifte nennt der Bericht nicht."
-  ],
-  "b": [
-   "Auron und Isola 2000 öffnen am Samstag, 5. Dezember, einen Teil ihrer Pisten.",
-   "Valberg und die übrigen Stationen des Departements öffnen am 19. Dezember.",
-   "Der letzte Schneefall war am 25. November, jetzt laufen die Schneekanonen.",
-   "In der Saison arbeiten rund 400 Saisonangestellte."
-  ],
-  "pl": "Isola 2000",
-  "src": "Auron и Isola 2000 открывают трассы 5 декабря, остальные станции 19 декабря"
  },
  "mc-93": {
   "t": "Monaco führt eine Mindeststeuer von 15% für grosse internationale Konzerne ein",
