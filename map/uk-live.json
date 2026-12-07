@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:02:44.611Z",
+ "updated": "2026-12-07T08:44:18.050Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,37 +8,61 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 4,
   "items": [
    {
-    "id": "suffragette",
-    "name": "Suffragette",
-    "bg": "#18A95D",
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
     "fg": "#fff",
-    "mode": "overground",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Suffragette Line: Severe delays due to an earlier points failure at South Tottenham. London Underground are accepting tickets via any reasonable route."
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "погода",
+    "text": "Не ходит на части линии, погода",
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to train cancellations. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
+    "id": "victoria",
+    "name": "Victoria",
+    "bg": "#0098D4",
     "fg": "#fff",
-    "mode": "overground",
-    "severity": 7,
-    "status": "Сокращённое движение",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
     "cause": "",
-    "text": "Сокращённое движение",
-    "reason": "MILDMAY LINE: Monday 7 December, the 0558 first train from Richmond to Stratford will start from Camden Road at 0636. Customers from Richmond should use the next train at 0608. The 0621 train from Richmond to Stratford will start from Highbury & Islington at 0706"
+    "text": "Сильные задержки",
+    "reason": "Victoria Line: Severe delays due to train cancellations."
+   },
+   {
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Central Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Jubilee Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 4,
+  "total": 6,
   "items": [
    {
     "badge": "A1080",
@@ -82,6 +106,28 @@
     "ll": [
      0.058788,
      51.554479
+    ]
+   },
+   {
+    "badge": "A4000",
+    "title": "High Street (Ealing)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 2,
+    "ll": [
+     -0.276293,
+     51.508325
+    ]
+   },
+   {
+    "badge": "!",
+    "title": "Bayham Street (Camden)",
+    "text": "Авария",
+    "severity": "Moderate",
+    "rank": 2,
+    "ll": [
+     -0.138577,
+     51.536238
     ]
    }
   ]
