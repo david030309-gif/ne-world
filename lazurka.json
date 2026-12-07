@@ -53,7 +53,7 @@
     "Торги шли в зале суда, по телефону и онлайн через Drouot",
     "Под управлением службы активы на 434 млн €, включая Ferrari за 30 млн"
    ],
-   "img": null,
+   "img": "img/mc/mc-119.jpg",
    "src": {
     "name": "Monaco Hebdo",
     "url": "https://monaco-hebdo.com/actualites/judiciaire/les-avoirs-criminels-aux-encheres-rapportent-plus-de-330-000-euros-a-letat-monegasque/"
@@ -68,7 +68,13 @@
     43.7314,
     7.4221
    ],
-   "place": "Дворец правосудия, Монако-Вилль"
+   "place": "Дворец правосудия, Монако-Вилль",
+   "credit": {
+    "by": "Uhooep",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Palais_de_justice_de_Monaco.jpg",
+    "file": "File:Palais de justice de Monaco.jpg"
+   }
   },
   {
    "id": "mc-118",
@@ -87,7 +93,7 @@
     "Глазго: British Airways по субботам с 15 мая 2027 года",
     "Доль: Air Corsica по средам и воскресеньям со 2 июня, от 99 €"
    ],
-   "img": null,
+   "img": "img/mc/mc-118.jpg",
    "src": {
     "name": "Nice Premium",
     "url": "https://www.nicepremium.fr/actualites/nice/aeroport-de-nice-quatre-nouvelles-liaisons-aeriennes-annoncees-pour-2027/"
@@ -103,7 +109,13 @@
     43.6584,
     7.2159
    ],
-   "place": "Аэропорт Ниццы"
+   "place": "Аэропорт Ниццы",
+   "credit": {
+    "by": "Mike_fleming",
+    "lic": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Terminal_1_Nice_C%C3%B4te_d%27Azur_Airport_in_2014.jpg",
+    "file": "File:Terminal 1 Nice Côte d'Azur Airport in 2014.jpg"
+   }
   },
   {
    "id": "mc-117",
@@ -122,7 +134,7 @@
     "Размер состояния депутата будет публиковаться только диапазоном",
     "Фальшивая декларация: от шести месяцев до трёх лет тюрьмы"
    ],
-   "img": null,
+   "img": "img/mc/mc-117.jpg",
    "src": {
     "name": "Monaco Hebdo",
     "url": "https://monaco-hebdo.com/politique/deontologie-le-conseil-national-divise-sur-le-renforcement-des-regles-applicables-a-ses-elus/"
@@ -137,7 +149,13 @@
     43.7307,
     7.4233
    ],
-   "place": "Национальный совет, Монако-Вилль"
+   "place": "Национальный совет, Монако-Вилль",
+   "credit": {
+    "by": "Frettie",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:National_Council_of_the_Slovak_Republic,_view_from_Bratislava_castle_in_Bratislava,_Bratislava_I_District.jpg",
+    "file": "File:National Council of the Slovak Republic, view from Bratislava castle in Bratislava, Bratislava I District.jpg"
+   }
   },
   {
    "id": "mc-116",
