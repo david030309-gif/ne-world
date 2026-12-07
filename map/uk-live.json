@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:44:18.050Z",
+ "updated": "2026-12-07T09:57:10.143Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -16,23 +16,11 @@
     "bg": "#003688",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "погода",
-    "text": "Не ходит на части линии, погода",
-    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to train cancellations. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "victoria",
-    "name": "Victoria",
-    "bg": "#0098D4",
-    "fg": "#fff",
-    "mode": "tube",
     "severity": 6,
     "status": "Сильные задержки",
-    "cause": "",
-    "text": "Сильные задержки",
-    "reason": "Victoria Line: Severe delays due to train cancellations."
+    "cause": "погода",
+    "text": "Сильные задержки, погода",
+    "reason": "Piccadilly Line: Severe delays between Rayners Lane and Uxbridge due to train cancellations. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "central",
@@ -57,12 +45,24 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Jubilee Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "victoria",
+    "name": "Victoria",
+    "bg": "#0098D4",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Victoria Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 6,
+  "total": 7,
   "items": [
    {
     "badge": "A1080",
@@ -87,14 +87,14 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы",
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     -0.15332,
+     51.504823
     ]
    },
    {
@@ -109,47 +109,36 @@
     ]
    },
    {
-    "badge": "A4000",
-    "title": "High Street (Ealing)",
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
+    ]
+   },
+   {
+    "badge": "A3214",
+    "title": "Buckingham Palace Road (Westminster)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 2,
     "ll": [
-     -0.276293,
-     51.508325
-    ]
-   },
-   {
-    "badge": "!",
-    "title": "Bayham Street (Camden)",
-    "text": "Авария",
-    "severity": "Moderate",
-    "rank": 2,
-    "ll": [
-     -0.138577,
-     51.536238
+     -0.146737,
+     51.49413
     ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 2,
+  "total": 1,
   "severe": 0,
   "warnings": 0,
-  "alerts": 2,
+  "alerts": 1,
   "items": [
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Chertsey Bourne",
-    "county": "Bracknell Forest, Surrey, Windsor and Maidenhead",
-    "river": "Chertsey Bourne, The Moat, Moat",
-    "ll": [
-     -0.54411,
-     51.40163
-    ]
-   },
    {
     "level": 3,
     "label": "Может подняться вода",
