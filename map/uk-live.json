@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:41:36.853Z",
+ "updated": "2026-12-07T23:37:10.316Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,19 +8,43 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 5,
   "items": [
    {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
+    "id": "suffragette",
+    "name": "Suffragette",
+    "bg": "#18A95D",
     "fg": "#fff",
     "mode": "overground",
-    "severity": 7,
-    "status": "Сокращённое движение",
-    "cause": "",
-    "text": "Сокращённое движение",
-    "reason": "MILDMAY LINE: Monday 7 December, the 2036 train from Stratford to Clapham Junction will terminate at Camden Road. The 2148 train from Richmond to Stratford will terminate at Willesden Junction. The 2300 train from Stratford to Richmond will not run"
+    "severity": 2,
+    "status": "Не ходит",
+    "cause": "сбой сигнализации",
+    "text": "Не ходит, сбой сигнализации",
+    "reason": "Suffragette Line: No service while we fix a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route."
+   },
+   {
+    "id": "weaver",
+    "name": "Weaver",
+    "bg": "#9B0058",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "сбой сигнализации",
+    "text": "Не ходит на части линии, сбой сигнализации",
+    "reason": "Weaver Line: No service between Hackney Downs and Chingford while we fix a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "windrush",
+    "name": "Windrush",
+    "bg": "#DC241F",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 5,
+    "status": "Частично закрыта",
+    "cause": "погода",
+    "text": "Частично закрыта, погода",
+    "reason": "WINDRUSH LINE: Monday 7, Tuesday 8, Wednesday 9 and Thursday 10 November, after 2330 each evening, no service between New Cross Gate and West Croydon / Crystal Palace. Rail replacement buses will run as follows: The bus for Crystal Palace will depart London Bridge at 2358 calling at New Cross Gate, Brockley, Honor Oak Park, Forest Hill, Sydenham, Crystal Palace, Gipsy Hill, West Norwood, Tulse Hill and Streatham Hill. The bus for East Croydon will depart London Bridge at 0035 calling at New Cross Gate, Brockley, Honor Oak Park, Forest Hill, Sydenham, Norwood Junction and East Croydon (Arr 01:27). One return bus from Crystal Palace departs at 2359, calling at all stations to London Bridge via New Cross Gate. Alternatively, use local buses or trams via any reasonable route. The 2232 and 2247 trains from Highbury & Islington to West Croydon will both divert to Crystal Palace. The 2338 train from Dalston Junction to New Cross Gate will not run"
    },
    {
     "id": "central",
@@ -28,11 +52,23 @@
     "bg": "#E32017",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
+    "severity": 6,
+    "status": "Сильные задержки",
     "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Central Line: Minor delays due to train cancellations."
+    "text": "Сильные задержки",
+    "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "погода",
+    "text": "Сильные задержки, погода",
+    "reason": "Metropolitan Line: Severe delays between Moor Park and Amersham due to train cancellations. After the 23:18 departure from Amersham, the next southbound train will be at 00:50 and will terminate at Rickmansworth. Tickets are being accepted on Chiltern Railways. GOOD SERVICE on the rest of the line."
    }
   ]
  },
