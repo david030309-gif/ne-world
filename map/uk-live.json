@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:27:12.866Z",
+ "updated": "2026-12-07T18:26:34.868Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -16,11 +16,11 @@
     "bg": "#E32017",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Central Line: Minor delays due to train cancellations."
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "неисправность поезда",
+    "text": "Сильные задержки, неисправность поезда",
+    "reason": "Central Line: Severe delays due to an earlier faulty train at Bethnal Green. Tickets are being accepted on London Buses, Liberty Line, Elizabeth Line, Chiltern Railways, Great Western Railway and Greater Anglia."
    },
    {
     "id": "jubilee",
@@ -38,8 +38,19 @@
  },
  "roads": {
   "ok": true,
-  "total": 12,
+  "total": 13,
   "items": [
+   {
+    "badge": "A117",
+    "title": "Pier Road (Newham)",
+    "text": "Задержки",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     0.0598,
+     51.497853
+    ]
+   },
    {
     "badge": "A4202",
     "title": "Park Lane (Westminster)",
@@ -93,17 +104,6 @@
     "ll": [
      -0.214323,
      51.465613
-    ]
-   },
-   {
-    "badge": "A3031",
-    "title": "Albert Bridge Road (Kensington & Chelsea,Wandsworth)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.167217,
-     51.48322
     ]
    }
   ]
