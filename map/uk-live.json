@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:26:34.868Z",
+ "updated": "2026-12-07T19:55:28.228Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -18,9 +18,9 @@
     "mode": "tube",
     "severity": 6,
     "status": "Сильные задержки",
-    "cause": "неисправность поезда",
-    "text": "Сильные задержки, неисправность поезда",
-    "reason": "Central Line: Severe delays due to an earlier faulty train at Bethnal Green. Tickets are being accepted on London Buses, Liberty Line, Elizabeth Line, Chiltern Railways, Great Western Railway and Greater Anglia."
+    "cause": "",
+    "text": "Сильные задержки",
+    "reason": "Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Liberty Line, Elizabeth Line, Chiltern Railways, Great Western Railway and Greater Anglia."
    },
    {
     "id": "jubilee",
@@ -38,30 +38,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 13,
+  "total": 10,
   "items": [
-   {
-    "badge": "A117",
-    "title": "Pier Road (Newham)",
-    "text": "Задержки",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     0.0598,
-     51.497853
-    ]
-   },
-   {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.15332,
-     51.504823
-    ]
-   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -85,14 +63,14 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     0.058788,
-     51.554479
+     -0.15332,
+     51.504823
     ]
    },
    {
@@ -104,6 +82,28 @@
     "ll": [
      -0.214323,
      51.465613
+    ]
+   },
+   {
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.058788,
+     51.554479
+    ]
+   },
+   {
+    "badge": "!",
+    "title": "College Road (Harrow)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.336607,
+     51.580077
     ]
    }
   ]
