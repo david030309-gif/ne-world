@@ -473,21 +473,6 @@
   ],
   "src": "Диплом есть, работы нет. Почему молодым в Швейцарии так трудно устроиться"
  },
- "ch-1071": {
-  "t": "IC1 passengers in Zurich waited almost an hour for a driver",
-  "p": [
-   "On Thursday evening an IC1 to Bern was standing at Zurich main station with no driver in the cab. The train left <b>around 50 minutes</b> late, Blick reports.",
-   "A video of the conductor's announcements has had more than 300,000 views on Instagram. He apologised for the \"SBB comedy programme\" and admitted that in 17 years on the job he had never seen anything like it.",
-   "SBB explained that the driver had not gone missing. Because of a power outage in the Aarau area from 16:40 to 22:00, staff rosters had to be reorganised at short notice, and the driver had to take a break required by law. The company admitted that passengers were not initially told the reason for the delay.",
-   "<b>Is the driver's break more important than punctuality?</b><br>Yes <b>👍</b><br>No <b>👎</b>"
-  ],
-  "b": [
-   "On Thursday evening an IC1 to Bern was standing at Zurich main station, and the driver…",
-   "The train left around 50 minutes late, Blick reports",
-   "A video of the conductor's announcements has had more than 300,000 views on Instagram"
-  ],
-  "src": "Пассажиры IC1 в Цюрихе почти час ждали машиниста"
- },
  "ch-1121": {
   "t": "Britain warns of terror risk at Christmas markets, including in Switzerland",
   "p": [
@@ -574,5 +559,17 @@
    "The Council of States has already tightened the rules for EU citizens."
   ],
   "src": "Нацсовет берётся за новый пакет договоров с ЕС"
+ },
+ "ch-1130": {
+  "src": "В соцсетях распространяется видео драки на главном вокзале Цюриха (HB).",
+  "t": "A video of a fight at Zurich main station (HB) is circulating on social media.",
+  "p": [
+   "The footage shows several people (according to preliminary information, Afghan nationals) attacking a man in a red jacket.",
+   "The Zurich cantonal police are investigating the incident. According to available information, four minors have been detained."
+  ],
+  "b": [
+   "The Zurich cantonal police are investigating the incident.",
+   "According to available information, four minors have been detained."
+  ]
  }
 }
