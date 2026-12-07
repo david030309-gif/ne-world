@@ -1,4 +1,107 @@
 {
+ "mc-128": {
+  "t": "Christmas and New Year fall on Fridays: Monaco gets two long weekends in a row",
+  "p": [
+   "Monaco's Labour Department has reminded employers that Christmas (Friday, 25 December) and New Year's Day (Friday, 1 January 2027) are paid public holidays for all employees. That means two three-day weekends back to back at the end of the year. The circular was published in the Journal de Monaco on 4 December.",
+   "There is a condition: holiday pay is due only if the employee works the day before and the day after. The exception is a valid reason, such as sick leave. A holiday that falls during annual leave does not use up a day of leave, and employers who need staff on those days will have to ask the Labour Inspectorate for permission.",
+   "Two more dates for the calendar: 8 December, the Feast of the Immaculate Conception, is a day off in Monaco (but not in France), and 27 January is Saint Devota's Day."
+  ],
+  "b": [
+   "25 December and 1 January are both Fridays, and both days are paid.",
+   "The condition is to work the day before and the day after.",
+   "8 December is also a day off in Monaco, but not in France."
+  ],
+  "pl": "Monte Carlo",
+  "src": "Рождество и Новый год выпали на пятницу: в Монако два длинных уикенда подряд"
+ },
+ "mc-127": {
+  "t": "Monaco will pay half the price of an e-bike, up to €3,000",
+  "p": [
+   "Monaco's government has sharply increased its help for buying an electric bike. Since 1 December the state refunds 50% of the price (excluding accessories) instead of 30%, and the cap has risen from €400 to €2,500. Cargo bikes and longtails come with a €500 bonus, bringing the total to as much as €3,000.",
+   "The subsidy is open to Monaco residents as well as to companies and associations registered in the Principality. Parents can also claim it for children aged 14 and over, one bike per person. A new application can be made no earlier than three years later.",
+   "The bike must be bought from a seller in Monaco or the EU and delivered to the Principality. Applications are made online at MonGuichet.mc within six months of purchase."
+  ],
+  "b": [
+   "The subsidy covers 50% of the price, up to €2,500 plus €500 for a cargo bike.",
+   "It is open to Monaco residents, companies and associations.",
+   "Applications go through MonGuichet.mc within 6 months."
+  ],
+  "pl": "Port Hercule",
+  "src": "Монако оплатит половину электровелосипеда — до 3 000 €"
+ },
+ "mc-126": {
+  "t": "Monaco's state wants first refusal on almost any flat. Estate agents are against it",
+  "p": [
+   "Bill No. 1126 on planning Monaco 20 years ahead is before the National Council. Its most controversial part is an extended right of pre-emption: the state would be able to step into almost any sale of a building or flat, except new builds less than four years old. The rule would also cover the sale of a controlling stake in an SCI and gifts to people other than close relatives.",
+   "The state would have two months to decide and could offer its own price based on data from the IMSEE statistics institute. The owner would then have a month to accept, call off the sale or take the price dispute to the Court of First Instance. The law would also allow building work to be frozen in \"sectors under study\" for up to six years.",
+   "The Real Estate Chamber (Alain Vivalda) says such a right \"kills investment\", and notary Nathalie Aureglia-Caruso calls some of the measures disproportionate. The bill was tabled on 1 June, and no vote date has been set yet."
+  ],
+  "b": [
+   "The state could buy homes first, except new builds under 4 years old.",
+   "It would offer a price based on IMSEE data, with disputes going to court.",
+   "Estate agents and notaries are against it, and no vote has been scheduled."
+  ],
+  "pl": "National Council, Monaco-Ville",
+  "src": "Государство Монако хочет право первой покупки почти любой квартиры. Риелторы против"
+ },
+ "mc-125": {
+  "t": "A personalised number plate in Monaco: €10,000 per letter plus €2,500 a year",
+  "p": [
+   "Since 18 November, drivers in Monaco can order a number plate of their choice. The plates keep their familiar look of four blue characters, but they can now contain several letters, with or without digits. Each letter costs €10,000, plus an annual fee of €2,500: a \"JUJU\" plate would cost €40,000 just to start.",
+   "The service is for cars only; motorbikes and quad bikes are excluded. The plate remains state property and cannot be resold, but after selling the car it can be moved to a new one within two years. The administration may refuse some combinations.",
+   "The usual system stays the same: a free plate with four digits, or one letter and three digits."
+  ],
+  "b": [
+   "Each letter costs €10,000, plus €2,500 a year.",
+   "Only passenger cars are eligible.",
+   "The plate cannot be resold, but it can be moved to another car."
+  ],
+  "pl": "Place du Casino",
+  "src": "Свой номер на машину в Монако: 10 000 € за букву плюс 2 500 € в год"
+ },
+ "mc-124": {
+  "t": "Monaco's state gave the basketball club €21.7m, and now it is a debt to be repaid",
+  "p": [
+   "To let AS Monaco Basket finish the 2025/26 season, the state lent the club around €21.7m through its finance company SNF. On 6 October a Monaco court declared the club insolvent, with known debts of about €27.9m. The state's money is now listed among the claims to be recovered.",
+   "The rescue failed: takeovers by Jamal Mashburn's group and by Switzerland's Montana AG fell through, and the federation refused the club a place both in the top league and in Nationale 1. The players' September wages were not paid.",
+   "The government calls the support \"exceptional and temporary\" and says there are no new commitments. It has not said whether any of the money has been repaid."
+  ],
+  "b": [
+   "The state put in €21.7m through SNF.",
+   "The club's debts stand at around €27.9m.",
+   "The buyers pulled out, and the club was not admitted to the championship."
+  ],
+  "pl": "Salle Gaston Médecin, Fontvieille",
+  "src": "Государство Монако дало баскетбольному клубу 21,7 млн € — теперь это долг, который надо вернуть"
+ },
+ "mc-123": {
+  "t": "Cap-d'Ail port will not go to Monaco: Ciotti cancels the 30-year tender",
+  "p": [
+   "On 6 November the council of the Nice Côte d'Azur Metropolis cancelled the tender for the concession of Cap-d'Ail port, next door to Monaco. The winner would have run the port for 30 years and had to invest around €35m in its redevelopment. The front-runner was SEPM, the company that runs Monaco's ports and has held a stake in the current operator since 2020.",
+   "Éric Ciotti, mayor of Nice and president of the Metropolis, wants to hand the port, and possibly others, to a local public company. SEPM is disappointed and says it was ready. The current contract runs until the end of 2027."
+  ],
+  "b": [
+   "The 30-year concession and €35m of works have been cancelled.",
+   "Monaco's SEPM has been left without the port.",
+   "The Metropolis wants to run it itself."
+  ],
+  "pl": "Port of Cap-d'Ail",
+  "src": "Порт Кап-д'Ай не достанется Монако: Чотти отменил конкурс на 30 лет"
+ },
+ "mc-122": {
+  "t": "Ciotti closes Estrosi's two city-run shops: €500,000 a year to sell local produce",
+  "p": [
+   "Nice's new mayor Éric Ciotti has decided to close two municipal shops selling local produce: \"Le Goût de Nice\" on Boulevard Jean-Jaurès and \"La Maison de Nice\" in the Nicétoile shopping centre. They were opened in 2017 by his predecessor Christian Estrosi. According to Ciotti, they cost the city almost €500,000 a year, and the town hall should not be a shopkeeper.",
+   "They will close in the coming months. Producers are unhappy: a beekeeper from Isola says the shops brought him 10% of his annual turnover. The town hall promises to work with the Chamber of Agriculture on another way to sell their products."
+  ],
+  "b": [
+   "The two shops cost the city almost €500,000 a year.",
+   "They were opened under Estrosi in 2017.",
+   "They will close in the coming months."
+  ],
+  "pl": "Boulevard Jean-Jaurès, Nice",
+  "src": "Чотти закрывает два городских магазина Эстрози: 500 000 € в год на продажу местных продуктов"
+ },
  "mc-110": {
   "t": "Abline scores twice, the second in the 89th minute: Monaco come from behind against Angers and climb to third",
   "p": [
@@ -107,21 +210,6 @@
   "pl": "Saint-Jean-Cap-Ferrat",
   "src": "Виллу Филиппа Старка на Кап-Ферра продали за 44,5 млн €"
  },
- "mc-47": {
-  "t": "A terrace in Mareterra costs twice as much as anywhere else in Monaco",
-  "p": [
-   "Monaco's town hall has approved the 2027 rates for summer and outdoor terraces of cafés and restaurants. Mayor Georges Marsan signed the order on 18 November after a vote by the Communal Council; the new prices apply from 1 January.",
-   "The most expensive zone is the new Mareterra district: €633 per square metre a year for a standard terrace (up from €621) and up to €740 for an enclosed one. In the \"exceptional\" zone — Avenue Princesse Grace, the Larvotto promenade, Spélugues and Rue du Portier — a standard terrace costs €285, and on other streets from €124.",
-   "In practice, a 50 m² terrace will cost a venue about €31,800 a year in Mareterra, about €14,400 in Larvotto and about €6,400 on an ordinary street. This is one reason why coffee on the seafront costs more than in La Condamine."
-  ],
-  "b": [
-   "From 1 January 2027",
-   "Mareterra: €633/m² a year",
-   "Ordinary streets: from €124/m²"
-  ],
-  "pl": "Mareterra",
-  "src": "Терраса в Мареттерре стоит вдвое дороже, чем где-либо ещё в Монако"
- },
  "mc-42": {
   "t": "Grigory Sokolov plays Monaco on 17 December",
   "p": [
@@ -152,21 +240,6 @@
   "pl": "Palace of Justice, Nice",
   "src": "Бывшего мэра Ниццы Кристиана Эстрози и его жену будут судить"
  },
- "mc-62": {
-  "t": "51 flats for Monegasques by the Odéon tower: construction announced, but completion only in 2031",
-  "p": [
-   "Monaco has launched the tender for one of its most delayed housing projects — Lirr-Natalie in the Annonciade district, next to the Tour Odéon skyscraper. The notice appeared in the Journal de Monaco on 27 November, right after the National Council removed two plots of land from the state's public domain.",
-   "On the site of two villas at 19 and 49 avenue de l'Annonciade, a 15-storey building will rise with 60 flats, shops, offices and six underground parking levels with 112 spaces, linked to the Odéon tower car park. 51 flats will go to Monegasque families in public housing, and 9 more to the former owners of Villa Natalie. A landscaped square and a mechanical lift between avenue de l'Annonciade and boulevard du Ténao will be added.",
-   "The project has been part of the national housing plan since 2019 and was originally due to be finished in 2023. The deadline is now the end of 2031: 50 months are set aside for the works, and the first contractor bids are expected by 30 March 2027. The cost has not yet been disclosed, and National Council members are already pressing the government not to miss the deadline."
-  ],
-  "b": [
-   "60 flats, 51 of them public housing for Monegasques",
-   "Eight years late: completion at the end of 2031",
-   "112 underground parking spaces"
-  ],
-  "pl": "Avenue de l'Annonciade, Monaco",
-  "src": "51 квартира для монегасков у башни Одеон: стройку объявили, но сдадут только в 2031-м"
- },
  "mc-64": {
   "t": "From Nice to the slopes by bus for €14: services to Auron and Isola 2000 from 5 December",
   "p": [
@@ -184,21 +257,6 @@
   "pl": "Nice",
   "src": "Из Ниццы на лыжах на автобусе за 14 €. Рейсы на Орон и Изола 2000 с 5 декабря"
  },
- "mc-68": {
-  "t": "Senior civil service posts in Monaco are now offered to Monegasques first",
-  "p": [
-   "Prince Albert II signed two sovereign ordinances on 20 November; the Journal de Monaco published them on 27 November and they came into force the next day. The rule applies to vacancies arising from that date.",
-   "It covers heads of division and their deputies, deputy directors, advisers, project managers, inspectors, police superintendents and the treasurer. Such a post is first offered within the administration to civil servants with Monegasque nationality, and only if no one is selected is the vacancy advertised openly. The very top — the Secretary General of the Government, directors, diplomats — is not covered by the rule.",
-   "The second ordinance creates a commission to help Monegasques find work and change careers, including those who were turned down. It will be chaired by the Minister of State, with former Secretary General of the Government Marc Vassallo running its secretariat. The commission will not decide who is hired; its first meeting is scheduled for early 2027. According to IMSEE, only one in four civil servants was Monegasque in 2024, and around 70% were French nationals."
-  ],
-  "b": [
-   "In force since 28 November 2026",
-   "Internal competition for Monegasques first, then an open vacancy",
-   "New employment commission to meet in early 2027"
-  ],
-  "pl": "Monaco-Ville",
-  "src": "Руководящие должности на госслужбе Монако теперь сначала предлагают монегаскам"
- },
  "mc-67": {
   "t": "Four of Pogačar's bikes go under the hammer in Abu Dhabi. A year ago one sold for $190,500",
   "p": [
@@ -213,51 +271,6 @@
   ],
   "pl": "Monaco",
   "src": "Четыре велосипеда Погачара уйдут с молотка в Абу-Даби. Год назад один такой продали за 190 500 $"
- },
- "mc-65": {
-  "t": "Elye Wahi hat-trick: Nice thrash Troyes 4-1 ahead of the Marseille derby",
-  "p": [
-   "Youssouf Ndayishimiye opened the scoring in the 8th minute with a header from a Jonathan Clauss corner; Mouhamed Diop equalised in the 24th. From then on it was the Wahi show: a goal in the 36th minute after a counter-attack, then in the 65th and with a header in the 69th.",
-   "The striker now has nine Ligue 1 goals and shares top spot in the scoring race with Lassine Sinayoko of Paris FC. The win also matters for coach Olivier Pantaloni: a week earlier Nice lost 2-3 at home to PSG.",
-   "The team are sixth. Next up is the away derby against Marseille on Sunday."
-  ],
-  "b": [
-   "Nice 4-1 Troyes, Wahi hat-trick",
-   "9 goals: Wahi shares top spot among scorers",
-   "Next: away at Marseille"
-  ],
-  "pl": "Allianz Riviera",
-  "src": "Хет-трик Элье Ваи: «Ницца» разгромила «Труа» 4:1 и готовится к дерби в Марселе"
- },
- "mc-69": {
-  "t": "Ferrandi, Paris's best-known culinary school, to open a campus in Nice",
-  "p": [
-   "The Paris school Ferrandi, which has trained a good share of France's chefs, is opening a branch on the Côte d'Azur. The agreement with the Nice Chamber of Commerce (CCI Nice Côte d'Azur) was signed on 27 October, and the details became known on 1 December.",
-   "The campus will be housed in The Crown building in the new Nice-Méridia district, near the airport and Saint-Augustin station. Plans include four kitchen laboratories for cooking and baking, a training restaurant with a terrace, a pastry shop and a training hotel run with professional partners. Until the building is ready, the first intake will study on the Chamber of Commerce's premises.",
-   "From September 2027 two state-recognised three-year bachelor's degrees will open: culinary arts and entrepreneurship, and hotel and restaurant management. The logic is clear: in 2025 the Côte d'Azur welcomed more than 12 million tourists and Nice airport over 15.2 million passengers, yet every season there are not enough chefs and managers."
-  ],
-  "b": [
-   "The first intake starts in September 2027.",
-   "There will be two bachelor's degrees: cuisine and hospitality.",
-   "Later, more than 400 students will study in The Crown building."
-  ],
-  "pl": "Nice-Méridia",
-  "src": "В Ницце откроется кампус Ferrandi — самой известной кулинарной школы Парижа"
- },
- "mc-70": {
-  "t": "Nice's transport service for disabled people may be handed entirely to a private firm: one trip costs €54",
-  "p": [
-   "Mobil'Azur has run since 2009: an on-demand, door-to-door transport service for people with disabilities. It covers Nice, the coastal communes and the Tinée and Vésubie valleys. According to the Metropolis, it has about 3,850 users on average and makes 75,000–80,000 trips a year.",
-   "On 30 November Nice-Matin reported on a confidential document advising the operator Lignes d'Azur to hand the service over entirely to a private company. The main argument is money: on average, a single trip costs the operator €54. Passengers do not pay that much; it is the cost of running the service.",
-   "Under the rules, part of the trips can already be subcontracted, but only on the same terms of price and quality. There is no final decision or timetable yet, and associations are likely to watch closely to make sure the service does not get worse."
-  ],
-  "b": [
-   "Mobil'Azur has about 3,850 users and up to 80,000 trips a year.",
-   "Each trip costs €54 to provide.",
-   "There is no decision or timetable yet."
-  ],
-  "pl": "Nice",
-  "src": "Такси для людей с инвалидностью в Ницце могут целиком отдать частникам: одна поездка стоит 54 €"
  },
  "mc-71": {
   "t": "30,000 holiday flats and 22,000 jobs: what keeps Nice going",
@@ -318,21 +331,6 @@
   ],
   "pl": "Cannes",
   "src": "Агентство элитной недвижимости Zingraf оштрафовали на 510 000 € за слабую защиту от отмывания денег"
- },
- "mc-75": {
-  "t": "Three tonnes of waste and up to 100 km of fishing line pulled from beneath the Rainier III breakwater in Monaco's port",
-  "p": [
-   "Lost fishing gear had been piling up for years beneath the Rainier III breakwater, which shelters Port Hercule from the sea. A survey of local anglers showed there was a great deal of line down there, and the Maritime Affairs Department took on the clean-up together with the maritime police, the Prince's Carabiniers and the fire brigade.",
-   "Over 16 dives, 51 people brought up about three tonnes: rods, hooks, weights, nets, chains, ropes, barriers and even supermarket trolleys. Fishing line alone is estimated at 80 to 100 kilometres.",
-   "Work will continue in spring at the joint of the breakwater on the Solarium side. Since March 2025, fishing from the shore in Monaco has only been allowed with registration, and almost 950 applications have already been made."
-  ],
-  "b": [
-   "16 dives to depths of up to 40 metres.",
-   "About 3 tonnes of waste, mostly fishing gear.",
-   "The next stage is in spring, on the Solarium side."
-  ],
-  "pl": "Rainier III breakwater",
-  "src": "Из-под дамбы Ренье III в порту Монако подняли три тонны мусора и до 100 км лески"
  },
  "mc-78": {
   "t": "EuroLeague could return to Monaco: Israel's Hapoel wants to play home games at the Salle Gaston Médecin",
