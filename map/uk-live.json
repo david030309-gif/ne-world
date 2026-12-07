@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:55:28.228Z",
+ "updated": "2026-12-07T20:46:19.388Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -11,34 +11,34 @@
   "total": 2,
   "items": [
    {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 7,
+    "status": "Сокращённое движение",
+    "cause": "",
+    "text": "Сокращённое движение",
+    "reason": "MILDMAY LINE: Monday 7 December, the 2036 train from Stratford to Clapham Junction will terminate at Camden Road. The 2148 train from Richmond to Stratford will terminate at Willesden Junction. The 2300 train from Stratford to Richmond will not run"
+   },
+   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "",
-    "text": "Сильные задержки",
-    "reason": "Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Liberty Line, Elizabeth Line, Chiltern Railways, Great Western Railway and Greater Anglia."
-   },
-   {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
     "cause": "",
     "text": "Небольшие задержки",
-    "reason": "Jubilee Line: Minor delays due to train cancellations."
+    "reason": "Central Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 9,
   "items": [
    {
     "badge": "A1080",
@@ -74,14 +74,14 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
+    "badge": "!",
+    "title": "College Road (Harrow)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     -0.336607,
+     51.580077
     ]
    },
    {
@@ -96,14 +96,14 @@
     ]
    },
    {
-    "badge": "!",
-    "title": "College Road (Harrow)",
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.336607,
-     51.580077
+     -0.214323,
+     51.465613
     ]
    }
   ]
