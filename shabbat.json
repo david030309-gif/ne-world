@@ -86,7 +86,7 @@
     "Атарот — Бейт-Ханина — Шуафат — восток центра",
     "Возражения: обычно 60 дней после публикации"
    ],
-   "img": null,
+   "img": "img/il/il-77.jpg",
    "src": {
     "name": "NEWSru.co.il",
     "url": "https://www.newsru.co.il/finance/7dec2026/jerus313.html"
@@ -102,7 +102,13 @@
     35.229
    ],
    "place": "Иерусалим, Шуафат",
-   "pic": "Jerusalem Light Rail"
+   "pic": "Jerusalem Light Rail",
+   "credit": {
+    "by": "Amire80",
+    "lic": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jerusalem_light_rail_locked_single_door_for_COVID-19_social_distancing.jpg",
+    "file": "File:Jerusalem light rail locked single door for COVID-19 social distancing.jpg"
+   }
   },
   {
    "id": "il-76",
