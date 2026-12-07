@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:57:10.143Z",
+ "updated": "2026-12-07T10:59:40.878Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,19 +8,31 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "items": [
    {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с электропитанием",
+    "text": "Не ходит на части линии, проблема с электропитанием",
+    "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line."
+   },
+   {
+    "id": "bakerloo",
+    "name": "Bakerloo",
+    "bg": "#B36305",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "погода",
-    "text": "Сильные задержки, погода",
-    "reason": "Piccadilly Line: Severe delays between Rayners Lane and Uxbridge due to train cancellations. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line."
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Bakerloo Line: Minor delays while we fix a faulty train at Queen's Park."
    },
    {
     "id": "central",
@@ -35,16 +47,16 @@
     "reason": "Central Line: Minor delays due to train cancellations."
    },
    {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
+    "id": "elizabeth",
+    "name": "Elizabeth",
+    "bg": "#6950A1",
+    "fg": "#fff",
+    "mode": "elizabeth-line",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Jubilee Line: Minor delays due to train cancellations."
+    "cause": "сбой сигнализации",
+    "text": "Небольшие задержки, сбой сигнализации",
+    "reason": "Minor delays between Whitechapel and Shenfield while we fix a signal failure at Chadwell Heath. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "victoria",
@@ -62,7 +74,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 7,
+  "total": 9,
   "items": [
    {
     "badge": "A1080",
@@ -109,6 +121,17 @@
     ]
    },
    {
+    "badge": "!",
+    "title": "the Mall (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.138844,
+     51.502582
+    ]
+   },
+   {
     "badge": "A219",
     "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы",
@@ -117,17 +140,6 @@
     "ll": [
      -0.214323,
      51.465613
-    ]
-   },
-   {
-    "badge": "A3214",
-    "title": "Buckingham Palace Road (Westminster)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 2,
-    "ll": [
-     -0.146737,
-     51.49413
     ]
    }
   ]
