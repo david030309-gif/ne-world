@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:16:35.197Z",
+ "updated": "2026-12-07T16:24:42.156Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 1,
   "items": [
    {
     "id": "central",
@@ -21,18 +21,6 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "District Line: Minor delays between Turnham Green and Richmond due to an earlier faulty train at Mile End. GOOD SERVICE on the rest of the line"
    }
   ]
  },
