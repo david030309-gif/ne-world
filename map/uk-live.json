@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:53:22.838Z",
+ "updated": "2026-12-07T07:02:44.611Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,43 +8,31 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "items": [
    {
-    "id": "victoria",
-    "name": "Victoria",
-    "bg": "#0098D4",
+    "id": "suffragette",
+    "name": "Suffragette",
+    "bg": "#18A95D",
     "fg": "#fff",
-    "mode": "tube",
+    "mode": "overground",
     "severity": 6,
     "status": "Сильные задержки",
-    "cause": "погода",
-    "text": "Сильные задержки, погода",
-    "reason": "Victoria Line: Severe delays between Walthamstow Central and Seven Sisters due to train cancellations. Tickets are being accepted on London Buses, Weaver line, Suffragette line, Great Northern and Greater Anglia services. GOOD SERVICE on the rest of the line."
+    "cause": "проблема с путями",
+    "text": "Сильные задержки, проблема с путями",
+    "reason": "Suffragette Line: Severe delays due to an earlier points failure at South Tottenham. London Underground are accepting tickets via any reasonable route."
    },
    {
-    "id": "circle",
-    "name": "Circle",
-    "bg": "#FFD300",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Circle Line: Minor delays anticlockwise while we fix a faulty train at Edgware Road. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "hammersmith-city",
-    "name": "Hammersmith & City",
-    "bg": "#F3A9BB",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 7,
+    "status": "Сокращённое движение",
     "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Hammersmith and City Line: Minor delays due to train cancellations."
+    "text": "Сокращённое движение",
+    "reason": "MILDMAY LINE: Monday 7 December, the 0558 first train from Richmond to Stratford will start from Camden Road at 0636. Customers from Richmond should use the next train at 0608. The 0621 train from Richmond to Stratford will start from Highbury & Islington at 0706"
    }
   ]
  },
