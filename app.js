@@ -255,6 +255,24 @@ function setMeta(title,desc,url,img){title=tr(title);desc=tr(desc);document.titl
 const pageURL=p=>{const [k,n]=p.id.split('-');return `${BASE}${k}/${n}/`};
 const plain=s=>String(s).replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
 
+/* Telegram videos play inside the app: the worker (?v=channel/num) finds the video file link on Telegram's public
+   post page, the app plays it in its own <video>. Too big for the web page, or anything fails: the post opens in Telegram. */
+function playTg(btn){
+ const fig=btn.closest('figure'),tg=btn.dataset.tgv,m=/t\.me\/([A-Za-z0-9_]+)\/(\d+)/.exec(tg);
+ const out=()=>{fig.classList.remove('load');window.open(tg,'_blank','noopener')};
+ if(!m||!LIVE_RELAY)return out();
+ fig.classList.add('load');btn.disabled=true;
+ fetch(`${LIVE_RELAY}?v=${m[1]}/${m[2]}`).then(r=>r.json()).then(j=>{
+  if(!j.src){btn.disabled=false;return out()}
+  const im=fig.querySelector('img'),v=document.createElement('video');
+  v.controls=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';
+  v.poster=(im&&im.currentSrc)||j.poster||'';v.src=j.src;
+  v.onerror=()=>{v.remove();if(im)im.hidden=false;btn.hidden=false;btn.disabled=false;out()};
+  if(im)im.hidden=true;fig.querySelector('.vblank')?.remove();btn.hidden=true;fig.classList.remove('load');fig.prepend(v);
+  v.play().catch(()=>{});
+ }).catch(()=>{btn.disabled=false;out()});
+}
+
 /* ---------- article ---------- */
 function renderPost(p,k){
  const r=R[region],tz=r.tz,list=(DATA[k]||[]).filter(x=>!isAd(x)),i=list.indexOf(p);
@@ -262,11 +280,11 @@ function renderPost(p,k){
  const rel=list.filter(x=>x!==p&&x.cat&&x.cat===p.cat).slice(0,3);
  const next=list[i+1]||list[0]!==p&&list[0];
  const url=pageURL(p),txt=p.title;
- const src=p.src?`<a class="src" href="${esc(p.src.url)}" target="_blank" rel="noopener">Источник: ${esc(p.src.name)} ↗</a>`:(p.tg&&k==='eho'?`<a class="src" href="${esc(p.tg)}" target="_blank" rel="noopener">${p.video?'Смотреть видео в Telegram ↗':'Читать в Telegram ↗'}</a>`:'');
+ const src=p.src?`<a class="src" href="${esc(p.src.url)}" target="_blank" rel="noopener">Источник: ${esc(p.src.name)} ↗</a>`:(p.tg&&(k==='eho'||p.video)?`<a class="src" href="${esc(p.tg)}" target="_blank" rel="noopener">${p.video?'Смотреть видео в Telegram ↗':'Читать в Telegram ↗'}</a>`:'');
  $('#post').innerHTML=`<a class="backl" href="${backTo[0]}">← ${backTo[1]}</a>
   ${kick(p,tz)}<h1 class="ah" tabindex="-1">${T(p.title)}</h1>
   <p class="ameta">${when(p.date,tz,p.urgent)} · ${p.src?esc(p.src.name):(k==='eho'?'ehoschweiz':esc(r.name))}${!p.src&&k==='eho'&&p.views?' · '+views(p.views)+' '+pl(p.views,['просмотр','просмотра','просмотров']):''}</p>
-  ${p.img?`<figure class="afig"><img src="${esc(sized(p.img,'m'))}" data-f="${esc(p.img)}" onerror="if(this.dataset.f){this.src=this.dataset.f;this.dataset.f=''}" alt="" fetchpriority="high" decoding="async" width="1200" height="800">${p.credit?`<figcaption class="cred">Фото: <a href="${esc(p.credit.url)}" target="_blank" rel="noopener">${esc(p.credit.by)}</a>, ${esc(p.credit.lic)} · Wikimedia Commons</figcaption>`:''}</figure>`:''}
+  ${p.video&&p.tg?`<figure class="afig vfig">${p.img?`<img src="${esc(sized(p.img,'m'))}" data-f="${esc(p.img)}" onerror="if(this.dataset.f){this.src=this.dataset.f;this.dataset.f=''}" alt="" fetchpriority="high" decoding="async" width="1200" height="800">`:'<div class="vblank"></div>'}<button type="button" class="vplay" data-tgv="${esc(p.tg)}" aria-label="Смотреть видео"><span aria-hidden="true"></span></button></figure>`:p.img?`<figure class="afig"><img src="${esc(sized(p.img,'m'))}" data-f="${esc(p.img)}" onerror="if(this.dataset.f){this.src=this.dataset.f;this.dataset.f=''}" alt="" fetchpriority="high" decoding="async" width="1200" height="800">${p.credit?`<figcaption class="cred">Фото: <a href="${esc(p.credit.url)}" target="_blank" rel="noopener">${esc(p.credit.by)}</a>, ${esc(p.credit.lic)} · Wikimedia Commons</figcaption>`:''}</figure>`:''}
   <div class="body">${p.paras.map(x=>`<p>${nb(safe(x))}</p>`).join('')}</div>
   <p class="asrc">${src}</p>
   <div class="share" aria-label="Поделиться"><span class="shl">Поделиться</span>
@@ -1388,6 +1406,7 @@ document.addEventListener('click',e=>{
  const ch=e.target.closest('[data-chip]');if(ch){e.preventDefault();chip=ch.dataset.chip;if(ch.hasAttribute('data-clear')&&query){query='';$('#q').value='';$('#search').hidden=true;$('#searchBtn').setAttribute('aria-expanded','false')}shown=PAGE;if(location.hash.slice(1)!==region)location.hash=region;else{paint();scrollTo(0,0)}return}
  const f=e.target.closest('[data-dzf]');if(f){e.preventDefault();dzf=f.dataset.dzf;if(location.hash.slice(1)!=='ch-dvizh')location.hash='ch-dvizh';else paint();return}
  if(e.target.closest('[data-more]')){shown+=PAGE;paint();return}
+ const tv=e.target.closest('[data-tgv]');if(tv){playTg(tv);return}
  const sh=e.target.closest('[data-share]');if(sh){navigator.share({title:document.title,url:document.querySelector('link[rel=canonical]').href}).catch(()=>{});return}
  const cp=e.target.closest('[data-copy]');if(cp){navigator.clipboard?.writeText(cp.dataset.copy).then(()=>{cp.textContent='Ссылка скопирована'},()=>{cp.textContent=cp.dataset.copy});return}
  const zb=e.target.closest('[data-zoom]');if(zb){openZoom(zb.dataset.zoom);return}

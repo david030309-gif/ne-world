@@ -583,3 +583,13 @@ html.vt-back::view-transition-new(root){animation-name:vtInL}
 .iln .bd{font-size:11px}.bd.k-quake{background:#fff;color:#111}
 .lwarn{display:grid;place-items:center;width:24px;height:22px;transform:translate(-50%,-50%);background:var(--c);color:#111;font:800 14px/1 Onest,sans-serif;clip-path:polygon(50% 0,100% 100%,0 100%);padding-top:5px;cursor:pointer;filter:drop-shadow(0 1px 3px rgba(0,0,0,.6))}
 .ev .lwarn{flex:none;margin-top:2px}
+
+/* Telegram video in an article: poster + play button, then the app's own player (playTg) */
+.vfig{position:relative;background:#000;border-radius:4px;overflow:hidden}
+.vfig video{display:block;width:100%;height:auto;max-height:80vh;background:#000}
+.vfig .vblank{aspect-ratio:16/9}
+.vplay{position:absolute;inset:0;margin:auto;width:76px;height:76px;border-radius:50%;border:0;background:rgba(0,0,0,.55);cursor:pointer;display:grid;place-items:center;transition:transform .15s,background .15s}
+.vplay:hover{background:var(--acc);transform:scale(1.06)}
+.vplay span{width:0;height:0;border-style:solid;border-width:15px 0 15px 25px;border-color:transparent transparent transparent #fff;margin-left:6px}
+.vfig.load .vplay span{border:3px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;width:30px;height:30px;margin:0;animation:vspin .8s linear infinite}
+@keyframes vspin{to{transform:rotate(360deg)}}

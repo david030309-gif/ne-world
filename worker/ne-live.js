@@ -105,6 +105,25 @@ export default {
       ctx.waitUntil(cache.put(key, new Response(out, { headers: { 'content-type': 'application/json', 'Cache-Control': 'public, max-age=30' } })));
       return new Response(out, { headers: { ...cors, 'content-type': 'application/json', 'x-ne-live': 'fresh' } });
     }
+    // The video of one post of our channels, so the app can play it in its own player: Telegram's public embed
+    // page of that post (t.me/<channel>/<num>?embed=1) carries a direct link to the video file on Telegram's CDN.
+    // We return only that link and the poster as JSON; the video itself streams from Telegram, not through here.
+    // Telegram leaves the link out for very large videos: then {src:null} and the app opens the post in Telegram.
+    const vq = url.searchParams.get('v') || '';
+    const vm = /^([A-Za-z0-9_]+)\/(\d{1,7})$/.exec(vq);
+    if (vm && CHANNELS.includes(vm[1])) {
+      const cache = caches.default, key = new Request(`https://ne-live.cache/v/${vm[1]}/${vm[2]}`);
+      const hit = await cache.match(key);
+      if (hit) return new Response(hit.body, { headers: { ...cors, 'content-type': 'application/json', 'x-ne-live': 'cache' } });
+      const r = await fetch(`https://t.me/${vm[1]}/${vm[2]}?embed=1&mode=tme`, { headers: { 'User-Agent': 'Mozilla/5.0 (Ne Globus live relay)', 'Accept-Language': 'ru' } });
+      if (!r.ok) return new Response(JSON.stringify({ src: null }), { status: 502, headers: { ...cors, 'content-type': 'application/json' } });
+      const html = await r.text(), un = t => t.replace(/&amp;/g, '&');
+      const v = /<video[^>]+src="([^"]+)"/.exec(html);
+      const th = /tgme_widget_message_(?:video|roundvideo)_thumb[^>]*background-image:url\('([^']+)'\)/.exec(html);
+      const out = JSON.stringify({ src: v ? un(v[1]) : null, poster: th ? un(th[1]) : null, round: /tgme_widget_message_roundvideo/.test(html) });
+      ctx.waitUntil(cache.put(key, new Response(out, { headers: { 'content-type': 'application/json', 'Cache-Control': 'public, max-age=600' } })));
+      return new Response(out, { headers: { ...cors, 'content-type': 'application/json', 'x-ne-live': 'fresh' } });
+    }
     const channel = url.searchParams.get('c') || '';
     if (!CHANNELS.includes(channel)) {
       // Deployed together with the site (wrangler.jsonc): everything that is not a relay request is the site itself.
