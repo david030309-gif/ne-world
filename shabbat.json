@@ -18,7 +18,7 @@
     "Утверждение — простым большинством, в течение 7 дней после уведомления",
     "«Яадут ха-Тора» не вошла, «Ликуд» призывает голосовать против"
    ],
-   "img": null,
+   "img": "img/il/il-66.jpg",
    "src": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/"
@@ -42,7 +42,13 @@
      "name": "Times of Israel",
      "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-draws-allies-support-and-right-wing-condemnations-after-announcing-he-can-form-government"
     }
-   ]
+   ],
+   "credit": {
+    "by": "Gary Todd from Xinzheng, China",
+    "lic": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Knesset_Israeli_Parliament_Building_(41404889170).jpg",
+    "file": "File:Knesset Israeli Parliament Building (41404889170).jpg"
+   }
   },
   {
    "id": "il-67",
@@ -61,7 +67,7 @@
     "Даты: 8, 22, 29 декабря и 5 января",
     "Вместо поезда — усиленный автобус 480"
    ],
-   "img": null,
+   "img": "img/il/il-67.jpg",
    "src": {
     "name": "Jerusalem Post",
     "url": "https://www.jpost.com/israel-news/article-916597"
@@ -75,7 +81,13 @@
     31.7883,
     35.2026
    ],
-   "place": "Станция Ицхак Навон"
+   "place": "Станция Ицхак Навон",
+   "credit": {
+    "by": "Ilya Varlamov",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jerusalem_-_20190205-DSC_0993.jpg",
+    "file": "File:Jerusalem - 20190205-DSC 0993.jpg"
+   }
   },
   {
    "id": "il-68",
@@ -94,7 +106,7 @@
     "Парад скаутов — 19 декабря в 14:30, бесплатно",
     "Подсветка в Немецкой колонии до 1 января"
    ],
-   "img": null,
+   "img": "img/il/il-68.jpg",
    "src": {
     "name": "Jerusalem Post",
     "url": "https://www.jpost.com/israel-news/culture/article-917336"
@@ -111,7 +123,13 @@
    "place": "Немецкая колония, Хайфа",
    "start": "2026-12-10T00:00:00+02:00",
    "end": "2026-12-20T23:59:00+02:00",
-   "when": "10–20 декабря"
+   "when": "10–20 декабря",
+   "credit": {
+    "by": "StateofIsrael",
+    "lic": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:German_Colony_(8115431902).jpg",
+    "file": "File:German Colony (8115431902).jpg"
+   }
   },
   {
    "id": "il-69",
