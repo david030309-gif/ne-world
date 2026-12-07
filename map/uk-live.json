@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:52:24.642Z",
+ "updated": "2026-12-07T14:12:46.478Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -16,11 +16,11 @@
     "bg": "#B36305",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
+    "severity": 9,
+    "status": "Небольшие задержки",
     "cause": "неисправность поезда",
-    "text": "Сильные задержки, неисправность поезда",
-    "reason": "Bakerloo Line: Severe delays between Queen's Park and Harrow & Wealdstone and MINOR DELAYS on the rest of the line due to an earlier faulty train at Queen's Park. Tickets are being accepted on London Buses, Lioness line and London Northwestern Railway services via any reasonable route."
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Bakerloo Line: Minor delays due to an earlier faulty train at Queen's Park."
    },
    {
     "id": "central",
@@ -44,7 +44,7 @@
     "status": "Небольшие задержки",
     "cause": "неисправность поезда",
     "text": "Небольшие задержки, неисправность поезда",
-    "reason": "District Line: Minor delays between West Ham and Upminster eastbound only while we fix a faulty train at Mile End, and MINOR DELAYS between Earl's Court and Wimbledon due to an earlier points failure at Parsons Green. GOOD SERVICE on the rest of the line."
+    "reason": "District Line: Minor delays between Upminster and Barking westbound only due to an earlier faulty train at Mile End. GOOD SERVICE on the rest of the line"
    },
    {
     "id": "victoria",
@@ -76,6 +76,17 @@
     ]
    },
    {
+    "badge": "A202",
+    "title": "Queens Road (Lewisham,Southwark)",
+    "text": "Авария",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.052657,
+     51.472986
+    ]
+   },
+   {
     "badge": "A2",
     "title": "New Cross Road (Lewisham)",
     "text": "Asset issues",
@@ -98,17 +109,6 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
-    ]
-   },
-   {
     "badge": "A219",
     "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы",
@@ -120,14 +120,14 @@
     ]
    },
    {
-    "badge": "!",
-    "title": "the Mall (Westminster)",
-    "text": "Мероприятие",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.138844,
-     51.502582
+     0.058788,
+     51.554479
     ]
    }
   ]
