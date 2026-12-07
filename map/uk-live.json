@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:24:42.156Z",
+ "updated": "2026-12-07T17:27:12.866Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 1,
+  "total": 2,
   "items": [
    {
     "id": "central",
@@ -21,6 +21,18 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Jubilee Line: Minor delays due to train cancellations."
    }
   ]
  },
@@ -28,6 +40,17 @@
   "ok": true,
   "total": 12,
   "items": [
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.15332,
+     51.504823
+    ]
+   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -48,17 +71,6 @@
     "ll": [
      -0.033,
      51.475891
-    ]
-   },
-   {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.15332,
-     51.504823
     ]
    },
    {
