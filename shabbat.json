@@ -1,6 +1,50 @@
 {
  "il": [
   {
+   "id": "il-71",
+   "date": "2026-12-07T12:37:30+01:00",
+   "views": 0,
+   "city": "Израиль",
+   "cat": "Политика",
+   "title": "Айзенкот объявил о создании правительства, голосование ждут не раньше четверга",
+   "paras": [
+    "Айзенкот объявил о правительстве менее чем за три часа до истечения мандата, пишет Times of Israel. Переговоры о коалиции шли четыре недели.",
+    "Правительству нужно доверие Кнессета, для этого достаточно простого большинства голосующих. По расчётам Ynet, у блока Айзенкота вместе с партией РААМ 55 мандатов, у блока Нетаньяху с «Яхадут ха-Тора» 53.",
+    "Некоторые депутаты «Яшар» высказывали сомнения по поводу опоры на арабские партии, поэтому итог голосования пока не гарантирован.",
+    "До присяги нового кабинета Биньямин Нетаньяху остаётся главой переходного правительства. В «Ликуде» план Айзенкота резко раскритиковали."
+   ],
+   "bullets": [
+    "В блоке Айзенкота 47 депутатов, он рассчитывает на поддержку арабских партий извне коалиции",
+    "С партией «Яхадут ха-Тора» договориться о законе о призыве ультраортодоксов не удалось",
+    "По данным Ynet, присягу не проведут раньше четверга 10 декабря"
+   ],
+   "img": "img/il/il-71.jpg",
+   "src": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/"
+   },
+   "tg": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/",
+   "digest": false,
+   "london": false,
+   "urgent": false,
+   "lead": "Лидер партии «Яшар» Гади Айзенкот вечером 6 декабря сообщил президенту Ицхаку Герцогу, что сформировал правительство меньшинства.",
+   "for_you": "Пока Кнессет не проголосовал, власть не сменилась. Следите за датой голосования, раньше четверга его не ждут.",
+   "sources": [
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/"
+    },
+    {
+     "name": "Ynet News",
+     "url": "https://www.ynetnews.com/article/hjmkmk4lqg"
+    }
+   ],
+   "credit": {
+    "by": "Wikimedia Commons, Yahav Trudler (Yahav Studio)",
+    "lic": "CC BY-SA 3.0"
+   }
+  },
+  {
    "id": "il-66",
    "date": "2026-12-07T08:20:00+02:00",
    "views": 0,
@@ -2046,48 +2090,6 @@
     "lic": "CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Skyline_02.jpg",
     "file": "File:Tel Aviv Skyline 02.jpg"
-   }
-  },
-  {
-   "views": 0,
-   "img": "img/il/il-9.jpg",
-   "digest": false,
-   "london": false,
-   "urgent": false,
-   "id": "il-9",
-   "date": "2026-11-30T07:30:00+02:00",
-   "city": "Израиль",
-   "cat": "Общество",
-   "title": "Ханука в этом году начинается в пятницу: первую свечу зажигают до шаббатних",
-   "paras": [
-    "Ханука 5787 года начнётся вечером в пятницу, 4 декабря, и закончится с наступлением темноты в субботу, 12 декабря. Восемь вечеров подряд зажигают по одной новой свече в ханукии.",
-    "Из-за того что праздник начинается в пятницу, порядок в первый вечер особый: ханукальную свечу зажигают раньше субботних, до захода солнца. В субботу вечером, наоборот, ханукию зажигают уже после окончания шаббата.",
-    "На эти дни приходятся школьные каникулы, а в городах проходят ярмарки и концерты. Пончики-суфганийот в пекарнях обычно появляются задолго до праздника."
-   ],
-   "bullets": [
-    "С 4 по 12 декабря",
-    "В пятницу ханукия раньше шаббатних свечей",
-    "Каникулы у школьников"
-   ],
-   "src": {
-    "name": "Hebcal",
-    "url": "https://www.hebcal.com/holidays/chanukah-2026"
-   },
-   "pic": "Hanukkah menorah Jerusalem",
-   "geo": [
-    31.7767,
-    35.2345
-   ],
-   "place": "Вся страна",
-   "start": "2026-12-04T16:00:00+02:00",
-   "end": "2026-12-12T18:00:00+02:00",
-   "when": "4–12 декабря",
-   "tg": "https://www.hebcal.com/holidays/chanukah-2026",
-   "credit": {
-    "by": "שלמה רודד",
-    "lic": "CC BY 2.5",
-    "url": "https://commons.wikimedia.org/wiki/File:108765_hanukkah_in_nachalot_in_jerusalem_PikiWiki_Israel.jpg",
-    "file": "File:108765 hanukkah in nachalot in jerusalem PikiWiki Israel.jpg"
    }
   }
  ]
