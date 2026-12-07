@@ -43,22 +43,6 @@
   "pl": "Aéroport Ben Gourion",
   "src": "Air Canada вернулась в Израиль, из Бен-Гуриона снова летают прямо в Торонто"
  },
- "il-9": {
-  "t": "Cette année, Hanoukka commence un vendredi : la première bougie s'allume avant celles du Shabbat",
-  "p": [
-   "Hanoukka 5787 commencera le vendredi 4 décembre au soir et se terminera à la tombée de la nuit le samedi 12 décembre. Huit soirs de suite, on allume une nouvelle bougie sur la hanoukkia.",
-   "Comme la fête commence un vendredi, le premier soir suit un ordre particulier : la bougie de Hanoukka est allumée avant celles du Shabbat, avant le coucher du soleil. Le samedi soir, au contraire, on n'allume la hanoukkia qu'après la fin du Shabbat.",
-   "Ces jours coïncident avec les vacances scolaires, et les villes accueillent marchés et concerts. Les beignets soufganiyot apparaissent généralement dans les boulangeries bien avant la fête."
-  ],
-  "b": [
-   "Du 4 au 12 décembre",
-   "Vendredi, la hanoukkia avant les bougies du Shabbat",
-   "Vacances scolaires"
-  ],
-  "w": "4–12 décembre",
-  "pl": "Tout le pays",
-  "src": "Ханука в этом году начинается в пятницу: первую свечу зажигают до шаббатних"
- },
  "il-10": {
   "t": "L’essence baisse à 7,61 shekels au 1er décembre malgré la fin de la remise fiscale",
   "p": [
@@ -74,38 +58,6 @@
   ],
   "pl": "Tout le pays",
   "src": "Бензин с 1 декабря дешевеет до 7,61 шекеля, хотя налоговая скидка закончилась"
- },
- "il-11": {
-  "t": "Le contrôle technique augmente en janvier : les nouveaux tarifs",
-  "p": [
-   "Dès début janvier, le prix du contrôle annuel des véhicules (le « test ») augmente en Israël. Les centres de contrôle ont été autorisés à indexer leurs tarifs sur l’indice des prix à la consommation, et les nouveaux montants ont déjà été publiés.",
-   "Le contrôle d’une voiture particulière ordinaire coûtera 131,38 shekels au lieu de 126,19. Pour une voiture électrique, ce sera 110,69 shekels au lieu de 106,32. Une contre-visite après réparation des défauts coûtera 31,09 shekels pour une voiture ordinaire et 27,94 pour une électrique.",
-   "Les petites prestations augmentent aussi : l’impression d’un document au centre coûte 5,38 shekels, l’homologation d’une autre taille de pneus 46,29 shekels.",
-   "Il s’agit uniquement du tarif du contrôle, et non de la taxe annuelle d’immatriculation (agra). La réforme du ministère des Transports, qui doit dispenser une partie des conducteurs du contrôle annuel, n’est pas encore entrée en vigueur, et une révision de l’agra est attendue dans les prochains mois."
-  ],
-  "b": [
-   "Voiture particulière : 131,38 ₪.",
-   "Voiture électrique : 110,69 ₪.",
-   "L’agra est à part, et elle sera aussi revue."
-  ],
-  "pl": "Tout le pays",
-  "src": "Техосмотр машины с января подорожает: новые тарифы"
- },
- "il-12": {
-  "t": "Amazon rachète la technologie de la start-up israélienne Decart pour 7,5 milliards de dollars",
-  "p": [
-   "Amazon a signé un accord évalué à environ 7,5 milliards de dollars : le groupe acquiert la technologie de la start-up israélienne d’IA Decart, qui accélère le fonctionnement des réseaux neuronaux sur puces, et avec elle ses trois fondateurs — Dean et Orian Leitersdorf et Moshe Shalev — ainsi que toute l’équipe de recherche. C’est ce qu’a rapporté Calcalist le 23 novembre.",
-   "Fondée en 2023, Decart compte une centaine de salariés. En mai 2026 encore, elle était valorisée autour de 4 milliards de dollars, lorsque la start-up a levé 300 millions avec la participation de Nvidia. Amazon indique que Decart l’aide depuis 2025 à optimiser ses propres puces Trainium.",
-   "Le chemin vers l’accord n’a pas été simple : des discussions de vente ont été révélées en août, des négociations avec Anthropic portant sur environ 6 milliards de dollars ont échoué en septembre, et Nvidia n’a pas souhaité revenir à la table. Le paiement se fera en numéraire et en actions, en plusieurs tranches ; la finalisation attend encore le feu vert des régulateurs.",
-   "C’est l’une des plus grosses ventes technologiques israéliennes de l’année. Selon le Bureau central des statistiques, les entreprises israéliennes ont réalisé en 2025 182 « exits » pour une valeur totale de 19,5 milliards de dollars."
-  ],
-  "b": [
-   "Environ 7,5 milliards $ en numéraire et en actions.",
-   "Les fondateurs et l’équipe rejoignent Amazon.",
-   "En mai, la start-up valait ~4 milliards $."
-  ],
-  "pl": "Tel Aviv",
-  "src": "Amazon покупает технологию израильского стартапа Decart за 7,5 млрд долларов"
  },
  "il-15": {
   "t": "Nvidia va livrer plus de 200 000 puces d'IA à Israël d'ici 2030",
@@ -918,5 +870,48 @@
    "L'équipe israélienne compte 15 salariés."
   ],
   "src": "Израильский стартап Ora за несколько месяцев привлёк 75 млн долларов"
+ },
+ "il-73": {
+  "t": "Plus de la moitié des start-up israéliennes tiennent dix ans, mais rares sont celles qui deviennent grandes",
+  "p": [
+   "L’étude a été réalisée par le service de l’économiste en chef du ministère des Finances à partir des données de l’Autorité fiscale, rapporte Calcalist.",
+   "Les entreprises de plus de quatre salariés ont survécu nettement plus souvent que celles qui n’en comptaient qu’un, avec un écart d’environ 20 points de pourcentage.",
+   "62% des entreprises ont levé des fonds au moins une fois. Selon les mêmes données, le nombre de nouvelles sociétés high-tech diminue progressivement depuis 2014."
+  ],
+  "b": [
+   "Moins de 3% des entreprises, 261 au total, ont atteint un chiffre d’affaires annuel de 100 millions de ₪",
+   "Environ 52 entreprises, soit 0,6%, ont atteint 250 salariés ou plus",
+   "La société médiane compte 12 salariés dans sa 14e année et réalise environ 2,5 millions de ₪ de chiffre d’affaires"
+  ],
+  "src": "Больше половины израильских стартапов живут 10 лет, но крупными становятся единицы"
+ },
+ "il-72": {
+  "t": "Près de la moitié des voitures neuves en Israël cette année sont fabriquées en Chine",
+  "p": [
+   "En novembre, la part des voitures fabriquées en Chine a atteint environ 67%. C’est le quatrième mois consécutif au-dessus de 60%.",
+   "Hyundai Motor Group totalise 49 348 voitures, avec des livraisons en baisse de 10,1%. Toyota et Lexus totalisent 33 593 voitures, en baisse de 8,1%.",
+   "Parmi les voitures 100% électriques, les marques chinoises ont représenté 73,2% des livraisons. La première place des livraisons de voitures électriques revient à Tesla, écrit Globes, suivie de XPeng."
+  ],
+  "b": [
+   "Environ 142 000 voitures en provenance de Chine ont été livrées en 11 mois, 45,9% de plus qu’un an plus tôt",
+   "Le chinois Chery est devenu le premier groupe du marché, avec 66 133 voitures et environ 22%",
+   "Les livraisons de voitures japonaises ont reculé plus fortement que n’importe quelle année de la dernière décennie"
+  ],
+  "src": "Почти половина новых машин в Израиле в этом году сделана в Китае"
+ },
+ "il-71": {
+  "t": "Eisenkot annonce avoir formé un gouvernement, le vote n’est pas attendu avant jeudi",
+  "p": [
+   "Eisenkot a annoncé son gouvernement moins de trois heures avant l’expiration de son mandat, rapporte le Times of Israel. Les négociations de coalition ont duré quatre semaines.",
+   "Le gouvernement a besoin de la confiance de la Knesset, pour laquelle une majorité simple des votants suffit. Selon les calculs de Ynet, le bloc d’Eisenkot, avec le parti Ra’am, compte 55 sièges, et le bloc de Netanyahou, avec le Judaïsme unifié de la Torah, 53.",
+   "Certains députés de «Yashar» ont exprimé des doutes sur le fait de s’appuyer sur des partis arabes, le résultat du vote n’est donc pas encore garanti.",
+   "Jusqu’à la prestation de serment du nouveau cabinet, Benyamin Netanyahou reste à la tête du gouvernement de transition. Au Likoud, le plan d’Eisenkot a été vivement critiqué."
+  ],
+  "b": [
+   "Le bloc d’Eisenkot compte 47 députés, et il compte sur le soutien de partis arabes extérieurs à la coalition",
+   "Aucun accord n’a pu être trouvé avec le Judaïsme unifié de la Torah sur la loi relative à la conscription des ultra-orthodoxes",
+   "Selon Ynet, la prestation de serment n’aura pas lieu avant le jeudi 10 décembre"
+  ],
+  "src": "Айзенкот объявил о создании правительства, голосование ждут не раньше четверга"
  }
 }

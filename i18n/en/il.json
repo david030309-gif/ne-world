@@ -43,22 +43,6 @@
   "pl": "Ben Gurion Airport",
   "src": "Air Canada вернулась в Израиль, из Бен-Гуриона снова летают прямо в Торонто"
  },
- "il-9": {
-  "t": "Hanukkah starts on a Friday this year: the first candle is lit before the Shabbat candles",
-  "p": [
-   "Hanukkah 5787 begins on the evening of Friday, 4 December, and ends at nightfall on Saturday, 12 December. On eight evenings in a row, one new candle is added to the hanukkiah.",
-   "Because the holiday begins on a Friday, the first evening follows a special order: the Hanukkah candle is lit before the Shabbat candles, before sunset. On Saturday evening, by contrast, the hanukkiah is lit only after Shabbat has ended.",
-   "School holidays fall during these days, and cities hold fairs and concerts. Sufganiyot doughnuts usually appear in bakeries well before the holiday."
-  ],
-  "b": [
-   "From 4 to 12 December",
-   "On Friday, the hanukkiah before the Shabbat candles",
-   "School holidays"
-  ],
-  "w": "4–12 December",
-  "pl": "Nationwide",
-  "src": "Ханука в этом году начинается в пятницу: первую свечу зажигают до шаббатних"
- },
  "il-10": {
   "t": "Petrol to fall to 7.61 shekels from 1 December even though the tax discount has ended",
   "p": [
@@ -74,38 +58,6 @@
   ],
   "pl": "Nationwide",
   "src": "Бензин с 1 декабря дешевеет до 7,61 шекеля, хотя налоговая скидка закончилась"
- },
- "il-11": {
-  "t": "Car roadworthiness test to cost more from January: the new fees",
-  "p": [
-   "From the start of January, the price of the annual vehicle inspection (the test) in Israel is going up. Testing stations have been allowed to index their fees to the consumer price index, and the new figures have already been published.",
-   "Testing an ordinary passenger car will cost 131.38 shekels instead of 126.19. For an electric car it will be 110.69 shekels instead of 106.32. A re-test after defects have been fixed will cost 31.09 shekels for an ordinary car and 27.94 for an electric one.",
-   "Minor services are also going up: printing a document at the station costs 5.38 shekels, and approval of a different tyre size 46.29 shekels.",
-   "This concerns the inspection fee only, not the annual vehicle registration fee (agra). The Transport Ministry reform meant to exempt some drivers from the annual test has not yet taken effect, and a review of the agra is expected in the coming months."
-  ],
-  "b": [
-   "Passenger car: 131.38 ₪.",
-   "Electric car: 110.69 ₪.",
-   "The agra is separate, and it will also be reviewed."
-  ],
-  "pl": "Nationwide",
-  "src": "Техосмотр машины с января подорожает: новые тарифы"
- },
- "il-12": {
-  "t": "Amazon buys Israeli start-up Decart’s technology for 7.5 billion dollars",
-  "p": [
-   "Amazon has signed a deal valued at about 7.5 billion dollars: the company gets the technology of Israeli AI start-up Decart, which speeds up neural networks running on chips, and with it the three founders — Dean and Orian Leitersdorf and Moshe Shalev — and the entire research team. Calcalist reported this on 23 November.",
-   "Decart was founded in 2023 and has about 100 employees. As recently as May 2026 it was valued at around 4 billion dollars, when the start-up raised 300 million with Nvidia taking part. Amazon says Decart has been helping it optimise its own Trainium chips since 2025.",
-   "The road to the deal was not smooth: talks about a sale became known in August, negotiations with Anthropic worth about 6 billion dollars fell through in September, and Nvidia chose not to return to the table. Payment will be in cash and shares, in several instalments; closing still awaits regulatory approval.",
-   "It is one of the biggest Israeli tech sales of the year. According to the Central Bureau of Statistics, Israeli companies completed 182 exits worth a total of 19.5 billion dollars in 2025."
-  ],
-  "b": [
-   "About 7.5 billion $ in cash and shares.",
-   "The founders and the team are moving to Amazon.",
-   "In May the start-up was worth ~4 billion $."
-  ],
-  "pl": "Tel Aviv",
-  "src": "Amazon покупает технологию израильского стартапа Decart за 7,5 млрд долларов"
  },
  "il-15": {
   "t": "Nvidia to supply more than 200,000 AI chips to Israel by 2030",
@@ -918,5 +870,48 @@
    "The Israeli team has 15 employees."
   ],
   "src": "Израильский стартап Ora за несколько месяцев привлёк 75 млн долларов"
+ },
+ "il-73": {
+  "t": "More than half of Israeli start-ups survive ten years, but only a handful grow big",
+  "p": [
+   "The study was prepared by the Finance Ministry’s chief economist department using Tax Authority data, Calcalist reports.",
+   "Companies with more than four employees survived noticeably more often than one-person firms, by a margin of about 20 percentage points.",
+   "62% of the companies raised investment at least once. According to the same data, the number of new high-tech firms has been gradually declining since 2014."
+  ],
+  "b": [
+   "Fewer than 3% of the companies, just 261, reached annual revenue of ₪100 million",
+   "About 52 companies, or 0.6%, grew to 250 or more employees",
+   "In its 14th year, the median company has 12 employees and revenue of about ₪2.5 million"
+  ],
+  "src": "Больше половины израильских стартапов живут 10 лет, но крупными становятся единицы"
+ },
+ "il-72": {
+  "t": "Almost half of the new cars in Israel this year were made in China",
+  "p": [
+   "In November the share of Chinese-made cars reached about 67%. It is the fourth month in a row above 60%.",
+   "Hyundai Motor Group has 49,348 cars, with deliveries down 10.1%. Toyota and Lexus have 33,593 cars, down 8.1%.",
+   "Among fully electric cars, Chinese brands accounted for 73.2% of deliveries. Tesla is first in electric car deliveries, Globes writes, followed by XPeng."
+  ],
+  "b": [
+   "About 142,000 cars from China were delivered in 11 months, 45.9% more than a year earlier",
+   "China’s Chery became the largest group on the market, with 66,133 cars and about 22%",
+   "Deliveries of Japanese cars fell more steeply than in any year of the past decade"
+  ],
+  "src": "Почти половина новых машин в Израиле в этом году сделана в Китае"
+ },
+ "il-71": {
+  "t": "Eisenkot announces he has formed a government, vote expected no earlier than Thursday",
+  "p": [
+   "Eisenkot announced the government less than three hours before his mandate was due to expire, the Times of Israel reports. Coalition talks had lasted four weeks.",
+   "The government needs the confidence of the Knesset, for which a simple majority of those voting is enough. According to Ynet’s count, Eisenkot’s bloc together with the Ra’am party has 55 seats, and Netanyahu’s bloc with United Torah Judaism has 53.",
+   "Some Yashar MKs have voiced doubts about relying on Arab parties, so the outcome of the vote is not yet guaranteed.",
+   "Until the new cabinet is sworn in, Benjamin Netanyahu remains head of the caretaker government. Likud sharply criticised Eisenkot’s plan."
+  ],
+  "b": [
+   "Eisenkot’s bloc has 47 MKs, and he is counting on support from Arab parties outside the coalition",
+   "No agreement could be reached with United Torah Judaism on the law on drafting the ultra-Orthodox",
+   "According to Ynet, the swearing-in will not take place before Thursday 10 December"
+  ],
+  "src": "Айзенкот объявил о создании правительства, голосование ждут не раньше четверга"
  }
 }

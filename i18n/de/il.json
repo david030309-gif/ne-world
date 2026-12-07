@@ -43,22 +43,6 @@
   "pl": "Flughafen Ben Gurion",
   "src": "Air Canada вернулась в Израиль, из Бен-Гуриона снова летают прямо в Торонто"
  },
- "il-9": {
-  "t": "Chanukka beginnt dieses Jahr an einem Freitag: Die erste Kerze wird vor den Schabbatkerzen angezündet",
-  "p": [
-   "Chanukka 5787 beginnt am Freitagabend, 4. Dezember, und endet bei Einbruch der Dunkelheit am Samstag, 12. Dezember. Acht Abende hintereinander wird in der Chanukkia jeweils eine neue Kerze angezündet.",
-   "Weil das Fest an einem Freitag beginnt, gilt am ersten Abend eine besondere Reihenfolge: Die Chanukkakerze wird vor den Schabbatkerzen angezündet, noch vor Sonnenuntergang. Am Samstagabend dagegen wird die Chanukkia erst nach Ende des Schabbats angezündet.",
-   "In diese Tage fallen die Schulferien, und in den Städten gibt es Märkte und Konzerte. Die Sufganiot-Krapfen tauchen in den Bäckereien meist schon lange vor dem Fest auf."
-  ],
-  "b": [
-   "Vom 4. bis 12. Dezember",
-   "Am Freitag die Chanukkia vor den Schabbatkerzen",
-   "Schulferien"
-  ],
-  "w": "4.–12. Dezember",
-  "pl": "Ganzes Land",
-  "src": "Ханука в этом году начинается в пятницу: первую свечу зажигают до шаббатних"
- },
  "il-10": {
   "t": "Benzin wird ab 1. Dezember billiger: 7,61 Schekel, obwohl der Steuerrabatt ausläuft",
   "p": [
@@ -74,38 +58,6 @@
   ],
   "pl": "Ganzes Land",
   "src": "Бензин с 1 декабря дешевеет до 7,61 шекеля, хотя налоговая скидка закончилась"
- },
- "il-11": {
-  "t": "Fahrzeugprüfung wird ab Januar teurer: die neuen Tarife",
-  "p": [
-   "Ab Anfang Januar steigen in Israel die Preise für die jährliche Fahrzeugprüfung (den «Test»). Die Prüfstellen dürfen ihre Tarife an den Konsumentenpreisindex anpassen, und die neuen Zahlen sind bereits veröffentlicht.",
-   "Die Prüfung eines gewöhnlichen Personenwagens kostet künftig 131,38 Schekel statt 126,19. Für ein Elektroauto sind es 110,69 Schekel statt 106,32. Eine Nachprüfung nach behobenen Mängeln kostet 31,09 Schekel für ein gewöhnliches Auto und 27,94 für ein elektrisches.",
-   "Auch kleinere Leistungen werden teurer: Der Ausdruck eines Dokuments an der Prüfstelle kostet 5,38 Schekel, die Genehmigung einer anderen Reifengrösse 46,29 Schekel.",
-   "Es geht dabei ausschliesslich um die Prüfgebühr, nicht um die jährliche Zulassungsgebühr für das Fahrzeug (Agra). Die Reform des Verkehrsministeriums, die einen Teil der Fahrer von der jährlichen Prüfung befreien soll, ist noch nicht in Kraft, und eine Überprüfung der Agra wird in den kommenden Monaten erwartet."
-  ],
-  "b": [
-   "Personenwagen: 131,38 ₪.",
-   "Elektroauto: 110,69 ₪.",
-   "Die Agra ist separat, auch sie wird überprüft."
-  ],
-  "pl": "Ganzes Land",
-  "src": "Техосмотр машины с января подорожает: новые тарифы"
- },
- "il-12": {
-  "t": "Amazon kauft die Technologie des israelischen Start-ups Decart für 7,5 Milliarden Dollar",
-  "p": [
-   "Amazon hat einen Deal im Wert von rund 7,5 Milliarden Dollar unterzeichnet: Der Konzern übernimmt die Technologie des israelischen KI-Start-ups Decart, die neuronale Netze auf Chips schneller macht, und mit ihr die drei Gründer – Dean und Orian Leitersdorf sowie Moshe Shalev – und das gesamte Forschungsteam. Das berichtete Calcalist am 23. November.",
-   "Decart wurde 2023 gegründet und hat rund 100 Mitarbeitende. Noch im Mai 2026 wurde es auf etwa 4 Milliarden Dollar bewertet, als das Start-up unter Beteiligung von Nvidia 300 Millionen einsammelte. Laut Amazon hilft Decart seit 2025 bei der Optimierung der hauseigenen Trainium-Chips.",
-   "Der Weg zum Deal war nicht einfach: Im August wurden Verkaufsgespräche bekannt, Verhandlungen mit Anthropic über rund 6 Milliarden Dollar scheiterten im September, und Nvidia kehrte nicht an den Tisch zurück. Bezahlt wird in bar und in Aktien, in mehreren Tranchen; der Abschluss steht noch unter dem Vorbehalt der Genehmigung durch die Aufsichtsbehörden.",
-   "Es ist einer der grössten israelischen Tech-Verkäufe des Jahres. Nach Angaben des Zentralen Statistikbüros verzeichneten israelische Firmen 2025 insgesamt 182 Exits im Gesamtwert von 19,5 Milliarden Dollar."
-  ],
-  "b": [
-   "Rund 7,5 Milliarden $ in bar und in Aktien.",
-   "Die Gründer und das Team wechseln zu Amazon.",
-   "Im Mai war das Start-up ~4 Milliarden $ wert."
-  ],
-  "pl": "Tel Aviv",
-  "src": "Amazon покупает технологию израильского стартапа Decart за 7,5 млрд долларов"
  },
  "il-15": {
   "t": "Nvidia liefert bis 2030 mehr als 200 000 KI-Chips nach Israel",
@@ -918,5 +870,48 @@
    "Das israelische Team zählt 15 Mitarbeitende."
   ],
   "src": "Израильский стартап Ora за несколько месяцев привлёк 75 млн долларов"
+ },
+ "il-73": {
+  "t": "Mehr als die Hälfte der israelischen Start-ups überlebt zehn Jahre, doch nur wenige werden gross",
+  "p": [
+   "Die Studie hat die Abteilung des Chefökonomen im Finanzministerium auf Grundlage von Daten der Steuerbehörde erstellt, berichtet Calcalist.",
+   "Unternehmen mit mehr als vier Beschäftigten überlebten deutlich häufiger als Firmen mit nur einem Mitarbeiter, der Unterschied beträgt rund 20 Prozentpunkte.",
+   "Mindestens einmal Investitionen eingeworben haben 62% der Unternehmen. Die Zahl neuer Hightech-Firmen sinkt laut denselben Daten seit 2014 allmählich."
+  ],
+  "b": [
+   "Einen Jahresumsatz von 100 Mio. ₪ erreichten weniger als 3% der Unternehmen, insgesamt 261",
+   "Auf 250 oder mehr Beschäftigte wuchsen rund 52 Unternehmen, das sind 0,6%",
+   "Das mittlere Unternehmen hat im 14. Jahr 12 Beschäftigte und rund 2,5 Mio. ₪ Umsatz"
+  ],
+  "src": "Больше половины израильских стартапов живут 10 лет, но крупными становятся единицы"
+ },
+ "il-72": {
+  "t": "Fast die Hälfte der Neuwagen in Israel stammt dieses Jahr aus China",
+  "p": [
+   "Im November erreichte der Anteil der in China gebauten Autos rund 67%. Es ist der vierte Monat in Folge über 60%.",
+   "Die Hyundai Motor Group kommt auf 49 348 Autos, die Auslieferungen sanken um 10,1%. Toyota und Lexus kommen auf 33 593 Autos, minus 8,1%.",
+   "Bei reinen Elektroautos entfielen 73,2% der Auslieferungen auf chinesische Marken. Platz eins bei den Elektroautos belegt laut Globes Tesla, gefolgt von XPeng."
+  ],
+  "b": [
+   "In 11 Monaten wurden rund 142 000 Autos aus China ausgeliefert, 45,9% mehr als ein Jahr zuvor",
+   "Grösste Gruppe auf dem Markt wurde die chinesische Chery mit 66 133 Autos und rund 22%",
+   "Die Auslieferungen japanischer Autos gingen stärker zurück als in jedem Jahr des vergangenen Jahrzehnts"
+  ],
+  "src": "Почти половина новых машин в Израиле в этом году сделана в Китае"
+ },
+ "il-71": {
+  "t": "Eisenkot verkündet Regierungsbildung, Abstimmung frühestens am Donnerstag erwartet",
+  "p": [
+   "Eisenkot gab die Regierung weniger als drei Stunden vor Ablauf seines Mandats bekannt, berichtet die Times of Israel. Die Koalitionsverhandlungen dauerten vier Wochen.",
+   "Die Regierung braucht das Vertrauen der Knesset, dafür genügt eine einfache Mehrheit der Abstimmenden. Nach Berechnungen von Ynet kommt der Block von Eisenkot zusammen mit der Partei Ra’am auf 55 Mandate, der Block von Netanyahu mit dem Vereinigten Thora-Judentum auf 53.",
+   "Einige Abgeordnete von «Yashar» äusserten Zweifel daran, sich auf arabische Parteien zu stützen, deshalb ist der Ausgang der Abstimmung noch nicht sicher.",
+   "Bis zur Vereidigung des neuen Kabinetts bleibt Benjamin Netanyahu Chef der Übergangsregierung. Im Likud wurde Eisenkots Plan scharf kritisiert."
+  ],
+  "b": [
+   "Der Block von Eisenkot zählt 47 Abgeordnete, er setzt auf die Unterstützung arabischer Parteien ausserhalb der Koalition",
+   "Mit dem Vereinigten Thora-Judentum kam keine Einigung über das Gesetz zur Einberufung ultraorthodoxer Männer zustande",
+   "Laut Ynet findet die Vereidigung nicht vor Donnerstag, 10. Dezember, statt"
+  ],
+  "src": "Айзенкот объявил о создании правительства, голосование ждут не раньше четверга"
  }
 }

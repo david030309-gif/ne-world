@@ -477,21 +477,6 @@
   ],
   "src": "Роберт Паттинсон стал новым Джеймсом Бондом"
  },
- "uk-184": {
-  "t": "UK house prices fell more than usual in November",
-  "p": [
-   "The average asking price fell by 1.8%, or £6,745, over the month to £364,270. In November it usually drops by about 1.1%. These are the figures of the Rightmove index published on 16 November.",
-   "The picture varies across the country. In the south of England prices are lower than a year ago, with London down 1%. In Scotland, by contrast, they are up 3.8%, in Wales up 1.9% and in the north-west up 1.7%. There are 8% fewer buyers and 7% fewer sales, while the choice of homes is the largest since 2014.",
-   "The main reason is mortgages. The average two-year fixed rate is now 5.51%, compared with 4.25% before the war in Iran began. For a typical new mortgage that means just over £200 a month extra.",
-   "<b>Buyers now have room to negotiate: prices have already been cut on 34% of houses and 37% of flats for sale. Rightmove does not expect rates to fall noticeably any time soon.</b>"
-  ],
-  "b": [
-   "The average asking price fell by 1.8% over the month, or by…",
-   "In November it usually drops by about 1.1%",
-   "These are the figures of the Rightmove index published on 16 November"
-  ],
-  "src": "Цены на жильё в Британии в ноябре упали сильнее обычного"
- },
  "uk-220": {
   "t": "Britain moves to ban ticket resale at a mark-up",
   "p": [
@@ -590,5 +575,20 @@
    "Around 70 guests are expected."
   ],
   "src": "Зеленский прилетел в Британию"
+ },
+ "uk-232": {
+  "t": "Britain prepares a social media ban for under-16s",
+  "p": [
+   "Culture Secretary Lisa Nandy will announce this week which platforms the ban will cover, the Telegraph reports. Around a dozen companies are expected, among them Instagram, TikTok, Snapchat, Facebook and X. The ban will come into force in spring 2027.",
+   "Platforms will be able to escape the ban if they drop algorithmic feeds, infinite scrolling, autoplay and push notifications. Age will probably be checked with photo ID. Around 150,000 sixteen- and seventeen-year-olds who have no such document will have to get one.",
+   "Fines for breaches have not yet been announced. A similar ban has been in force in Australia since December 2025, but according to a survey 61% of teenagers aged 12 to 15 still kept access to at least one platform.",
+   "If there is a teenager in your family, it is worth finding out about the age-check rules in advance."
+  ],
+  "b": [
+   "Culture Secretary Lisa Nandy will announce this week which platforms the ban will cover, the Telegraph reports.",
+   "Age will probably be checked with photo ID.",
+   "Around 150,000 sixteen- and seventeen-year-olds who have no such document will have to get one."
+  ],
+  "src": "В Британии готовят запрет соцсетей для детей до 16 лет"
  }
 }

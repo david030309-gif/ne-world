@@ -137,21 +137,6 @@
   "pl": "Auditorium Rainier III",
   "src": "Григорий Соколов играет в Монако 17 декабря"
  },
- "mc-40": {
-  "t": "Conference League: Monaco host Lincoln Red Imps on 17 December",
-  "p": [
-   "A European night in Monaco on Thursday, 17 December: Gibraltar's Lincoln Red Imps come to the Stade Louis II. Kick-off is at 21:00.",
-   "Before that, Monaco play away at Brighton on 10 December and in Rennes in the league on 13 December. So the home game against Lincoln is a good chance to see the team live before the holidays."
-  ],
-  "b": [
-   "Thu, 17 December, 21:00",
-   "Stade Louis II",
-   "Before that: 10.12 Brighton (away), 13.12 Rennes (away)"
-  ],
-  "w": "17 December",
-  "pl": "Stade Louis II",
-  "src": "Лига конференций: 17 декабря «Монако» принимает «Линкольн Ред Импс»"
- },
  "mc-56": {
   "t": "Former Nice mayor Christian Estrosi and his wife to stand trial",
   "p": [
@@ -909,5 +894,22 @@
   ],
   "pl": "Princess Grace Hospital",
   "src": "Сотрудники больницы Монако вышли на улицу: новый статус может урезать отпуска и выплаты"
+ },
+ "mc-121": {
+  "t": "2020 Nice basilica terror attack: appeal trial opens in Paris",
+  "pl": "Notre-Dame Basilica, Nice",
+  "p": [
+   "The appeal trial of Brahim Aouissaoui opened on Monday 7 December before the special assize court in Paris. Ten working days of hearings are scheduled, until Friday 18 December.",
+   "The attack on the Notre-Dame Basilica in Nice took place on the morning of 29 October 2020. Three people were killed, France 3 writes: Nadine Devillers, Simone Barreto Silva and Vincent Loquès.",
+   "On 26 February 2025, after about four hours of deliberation, the court of first instance sentenced the defendant to life imprisonment without the possibility of parole. He was found guilty of three murders and seven attempted murders with terrorist intent. Five days later he lodged an appeal.",
+   "According to France 3, the defence wants to avoid a second sentence of life imprisonment with no possibility of reduction for at least 30 years."
+  ],
+  "b": [
+   "The appeal is being heard by the special assize court in Paris, with hearings until 18 December",
+   "In February 2025 the defendant was sentenced to life without the possibility of parole",
+   "He was convicted of three murders and seven attempted murders with terrorist intent",
+   "The defence is seeking a lighter sentence to avoid a \"whole-life\" term"
+  ],
+  "src": "Теракт в базилике Ниццы 2020 года, апелляционный процесс стартовал в Париже"
  }
 }

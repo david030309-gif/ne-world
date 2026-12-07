@@ -137,21 +137,6 @@
   "pl": "Auditorium Rainier III",
   "src": "Григорий Соколов играет в Монако 17 декабря"
  },
- "mc-40": {
-  "t": "Conference League: Monaco empfängt am 17. Dezember Lincoln Red Imps",
-  "p": [
-   "Europacup-Abend in Monaco am Donnerstag, 17. Dezember: Im Stade Louis II gastiert Lincoln Red Imps aus Gibraltar. Anpfiff ist um 21:00 Uhr.",
-   "Zuvor spielt Monaco am 10. Dezember auswärts bei Brighton und am 13. Dezember in der Meisterschaft in Rennes. Das Heimspiel gegen Lincoln ist also eine gute Gelegenheit, die Mannschaft vor den Feiertagen live zu sehen."
-  ],
-  "b": [
-   "Do, 17. Dezember, 21:00 Uhr",
-   "Stade Louis II",
-   "Davor: 10.12. Brighton (auswärts), 13.12. Rennes (auswärts)"
-  ],
-  "w": "17. Dezember",
-  "pl": "Stade Louis II",
-  "src": "Лига конференций: 17 декабря «Монако» принимает «Линкольн Ред Импс»"
- },
  "mc-56": {
   "t": "Ehemaliger Bürgermeister von Nizza Christian Estrosi und seine Frau kommen vor Gericht",
   "p": [
@@ -909,5 +894,22 @@
   ],
   "pl": "Spital Prinzessin Grace",
   "src": "Сотрудники больницы Монако вышли на улицу: новый статус может урезать отпуска и выплаты"
+ },
+ "mc-121": {
+  "t": "Terroranschlag in der Basilika von Nizza 2020: Berufungsprozess in Paris eröffnet",
+  "pl": "Basilika Notre-Dame, Nizza",
+  "p": [
+   "Der Berufungsprozess gegen Brahim Aouissaoui hat am Montag, 7. Dezember, vor dem besonderen Schwurgericht in Paris begonnen. Angesetzt sind zehn Verhandlungstage, bis Freitag, 18. Dezember.",
+   "Der Angriff auf die Basilika Notre-Dame in Nizza ereignete sich am Morgen des 29. Oktober 2020. Drei Menschen wurden getötet, wie France 3 schreibt: Nadine Devillers, Simone Barreto Silva und Vincent Loquès.",
+   "Am 26. Februar 2025 verurteilte das erstinstanzliche Gericht den Angeklagten nach rund vier Stunden Beratung zu lebenslanger Haft ohne Möglichkeit einer vorzeitigen Entlassung. Er wurde des dreifachen Mordes und des siebenfachen versuchten Mordes mit terroristischem Hintergrund schuldig gesprochen. Fünf Tage später legte er Berufung ein.",
+   "Laut France 3 will die Verteidigung ein erneutes Urteil zu lebenslanger Haft verhindern, bei dem eine Strafmilderung frühestens nach 30 Jahren möglich ist."
+  ],
+  "b": [
+   "Die Berufung verhandelt das besondere Schwurgericht in Paris, die Sitzungen dauern bis 18. Dezember",
+   "Im Februar 2025 erhielt der Angeklagte lebenslange Haft ohne Möglichkeit einer vorzeitigen Entlassung",
+   "Er wurde wegen dreifachen Mordes und siebenfachen versuchten Mordes mit terroristischem Hintergrund verurteilt",
+   "Die Verteidigung strebt eine mildere Strafe an, um ein «echtes» Lebenslang zu vermeiden"
+  ],
+  "src": "Теракт в базилике Ниццы 2020 года, апелляционный процесс стартовал в Париже"
  }
 }

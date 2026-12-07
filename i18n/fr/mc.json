@@ -137,21 +137,6 @@
   "pl": "Auditorium Rainier III",
   "src": "Григорий Соколов играет в Монако 17 декабря"
  },
- "mc-40": {
-  "t": "Ligue Conference : Monaco reçoit Lincoln Red Imps le 17 décembre",
-  "p": [
-   "Soirée de Coupe d'Europe à Monaco le jeudi 17 décembre : les Gibraltariens de Lincoln Red Imps se déplacent au stade Louis-II. Coup d'envoi à 21h00.",
-   "Auparavant, Monaco jouera à Brighton le 10 décembre, puis à Rennes en championnat le 13 décembre. Le match à domicile contre Lincoln est donc une bonne occasion de voir l'équipe en vrai avant les fêtes."
-  ],
-  "b": [
-   "Jeu. 17 décembre, 21h00",
-   "Stade Louis-II",
-   "Avant cela : 10.12 Brighton (extérieur), 13.12 Rennes (extérieur)"
-  ],
-  "w": "17 décembre",
-  "pl": "Stade Louis-II",
-  "src": "Лига конференций: 17 декабря «Монако» принимает «Линкольн Ред Импс»"
- },
  "mc-56": {
   "t": "L'ancien maire de Nice Christian Estrosi et son épouse seront jugés",
   "p": [
@@ -909,5 +894,22 @@
   ],
   "pl": "Hôpital Princesse Grace",
   "src": "Сотрудники больницы Монако вышли на улицу: новый статус может урезать отпуска и выплаты"
+ },
+ "mc-121": {
+  "t": "Attentat de la basilique de Nice en 2020 : le procès en appel s’ouvre à Paris",
+  "pl": "Basilique Notre-Dame, Nice",
+  "p": [
+   "Le procès en appel de Brahim Aouissaoui s’est ouvert le lundi 7 décembre devant la cour d’assises spéciale de Paris. Les audiences sont prévues sur dix jours ouvrables, jusqu’au vendredi 18 décembre.",
+   "L’attaque de la basilique Notre-Dame de Nice a eu lieu le matin du 29 octobre 2020. Trois personnes ont été tuées, écrit France 3 : Nadine Devillers, Simone Barreto Silva et Vincent Loquès.",
+   "Le 26 février 2025, après environ quatre heures de délibéré, la cour de première instance a condamné l’accusé à la réclusion criminelle à perpétuité incompressible. Il a été reconnu coupable de trois assassinats et de sept tentatives d’assassinat en relation avec une entreprise terroriste. Cinq jours plus tard, il a fait appel.",
+   "Selon France 3, la défense veut éviter une nouvelle condamnation à la perpétuité sans possibilité d’aménagement de peine avant 30 ans."
+  ],
+  "b": [
+   "L’appel est examiné par la cour d’assises spéciale de Paris, les audiences durent jusqu’au 18 décembre",
+   "En février 2025, l’accusé a été condamné à la perpétuité sans possibilité de libération anticipée",
+   "Il a été condamné pour trois assassinats et sept tentatives d’assassinat à caractère terroriste",
+   "La défense cherche à obtenir une peine plus légère pour éviter une perpétuité «réelle»"
+  ],
+  "src": "Теракт в базилике Ниццы 2020 года, апелляционный процесс стартовал в Париже"
  }
 }

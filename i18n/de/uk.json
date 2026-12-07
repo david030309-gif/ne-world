@@ -477,21 +477,6 @@
   ],
   "src": "Роберт Паттинсон стал новым Джеймсом Бондом"
  },
- "uk-184": {
-  "t": "Hauspreise in Grossbritannien sinken im November stärker als üblich",
-  "p": [
-   "Der durchschnittliche Angebotspreis sank innert eines Monats um 1,8% oder £6745 auf £364 270. Üblicherweise fällt er im November um etwa 1,1%. Das zeigt der Rightmove-Index vom 16. November.",
-   "Im Land ist das Bild unterschiedlich. Im Süden Englands liegen die Preise unter dem Vorjahr, in London bei minus 1%. In Schottland dagegen plus 3,8%, in Wales plus 1,9%, im Nordwesten plus 1,7%. Es gibt 8% weniger Käufer und 7% weniger Abschlüsse, das Angebot an Häusern ist so gross wie seit 2014 nicht mehr.",
-   "Hauptgrund sind die Hypotheken. Der durchschnittliche Festzins für 2 Jahre liegt jetzt bei 5,51%, vor Beginn des Kriegs im Iran waren es 4,25%. Für eine typische neue Hypothek sind das gut £200 mehr pro Monat.",
-   "<b>Käufer haben nun Verhandlungsspielraum, bei 34% der Häuser und 37% der Wohnungen im Angebot wurde der Preis bereits gesenkt. Rightmove erwartet in nächster Zeit keine spürbare Zinssenkung.</b>"
-  ],
-  "b": [
-   "Der durchschnittliche Angebotspreis sank innert eines Monats um 1,8% oder um…",
-   "Üblicherweise fällt er im November um etwa 1,1%",
-   "Das zeigt der Rightmove-Index vom 16. November"
-  ],
-  "src": "Цены на жильё в Британии в ноябре упали сильнее обычного"
- },
  "uk-220": {
   "t": "Grossbritannien will Weiterverkauf von Tickets mit Aufschlag verbieten",
   "p": [
@@ -590,5 +575,20 @@
    "Erwartet werden rund 70 Gäste."
   ],
   "src": "Зеленский прилетел в Британию"
+ },
+ "uk-232": {
+  "t": "Grossbritannien bereitet ein Social-Media-Verbot für unter 16-Jährige vor",
+  "p": [
+   "Kulturministerin Lisa Nandy wird diese Woche bekanntgeben, für welche Plattformen das Verbot gelten soll, berichtet der Telegraph. Erwartet wird rund ein Dutzend Unternehmen, darunter Instagram, TikTok, Snapchat, Facebook und X. Das Verbot soll im Frühling 2027 in Kraft treten.",
+   "Plattformen können dem Verbot entgehen, wenn sie auf algorithmische Feeds, endloses Scrollen, automatische Wiedergabe und Push-Benachrichtigungen verzichten. Das Alter soll voraussichtlich mit einem Ausweis mit Foto geprüft werden. Rund 150 000 Sechzehn- und Siebzehnjährige ohne ein solches Dokument müssen eines beantragen.",
+   "Bussen für Verstösse wurden noch nicht genannt. In Australien gilt ein ähnliches Verbot seit Dezember 2025, doch laut einer Umfrage haben 61% der 12- bis 15-Jährigen weiterhin Zugang zu mindestens einer Plattform.",
+   "Wenn Sie einen Teenager in der Familie haben, lohnt es sich, die Regeln zur Altersprüfung frühzeitig zu kennen."
+  ],
+  "b": [
+   "Kulturministerin Lisa Nandy wird diese Woche bekanntgeben, für welche Plattformen das Verbot gelten soll, berichtet der Telegraph.",
+   "Das Alter soll voraussichtlich mit einem Ausweis mit Foto geprüft werden.",
+   "Rund 150 000 Sechzehn- und Siebzehnjährige ohne ein solches Dokument müssen eines beantragen."
+  ],
+  "src": "В Британии готовят запрет соцсетей для детей до 16 лет"
  }
 }

@@ -477,21 +477,6 @@
   ],
   "src": "Роберт Паттинсон стал новым Джеймсом Бондом"
  },
- "uk-184": {
-  "t": "Au Royaume-Uni, les prix de l'immobilier ont baissé plus que d'habitude en novembre",
-  "p": [
-   "Le prix moyen affiché dans les annonces de vente a baissé de 1,8 % en un mois, soit 6745 £, à 364 270 £. En novembre, il recule habituellement d'environ 1,1 %. Ce sont les chiffres de l'indice Rightmove du 16 novembre.",
-   "La situation varie selon les régions. Dans le sud de l'Angleterre, les prix sont inférieurs à ceux d'il y a un an, avec -1 % à Londres. En Écosse, au contraire, +3,8 %, au pays de Galles +1,9 %, dans le nord-ouest +1,7 %. Les acheteurs sont 8 % moins nombreux, les transactions reculent de 7 %, et l'offre de logements est la plus large depuis 2014.",
-   "La principale raison est le crédit immobilier. Le taux fixe moyen sur 2 ans est aujourd'hui de 5,51 %, contre 4,25 % avant le début de la guerre en Iran. Pour un nouveau prêt type, cela représente un peu plus de 200 £ supplémentaires par mois.",
-   "<b>Les acheteurs ont désormais une marge de négociation : le prix a déjà été réduit pour 34 % des maisons et 37 % des appartements en vente. Rightmove ne s'attend pas à une baisse sensible des taux dans l'immédiat.</b>"
-  ],
-  "b": [
-   "Le prix moyen affiché dans les annonces de vente a baissé de 1,8 % en un mois, soit…",
-   "En novembre, il recule habituellement d'environ 1,1 %",
-   "Ce sont les chiffres de l'indice Rightmove du 16 novembre"
-  ],
-  "src": "Цены на жильё в Британии в ноябре упали сильнее обычного"
- },
  "uk-220": {
   "t": "Le Royaume-Uni veut interdire la revente de billets avec majoration",
   "p": [
@@ -590,5 +575,20 @@
    "Environ 70 invités sont attendus."
   ],
   "src": "Зеленский прилетел в Британию"
+ },
+ "uk-232": {
+  "t": "Le Royaume-Uni prépare une interdiction des réseaux sociaux pour les moins de 16 ans",
+  "p": [
+   "La ministre de la Culture Lisa Nandy annoncera cette semaine quelles plateformes seront concernées par l’interdiction, rapporte le Telegraph. Une douzaine d’entreprises sont attendues, parmi lesquelles Instagram, TikTok, Snapchat, Facebook et X. L’interdiction entrera en vigueur au printemps 2027.",
+   "Les plateformes pourront y échapper si elles renoncent aux fils algorithmiques, au défilement infini, à la lecture automatique et aux notifications push. L’âge sera probablement vérifié au moyen d’une pièce d’identité avec photo. Environ 150 000 jeunes de seize et dix-sept ans qui n’en ont pas devront en faire établir une.",
+   "Les amendes en cas d’infraction n’ont pas encore été annoncées. En Australie, une interdiction similaire est en vigueur depuis décembre 2025, mais selon un sondage, 61% des adolescents de 12 à 15 ans ont tout de même gardé accès à au moins une plateforme.",
+   "Si vous avez un adolescent dans votre famille, mieux vaut vous renseigner à l’avance sur les règles de vérification de l’âge."
+  ],
+  "b": [
+   "La ministre de la Culture Lisa Nandy annoncera cette semaine quelles plateformes seront concernées par l’interdiction, rapporte le Telegraph.",
+   "L’âge sera probablement vérifié au moyen d’une pièce d’identité avec photo.",
+   "Environ 150 000 jeunes de seize et dix-sept ans qui n’en ont pas devront en faire établir une."
+  ],
+  "src": "В Британии готовят запрет соцсетей для детей до 16 лет"
  }
 }
