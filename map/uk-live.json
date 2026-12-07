@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:40:34.892Z",
+ "updated": "2026-12-07T22:41:36.853Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "items": [
    {
     "id": "mildmay",
@@ -33,18 +33,6 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Metropolitan Line: Minor delays between Moor Park and Amersham due to train cancellations. After the 21:18 departure from Amersham, the next southbound train will be at 22:18. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -86,14 +74,14 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
+    "badge": "!",
+    "title": "College Road (Harrow)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     -0.336607,
+     51.580077
     ]
    },
    {
@@ -108,14 +96,14 @@
     ]
    },
    {
-    "badge": "!",
-    "title": "College Road (Harrow)",
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.336607,
-     51.580077
+     -0.214323,
+     51.465613
     ]
    }
   ]
