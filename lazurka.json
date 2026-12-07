@@ -51,7 +51,7 @@
     "Для жителей, компаний и ассоциаций Монако",
     "Заявка — на MonGuichet.mc в течение 6 месяцев"
    ],
-   "img": null,
+   "img": "img/mc/mc-127.jpg",
    "src": {
     "name": "Monaco Hebdo",
     "url": "https://monaco-hebdo.com/politique/monaco-porte-a-3-000-euros-laide-a-lachat-de-velos-electriques/"
@@ -66,7 +66,13 @@
     7.4213
    ],
    "place": "Порт Эркюль",
-   "pic": "Port Hercule Monaco"
+   "pic": "Port Hercule Monaco",
+   "credit": {
+    "by": "Tobi 87",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Panorama_von_Monaco-La_Turbie.jpg",
+    "file": "File:Panorama von Monaco-La Turbie.jpg"
+   }
   },
   {
    "id": "mc-126",
@@ -85,7 +91,7 @@
     "Цену предложит по данным IMSEE, спор — в суд",
     "Риелторы и нотариусы против, голосование не назначено"
    ],
-   "img": null,
+   "img": "img/mc/mc-126.jpg",
    "src": {
     "name": "Monaco Hebdo",
     "url": "https://monaco-hebdo.com/dossier/projet-de-loi-n1126-lelargissement-du-droit-de-preemption-inquiete-les-agents-immobiliers/"
@@ -100,7 +106,13 @@
     7.4205
    ],
    "place": "Национальный совет, Монако-Вилль",
-   "pic": "Conseil National Monaco"
+   "pic": "Conseil National Monaco",
+   "credit": {
+    "by": "Zinneke",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chamber_of_the_Swiss_National_Council_2015-06.JPG",
+    "file": "File:Chamber of the Swiss National Council 2015-06.JPG"
+   }
   },
   {
    "id": "mc-125",
@@ -119,7 +131,7 @@
     "Только для легковых машин",
     "Номер нельзя перепродать, но можно перевесить"
    ],
-   "img": null,
+   "img": "img/mc/mc-125.jpg",
    "src": {
     "name": "Monaco Hebdo",
     "url": "https://monaco-hebdo.com/politique/monaco-lance-un-service-de-numeros-dimmatriculation-sur-mesure/"
@@ -134,7 +146,13 @@
     7.4276
    ],
    "place": "Площадь Казино",
-   "pic": "Place du Casino Monte-Carlo cars"
+   "pic": "Place du Casino Monte-Carlo cars",
+   "credit": {
+    "by": "Jordiferrer",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ford_police_car_-_Casino_Montecarlo.jpg",
+    "file": "File:Ford police car - Casino Montecarlo.jpg"
+   }
   },
   {
    "id": "mc-124",
@@ -153,7 +171,7 @@
     "Долги клуба — около 27,9 млн €",
     "Покупатели отказались, в чемпионат клуб не допущен"
    ],
-   "img": null,
+   "img": "img/mc/mc-124.jpg",
    "src": {
     "name": "Monaco Hebdo",
     "url": "https://monaco-hebdo.com/actualites/sport/as-monaco-basket-les-217-millions-deuros-de-letat-desormais-au-rang-des-creances-a-recouvrer/"
@@ -168,7 +186,13 @@
     7.4155
    ],
    "place": "Зал Гастона Медсена, Фонвьей",
-   "pic": "Stade Louis II Monaco"
+   "pic": "Stade Louis II Monaco",
+   "credit": {
+    "by": "kajikawa",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Stade_Louis_II_-_monaco_-_panoramio.jpg",
+    "file": "File:Stade Louis II - monaco - panoramio.jpg"
+   }
   },
   {
    "id": "mc-123",
@@ -186,7 +210,7 @@
     "Монакская SEPM осталась без порта",
     "Метрополия хочет управлять сама"
    ],
-   "img": null,
+   "img": "img/mc/mc-123.jpg",
    "src": {
     "name": "Monaco Hebdo",
     "url": "https://monaco-hebdo.com/politique/port-de-cap-dail-la-metropole-renonce-a-la-concession-et-envisage-une-gestion-publique/"
@@ -201,7 +225,13 @@
     7.411
    ],
    "place": "Порт Кап-д'Ай",
-   "pic": "Port de Cap-d'Ail"
+   "pic": "Port de Cap-d'Ail",
+   "credit": {
+    "by": "Renek78",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Yachts_in_Port_de_Cap_d%27Ail_(July_2020).jpg",
+    "file": "File:Yachts in Port de Cap d'Ail (July 2020).jpg"
+   }
   },
   {
    "id": "mc-122",
@@ -219,7 +249,7 @@
     "Открыты при Эстрози в 2017 году",
     "Закроют в ближайшие месяцы"
    ],
-   "img": null,
+   "img": "img/mc/mc-122.jpg",
    "src": {
     "name": "L'Express / Orange Actu",
     "url": "https://actu.orange.fr/france/nice-eric-ciotti-ferme-deux-boutiques-ouvertes-par-christian-estrosi-l-express-via-6medias-CNT000002u4ftc.html"
@@ -234,7 +264,13 @@
     7.2777
    ],
    "place": "Бульвар Жан-Жорес, Ницца",
-   "pic": "Boulevard Jean Jaurès Nice"
+   "pic": "Boulevard Jean Jaurès Nice",
+   "credit": {
+    "by": "Jorge Franganillo",
+    "lic": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nice_-_Boulevard_Jean_Jaur%C3%A8s.jpg",
+    "file": "File:Nice - Boulevard Jean Jaurès.jpg"
+   }
   },
   {
    "id": "mc-121",
