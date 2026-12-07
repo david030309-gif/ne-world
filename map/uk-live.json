@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:59:40.878Z",
+ "updated": "2026-12-07T11:55:54.484Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,31 +8,19 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 7,
   "items": [
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "проблема с электропитанием",
-    "text": "Не ходит на части линии, проблема с электропитанием",
-    "reason": "Mildmay Line: No service between Shepherd's Bush to Clapham Junction due to a power supply failure. London Underground are accepting tickets via any reasonable route. SEVERE DELAYS on the rest of the line."
-   },
    {
     "id": "bakerloo",
     "name": "Bakerloo",
     "bg": "#B36305",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
+    "severity": 6,
+    "status": "Сильные задержки",
     "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Bakerloo Line: Minor delays while we fix a faulty train at Queen's Park."
+    "text": "Сильные задержки, неисправность поезда",
+    "reason": "Bakerloo Line: Severe delays due to an earlier faulty train at Queen's Park. Tickets are being accepted on London Buses, Lioness line and London Northwestern Railway and Thameslink services via any reasonable route."
    },
    {
     "id": "central",
@@ -47,6 +35,18 @@
     "reason": "Central Line: Minor delays due to train cancellations."
    },
    {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "District Line: Minor delays between Earl's Court and Wimbledon westbound only due to an earlier points failure at Parsons Green. GOOD SERVICE on the rest of the line."
+   },
+   {
     "id": "elizabeth",
     "name": "Elizabeth",
     "bg": "#6950A1",
@@ -57,6 +57,30 @@
     "cause": "сбой сигнализации",
     "text": "Небольшие задержки, сбой сигнализации",
     "reason": "Minor delays between Whitechapel and Shenfield while we fix a signal failure at Chadwell Heath. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "lioness",
+    "name": "Lioness",
+    "bg": "#FAA61A",
+    "fg": "#111",
+    "mode": "overground",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Lioness Line: Minor delays while we fix a faulty train at Queen's Park."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Mildmay Line: Minor delays due to an earlier power supply failure and an earlier points failure at Gunnersbury."
    },
    {
     "id": "victoria",
