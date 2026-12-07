@@ -488,21 +488,6 @@
   ],
   "src": "Пассажиры IC1 в Цюрихе почти час ждали машиниста"
  },
- "ch-1069": {
-  "t": "Swiss ammunition found in Russia and with a Brazilian drug cartel",
-  "p": [
-   "According to the NZZ am Sonntag, <b>110,000 rounds</b> of Ruag Ammotec ammunition reached Russia even after February 2022. Today the Thun-based firm is called SwissP Defence. The newspaper cites data from Russia's Ministry of Economic Development; the suspected route ran through the Balkans to Central Asia. The export from Switzerland to Slovenia was legal.",
-   "The SonntagsZeitung reports on another case. In 2018 and 2019 Brazilian police seized around 1,500 Swiss rounds. According to the newspaper, one batch was intended for a drug cartel, and another 1,250 rounds were being sent in a parcel disguised as a barbecue grill.",
-   "SwissP Defence says it has never supplied ammunition to countries under embargo. SECO is examining both cases. The reports were published shortly before the vote on the war materiel law.",
-   "<b>Should exports of Swiss ammunition be controlled more strictly?</b><br>Yes <b>👍</b><br>No <b>👎</b>"
-  ],
-  "b": [
-   "According to the NZZ am Sonntag, even after February 2022, 110… reached Russia",
-   "Today the Thun-based firm is called SwissP Defence",
-   "The newspaper cites data from Russia's Ministry of Economic Development; the suspected…"
-  ],
-  "src": "Швейцарские патроны нашли в России и у бразильского наркокартеля"
- },
  "ch-1121": {
   "t": "Britain warns of terror risk at Christmas markets, including in Switzerland",
   "p": [
@@ -575,5 +560,19 @@
    "For children it stays at zero."
   ],
   "src": "Федеральный совет хочет поднять минимальную франшизу страховки с 300 до 400 франков"
+ },
+ "ch-1129": {
+  "t": "National Council takes up the new package of agreements with the EU",
+  "p": [
+   "Today the focus in Bern is on the \"Bilaterals III\", which are meant to update Switzerland's relations with the European Union. The National Council is debating the first part of the package for now.",
+   "The Council of States has already tightened the rules for EU citizens. It wants to require a criminal record certificate for people moving to Switzerland and to deny permanent residence to those who have lost their job or receive social assistance. According to SRF, both decisions contradict EU law. The National Council will probably try to soften them.",
+   "There is also a dispute over how the referendum should be decided. The Federal Council believes a majority of voters is enough, while the Council of States also demands a majority of the cantons."
+  ],
+  "b": [
+   "Today the focus in Bern is on the \"Bilaterals III\", which are meant to update Switzerland's relations with the European Union.",
+   "The National Council is debating the first part of the package for now.",
+   "The Council of States has already tightened the rules for EU citizens."
+  ],
+  "src": "Нацсовет берётся за новый пакет договоров с ЕС"
  }
 }

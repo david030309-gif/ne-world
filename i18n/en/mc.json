@@ -77,21 +77,6 @@
   "pl": "Nice",
   "src": "Бывший санитар больницы Пастера в Ницце получил 12 лет за два изнасилования пациенток"
  },
- "mc-49": {
-  "t": "Choose your own number plate: €10,000 per letter",
-  "p": [
-   "Monaco has launched paid personalised number plates. Drivers can now pick their own combination, but the format stays the same: four blue characters, at least two of which must be letters.",
-   "Each letter costs €10,000, plus €2,500 a year for use. A four-letter plate such as JUJU will cost €42,500 in the first year. The letters I, K, O, W and Z cannot be used, and the vehicle registration office will reject combinations that resemble other series, are indecent or harm the Principality's image.",
-   "The plate remains state property: it cannot be sold or transferred to another person. Owners have two years to fit it to a car, and if the car is sold, the plate can be moved to a new one within a further two years. Monegasques, residents and companies registered in Monaco can apply, for passenger cars only."
-  ],
-  "b": [
-   "€10,000 per letter",
-   "€2,500 a year",
-   "Passenger cars only"
-  ],
-  "pl": "Monaco",
-  "src": "Номер на машину по своему желанию: 10 000 € за каждую букву"
- },
  "mc-50": {
   "t": "The world's most expensive flat is in Monaco",
   "p": [
@@ -106,21 +91,6 @@
   ],
   "pl": "Le Renzo building, Mareterra",
   "src": "Самая дорогая квартира в мире находится в Монако"
- },
- "mc-51": {
-  "t": "What homes cost in Monaco: the average new-build flat is €40.8 million",
-  "p": [
-   "Monaco's statistics office IMSEE has published its review of the 2025 property market, and the figures are once again record-breaking. The average price of a flat in a new building rose by almost 12% to €40.8 million. Half of these deals were above €21 million.",
-   "The most expensive district is Larvotto, where a square metre costs more than €70,000. The Principality-wide average is €57,569 per m². Resales exceeded €3 billion for the first time: 429 deals worth €3.2 billion, while the average price of a resale flat jumped by €1.6 million to €7.6 million.",
-   "In total, Monaco saw 493 deals worth €5.9 billion over the year. Estate agents explain the rise simply: there is no land, few new buildings, and no shortage of people wanting to live in a principality without income tax."
-  ],
-  "b": [
-   "Average per square metre: €57,569",
-   "Larvotto: over €70,000/m²",
-   "Resales: a record €3.2 billion"
-  ],
-  "pl": "Larvotto",
-  "src": "Сколько стоит жильё в Монако: средняя новостройка — 40,8 млн €"
  },
  "mc-52": {
   "t": "Philippe Starck's villa on Cap-Ferrat sold for €44.5 million",
@@ -152,21 +122,6 @@
   "pl": "Mareterra",
   "src": "Терраса в Мареттерре стоит вдвое дороже, чем где-либо ещё в Монако"
  },
- "mc-45": {
-  "t": "Formula E in Monaco: tickets for the 2027 E-Prix go on sale on 9 December",
-  "p": [
-   "The 2027 Monaco E-Prix will have a new format and the new-generation GEN4 cars. Saturday, 1 May, brings a classic 40-minute race, and Sunday, 2 May, the debut of the short 25-minute E-Prix Unleashed sprint.",
-   "A closed presale is now under way for members of the Automobile Club de Monaco and those who attended the race in 2024–2026: €35 for one day and €56 for two days. General sale opens on 9 December: €50 for one day and €80 for the weekend.",
-   "There is a discount for students and under-25s, and children under 16 get in free. Tickets are available on the official Monaco E-Prix website and at the club's ticket office at 44 rue Grimaldi. The agreement to host the race has been extended until 2031."
-  ],
-  "b": [
-   "Races on 1–2 May 2027",
-   "General sale from 9 December: €50 / €80",
-   "Discounts for under-25s, free for under-16s"
-  ],
-  "pl": "Automobile Club de Monaco",
-  "src": "Формула E в Монако: билеты на E-Prix 2027 поступят в продажу 9 декабря"
- },
  "mc-42": {
   "t": "Grigory Sokolov plays Monaco on 17 December",
   "p": [
@@ -197,23 +152,6 @@
   "pl": "Stade Louis II",
   "src": "Лига конференций: 17 декабря «Монако» принимает «Линкольн Ред Импс»"
  },
- "mc-36": {
-  "t": "Nice opens its Christmas village, running until 3 January",
-  "p": [
-   "Nice has officially switched on its Christmas lights: they were lit on the evening of 26 November on Place Masséna. The Christmas village opened at the same time in the Jardin Albert I and runs until Sunday, 3 January.",
-   "The village has more than sixty chalets selling crafts, decorations and gifts. There is an area with music, dancing and tastings, a corner for little ones and a Father Christmas hut with a photo stand. For food, head to Place Masséna by the carousel near the big Christmas tree.",
-   "The lights also stretch along the Promenade du Paillon: a 15-metre Christmas tree is reflected in the Miroir d'eau, with illuminated boats and photo pontoons nearby. In the evenings, light shows are projected onto six buildings in the city, including the Villa Masséna and the Gare du Sud.",
-   "Close by, at the Espace Jacques Médecin, there is a skating rink with synthetic ice and a sledging slope. The village's opening hours and the rink's prices were not given in the announcements, so it is best to check on site."
-  ],
-  "b": [
-   "Until 3 January, Jardin Albert I",
-   "60+ chalets and a Father Christmas hut",
-   "Lights on the Paillon and Place Masséna"
-  ],
-  "w": "26 November – 3 January",
-  "pl": "Jardin Albert I",
-  "src": "В Ницце открылась рождественская деревня — до 3 января"
- },
  "mc-56": {
   "t": "Former Nice mayor Christian Estrosi and his wife to stand trial",
   "p": [
@@ -228,21 +166,6 @@
   ],
   "pl": "Palace of Justice, Nice",
   "src": "Бывшего мэра Ниццы Кристиана Эстрози и его жену будут судить"
- },
- "mc-55": {
-  "t": "Bus-only lane planned on the A8 near Nice",
-  "p": [
-   "Nice mayor Éric Ciotti has revived the idea of a dedicated bus lane on the A8 between Nice and the Sophia Antipolis technology park, one of the Riviera's busiest routes at rush hour. The lane would be created by widening the hard shoulder.",
-   "It will be built in stages: first the Villeneuve-Loubet – Antibes section towards Sophia Antipolis, then the opposite direction, and only after that the extension to Nice in both directions. The studies are funded by the Alpes-Maritimes department and Vinci Autoroutes. It has not yet been decided whether car-sharing vehicles will be allowed to use it.",
-   "The project is part of the 2025–2028 mobility plan and the future regional express network (SERM). The cost and launch date have not yet been announced."
-  ],
-  "b": [
-   "The lane would run between Nice and Sophia Antipolis.",
-   "The Villeneuve-Loubet – Antibes section comes first.",
-   "Timing and cost have not yet been announced."
-  ],
-  "pl": "A8, Villeneuve-Loubet",
-  "src": "На трассе A8 у Ниццы хотят сделать полосу только для автобусов"
  },
  "mc-62": {
   "t": "51 flats for Monegasques by the Odéon tower: construction announced, but completion only in 2031",
@@ -910,5 +833,81 @@
    "Renovation of the second, historic tube is planned to start in 2027, with opening in 2030."
   ],
   "src": "Тоннель Тенде открыли с 6 до 21 часа, на подъезде вместо четырёх серпантинов два"
+ },
+ "mc-120": {
+  "t": "178 estate agencies in 2 km²: Monaco debates whether it is time to stop",
+  "p": [
+   "According to the statistics institute Imsee, 178 estate agencies are operating in Monaco by the end of 2026. A year ago there were 160, so almost twenty new ones have appeared in twelve months.",
+   "Yet there are few transactions: in 2025, 493 properties were sold in the Principality, 64 of them new builds and 429 resale flats. On average that is fewer than three sales per agency a year, Monaco Hebdo calculated.",
+   "Agency directors interviewed by the paper complain about competitors who rent an address in a business centre for about €2,500 a month and undercut fees, and about intermediaries demanding up to half of the commission. Most do not want a quota on the number of agencies, but back in October 2025 the National Council adopted a bill proposal to tighten the rules. The government must table a draft law by 6 April 2027."
+  ],
+  "b": [
+   "Only a Monegasque can open a new estate agency in Monaco",
+   "A university degree or ten years of experience and a guarantee of €150,000 or more are required",
+   "The reform requires managers to live in Monaco and bans working from home",
+   "Only professionals holding a licence card will be able to receive commission"
+  ],
+  "pl": "Monte Carlo",
+  "src": "178 агентств недвижимости на 2 км²: в Монако спорят, не пора ли остановиться"
+ },
+ "mc-119": {
+  "t": "A Bugatti bronze elephant for €87,000: Monaco's first sale of confiscated goods raises €330,000",
+  "p": [
+   "On 26 November, the Monaco Palace of Justice hosted the first auction held by the office that manages seized and confiscated assets. All 71 lots were sold for a total of €330,620, Monaco Hebdo reports.",
+   "All the items came from a single case: a collector convicted of money laundering in 2024. The top price went to Rembrandt Bugatti's bronze \"Walking Asian Elephant\": €87,000 against an estimate of 30,000–50,000. A painting by Pierre de Vaucleroy estimated at €100 sold for €25,000. After fees, more than €280,000 will go to the treasury.",
+   "This is only a small part: as of 25 November, the office handles 85 cases and 321 assets worth €434 million. They include 16 properties worth €166 million, 30 cars worth €40 million (one Ferrari is valued at €30 million) and 95 bank accounts worth €227 million. Further sales are not ruled out, but no date has been set yet."
+  ],
+  "b": [
+   "All 71 lots were sold, for a total of €330,620",
+   "Bidding took place in the courtroom, by phone and online via Drouot",
+   "The office manages assets worth €434 million, including a €30 million Ferrari"
+  ],
+  "pl": "Palace of Justice, Monaco-Ville",
+  "src": "Бронзовый слон Бугатти за 87 000 €: Монако впервые распродало конфискат и заработало 330 000 €"
+ },
+ "mc-118": {
+  "t": "Nice to Tel Aviv with Transavia, to Glasgow with British Airways: the airport announces new routes",
+  "p": [
+   "Nice airport is getting three new direct destinations, Nice Premium reports. The first starts before New Year: from 23 December to 24 March, Transavia will fly to Tel Aviv once a week, on Wednesdays. Until now only El Al served this route.",
+   "From 15 May 2027, BA CityFlyer, a British Airways subsidiary, will launch a Nice–Glasgow route running until early October. Departures from Nice are on Saturdays at 13:00, the flight takes about 2 hours 45 minutes, and fares have not yet been announced.",
+   "And from 2 June, Air Corsica will link Nice with Dole in the Jura: two flights a week on an ATR 72-600, about 1 hour 20 minutes instead of almost six hours by car, with one-way tickets from €99."
+  ],
+  "b": [
+   "Tel Aviv: Transavia on Wednesdays from 23 December to 24 March",
+   "Glasgow: British Airways on Saturdays from 15 May 2027",
+   "Dole: Air Corsica on Wednesdays and Sundays from 2 June, from €99"
+  ],
+  "pl": "Nice airport",
+  "src": "Из Ниццы в Тель-Авив на Transavia, в Глазго на British Airways: аэропорт объявил новые рейсы"
+ },
+ "mc-117": {
+  "t": "Money, gifts and prison for false statements: the National Council argues over rules for its members",
+  "p": [
+   "The minority in the National Council, the En Avant Monaco group, has tabled bill proposal No. 285 on parliamentary ethics. Its author is Régis Bergonzi, with Brigitte Boccone-Pagès and Roland Mouflard as co-authors. Their argument: the rules are currently set out only in the internal regulations, and the majority could scrap them any day.",
+   "The proposal requires members to file declarations of assets and interests within two months of their election and to refuse gifts worth more than €200, and it would punish false declarations with up to three years in prison and up to five years' ineligibility. Compliance would be monitored by an external independent ethics officer appointed for six years.",
+   "The majority, led by Christine Pasquier-Ciulla, chair of the rules committee, considers the current rules sufficient: they were praised by GRECO, the Council of Europe's anti-corruption group. Since the text was tabled by the minority, it will not pass without the majority's support, Monaco Hebdo writes."
+  ],
+  "b": [
+   "Gifts worth more than €200 must be declined or handed over to the National Council",
+   "A member's wealth would be published only as a range",
+   "A false declaration: from six months to three years in prison"
+  ],
+  "pl": "National Council, Monaco-Ville",
+  "src": "Деньги, подарки и тюрьма за обман: Национальный совет спорит о правилах для депутатов"
+ },
+ "mc-116": {
+  "t": "Monaco hospital staff take to the street: a new status could cut leave and benefits",
+  "p": [
+   "On 26 November, around fifty employees of the Princess Grace Hospital Centre gathered outside the maternity building and marched to the Place d'Armes. The protest was called by the hospital employees' union, Monaco Hebdo has only now reported.",
+   "The protest targets an overhaul of the status of non-medical staff, in force since 1982 and covering 2,600–2,700 people. According to the union, the new rules would cut extra leave for long service, severance pay and payments on an employee's death, allow staff to be moved to part-time when work is slack, and allow suspension without pay for up to a year.",
+   "The union calls the consultation on the reform a \"sham\". The hospital management replies that such readings are largely mistaken and promises to explain the reform once the government takes a final decision. That could happen before the end of the year."
+  ],
+  "b": [
+   "The status of non-medical staff has not changed since 1982",
+   "The reform concerns 2,600–2,700 employees",
+   "The government's decision is expected before the end of 2026"
+  ],
+  "pl": "Princess Grace Hospital",
+  "src": "Сотрудники больницы Монако вышли на улицу: новый статус может урезать отпуска и выплаты"
  }
 }

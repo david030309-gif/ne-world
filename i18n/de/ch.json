@@ -488,21 +488,6 @@
   ],
   "src": "Пассажиры IC1 в Цюрихе почти час ждали машиниста"
  },
- "ch-1069": {
-  "t": "Schweizer Munition in Russland und bei brasilianischem Drogenkartell aufgetaucht",
-  "p": [
-   "Laut «NZZ am Sonntag» gelangten noch nach Februar 2022 <b>110 000 Patronen</b> von Ruag Ammotec nach Russland. Heute heisst die Thuner Firma SwissP Defence. Die Zeitung beruft sich auf Daten des russischen Wirtschaftsministeriums, die mutmassliche Route führte über den Balkan nach Zentralasien. Der Export aus der Schweiz nach Slowenien war dabei legal.",
-   "Die «SonntagsZeitung» berichtet über einen anderen Fall. Die brasilianische Polizei stellte 2018 und 2019 rund 1500 Schweizer Patronen sicher. Eine Lieferung war laut der Zeitung für ein Drogenkartell bestimmt, weitere 1250 Stück wurden in einem als Grill getarnten Paket verschickt.",
-   "SwissP Defence erklärt, nie Munition in Embargoländer geliefert zu haben. Das SECO prüft beide Fälle. Die Berichte erschienen kurz vor der Abstimmung über das Kriegsmaterialgesetz.",
-   "<b>Soll der Export von Schweizer Munition strenger kontrolliert werden?</b><br>Ja <b>👍</b><br>Nein <b>👎</b>"
-  ],
-  "b": [
-   "Laut «NZZ am Sonntag» gelangten noch nach Februar 2022 110… nach Russland",
-   "Heute heisst die Thuner Firma SwissP Defence",
-   "Die Zeitung beruft sich auf Daten des russischen Wirtschaftsministeriums, die mutmassliche…"
-  ],
-  "src": "Швейцарские патроны нашли в России и у бразильского наркокартеля"
- },
  "ch-1121": {
   "t": "Grossbritannien warnt vor Terrorgefahr auf Weihnachtsmärkten, auch in der Schweiz",
   "p": [
@@ -575,5 +560,19 @@
    "Bei Kindern bleibt sie bei null."
   ],
   "src": "Федеральный совет хочет поднять минимальную франшизу страховки с 300 до 400 франков"
+ },
+ "ch-1129": {
+  "t": "Nationalrat nimmt sich das neue Vertragspaket mit der EU vor",
+  "p": [
+   "Heute stehen in Bern die «Bilateralen III» im Mittelpunkt, die das Verhältnis der Schweiz zur Europäischen Union erneuern sollen. Der Nationalrat berät vorerst den ersten Teil des Pakets.",
+   "Der Ständerat hat die Regeln für EU-Bürgerinnen und -Bürger bereits verschärft. Er will beim Zuzug einen Strafregisterauszug verlangen und jenen, die ihre Stelle verloren haben oder Sozialhilfe beziehen, kein Daueraufenthaltsrecht gewähren. Laut SRF widersprechen beide Entscheide dem EU-Recht. Der Nationalrat dürfte versuchen, sie abzuschwächen.",
+   "Gestritten wird auch darüber, wie bei der Volksabstimmung entschieden wird. Der Bundesrat hält das Volksmehr für ausreichend, der Ständerat verlangt zusätzlich das Ständemehr."
+  ],
+  "b": [
+   "Heute stehen in Bern die «Bilateralen III» im Mittelpunkt, die das Verhältnis der Schweiz zur Europäischen Union erneuern sollen.",
+   "Der Nationalrat berät vorerst den ersten Teil des Pakets.",
+   "Der Ständerat hat die Regeln für EU-Bürgerinnen und -Bürger bereits verschärft."
+  ],
+  "src": "Нацсовет берётся за новый пакет договоров с ЕС"
  }
 }

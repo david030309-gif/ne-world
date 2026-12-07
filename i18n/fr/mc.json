@@ -77,21 +77,6 @@
   "pl": "Nice",
   "src": "Бывший санитар больницы Пастера в Ницце получил 12 лет за два изнасилования пациенток"
  },
- "mc-49": {
-  "t": "Plaque d'immatriculation personnalisée : 10 000 € par lettre",
-  "p": [
-   "Monaco a lancé des plaques d'immatriculation personnalisées payantes. On peut choisir soi-même la combinaison, mais le format ne change pas : quatre caractères en bleu, dont au moins deux lettres.",
-   "Chaque lettre coûte 10 000 €, plus 2 500 € par an pour l'utilisation. Une plaque de quatre lettres comme JUJU revient à 42 500 € la première année. Les lettres I, K, O, W et Z sont exclues, et le service des immatriculations refusera les combinaisons qui ressemblent à d'autres séries, sont indécentes ou nuisent à l'image de la Principauté.",
-   "La plaque reste propriété de l'État : elle ne peut être ni vendue ni cédée à une autre personne. Le titulaire dispose de deux ans pour la poser sur un véhicule, et si la voiture est vendue, la plaque peut être transférée sur une nouvelle dans un délai de deux ans supplémentaires. Les Monégasques, les résidents et les sociétés immatriculées à Monaco peuvent en faire la demande, uniquement pour des voitures particulières."
-  ],
-  "b": [
-   "10 000 € par lettre",
-   "2 500 € par an",
-   "Voitures particulières uniquement"
-  ],
-  "pl": "Monaco",
-  "src": "Номер на машину по своему желанию: 10 000 € за каждую букву"
- },
  "mc-50": {
   "t": "L'appartement le plus cher du monde se trouve à Monaco",
   "p": [
@@ -106,21 +91,6 @@
   ],
   "pl": "Résidence Le Renzo, Mareterra",
   "src": "Самая дорогая квартира в мире находится в Монако"
- },
- "mc-51": {
-  "t": "Combien coûte un logement à Monaco : 40,8 M€ en moyenne pour un appartement neuf",
-  "p": [
-   "L'IMSEE, l'institut monégasque de la statistique, a dressé le bilan du marché immobilier 2025, et les chiffres battent à nouveau des records. Le prix moyen d'un appartement neuf a augmenté de près de 12 % pour atteindre 40,8 millions d'euros. La moitié de ces ventes ont dépassé 21 millions d'euros.",
-   "Le quartier le plus cher est le Larvotto, où le mètre carré dépasse 70 000 €. La moyenne de la Principauté s'établit à 57 569 € le m². Les reventes ont dépassé pour la première fois 3 milliards d'euros : 429 transactions pour 3,2 milliards, et le prix moyen d'un appartement ancien a bondi de 1,6 million, à 7,6 millions d'euros.",
-   "Au total, Monaco a enregistré 493 transactions pour 5,9 milliards d'euros sur l'année. Les agents immobiliers expliquent simplement la hausse : il n'y a pas de terrain, peu de nouveaux immeubles, et les candidats à la vie dans une principauté sans impôt sur le revenu ne se font pas plus rares."
-  ],
-  "b": [
-   "Prix moyen au mètre carré : 57 569 €",
-   "Larvotto : plus de 70 000 €/m²",
-   "Reventes : record de 3,2 milliards d'euros"
-  ],
-  "pl": "Larvotto",
-  "src": "Сколько стоит жильё в Монако: средняя новостройка — 40,8 млн €"
  },
  "mc-52": {
   "t": "La villa de Philippe Starck au Cap-Ferrat vendue 44,5 M€",
@@ -152,21 +122,6 @@
   "pl": "Mareterra",
   "src": "Терраса в Мареттерре стоит вдвое дороже, чем где-либо ещё в Монако"
  },
- "mc-45": {
-  "t": "Formule E à Monaco : la billetterie de l'E-Prix 2027 ouvre le 9 décembre",
-  "p": [
-   "En 2027, le Monaco E-Prix adoptera un nouveau format avec les monoplaces de nouvelle génération GEN4. Le samedi 1er mai, une course classique de 40 minutes ; le dimanche 2 mai, les débuts d'un sprint court de 25 minutes, l'E-Prix Unleashed.",
-   "Une prévente réservée est en cours pour les membres de l'Automobile Club de Monaco et les spectateurs des éditions 2024 à 2026 : 35 € la journée et 56 € les deux jours. La vente générale ouvrira le 9 décembre : 50 € la journée et 80 € le week-end.",
-   "Les étudiants et les moins de 25 ans bénéficient d'une réduction, l'entrée est gratuite pour les enfants de moins de 16 ans. Les billets sont en vente sur le site officiel du Monaco E-Prix et à la billetterie du club, 44 rue Grimaldi. L'accord d'organisation de la course a été prolongé jusqu'en 2031."
-  ],
-  "b": [
-   "Courses les 1er et 2 mai 2027",
-   "Vente générale dès le 9 décembre : 50 € / 80 €",
-   "Réductions pour les moins de 25 ans, gratuit pour les moins de 16 ans"
-  ],
-  "pl": "Automobile Club de Monaco",
-  "src": "Формула E в Монако: билеты на E-Prix 2027 поступят в продажу 9 декабря"
- },
  "mc-42": {
   "t": "Grigory Sokolov en concert à Monaco le 17 décembre",
   "p": [
@@ -197,23 +152,6 @@
   "pl": "Stade Louis-II",
   "src": "Лига конференций: 17 декабря «Монако» принимает «Линкольн Ред Импс»"
  },
- "mc-36": {
-  "t": "Nice ouvre son village de Noël, jusqu'au 3 janvier",
-  "p": [
-   "Nice a officiellement allumé ses illuminations de Noël : les lumières ont été allumées le soir du 26 novembre place Masséna. Le village de Noël a ouvert au même moment dans le jardin Albert-Ier ; il fonctionne jusqu'au dimanche 3 janvier.",
-   "Le village compte plus de soixante chalets d'artisanat, de décorations et de cadeaux. On y trouve un espace musique, danse et dégustations, un coin pour les tout-petits et la maison du Père Noël avec un stand photo. Pour manger, rendez-vous place Masséna, près du manège à côté du grand sapin.",
-   "Les lumières s'étendent aussi sur la Promenade du Paillon : un sapin de 15 mètres se reflète dans le miroir d'eau, entouré de bateaux lumineux et de pontons photo. Le soir, des tableaux lumineux sont projetés sur six bâtiments de la ville, dont la Villa Masséna et la Gare du Sud.",
-   "Tout près, à l'Espace Jacques-Médecin, une patinoire en glace synthétique avec une piste de luge est ouverte. Les horaires du village et les tarifs de la patinoire ne figurent pas dans les annonces : mieux vaut se renseigner sur place."
-  ],
-  "b": [
-   "Jusqu'au 3 janvier, jardin Albert-Ier",
-   "Plus de 60 chalets, maison du Père Noël",
-   "Illuminations sur le Paillon et la place Masséna"
-  ],
-  "w": "26 novembre – 3 janvier",
-  "pl": "Jardin Albert-Ier",
-  "src": "В Ницце открылась рождественская деревня — до 3 января"
- },
  "mc-56": {
   "t": "L'ancien maire de Nice Christian Estrosi et son épouse seront jugés",
   "p": [
@@ -228,21 +166,6 @@
   ],
   "pl": "Palais de justice, Nice",
   "src": "Бывшего мэра Ниццы Кристиана Эстрози и его жену будут судить"
- },
- "mc-55": {
-  "t": "Une voie réservée aux bus envisagée sur l'A8 près de Nice",
-  "p": [
-   "Le maire de Nice, Éric Ciotti, a relancé l'idée d'une voie réservée aux bus sur l'A8 entre Nice et la technopole de Sophia Antipolis, l'un des axes les plus encombrés de la Côte d'Azur aux heures de pointe. La voie serait créée en élargissant la bande d'arrêt d'urgence.",
-   "Les travaux se feront par étapes : d'abord le tronçon Villeneuve-Loubet – Antibes en direction de Sophia Antipolis, puis le sens inverse, et ensuite seulement le prolongement jusqu'à Nice dans les deux sens. Les études sont financées par le département des Alpes-Maritimes et Vinci Autoroutes. L'ouverture de la voie au covoiturage n'a pas encore été tranchée.",
-   "Le projet s'inscrit dans le plan de mobilité 2025–2028 et dans le futur service express régional métropolitain (SERM). Le coût et la date de mise en service n'ont pas encore été annoncés."
-  ],
-  "b": [
-   "La voie relierait Nice à Sophia Antipolis.",
-   "Le tronçon Villeneuve-Loubet – Antibes sera le premier.",
-   "Le calendrier et le coût n'ont pas encore été annoncés."
-  ],
-  "pl": "A8, Villeneuve-Loubet",
-  "src": "На трассе A8 у Ниццы хотят сделать полосу только для автобусов"
  },
  "mc-62": {
   "t": "51 logements pour les Monégasques près de la tour Odéon : chantier lancé, livraison seulement en 2031",
@@ -910,5 +833,81 @@
    "La rénovation du second tube, historique, doit commencer en 2027, avec une ouverture en 2030."
   ],
   "src": "Тоннель Тенде открыли с 6 до 21 часа, на подъезде вместо четырёх серпантинов два"
+ },
+ "mc-120": {
+  "t": "178 agences immobilières sur 2 km² : à Monaco, faut-il dire stop ?",
+  "p": [
+   "Selon l'institut de statistique Imsee, 178 agences immobilières sont en activité à Monaco fin 2026. Il y a un an, elles étaient 160 : près d'une vingtaine de nouvelles sont donc apparues en douze mois.",
+   "Les transactions, elles, sont peu nombreuses : en 2025, 493 biens ont été vendus en Principauté, dont 64 dans le neuf et 429 appartements dans l'ancien. Cela fait en moyenne moins de trois ventes par agence et par an, a calculé Monaco Hebdo.",
+   "Les directeurs d'agence interrogés par le journal se plaignent de concurrents qui louent une adresse dans un centre d'affaires pour environ 2 500 € par mois et cassent les commissions, ainsi que d'intermédiaires qui réclament jusqu'à la moitié des honoraires. La plupart ne veulent pas de quota sur le nombre d'agences, mais le Conseil national a adopté dès octobre 2025 une proposition de loi pour durcir les règles. Le gouvernement doit déposer un projet de loi avant le 6 avril 2027."
+  ],
+  "b": [
+   "Seul un Monégasque peut ouvrir une nouvelle agence immobilière à Monaco",
+   "Il faut un diplôme de l'enseignement supérieur ou dix ans d'expérience et une garantie d'au moins 150 000 €",
+   "La réforme impose aux dirigeants de résider à Monaco et interdit le travail à domicile",
+   "Seuls les professionnels titulaires d'une carte pourront percevoir une commission"
+  ],
+  "pl": "Monte-Carlo",
+  "src": "178 агентств недвижимости на 2 км²: в Монако спорят, не пора ли остановиться"
+ },
+ "mc-119": {
+  "t": "Un éléphant en bronze de Bugatti à 87 000 € : Monaco vend pour la première fois des biens confisqués et récolte 330 000 €",
+  "p": [
+   "Le 26 novembre, le Palais de justice de Monaco a accueilli la première vente aux enchères du service chargé de la gestion des avoirs saisis et confisqués. Les 71 lots sont tous partis, pour un total de 330 620 €, rapporte Monaco Hebdo.",
+   "Tous les objets provenaient d'une même affaire : un collectionneur condamné en 2024 pour blanchiment. Le prix le plus élevé est revenu à l'« Éléphant d'Asie marchant » en bronze de Rembrandt Bugatti : 87 000 € pour une estimation de 30 000 à 50 000. Un tableau de Pierre de Vaucleroy estimé à 100 € a été adjugé 25 000 €. Après frais, plus de 280 000 € reviendront au Trésor.",
+   "Ce n'est qu'une petite partie : au 25 novembre, le service gère 85 dossiers et 321 avoirs d'une valeur de 434 millions d'euros. Parmi eux, 16 biens immobiliers pour 166 millions, 30 voitures pour 40 millions (une Ferrari est estimée à elle seule à 30 millions) et 95 comptes bancaires pour 227 millions. De nouvelles ventes ne sont pas exclues, mais aucune date n'est encore fixée."
+  ],
+  "b": [
+   "Les 71 lots sur 71 ont été vendus, pour un total de 330 620 €",
+   "Les enchères se sont tenues en salle d'audience, par téléphone et en ligne via Drouot",
+   "Le service gère des avoirs de 434 millions d'euros, dont une Ferrari à 30 millions"
+  ],
+  "pl": "Palais de justice, Monaco-Ville",
+  "src": "Бронзовый слон Бугатти за 87 000 €: Монако впервые распродало конфискат и заработало 330 000 €"
+ },
+ "mc-118": {
+  "t": "De Nice à Tel-Aviv avec Transavia, à Glasgow avec British Airways : l'aéroport annonce de nouvelles lignes",
+  "p": [
+   "L'aéroport de Nice accueille trois nouvelles destinations directes, écrit Nice Premium. La première ouvrira avant le Nouvel An : du 23 décembre au 24 mars, Transavia desservira Tel-Aviv une fois par semaine, le mercredi. Jusqu'ici, seule El Al assurait cette liaison.",
+   "À partir du 15 mai 2027, BA CityFlyer, filiale de British Airways, ouvrira une ligne Nice–Glasgow jusqu'au début octobre. Départ de Nice le samedi à 13 h 00, environ 2 h 45 de vol, tarifs pas encore annoncés.",
+   "Et à partir du 2 juin, Air Corsica reliera Nice à Dole, dans le Jura : deux vols par semaine en ATR 72-600, environ 1 h 20 au lieu de près de six heures en voiture, billets à partir de 99 € l'aller simple."
+  ],
+  "b": [
+   "Tel-Aviv : Transavia le mercredi du 23 décembre au 24 mars",
+   "Glasgow : British Airways le samedi à partir du 15 mai 2027",
+   "Dole : Air Corsica le mercredi et le dimanche à partir du 2 juin, dès 99 €"
+  ],
+  "pl": "Aéroport de Nice",
+  "src": "Из Ниццы в Тель-Авив на Transavia, в Глазго на British Airways: аэропорт объявил новые рейсы"
+ },
+ "mc-117": {
+  "t": "Argent, cadeaux et prison pour fausse déclaration : le Conseil national divisé sur les règles applicables à ses élus",
+  "p": [
+   "La minorité du Conseil national, le groupe En Avant Monaco, a déposé la proposition de loi n° 285 sur la déontologie des élus. Son auteur est Régis Bergonzi, avec Brigitte Boccone-Pagès et Roland Mouflard comme coauteurs. Leur argument : aujourd'hui, les règles ne figurent que dans le règlement intérieur, et la majorité pourrait les supprimer du jour au lendemain.",
+   "Le texte oblige les élus à déposer, dans les deux mois suivant leur élection, des déclarations de patrimoine et d'intérêts, à refuser les cadeaux de plus de 200 €, et prévoit pour une fausse déclaration jusqu'à trois ans de prison et jusqu'à cinq ans d'inéligibilité. Le contrôle serait confié à un déontologue extérieur et indépendant, nommé pour six ans.",
+   "La majorité, emmenée par Christine Pasquier-Ciulla, présidente de la commission du règlement, juge les règles actuelles suffisantes : elles ont été saluées par le GRECO, le groupe anticorruption du Conseil de l'Europe. Le texte ayant été déposé par la minorité, il ne passera pas sans le soutien de la majorité, écrit Monaco Hebdo."
+  ],
+  "b": [
+   "Les cadeaux de plus de 200 € devront être refusés ou remis au Conseil national",
+   "Le patrimoine d'un élu ne serait publié que sous forme de fourchette",
+   "Fausse déclaration : de six mois à trois ans de prison"
+  ],
+  "pl": "Conseil national, Monaco-Ville",
+  "src": "Деньги, подарки и тюрьма за обман: Национальный совет спорит о правилах для депутатов"
+ },
+ "mc-116": {
+  "t": "Le personnel de l'hôpital de Monaco dans la rue : le nouveau statut pourrait réduire congés et indemnités",
+  "p": [
+   "Le 26 novembre, une cinquantaine d'agents du Centre hospitalier Princesse Grace se sont rassemblés devant la maternité avant de rejoindre la place d'Armes. L'action avait été lancée par le syndicat des agents hospitaliers, rapporte seulement maintenant Monaco Hebdo.",
+   "La mobilisation vise la refonte du statut du personnel non médical, en vigueur depuis 1982 et qui concerne 2 600 à 2 700 personnes. Selon le syndicat, les nouvelles règles réduiraient les congés supplémentaires liés à l'ancienneté, les indemnités de départ et le capital versé en cas de décès, permettraient de passer des agents à temps partiel en cas de baisse d'activité et de les suspendre sans salaire jusqu'à un an.",
+   "Le syndicat qualifie la concertation sur la réforme de « simulacre ». La direction de l'hôpital répond que ces interprétations sont en grande partie erronées et promet de présenter la réforme une fois que le gouvernement aura tranché. Cela pourrait intervenir avant la fin de l'année."
+  ],
+  "b": [
+   "Le statut du personnel non médical n'a pas changé depuis 1982",
+   "La réforme concerne 2 600 à 2 700 agents",
+   "La décision du gouvernement est attendue avant la fin de 2026"
+  ],
+  "pl": "Hôpital Princesse Grace",
+  "src": "Сотрудники больницы Монако вышли на улицу: новый статус может урезать отпуска и выплаты"
  }
 }

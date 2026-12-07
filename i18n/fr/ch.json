@@ -488,21 +488,6 @@
   ],
   "src": "Пассажиры IC1 в Цюрихе почти час ждали машиниста"
  },
- "ch-1069": {
-  "t": "Des munitions suisses retrouvées en Russie et chez un cartel de la drogue brésilien",
-  "p": [
-   "Selon la « NZZ am Sonntag », <b>110 000 cartouches</b> de Ruag Ammotec sont parvenues en Russie même après février 2022. Cette entreprise de Thoune s'appelle aujourd'hui SwissP Defence. Le journal s'appuie sur des données du ministère russe du Développement économique ; la route présumée passait par les Balkans vers l'Asie centrale. L'exportation de la Suisse vers la Slovénie était, elle, légale.",
-   "La « SonntagsZeitung » évoque un autre cas. En 2018 et 2019, la police brésilienne a saisi environ 1500 cartouches suisses. Selon le journal, un lot était destiné à un cartel de la drogue, et 1250 autres étaient expédiées dans un colis déguisé en gril.",
-   "SwissP Defence affirme n'avoir jamais livré de munitions à des pays sous embargo. Le SECO examine les deux cas. Les articles sont parus peu avant la votation sur la loi sur le matériel de guerre.",
-   "<b>Faut-il contrôler plus strictement les exportations de munitions suisses ?</b><br>Oui <b>👍</b><br>Non <b>👎</b>"
-  ],
-  "b": [
-   "Selon la « NZZ am Sonntag », même après février 2022, 110… sont parvenues en Russie",
-   "Cette entreprise de Thoune s'appelle aujourd'hui SwissP Defence",
-   "Le journal s'appuie sur des données du ministère russe du Développement économique, la route présumée…"
-  ],
-  "src": "Швейцарские патроны нашли в России и у бразильского наркокартеля"
- },
  "ch-1121": {
   "t": "Le Royaume-Uni met en garde contre un risque d'attentat sur les marchés de Noël, y compris en Suisse",
   "p": [
@@ -575,5 +560,19 @@
    "Pour les enfants, elle reste à zéro."
   ],
   "src": "Федеральный совет хочет поднять минимальную франшизу страховки с 300 до 400 франков"
+ },
+ "ch-1129": {
+  "t": "Le Conseil national s'attaque au nouveau paquet d'accords avec l'UE",
+  "p": [
+   "Aujourd'hui, à Berne, toute l'attention se porte sur les « Bilatérales III », censées renouveler les relations entre la Suisse et l'Union européenne. Le Conseil national examine pour l'instant la première partie du paquet.",
+   "Le Conseil des États a déjà durci les règles pour les citoyens de l'UE. Il veut exiger un extrait du casier judiciaire lors de l'installation en Suisse et refuser le droit de séjour permanent à ceux qui ont perdu leur emploi ou touchent l'aide sociale. Selon SRF, ces deux décisions sont contraires au droit européen. Le Conseil national tentera probablement de les assouplir.",
+   "Le débat porte aussi sur la manière de trancher lors de la votation. Le Conseil fédéral estime que la majorité du peuple suffit, tandis que le Conseil des États exige aussi la majorité des cantons."
+  ],
+  "b": [
+   "Aujourd'hui, à Berne, toute l'attention se porte sur les « Bilatérales III », censées renouveler les relations entre la Suisse et l'Union européenne.",
+   "Le Conseil national examine pour l'instant la première partie du paquet.",
+   "Le Conseil des États a déjà durci les règles pour les citoyens de l'UE."
+  ],
+  "src": "Нацсовет берётся за новый пакет договоров с ЕС"
  }
 }

@@ -77,21 +77,6 @@
   "pl": "Nizza",
   "src": "Бывший санитар больницы Пастера в Ницце получил 12 лет за два изнасилования пациенток"
  },
- "mc-49": {
-  "t": "Wunschkennzeichen in Monaco: 10 000 € pro Buchstabe",
-  "p": [
-   "Monaco hat kostenpflichtige Wunschkennzeichen für Autos eingeführt. Die Kombination darf man selbst wählen, das Format bleibt aber gleich: vier Zeichen in Blau, darunter mindestens zwei Buchstaben.",
-   "Jeder Buchstabe kostet 10 000 €, dazu kommen 2 500 € pro Jahr für die Nutzung. Ein Kennzeichen aus vier Buchstaben wie JUJU kostet im ersten Jahr 42 500 €. Die Buchstaben I, K, O, W und Z sind nicht erlaubt, und Kombinationen, die anderen Serien ähneln, anstössig sind oder dem Image des Fürstentums schaden, lehnt die Zulassungsstelle ab.",
-   "Das Kennzeichen bleibt Eigentum des Staates: Es darf weder verkauft noch an eine andere Person weitergegeben werden. Für die Montage am Auto hat man zwei Jahre Zeit; wird das Auto verkauft, kann das Kennzeichen innerhalb von weiteren zwei Jahren auf ein neues übertragen werden. Antragsberechtigt sind Monegassen, Einwohner und in Monaco registrierte Firmen, und zwar nur für Personenwagen."
-  ],
-  "b": [
-   "10 000 € pro Buchstabe",
-   "2 500 € pro Jahr",
-   "Nur für Personenwagen"
-  ],
-  "pl": "Monaco",
-  "src": "Номер на машину по своему желанию: 10 000 € за каждую букву"
- },
  "mc-50": {
   "t": "Die teuerste Wohnung der Welt steht in Monaco",
   "p": [
@@ -106,21 +91,6 @@
   ],
   "pl": "Gebäude Le Renzo, Mareterra",
   "src": "Самая дорогая квартира в мире находится в Монако"
- },
- "mc-51": {
-  "t": "Was Wohnen in Monaco kostet: Neubauwohnung im Schnitt 40,8 Mio. €",
-  "p": [
-   "Das monegassische Statistikamt IMSEE hat Bilanz über den Immobilienmarkt 2025 gezogen, und die Zahlen sind erneut Rekordwerte. Der Durchschnittspreis einer Neubauwohnung stieg um fast 12% auf 40,8 Mio. €. Die Hälfte dieser Verkäufe lag über 21 Mio. €.",
-   "Das teuerste Quartier ist Larvotto, wo der Quadratmeter mehr als 70 000 € kostet. Im Durchschnitt des Fürstentums sind es 57 569 € pro m². Die Wiederverkäufe überstiegen erstmals 3 Mrd. €: 429 Transaktionen für 3,2 Mrd. €, und der Durchschnittspreis einer Bestandswohnung stieg gleich um 1,6 Mio. auf 7,6 Mio. €.",
-   "Insgesamt gab es in Monaco im Jahr 493 Transaktionen für 5,9 Mrd. €. Makler erklären den Anstieg ganz einfach: Es gibt kein Land, kaum neue Häuser, und die Zahl derer, die im Fürstentum ohne Einkommenssteuer leben möchten, wird nicht kleiner."
-  ],
-  "b": [
-   "Quadratmeter im Schnitt: 57 569 €",
-   "Larvotto: über 70 000 €/m²",
-   "Wiederverkäufe: Rekord von 3,2 Mrd. €"
-  ],
-  "pl": "Larvotto",
-  "src": "Сколько стоит жильё в Монако: средняя новостройка — 40,8 млн €"
  },
  "mc-52": {
   "t": "Villa von Philippe Starck auf Cap-Ferrat für 44,5 Mio. € verkauft",
@@ -152,21 +122,6 @@
   "pl": "Mareterra",
   "src": "Терраса в Мареттерре стоит вдвое дороже, чем где-либо ещё в Монако"
  },
- "mc-45": {
-  "t": "Formel E in Monaco: Tickets für den E-Prix 2027 ab 9. Dezember im Verkauf",
-  "p": [
-   "Der Monaco E-Prix findet 2027 in einem neuen Format und mit den Autos der neuen Generation GEN4 statt. Am Samstag, 1. Mai, gibt es ein klassisches 40-Minuten-Rennen, am Sonntag, 2. Mai, feiert der kurze 25-Minuten-Sprint E-Prix Unleashed Premiere.",
-   "Derzeit läuft ein exklusiver Vorverkauf für Mitglieder des Automobile Club de Monaco und für alle, die 2024–2026 beim Rennen waren: 35 € für einen Tag und 56 € für zwei Tage. Der allgemeine Verkauf beginnt am 9. Dezember: 50 € pro Tag und 80 € für das Wochenende.",
-   "Für Studierende und unter 25-Jährige gibt es Ermässigung, Kinder unter 16 Jahren haben freien Eintritt. Tickets gibt es auf der offiziellen Website des Monaco E-Prix und an der Kasse des Clubs an der Rue Grimaldi 44. Die Vereinbarung über die Austragung des Rennens wurde bis 2031 verlängert."
-  ],
-  "b": [
-   "Rennen am 1. und 2. Mai 2027",
-   "Allgemeiner Verkauf ab 9. Dezember: 50 € / 80 €",
-   "Ermässigung bis 25, unter 16 gratis"
-  ],
-  "pl": "Automobile Club de Monaco",
-  "src": "Формула E в Монако: билеты на E-Prix 2027 поступят в продажу 9 декабря"
- },
  "mc-42": {
   "t": "Grigori Sokolow spielt am 17. Dezember in Monaco",
   "p": [
@@ -197,23 +152,6 @@
   "pl": "Stade Louis II",
   "src": "Лига конференций: 17 декабря «Монако» принимает «Линкольн Ред Импс»"
  },
- "mc-36": {
-  "t": "Nizza eröffnet sein Weihnachtsdorf – bis 3. Januar",
-  "p": [
-   "Nizza hat die Weihnachtsbeleuchtung offiziell eingeschaltet: Die Lichter wurden am Abend des 26. November auf der Place Masséna entzündet. Gleichzeitig öffnete im Jardin Albert I das Weihnachtsdorf, das bis Sonntag, 3. Januar, geöffnet ist.",
-   "Im Dorf stehen mehr als sechzig Chalets mit Handwerk, Dekoration und Geschenken. Es gibt einen Bereich mit Musik, Tanz und Degustationen, eine Ecke für die Kleinsten und ein Haus des Weihnachtsmanns mit Fotowand. Essen gibt es auf der Place Masséna beim Karussell neben dem grossen Weihnachtsbaum.",
-   "Die Lichter ziehen sich auch über die Promenade du Paillon: Ein 15 Meter hoher Weihnachtsbaum spiegelt sich im «Wasserspiegel», daneben leuchtende Boote und Fotopontons. Abends werden Lichtbilder auf sechs Gebäude der Stadt projiziert, darunter die Villa Masséna und die Gare du Sud.",
-   "Gleich daneben, beim Espace Jacques Médecin, gibt es eine Eisbahn mit Kunsteis und einen Schlittelhang. Die Öffnungszeiten des Dorfs und die Preise der Eisbahn stehen nicht in den Ankündigungen, sie erfragt man am besten vor Ort."
-  ],
-  "b": [
-   "Bis 3. Januar, Jardin Albert I",
-   "Über 60 Chalets, Haus des Weihnachtsmanns",
-   "Beleuchtung am Paillon und auf der Place Masséna"
-  ],
-  "w": "26. November – 3. Januar",
-  "pl": "Jardin Albert I",
-  "src": "В Ницце открылась рождественская деревня — до 3 января"
- },
  "mc-56": {
   "t": "Ehemaliger Bürgermeister von Nizza Christian Estrosi und seine Frau kommen vor Gericht",
   "p": [
@@ -228,21 +166,6 @@
   ],
   "pl": "Justizpalast, Nizza",
   "src": "Бывшего мэра Ниццы Кристиана Эстрози и его жену будут судить"
- },
- "mc-55": {
-  "t": "Auf der A8 bei Nizza soll eine reine Busspur entstehen",
-  "p": [
-   "Der Bürgermeister von Nizza, Éric Ciotti, hat die Idee einer eigenen Busspur auf der A8 zwischen Nizza und dem Technologiepark Sophia Antipolis wiederbelebt, einer der in den Stosszeiten am stärksten belasteten Strecken der Côte d'Azur. Die Spur soll durch eine Verbreiterung des Pannenstreifens entstehen.",
-   "Gebaut wird in Etappen: zuerst der Abschnitt Villeneuve-Loubet – Antibes in Richtung Sophia Antipolis, dann die Gegenrichtung und erst danach die Verlängerung bis Nizza in beide Richtungen. Die Studien finanzieren das Departement Alpes-Maritimes und Vinci Autoroutes. Ob dort auch Fahrgemeinschaften fahren dürfen, ist noch nicht entschieden.",
-   "Das Projekt ist Teil des Mobilitätsplans 2025–2028 und des künftigen regionalen Express-Netzes (SERM). Kosten und Starttermin wurden noch nicht bekanntgegeben."
-  ],
-  "b": [
-   "Die Spur soll Nizza mit Sophia Antipolis verbinden.",
-   "Zuerst kommt der Abschnitt Villeneuve-Loubet – Antibes.",
-   "Zeitplan und Kosten sind noch nicht bekannt."
-  ],
-  "pl": "A8, Villeneuve-Loubet",
-  "src": "На трассе A8 у Ниццы хотят сделать полосу только для автобусов"
  },
  "mc-62": {
   "t": "51 Wohnungen für Monegassen beim Odéon-Turm: Bau angekündigt, fertig aber erst 2031",
@@ -910,5 +833,81 @@
    "Die Sanierung der zweiten, historischen Röhre soll 2027 beginnen, die Eröffnung ist für 2030 geplant."
   ],
   "src": "Тоннель Тенде открыли с 6 до 21 часа, на подъезде вместо четырёх серпантинов два"
+ },
+ "mc-120": {
+  "t": "178 Immobilienagenturen auf 2 km²: In Monaco wird gestritten, ob Schluss sein muss",
+  "p": [
+   "Laut dem Statistikinstitut Imsee sind Ende 2026 in Monaco 178 Immobilienagenturen tätig. Vor einem Jahr waren es 160 – innerhalb von zwölf Monaten sind also fast zwei Dutzend neue hinzugekommen.",
+   "Abschlüsse gibt es dagegen wenige: 2025 wurden im Fürstentum 493 Objekte verkauft, davon 64 Neubauten und 429 Wohnungen aus zweiter Hand. Im Schnitt sind das weniger als drei Verkäufe pro Agentur und Jahr, hat Monaco Hebdo errechnet.",
+   "Von der Zeitung befragte Agenturleiter klagen über Konkurrenten, die sich für rund 2500 € im Monat eine Adresse in einem Businesscenter mieten und die Provisionen drücken, sowie über Vermittler, die bis zur Hälfte der Vergütung verlangen. Eine Quote für die Zahl der Agenturen will die Mehrheit nicht, doch der Nationalrat hat bereits im Oktober 2025 einen Gesetzesvorschlag für strengere Regeln angenommen. Die Regierung muss bis zum 6. April 2027 einen Gesetzesentwurf vorlegen."
+  ],
+  "b": [
+   "Eine neue Immobilienagentur in Monaco darf nur eröffnen, wer Monegasse ist",
+   "Verlangt werden ein Hochschulabschluss oder zehn Jahre Erfahrung sowie eine Garantie ab 150 000 €",
+   "Die Reform verpflichtet Geschäftsführer, in Monaco zu wohnen, und verbietet die Arbeit von zu Hause aus",
+   "Provisionen sollen nur noch Fachleute mit Berufsausweis erhalten dürfen"
+  ],
+  "pl": "Monte-Carlo",
+  "src": "178 агентств недвижимости на 2 км²: в Монако спорят, не пора ли остановиться"
+ },
+ "mc-119": {
+  "t": "Bronze-Elefant von Bugatti für 87 000 €: Monaco versteigert erstmals Beschlagnahmtes und nimmt 330 000 € ein",
+  "p": [
+   "Am 26. November fand im Justizpalast von Monaco die erste Auktion der Stelle statt, die beschlagnahmte und eingezogene Vermögenswerte verwaltet. Alle 71 Lose wurden verkauft, der Gesamterlös betrug 330 620 €, berichtet Monaco Hebdo.",
+   "Sämtliche Objekte stammen aus einem einzigen Fall: einem Sammler, der 2024 wegen Geldwäscherei verurteilt wurde. Am teuersten ging der bronzene «Schreitende asiatische Elefant» von Rembrandt Bugatti weg: 87 000 € bei einer Schätzung von 30 000–50 000. Ein Gemälde von Pierre de Vaucleroy, geschätzt auf 100 €, wurde für 25 000 € gekauft. Nach Abzug der Gebühren fliessen mehr als 280 000 € in die Staatskasse.",
+   "Das ist nur ein kleiner Teil: Per 25. November betreut die Stelle 85 Fälle und 321 Vermögenswerte im Wert von 434 Mio. €. Darunter sind 16 Immobilien für 166 Mio. €, 30 Autos für 40 Mio. € (ein Ferrari allein wird auf 30 Mio. geschätzt) und 95 Bankkonten mit 227 Mio. €. Weitere Versteigerungen sind nicht ausgeschlossen, ein Datum steht noch nicht fest."
+  ],
+  "b": [
+   "Alle 71 von 71 Losen verkauft, Ergebnis 330 620 €",
+   "Geboten wurde im Gerichtssaal, per Telefon und online über Drouot",
+   "Die Stelle verwaltet Vermögenswerte von 434 Mio. €, darunter einen Ferrari für 30 Mio."
+  ],
+  "pl": "Justizpalast, Monaco-Ville",
+  "src": "Бронзовый слон Бугатти за 87 000 €: Монако впервые распродало конфискат и заработало 330 000 €"
+ },
+ "mc-118": {
+  "t": "Von Nizza nach Tel Aviv mit Transavia, nach Glasgow mit British Airways: Flughafen kündigt neue Verbindungen an",
+  "p": [
+   "Der Flughafen Nizza erhält drei neue Direktziele, schreibt Nice Premium. Das erste startet noch vor Neujahr: Vom 23. Dezember bis 24. März fliegt Transavia einmal pro Woche, jeweils mittwochs, nach Tel Aviv. Bisher bediente nur El Al diese Strecke.",
+   "Ab 15. Mai 2027 eröffnet BA CityFlyer, eine Tochter von British Airways, eine Verbindung Nizza–Glasgow bis Anfang Oktober. Abflug in Nizza ist samstags um 13:00, der Flug dauert rund 2 Stunden 45 Minuten, Preise sind noch nicht bekannt.",
+   "Und ab 2. Juni verbindet Air Corsica Nizza mit Dole im Jura: zwei Flüge pro Woche mit einer ATR 72-600, rund 1 Stunde 20 Minuten statt fast sechs Stunden mit dem Auto, Tickets ab 99 € pro Strecke."
+  ],
+  "b": [
+   "Tel Aviv: Transavia mittwochs vom 23. Dezember bis 24. März",
+   "Glasgow: British Airways samstags ab 15. Mai 2027",
+   "Dole: Air Corsica mittwochs und sonntags ab 2. Juni, ab 99 €"
+  ],
+  "pl": "Flughafen Nizza",
+  "src": "Из Ниццы в Тель-Авив на Transavia, в Глазго на British Airways: аэропорт объявил новые рейсы"
+ },
+ "mc-117": {
+  "t": "Geld, Geschenke und Gefängnis für Falschangaben: Nationalrat streitet über Regeln für Abgeordnete",
+  "p": [
+   "Die Minderheit im Nationalrat, die Gruppe En Avant Monaco, hat den Gesetzesvorschlag Nr. 285 zur Ethik der Abgeordneten eingereicht. Autor ist Régis Bergonzi, Mitautoren sind Brigitte Boccone-Pagès und Roland Mouflard. Ihr Argument: Heute stehen die Regeln nur in der Geschäftsordnung, und die Mehrheit könnte sie jederzeit abschaffen.",
+   "Der Entwurf verpflichtet Abgeordnete, innerhalb von zwei Monaten nach der Wahl Vermögens- und Interessenerklärungen einzureichen und Geschenke über 200 € abzulehnen; für Falschangaben sieht er bis zu drei Jahre Gefängnis und bis zu fünf Jahre Wählbarkeitsverbot vor. Überwachen soll das ein externer, unabhängiger Ethikbeauftragter, der für sechs Jahre ernannt wird.",
+   "Die Mehrheit unter Christine Pasquier-Ciulla, Präsidentin der Geschäftsordnungskommission, hält die geltenden Regeln für ausreichend: Sie wurden von der Antikorruptionsgruppe des Europarats GRECO gelobt. Da der Text von der Minderheit stammt, kommt er ohne Unterstützung der Mehrheit nicht durch, schreibt Monaco Hebdo."
+  ],
+  "b": [
+   "Geschenke über 200 € müssen abgelehnt oder dem Nationalrat übergeben werden",
+   "Das Vermögen eines Abgeordneten würde nur als Bandbreite veröffentlicht",
+   "Falsche Erklärung: sechs Monate bis drei Jahre Gefängnis"
+  ],
+  "pl": "Nationalrat, Monaco-Ville",
+  "src": "Деньги, подарки и тюрьма за обман: Национальный совет спорит о правилах для депутатов"
+ },
+ "mc-116": {
+  "t": "Spitalpersonal in Monaco geht auf die Strasse: Neues Statut könnte Ferien und Zulagen kürzen",
+  "p": [
+   "Am 26. November versammelten sich rund fünfzig Angestellte des Spitalzentrums Prinzessin Grace vor der Geburtsklinik und zogen zur Place d'Armes. Aufgerufen hatte die Gewerkschaft der Spitalangestellten, wie Monaco Hebdo erst jetzt berichtet.",
+   "Der Protest richtet sich gegen die Überarbeitung des Statuts des nichtmedizinischen Personals, das seit 1982 gilt und 2600–2700 Personen betrifft. Laut der Gewerkschaft würden die neuen Regeln zusätzliche Ferientage für langjährige Mitarbeitende, Abgangsentschädigungen und Leistungen im Todesfall kürzen, Versetzungen in Teilzeit bei wenig Arbeit erlauben und Freistellungen ohne Lohn für bis zu ein Jahr ermöglichen.",
+   "Die Gewerkschaft nennt die Diskussion über die Reform eine «Farce». Die Spitaldirektion entgegnet, solche Auslegungen seien weitgehend falsch, und verspricht, über die Reform zu informieren, sobald die Regierung endgültig entschieden hat. Das könnte noch vor Jahresende geschehen."
+  ],
+  "b": [
+   "Das Statut des nichtmedizinischen Personals wurde seit 1982 nicht geändert",
+   "Die Reform betrifft 2600–2700 Angestellte",
+   "Der Entscheid der Regierung wird bis Ende 2026 erwartet"
+  ],
+  "pl": "Spital Prinzessin Grace",
+  "src": "Сотрудники больницы Монако вышли на улицу: новый статус может урезать отпуска и выплаты"
  }
 }
