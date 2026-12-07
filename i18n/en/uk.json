@@ -1,4 +1,17 @@
 {
+ "uk-233": {
+  "src": "МИД Великобритании предупредил туристов о угрозе терактов на рождественских ярмарках в Польше",
+  "t": "UK Foreign Office warns travellers of terror threat at Christmas markets in Poland",
+  "p": [
+   "The Foreign Office has urged British nationals to be especially vigilant when visiting Christmas markets, festive events and other crowded places.",
+   "The advice notes that such places could be targets for terrorist attacks. Travellers are advised to keep up with the situation and follow the instructions of the local authorities.",
+   "Ne Mayfair | NEWS"
+  ],
+  "b": [
+   "The advice notes that such places could be targets for terrorist attacks.",
+   "Travellers are advised to keep up with the situation and follow the instructions of the local authorities."
+  ]
+ },
  "uk-229": {
   "t": "London councils warn that the tax on expensive homes will be almost impossible to collect",
   "p": [
@@ -461,21 +474,6 @@
    "According to him, the British business pays the highest business taxes…"
   ],
   "src": "Ikea отказалась от новых магазинов в Британии из-за налогов"
- },
- "uk-185": {
-  "t": "Robert Pattinson is the new James Bond",
-  "p": [
-   "Amazon MGM Studios officially announced today that the next 007 will be 40-year-old Londoner Robert Pattinson. The official 007 account confirmed the news with the words \"Robert Pattinson is James Bond\".",
-   "Pattinson will be the seventh actor to play Bond in the official films, after Daniel Craig. Denis Villeneuve is directing, Steven Knight is writing the script, and Amy Pascal and David Heyman are producing. Heyman once produced \"Harry Potter and the Goblet of Fire\", in which a 19-year-old Pattinson played Cedric Diggory.",
-   "The film's title, release date and start of filming have not yet been announced. The actor called the role a dream come true.",
-   "<b>Who do you think is the best Bond ever?</b>"
-  ],
-  "b": [
-   "Amazon MGM Studios officially announced today that the next 007…",
-   "The official 007 account confirmed the news with the words \"Robert Pattinson is James…",
-   "Pattinson will be the seventh actor to play Bond in the official films after…"
-  ],
-  "src": "Роберт Паттинсон стал новым Джеймсом Бондом"
  },
  "uk-220": {
   "t": "Britain moves to ban ticket resale at a mark-up",
