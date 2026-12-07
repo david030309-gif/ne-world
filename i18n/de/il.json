@@ -43,36 +43,6 @@
   "pl": "Flughafen Ben Gurion",
   "src": "Air Canada вернулась в Израиль, из Бен-Гуриона снова летают прямо в Торонто"
  },
- "il-3": {
-  "t": "Eine Woche Regen: Höhepunkt am Mittwoch, Schnee auf dem Hermon und Überschwemmungsgefahr",
-  "p": [
-   "Auf Israel kommt eine lange Regenperiode zu. Heute Abend gibt es stellenweise Regenschauer und Gewitter, im Süden und Osten des Landes besteht die Gefahr von Sturzfluten. Am Dienstag setzt im Norden und an der Küste Regen ein, der in der Nacht stärker wird.",
-   "Der schwierigste Tag ist Mittwoch, der 2. Dezember: starker Regen vom Norden bis in den Negev und kräftiger Wind. Der Wetterdienst warnt vor Überflutungen in den Küstenstädten und vor Sturzfluten am Toten Meer und in der Judäischen Wüste. Am Donnerstag wird es kälter als üblich, auf dem Hermon fällt Schnee. Am Freitag nehmen Regen und Gewitter wieder zu und erreichen bis zum Abend den Negev, am Samstag lassen sie nach.",
-   "Stellenweise können in wenigen Tagen mehr als 100 mm fallen. Das Landwirtschaftsministerium rechnet damit, dass an der Küste in dieser Woche 40–50 mm mehr Niederschlag fällt als üblich."
-  ],
-  "b": [
-   "Höhepunkt des Regens am Mittwoch, 2. Dezember",
-   "Schnee auf dem Hermon ab Donnerstag",
-   "Gefahr von Überflutungen und Sturzfluten"
-  ],
-  "pl": "Ganzes Land",
-  "src": "Неделя дождей: пик в среду, снег на Хермоне и риск наводнений"
- },
- "il-5": {
-  "t": "70 Millionen Schekel für eine Wohnung am Meer: Wer kauft Israels teuerste Immobilien",
-  "p": [
-   "Die teuersten Wohnungen des Landes stehen an einer einzigen Strasse: der Herbert-Samuel-Promenade in Tel Aviv. Im Frühling wurde dort im Projekt Herbert Samuel 10 eine 400-m²-Wohnung mit 60-m²-Balkon für 70 Millionen Schekel verkauft. Käufer sind Neueinwanderer.",
-   "Etwas weiter an derselben Promenade, im Turm David Promenade Residences, stehen zwei benachbarte Penthäuser mit je 470 m² im 26. bis 28. Stock zum Verkauf. Für jedes werden 160 Millionen Schekel verlangt. Zum Vergleich: Vor einigen Jahren ging ein Penthouse im Projekt Sea One an derselben Strasse für rund 120 Millionen weg.",
-   "Ganz oben im Markt gibt es allerdings weniger Abschlüsse. Laut Schätzern, die ynet zitiert, wurden im ersten Quartal 2026 nur 20 Objekte für über 15 Millionen Schekel verkauft — so wenige wie seit vier Jahren nicht. Dafür stieg der Quadratmeterpreis in diesem Segment um 22%: Die Nachfrage hat sich von grossen Villen zu Premiumwohnungen in Tel Aviv und Jerusalem verlagert. Makler stellen fest, dass ein spürbarer Teil der Käufer wohlhabende Familien sind, die ihre Einwanderung nach Israel planen."
-  ],
-  "b": [
-   "70 Mio. ₪ für 400 m² am Meer",
-   "Zwei Penthäuser für je 160 Mio. ₪ im Verkauf",
-   "Weniger Abschlüsse, Quadratmeter 22% teurer"
-  ],
-  "pl": "Herbert-Samuel-Promenade",
-  "src": "70 миллионов шекелей за квартиру у моря: кто покупает самое дорогое жильё Израиля"
- },
  "il-9": {
   "t": "Chanukka beginnt dieses Jahr an einem Freitag: Die erste Kerze wird vor den Schabbatkerzen angezündet",
   "p": [
@@ -88,21 +58,6 @@
   "w": "4.–12. Dezember",
   "pl": "Ganzes Land",
   "src": "Ханука в этом году начинается в пятницу: первую свечу зажигают до шаббатних"
- },
- "il-4": {
-  "t": "Oberstes Gericht: Kinder ohne Status sollen wieder bezahlbare Krankenversicherung erhalten",
-  "p": [
-   "Der Oberste Gerichtshof (Bagatz) hat eine vorläufige Verfügung erlassen: Der Staat muss Kindern ohne Aufenthaltsstatus wieder ermöglichen, eine subventionierte Krankenversicherung abzuschliessen. Es geht vor allem um Kinder, die nach Juli 2024 in Israel geboren wurden. Die Eltern können sie bei der Krankenkasse Leumit anmelden.",
-   "Das Gesetz über die staatliche Krankenversicherung deckt diese Kinder nicht ab. Seit 2001 galt für sie ein Programm des Gesundheitsministeriums: 2022 waren darin rund 13 300 Kinder erfasst. Im Juli 2024 wurde das Programm an Leumit übertragen und der Kreis der Berechtigten stark eingeschränkt. Die Folge: Ältere Geschwister blieben versichert, jüngere nicht. Der Beitrag beträgt derzeit 149 Schekel pro Monat und Kind.",
-   "Geklagt hatten sechs Menschenrechtsorganisationen. Sie legten Briefe von Spitaldirektionen bei: Eltern nicht versicherter Kinder scheuen den Gang in die Notaufnahme, weil sie nicht bezahlen können. Der Staat begründete die Einschränkungen mit dem Budget und der Migrationspolitik. Bis Januar 2027 muss er dem Gericht erklären, warum dieses Recht nicht allen Kindern ohne Status gewährt wird."
-  ],
-  "b": [
-   "Betrifft Kinder, die nach Juli 2024 geboren wurden",
-   "Versicherung über Leumit, 149 ₪ pro Monat",
-   "Antwort des Staates bis Januar 2027"
-  ],
-  "pl": "Oberster Gerichtshof, Jerusalem",
-  "src": "БАГАЦ: детям без статуса вернуть доступную медстраховку"
  },
  "il-10": {
   "t": "Benzin wird ab 1. Dezember billiger: 7,61 Schekel, obwohl der Steuerrabatt ausläuft",
@@ -151,37 +106,6 @@
   ],
   "pl": "Tel Aviv",
   "src": "Amazon покупает технологию израильского стартапа Decart за 7,5 млрд долларов"
- },
- "il-13": {
-  "t": "Längster Flug der El Al: von Ben Gurion nonstop nach Buenos Aires",
-  "p": [
-   "Am Sonntag, 29. November, ist am Flughafen Ben Gurion der erste Direktflug der El Al nach Buenos Aires gestartet. Der Flug dauert rund 16 einhalb Stunden – die längste Strecke in der Geschichte der Airline; der bisherige Rekord, Los Angeles, liegt bei etwa 15 Stunden.",
-   "Geflogen wird zweimal pro Woche, sonntags und dienstags, mit einer Boeing 787 Dreamliner; beim Erstflug waren 236 Passagiere in drei Klassen an Bord. Ein Hin- und Rückflug in der Economy kostet ab 1349 Dollar. Weiter innerhalb Argentiniens und Südamerikas geht es mit dem Partner der El Al, Aerolíneas Argentinas.",
-   "Die Strecke wird vom Staat subventioniert und dient im ersten Jahr als Test der Nachfrage. Angekündigt wurde sie im April 2026 von Benjamin Netanyahu und dem argentinischen Präsidenten Javier Milei. El Al kehrt damit erstmals seit 2011 nach Südamerika zurück."
-  ],
-  "b": [
-   "Rund 16,5 Stunden unterwegs.",
-   "Zwei Flüge pro Woche: sonntags und dienstags.",
-   "Tickets hin und zurück ab 1349 $."
-  ],
-  "pl": "Flughafen Ben Gurion",
-  "src": "Самый длинный рейс El Al: из Бен-Гуриона в Буэнос-Айрес без пересадок"
- },
- "il-14": {
-  "t": "Bus für 8,40, Wasser und Arnona teurer: Was in den nächsten Monaten mehr kostet",
-  "p": [
-   "Auf die Israelis kommt eine Reihe von Preiserhöhungen bei grundlegenden Leistungen zu, schreibt Israel Hayom. Eine Fahrt im Stadtbus könnte bis zu 8,40 Schekel kosten: Das Verkehrsministerium beendet die Subvention, die die Tarife gedämpft hatte.",
-   "Strom wird bis Jahresende Schätzungen zufolge um rund 2% teurer, Wasser um 3–5%. Die Gemeindesteuer Arnona steigt gemäss Formel um mindestens 3%, für eine durchschnittliche Familie sind das 200 bis 400 Schekel mehr pro Jahr.",
-   "Der Rabatt von 50 Agorot auf die Verbrauchssteuer für Treibstoff wird nicht verlängert – er ist in der Nacht auf den 1. Dezember ausgelaufen, auch wenn Benzin wegen der gesunkenen Weltmarktpreise am Ende trotzdem billiger wird. Ein starker Dollar könnte zudem die Preise für importierte Lebensmittel nach oben treiben.",
-   "Als Gründe nennt die Zeitung die gestiegenen Militärausgaben und den Druck auf das Budget. Einen Teil der Erhöhungen kann die Übergangsregierung nur mit Zustimmung der Rechtsberatung der Regierung stoppen."
-  ],
-  "b": [
-   "Bus: bis zu 8,40 ₪.",
-   "Wasser +3–5%, Strom ~+2%.",
-   "Arnona: +200–400 ₪ pro Jahr."
-  ],
-  "pl": "Ganzes Land",
-  "src": "Автобус по 8,40, вода и арнона дороже: что подорожает в ближайшие месяцы"
  },
  "il-15": {
   "t": "Nvidia liefert bis 2030 mehr als 200 000 KI-Chips nach Israel",
@@ -919,5 +843,80 @@
   ],
   "pl": "Israel",
   "src": "Две трети новых машин в ноябре — китайские, японские марки упали сильнее всего за десять лет"
+ },
+ "il-66": {
+  "t": "Eisenkot meldet Herzog eine Regierungsbildung: Nun entscheidet die Abstimmung in der Knesset",
+  "pl": "Knesset",
+  "p": [
+   "Jaschar-Chef Gadi Eisenkot hat Präsident Isaac Herzog am Sonntagabend, 6. Dezember, weniger als drei Stunden vor Ablauf seines Mandats mitgeteilt, dass ihm die Regierungsbildung gelungen ist. Herzog wünschte ihm Erfolg. Um eine Fristverlängerung bat Eisenkot nicht.",
+   "Es wird eine Minderheitsregierung: Hinter Eisenkot stehen die vier Parteien seines Blocks, die laut Times of Israel 47 Mandate haben. Ra'am ist bereit, die Regierung von aussen zu stützen, die Vereinigte Arabische Liste «falls nötig»; zusammen haben sie 19 Sitze. Vereinigtes Thora-Judentum ist der Koalition nicht beigetreten: Die Rabbiner von Degel HaTorah waren uneins, und Fraktionschef Jaakov Ascher soll gesagt haben, ihre Abgeordneten würden gegen eine Minderheitsregierung stimmen, solange es keinen Koalitionsvertrag gibt.",
+   "Als Nächstes muss Knessetsprecher Matan Kahana das Plenum informieren, danach hat das Parlament sieben Tage Zeit für die Vertrauensabstimmung. Nötig ist eine einfache Mehrheit, also mehr Ja- als Nein-Stimmen, nicht 61 von 120. Koalitionsverträge müssen spätestens 24 Stunden vor der Vereidigung vorgelegt werden. Bis die Regierung vereidigt ist, bleibt Benjamin Netanjahu Übergangspremier.",
+   "Jair Lapid und Jair Golan begrüssten die Ankündigung. Der Likud kritisierte Eisenkot dafür, dass er sich auf arabische Parteien stützt, und rief die Abgeordneten auf, sich weder zu enthalten noch zurückzutreten, sondern dagegen zu stimmen. Auch Bezalel Smotrich und Itamar Ben-Gvir sprachen sich gegen die neue Regierung aus. Israelischen Medien zufolge könnte Liran Avisar Ben-Horin das Finanzministerium übernehmen; offiziell ist die Zusammensetzung des Kabinetts noch nicht bekannt."
+  ],
+  "b": [
+   "Eisenkot schaffte es drei Stunden vor Ablauf seines Mandats.",
+   "Für die Bestätigung reicht eine einfache Mehrheit innerhalb von 7 Tagen nach der Mitteilung.",
+   "Vereinigtes Thora-Judentum bleibt draussen, der Likud ruft zum Nein auf."
+  ],
+  "src": "Айзенкот сообщил Герцогу, что сформировал правительство: теперь решает голосование в Кнессете"
+ },
+ "il-67": {
+  "t": "Dienstagnachts fahren ab Bahnhof Jitzchak Navon keine Züge: nächste Sperrung am 8. Dezember",
+  "pl": "Bahnhof Jitzchak Navon",
+  "p": [
+   "Die Israelische Eisenbahn stellt den Nachtverkehr am Jerusalemer Bahnhof Jitzchak Navon mehrmals ein, weil dort die Feuerwehr und Rettungsdienste üben. Ab etwa 23:00 bis Betriebsschluss fahren keine Züge, am Morgen wird der Verkehr um 5:00 wieder aufgenommen.",
+   "Die Sperrungen fallen auf Dienstage: 8., 22. und 29. Dezember 2026 sowie 5. Januar 2027. Die erste fand am 1. Dezember statt. Wer spät aus Tel Aviv oder vom Flughafen zurückkommt, sollte den Fahrplan vorher prüfen.",
+   "Während der Übungen werden Busse verstärkt, vor allem die Linie 480 zwischen Jerusalem und Tel Aviv. Auskunft gibt es unter der Nummer der Israelischen Eisenbahn *5770 und der Nummer des Verkehrsministeriums *8787."
+  ],
+  "b": [
+   "Von 23:00 bis 5:00 Uhr morgens fahren keine Züge.",
+   "Die Termine sind der 8., 22. und 29. Dezember sowie der 5. Januar.",
+   "Statt des Zugs fährt der verstärkte Bus 480."
+  ],
+  "src": "Ночью по вторникам поезда не ходят со станции Ицхак Навон: ближайшее закрытие 8 декабря"
+ },
+ "il-68": {
+  "t": "«Fest der Feste» in Haifa: vom 10. bis 20. Dezember Konzerte, Führungen und eine Pfadfinderparade",
+  "w": "10.–20. Dezember",
+  "pl": "Deutsche Kolonie, Haifa",
+  "p": [
+   "Am Sonntag, 6. Dezember, hat Haifas Bürgermeister Jona Jahav auf dem HaMeginim-Platz in der Deutschen Kolonie einen Chanukka-Leuchter, einen Weihnachtsbaum und einen Halbmond entzündet. Damit begann die Saison des «Fests der Feste», das die Stadt seit 1993 zusammen mit dem Zentrum Beit HaGefen veranstaltet: Im Dezember werden hier Chanukka, Weihnachten und muslimische Feiertage gefeiert.",
+   "Das Hauptprogramm läuft vom 10. bis 20. Dezember: Konzerte, auch in Kirchen, Theateraufführungen, Workshops, Stadtführungen und Angebote für Kinder. Die meisten Veranstaltungen finden im Beit HaGefen am HaZionut-Boulevard 33–35 statt. Tickets für kostenpflichtige Anlässe kosten etwa 50 bis 160 Schekel.",
+   "Höhepunkt ist die traditionelle Weihnachtsparade der Pfadfinderorchester am 19. Dezember um 14:30 Uhr, der Eintritt ist frei. Die Deutsche Kolonie bleibt bis 1. Januar 2027 geschmückt und beleuchtet, ein Abendspaziergang lohnt sich also auch nach dem Festival."
+  ],
+  "b": [
+   "Das Festival dauert vom 10. bis 20. Dezember.",
+   "Die Pfadfinderparade findet am 19. Dezember um 14:30 Uhr statt und ist gratis.",
+   "Die Beleuchtung in der Deutschen Kolonie bleibt bis 1. Januar."
+  ],
+  "src": "«Праздник праздников» в Хайфе: с 10 по 20 декабря концерты, экскурсии и парад скаутов"
+ },
+ "il-69": {
+  "t": "Cellcom lanciert Heiminternet, das bei einem Glasfaserausfall nicht abbricht",
+  "p": [
+   "Der Anbieter Cellcom hat Cellcom8200 vorgestellt, einen Ersatzkanal für das Heiminternet. Fällt die Glasfaser aus, etwa wegen einer Störung im Quartier oder eines beschädigten Kabels im Haus, schaltet der Router selbst auf das mobile Internet des Smartphones der Kundin oder des Kunden um, und alle Geräte in der Wohnung bleiben über WLAN online.",
+   "Der Dienst kostet 19,90 Schekel pro Monat zusätzlich zum bestehenden Abo. Für weitere 9,90 Schekel monatlich gibt es einen Ersatzakku, der den Router bei einem Stromausfall in Betrieb hält. Bis zu fünf Telefone beliebiger Anbieter lassen sich mit dem System verbinden.",
+   "Nötig sind ein kompatibler Cellcom-Router und die App; die Routermodelle werden schrittweise freigeschaltet. Das Unternehmen verspricht zudem eine Entschädigung, wenn das Heiminternet wegen einer Glasfaserstörung im Quartier länger als 15 Minuten ausfällt."
+  ],
+  "b": [
+   "Der Ersatzkanal kostet 19,90 Schekel pro Monat.",
+   "Ein Akku für den Router kostet weitere 9,90 Schekel.",
+   "Bis zu fünf Telefone beliebiger Anbieter lassen sich verbinden."
+  ],
+  "src": "Cellcom запустила домашний интернет, который не отключается при обрыве оптики"
+ },
+ "il-70": {
+  "t": "Israelisches Start-up Ora sammelt in wenigen Monaten 75 Millionen Dollar ein",
+  "p": [
+   "Das israelische Unternehmen Ora, das dieses Jahr gegründet wurde, hat in zwei Runden 75 Millionen Dollar eingesammelt, berichtete CTech am 2. Dezember. Im September war es eine Seed-Runde über 25 Millionen Dollar unter Führung von Sequoia und Index Ventures, im November eine Serie-A-Runde über 50 Millionen Dollar unter Führung von Bessemer Venture Partners.",
+   "Ora entwickelt Infrastruktur, mit der KI-Agenten Aufgaben auf gewöhnlichen Websites erledigen können: Formulare ausfüllen, Bestellungen aufgeben, mit Konten arbeiten. Als Partner nennt das Unternehmen Google, Anthropic, Vercel, MongoDB, Auth0 und Stripe und gibt an, dass mehr als 100 000 Firmen seine Technologie nutzen.",
+   "CEO Assaf Elovic ist Autor des Open-Source-Projekts GPT Researcher und Mitgründer von Tavily, das Nebius dieses Jahr gekauft hat. Technischer Leiter ist Liad Yosef. Das israelische Team zählt derzeit 15 Personen."
+  ],
+  "b": [
+   "Ora hat in wenigen Monaten in zwei Runden 75 Millionen Dollar eingesammelt.",
+   "Die Investoren sind Sequoia, Index Ventures und Bessemer.",
+   "Das israelische Team zählt 15 Mitarbeitende."
+  ],
+  "src": "Израильский стартап Ora за несколько месяцев привлёк 75 млн долларов"
  }
 }

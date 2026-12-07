@@ -214,23 +214,6 @@
   "pl": "Jardin Albert-Ier",
   "src": "В Ницце открылась рождественская деревня — до 3 января"
  },
- "mc-27": {
-  "t": "L'OGC Nice reçoit Lens à l'Allianz Riviera le 12 décembre",
-  "p": [
-   "L'OGC Nice affrontera Lens à domicile lors de la 14e journée de Ligue 1. Le match est prévu le samedi 12 décembre au stade Allianz Riviera (boulevard des Jardiniers), dans l'ouest de la ville.",
-   "L'heure du coup d'envoi n'est pas encore fixée et les prix des billets n'ont pas été annoncés, indique l'office de tourisme de Nice. Le club vend les billets via sa billetterie officielle sur ogcnice.com, où il faut suivre les informations sur le match.",
-   "Le plus pratique est de s'y rendre en transports en commun. Depuis la gare de Nice Saint-Augustin, le trajet dure environ 25 minutes : tram T3 depuis l'arrêt Grand Arénas en direction de Saint-Isidore jusqu'à l'arrêt « Stade ».",
-   "Les portes du stade ouvrent plusieurs heures avant le match et ferment au coup d'envoi ; le club conseille donc d'arriver tôt, car il y a un contrôle de sécurité à l'entrée."
-  ],
-  "b": [
-   "Samedi 12 décembre, horaire pas encore annoncé",
-   "Tram T3 jusqu'à l'arrêt « Stade »",
-   "Les portes ferment au coup d'envoi"
-  ],
-  "w": "12 décembre",
-  "pl": "Allianz Riviera",
-  "src": "«Ницца» примет «Ланс» на «Альянц Ривьере» 12 декабря"
- },
  "mc-56": {
   "t": "L'ancien maire de Nice Christian Estrosi et son épouse seront jugés",
   "p": [
@@ -910,5 +893,22 @@
   ],
   "b": [],
   "src": "Пенсионная касса Монако пришлёт итальянским вдовам и жёнам пенсионеров бланки на итальянском"
+ },
+ "mc-115": {
+  "t": "Le tunnel de Tende ouvert de 6h à 21h, deux lacets au lieu de quatre sur l'accès",
+  "pl": "Tunnel de Tende",
+  "p": [
+   "Les nouveaux tronçons de route menant au tunnel de Tende ont été inaugurés samedi 5 décembre. Le ministre français des Transports Philippe Tabarot, son homologue italien Edoardo Rixi et le prince Albert II de Monaco assistaient à la cérémonie.",
+   "Depuis l'ouverture du nouveau tube le 27 juin 2025, le passage n'était possible que pendant trois courts créneaux par jour. Désormais, le tunnel est ouvert de 6h à 21h en semaine et jusqu'à minuit le week-end, rapporte France 3.",
+   "La circulation reste alternée dans un seul tube. À l'automne, le tunnel avait été entièrement fermé pendant six semaines après la tempête Alex et en raison de retards de chantier.",
+   "L'appel d'offres pour la rénovation du tube historique a été lancé cet été, après l'accord conclu en juin au sommet franco-italien d'Antibes. Tabarot a annoncé le début des travaux pour l'an prochain, Rixi a parlé du printemps. L'ouverture est prévue en 2030, ce qui mettra fin à la circulation alternée. Le coût des travaux n'est pas précisé dans l'article."
+  ],
+  "b": [
+   "L'accès côté français compte désormais deux lacets au lieu de quatre.",
+   "En semaine, le tunnel est ouvert de 6h à 21h, le week-end jusqu'à minuit.",
+   "La circulation se fait toujours en alternance dans un seul tube.",
+   "La rénovation du second tube, historique, doit commencer en 2027, avec une ouverture en 2030."
+  ],
+  "src": "Тоннель Тенде открыли с 6 до 21 часа, на подъезде вместо четырёх серпантинов два"
  }
 }

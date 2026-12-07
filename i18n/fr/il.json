@@ -43,36 +43,6 @@
   "pl": "Aéroport Ben Gourion",
   "src": "Air Canada вернулась в Израиль, из Бен-Гуриона снова летают прямо в Торонто"
  },
- "il-3": {
-  "t": "Une semaine de pluie : pic mercredi, neige sur le mont Hermon et risque d'inondations",
-  "p": [
-   "Israël entre dans une longue période pluvieuse. Ce soir, des averses orageuses toucheront certaines régions, avec un risque de crues dans le sud et l'est du pays. Mardi, la pluie débutera dans le nord et sur la côte et s'intensifiera dans la nuit.",
-   "La journée la plus difficile sera le mercredi 2 décembre : fortes pluies du nord jusqu'au Néguev et vent violent. Le service météorologique met en garde contre des inondations dans les villes côtières et des crues soudaines près de la mer Morte et dans le désert de Judée. Jeudi, il fera plus froid que la normale et il neigera sur le mont Hermon. Vendredi, les pluies orageuses reprendront de la vigueur et atteindront le Néguev en soirée, avant de faiblir samedi.",
-   "Par endroits, plus de 100 mm pourraient tomber en quelques jours. Le ministère de l'Agriculture estime que la côte recevra cette semaine 40 à 50 mm de plus que la normale."
-  ],
-  "b": [
-   "Pic des pluies le mercredi 2 décembre",
-   "Neige sur le mont Hermon dès jeudi",
-   "Risque d'inondations et de crues"
-  ],
-  "pl": "Tout le pays",
-  "src": "Неделя дождей: пик в среду, снег на Хермоне и риск наводнений"
- },
- "il-5": {
-  "t": "70 millions de shekels pour un appartement en bord de mer : qui achète les logements les plus chers d'Israël",
-  "p": [
-   "Les appartements les plus chers du pays se trouvent sur une seule rue : la promenade Herbert Samuel à Tel Aviv. Au printemps, un appartement de 400 m² avec un balcon de 60 m² y a été vendu 70 millions de shekels dans le programme Herbert Samuel 10. Les acquéreurs sont de nouveaux immigrants.",
-   "Un peu plus loin sur la même promenade, dans la tour David Promenade Residences, deux penthouses voisins de 470 m² chacun, du 26e au 28e étage, sont en vente. Le prix demandé pour chacun est de 160 millions de shekels. À titre de comparaison, il y a quelques années, un penthouse du programme Sea One, dans la même rue, était parti pour environ 120 millions.",
-   "Les transactions sont pourtant moins nombreuses tout en haut du marché. Selon des experts cités par ynet, seuls 20 biens se sont vendus au-dessus de 15 millions de shekels au premier trimestre 2026, le chiffre le plus bas en quatre ans. En revanche, le prix au mètre carré dans ce segment a augmenté de 22 % : la demande s'est déplacée des grandes villas vers les appartements haut de gamme de Tel Aviv et de Jérusalem. Les agents immobiliers notent qu'une part notable des acheteurs sont des familles aisées qui préparent leur alya."
-  ],
-  "b": [
-   "70 millions ₪ pour 400 m² face à la mer",
-   "Deux penthouses en vente à 160 millions ₪ chacun",
-   "Moins de transactions, mètre carré en hausse de 22 %"
-  ],
-  "pl": "Promenade Herbert Samuel",
-  "src": "70 миллионов шекелей за квартиру у моря: кто покупает самое дорогое жильё Израиля"
- },
  "il-9": {
   "t": "Cette année, Hanoukka commence un vendredi : la première bougie s'allume avant celles du Shabbat",
   "p": [
@@ -88,21 +58,6 @@
   "w": "4–12 décembre",
   "pl": "Tout le pays",
   "src": "Ханука в этом году начинается в пятницу: первую свечу зажигают до шаббатних"
- },
- "il-4": {
-  "t": "La Cour suprême ordonne de rendre aux enfants sans statut l'accès à une assurance santé abordable",
-  "p": [
-   "La Haute Cour de justice a rendu une ordonnance provisoire : l'État doit de nouveau permettre aux enfants sans statut de résident de bénéficier d'une assurance maladie subventionnée. Sont surtout concernés les enfants nés en Israël après juillet 2024. Les parents pourront les inscrire à la caisse d'assurance maladie Leumit.",
-   "La loi sur l'assurance maladie nationale ne couvre pas ces enfants. Depuis 2001, un programme du ministère de la Santé s'appliquait à eux : en 2022, il comptait environ 13 300 enfants. En juillet 2024, le programme a été transféré à Leumit et les conditions d'accès ont été fortement restreintes. Résultat : les aînés sont restés assurés, mais pas les plus jeunes. La cotisation est actuellement de 149 shekels par mois et par enfant.",
-   "Le recours a été déposé par six organisations de défense des droits humains. Elles ont joint des lettres de directions d'hôpitaux : les parents d'enfants non assurés ont peur de se rendre aux urgences, faute de pouvoir payer. L'État a justifié les restrictions par des raisons budgétaires et de politique migratoire. D'ici janvier 2027, il doit expliquer à la Cour pourquoi ce droit n'est pas accordé à tous les enfants sans statut."
-  ],
-  "b": [
-   "Concerne les enfants nés après juillet 2024",
-   "Assurance via Leumit, 149 ₪ par mois",
-   "Réponse de l'État d'ici janvier 2027"
-  ],
-  "pl": "Cour suprême, Jérusalem",
-  "src": "БАГАЦ: детям без статуса вернуть доступную медстраховку"
  },
  "il-10": {
   "t": "L’essence baisse à 7,61 shekels au 1er décembre malgré la fin de la remise fiscale",
@@ -151,37 +106,6 @@
   ],
   "pl": "Tel Aviv",
   "src": "Amazon покупает технологию израильского стартапа Decart за 7,5 млрд долларов"
- },
- "il-13": {
-  "t": "Le plus long vol d’El Al : de Ben-Gourion à Buenos Aires sans escale",
-  "p": [
-   "Dimanche 29 novembre, le premier vol direct d’El Al vers Buenos Aires a décollé de l’aéroport Ben-Gourion. Le trajet dure environ 16 heures et demie — la plus longue liaison de l’histoire de la compagnie ; le précédent record, Los Angeles, est d’environ 15 heures.",
-   "Les vols ont lieu deux fois par semaine, le dimanche et le mardi, en Boeing 787 Dreamliner ; le premier vol transportait 236 passagers répartis en trois classes. L’aller-retour en classe économique est proposé à partir de 1 349 dollars. Pour continuer en Argentine et en Amérique du Sud, on peut voyager avec le partenaire d’El Al, Aerolíneas Argentinas.",
-   "La ligne est subventionnée par l’État et sert, la première année, de test de la demande. Elle avait été annoncée en avril 2026 par Benyamin Netanyahou et le président argentin Javier Milei. El Al revient en Amérique du Sud pour la première fois depuis 2011."
-  ],
-  "b": [
-   "Environ 16 h 30 de vol.",
-   "Deux vols par semaine : dimanche et mardi.",
-   "Billets aller-retour à partir de 1 349 $."
-  ],
-  "pl": "Aéroport Ben-Gourion",
-  "src": "Самый длинный рейс El Al: из Бен-Гуриона в Буэнос-Айрес без пересадок"
- },
- "il-14": {
-  "t": "Le bus à 8,40, l’eau et l’arnona plus chères : ce qui va augmenter dans les prochains mois",
-  "p": [
-   "Les Israéliens doivent s’attendre à une série de hausses de prix des services de base, écrit Israel Hayom. Le ticket de bus urbain pourrait passer à 8,40 shekels : le ministère des Transports met fin à la subvention qui contenait les tarifs.",
-   "L’électricité devrait augmenter d’environ 2 % d’ici la fin de l’année, l’eau de 3 à 5 %. La taxe municipale arnona progressera, selon sa formule, d’au moins 3 %, soit 200 à 400 shekels de plus par an pour une famille moyenne.",
-   "La remise de 50 agorot sur l’accise des carburants n’est pas prolongée — elle a pris fin dans la nuit du 1er décembre, même si l’essence baisse finalement malgré tout grâce au recul des prix mondiaux. Un dollar fort pourrait aussi faire monter les prix des produits alimentaires importés.",
-   "Les raisons avancées par le journal sont la hausse des dépenses militaires et la pression sur le budget. Le gouvernement de transition ne peut stopper une partie des hausses qu’avec l’accord du conseiller juridique du gouvernement."
-  ],
-  "b": [
-   "Bus : jusqu’à 8,40 ₪.",
-   "Eau +3–5 %, électricité ~+2 %.",
-   "Arnona : +200–400 ₪ par an."
-  ],
-  "pl": "Tout le pays",
-  "src": "Автобус по 8,40, вода и арнона дороже: что подорожает в ближайшие месяцы"
  },
  "il-15": {
   "t": "Nvidia va livrer plus de 200 000 puces d'IA à Israël d'ici 2030",
@@ -919,5 +843,80 @@
   ],
   "pl": "Israël",
   "src": "Две трети новых машин в ноябре — китайские, японские марки упали сильнее всего за десять лет"
+ },
+ "il-66": {
+  "t": "Eisenkot annonce à Herzog avoir formé un gouvernement : la Knesset doit maintenant voter",
+  "pl": "Knesset",
+  "p": [
+   "Le chef de Yashar, Gadi Eisenkot, a informé le président Isaac Herzog dimanche soir 6 décembre, moins de trois heures avant l'expiration de son mandat, qu'il était parvenu à former un gouvernement. Herzog lui a souhaité bonne chance. Eisenkot n'a pas demandé de prolongation.",
+   "Ce sera un gouvernement minoritaire : Eisenkot s'appuie sur les quatre partis de son bloc, qui comptent 47 sièges selon le décompte du Times of Israel. Ra'am est prêt à soutenir le gouvernement de l'extérieur, la Liste arabe unie « si nécessaire » ; ensemble, ils ont 19 sièges. Judaïsme unifié de la Torah n'est pas entré dans la coalition : les rabbins de Degel HaTorah étaient divisés, et le président du groupe, Yaakov Asher, aurait déclaré que ses députés voteraient contre un gouvernement minoritaire tant qu'il n'y a pas d'accord de coalition.",
+   "Le président de la Knesset, Matan Kahana, doit maintenant en informer l'assemblée plénière, après quoi le Parlement dispose de sept jours pour un vote de confiance. Une majorité simple suffit, c'est-à-dire plus de voix pour que contre, et non 61 sur 120. Les accords de coalition doivent être présentés au plus tard 24 heures avant la prestation de serment. Tant que le gouvernement n'a pas prêté serment, Benyamin Netanyahou reste Premier ministre par intérim.",
+   "Yaïr Lapid et Yaïr Golan ont salué l'annonce. Le Likoud a reproché à Eisenkot de s'appuyer sur des partis arabes et a appelé les députés à ne pas s'abstenir ni démissionner, mais à voter contre. Bezalel Smotrich et Itamar Ben-Gvir se sont eux aussi opposés au nouveau gouvernement. Selon les médias israéliens, Liran Avisar Ben-Horin pourrait obtenir le ministère des Finances ; la composition du cabinet n'a pas encore été annoncée officiellement."
+  ],
+  "b": [
+   "Eisenkot y est parvenu trois heures avant la fin de son mandat.",
+   "L'approbation se fait à la majorité simple, dans les 7 jours suivant la notification.",
+   "Judaïsme unifié de la Torah reste à l'écart, le Likoud appelle à voter contre."
+  ],
+  "src": "Айзенкот сообщил Герцогу, что сформировал правительство: теперь решает голосование в Кнессете"
+ },
+ "il-67": {
+  "t": "Pas de trains à la gare Yitzhak Navon le mardi soir : prochaine fermeture le 8 décembre",
+  "pl": "Gare Yitzhak Navon",
+  "p": [
+   "Les chemins de fer israéliens interrompent à plusieurs reprises le trafic de nuit à la gare Yitzhak Navon de Jérusalem, où les pompiers et les secours mènent des exercices. Les trains ne circulent pas d'environ 23h00 jusqu'à la fin du service, et le trafic reprend à 5h00 le matin.",
+   "Les fermetures tombent les mardis : 8, 22 et 29 décembre 2026 et 5 janvier 2027. La première a eu lieu le 1er décembre. Ceux qui rentrent tard de Tel-Aviv ou de l'aéroport ont intérêt à vérifier les horaires à l'avance.",
+   "Les bus sont renforcés pendant les exercices, avant tout la ligne 480 entre Jérusalem et Tel-Aviv. Renseignements au numéro des chemins de fer israéliens *5770 et à celui du ministère des Transports *8787."
+  ],
+  "b": [
+   "Aucun train ne circule de 23h00 à 5h00 du matin.",
+   "Les dates sont le 8, le 22 et le 29 décembre ainsi que le 5 janvier.",
+   "Un bus 480 renforcé remplace le train."
+  ],
+  "src": "Ночью по вторникам поезда не ходят со станции Ицхак Навон: ближайшее закрытие 8 декабря"
+ },
+ "il-68": {
+  "t": "« Fête des fêtes » à Haïfa : concerts, visites et défilé scout du 10 au 20 décembre",
+  "w": "10–20 décembre",
+  "pl": "Colonie allemande, Haïfa",
+  "p": [
+   "Dimanche 6 décembre, le maire de Haïfa, Yona Yahav, a allumé une hanoukia, un sapin de Noël et un croissant sur la place HaMeginim, dans la Colonie allemande. C'est ainsi qu'a débuté la saison de la « Fête des fêtes », que la ville organise depuis 1993 avec le centre Beit HaGefen : en décembre, on y célèbre Hanoukka, Noël et les fêtes musulmanes.",
+   "Le programme principal se déroule du 10 au 20 décembre : concerts, y compris dans des églises, spectacles, ateliers, visites de la ville et activités pour enfants. La plupart des événements ont lieu au Beit HaGefen, 33–35 boulevard HaZionut. Les billets des événements payants coûtent environ 50 à 160 shekels.",
+   "Le temps fort est le traditionnel défilé de Noël des fanfares scoutes le 19 décembre à 14h30, entrée libre. La Colonie allemande reste décorée et illuminée jusqu'au 1er janvier 2027 : on peut donc s'y promener le soir même après le festival."
+  ],
+  "b": [
+   "Le festival a lieu du 10 au 20 décembre.",
+   "Le défilé scout a lieu le 19 décembre à 14h30 et il est gratuit.",
+   "Les illuminations de la Colonie allemande restent jusqu'au 1er janvier."
+  ],
+  "src": "«Праздник праздников» в Хайфе: с 10 по 20 декабря концерты, экскурсии и парад скаутов"
+ },
+ "il-69": {
+  "t": "Cellcom lance un internet fixe qui ne coupe pas en cas de panne de la fibre",
+  "p": [
+   "L'opérateur Cellcom a présenté Cellcom8200, une liaison de secours pour l'internet à domicile. Si la fibre cesse de fonctionner, par exemple à cause d'une panne dans le quartier ou d'un câble endommagé dans l'immeuble, le routeur bascule de lui-même sur l'internet mobile du smartphone du client, et tous les appareils du logement restent connectés en Wi-Fi.",
+   "Le service coûte 19,90 shekels par mois en plus de l'abonnement actuel. Pour 9,90 shekels de plus par mois, on peut prendre une batterie de secours qui maintient le routeur allumé en cas de coupure de courant. Jusqu'à cinq téléphones de n'importe quel opérateur peuvent être reliés au système.",
+   "Il faut un routeur Cellcom compatible et l'application ; les modèles de routeurs sont ajoutés progressivement. L'entreprise promet aussi une indemnisation si l'internet à domicile est coupé plus de 15 minutes à cause d'une panne de fibre dans le quartier."
+  ],
+  "b": [
+   "La liaison de secours coûte 19,90 shekels par mois.",
+   "Une batterie pour le routeur coûte 9,90 shekels de plus.",
+   "Jusqu'à cinq téléphones de n'importe quel opérateur peuvent être reliés."
+  ],
+  "src": "Cellcom запустила домашний интернет, который не отключается при обрыве оптики"
+ },
+ "il-70": {
+  "t": "La start-up israélienne Ora lève 75 millions de dollars en quelques mois",
+  "p": [
+   "L'entreprise israélienne Ora, fondée cette année, a levé 75 millions de dollars en deux tours, a rapporté CTech le 2 décembre. En septembre, il s'agissait d'un tour d'amorçage de 25 millions de dollars mené par Sequoia et Index Ventures, en novembre d'une série A de 50 millions de dollars menée par Bessemer Venture Partners.",
+   "Ora développe une infrastructure qui permet à des agents d'IA d'accomplir des tâches sur des sites ordinaires : remplir des formulaires, passer des commandes, gérer des comptes. L'entreprise cite parmi ses partenaires Google, Anthropic, Vercel, MongoDB, Auth0 et Stripe et affirme que plus de 100 000 entreprises utilisent sa technologie.",
+   "Le PDG, Assaf Elovic, est l'auteur du projet open source GPT Researcher et cofondateur de Tavily, rachetée cette année par Nebius. Le directeur technique est Liad Yosef. L'équipe israélienne compte actuellement 15 personnes."
+  ],
+  "b": [
+   "Ora a levé 75 millions de dollars en deux tours en quelques mois.",
+   "Ses investisseurs sont Sequoia, Index Ventures et Bessemer.",
+   "L'équipe israélienne compte 15 salariés."
+  ],
+  "src": "Израильский стартап Ora за несколько месяцев привлёк 75 млн долларов"
  }
 }

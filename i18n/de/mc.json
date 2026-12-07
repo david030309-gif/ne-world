@@ -214,23 +214,6 @@
   "pl": "Jardin Albert I",
   "src": "В Ницце открылась рождественская деревня — до 3 января"
  },
- "mc-27": {
-  "t": "OGC Nizza empfängt Lens am 12. Dezember in der Allianz Riviera",
-  "p": [
-   "OGC Nizza spielt in der 14. Runde der Ligue 1 zu Hause gegen Lens. Die Partie ist auf Samstag, 12. Dezember, im Stadion Allianz Riviera (Boulevard des Jardiniers) im Westen der Stadt angesetzt.",
-   "Die Anspielzeit steht noch nicht fest, auch die Ticketpreise sind noch nicht bekannt, teilt das Tourismusbüro von Nizza mit. Tickets verkauft der Klub über seinen offiziellen Ticketshop auf ogcnice.com, wo man die Neuigkeiten zum Spiel verfolgen sollte.",
-   "Am bequemsten kommt man mit dem ÖV hin. Vom Bahnhof Nice Saint-Augustin dauert die Fahrt etwa 25 Minuten: mit dem Tram T3 ab der Haltestelle Grand Arénas Richtung Saint-Isidore bis zur Haltestelle «Stade».",
-   "Die Stadiontore öffnen einige Stunden vor dem Spiel und schliessen beim Anpfiff. Der Klub empfiehlt deshalb, früh zu kommen: Am Eingang gibt es Sicherheitskontrollen."
-  ],
-  "b": [
-   "Samstag, 12. Dezember, Anspielzeit noch nicht bekannt",
-   "Tram T3 bis zur Haltestelle «Stade»",
-   "Die Tore schliessen beim Anpfiff"
-  ],
-  "w": "12. Dezember",
-  "pl": "Allianz Riviera",
-  "src": "«Ницца» примет «Ланс» на «Альянц Ривьере» 12 декабря"
- },
  "mc-56": {
   "t": "Ehemaliger Bürgermeister von Nizza Christian Estrosi und seine Frau kommen vor Gericht",
   "p": [
@@ -910,5 +893,22 @@
   ],
   "b": [],
   "src": "Пенсионная касса Монако пришлёт итальянским вдовам и жёнам пенсионеров бланки на итальянском"
+ },
+ "mc-115": {
+  "t": "Tendatunnel jetzt von 6 bis 21 Uhr offen, auf der Zufahrt zwei statt vier Haarnadelkurven",
+  "pl": "Tendatunnel",
+  "p": [
+   "Die neuen Strassenabschnitte auf der Zufahrt zum Tendatunnel wurden am Samstag, 5. Dezember, feierlich eröffnet. An der Zeremonie nahmen der französische Verkehrsminister Philippe Tabarot, sein italienischer Amtskollege Edoardo Rixi und Fürst Albert II. von Monaco teil.",
+   "Seit die neue Röhre am 27. Juni 2025 eröffnet wurde, war die Durchfahrt nur in drei kurzen Zeitfenstern pro Tag möglich. Jetzt ist der Tunnel werktags von 6 bis 21 Uhr und am Wochenende bis Mitternacht offen, berichtet France 3.",
+   "Der Verkehr läuft weiterhin wechselseitig in einer Röhre. Im Herbst war der Tunnel nach dem Sturm Alex und wegen Bauverzögerungen sechs Wochen lang ganz gesperrt.",
+   "Die Ausschreibung für die Sanierung der historischen Röhre wurde im Sommer lanciert, nach einer Einigung im Juni am französisch-italienischen Gipfel in Antibes. Tabarot sagte, die Arbeiten begännen nächstes Jahr, Rixi nannte den Frühling. Die Eröffnung ist für 2030 geplant, dann endet auch der Wechselverkehr. Die Kosten der Arbeiten nennt der Artikel nicht."
+  ],
+  "b": [
+   "Auf der französischen Zufahrt gibt es nun zwei statt vier Haarnadelkurven.",
+   "Werktags ist der Tunnel von 6 bis 21 Uhr offen, am Wochenende bis Mitternacht.",
+   "Der Verkehr läuft weiterhin wechselseitig durch eine Röhre.",
+   "Die Sanierung der zweiten, historischen Röhre soll 2027 beginnen, die Eröffnung ist für 2030 geplant."
+  ],
+  "src": "Тоннель Тенде открыли с 6 до 21 часа, на подъезде вместо четырёх серпантинов два"
  }
 }

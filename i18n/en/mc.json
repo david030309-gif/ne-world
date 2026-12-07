@@ -214,23 +214,6 @@
   "pl": "Jardin Albert I",
   "src": "В Ницце открылась рождественская деревня — до 3 января"
  },
- "mc-27": {
-  "t": "OGC Nice host Lens at the Allianz Riviera on 12 December",
-  "p": [
-   "Nice will play Lens at home in round 14 of Ligue 1. The match is scheduled for Saturday, 12 December, at the Allianz Riviera stadium (Boulevard des Jardiniers) in the west of the city.",
-   "The kick-off time has not yet been set, and ticket prices have not been announced either, the Nice tourist office reports. The club sells tickets through its official box office at ogcnice.com, where it is worth following news about the match.",
-   "Public transport is the easiest way to get there. From Nice Saint-Augustin station the journey takes about 25 minutes: tram T3 from the Grand Arénas stop towards Saint-Isidore to the \"Stade\" stop.",
-   "The stadium gates open several hours before the match and close at kick-off, so the club advises arriving early: there are security checks at the entrance."
-  ],
-  "b": [
-   "Saturday, 12 December, time not yet announced",
-   "Tram T3 to the \"Stade\" stop",
-   "Gates close at kick-off"
-  ],
-  "w": "12 December",
-  "pl": "Allianz Riviera",
-  "src": "«Ницца» примет «Ланс» на «Альянц Ривьере» 12 декабря"
- },
  "mc-56": {
   "t": "Former Nice mayor Christian Estrosi and his wife to stand trial",
   "p": [
@@ -910,5 +893,22 @@
   ],
   "b": [],
   "src": "Пенсионная касса Монако пришлёт итальянским вдовам и жёнам пенсионеров бланки на итальянском"
+ },
+ "mc-115": {
+  "t": "Tende tunnel now open from 6 am to 9 pm, with two hairpins instead of four on the approach",
+  "pl": "Tende tunnel",
+  "p": [
+   "The new stretches of road leading to the Tende tunnel were officially opened on Saturday, 5 December. The ceremony was attended by French transport minister Philippe Tabarot, his Italian counterpart Edoardo Rixi and Prince Albert II of Monaco.",
+   "Since the new tube opened on 27 June 2025, it had only been possible to drive through in three short windows a day. Now the tunnel is open from 6 am to 9 pm on weekdays and until midnight at weekends, France 3 reports.",
+   "Traffic still runs alternately in a single tube. In the autumn the tunnel was closed completely for six weeks after Storm Alex and because of construction delays.",
+   "The tender to renovate the historic tube was launched in the summer, following an agreement reached in June at the Franco-Italian summit in Antibes. Tabarot said work would begin next year; Rixi said in the spring. Opening is planned for 2030, when alternating traffic will end. The cost of the work was not given in the article."
+  ],
+  "b": [
+   "The French approach now has two hairpin bends instead of four.",
+   "On weekdays the tunnel is open from 6 am to 9 pm, at weekends until midnight.",
+   "Traffic still runs alternately through a single tube.",
+   "Renovation of the second, historic tube is planned to start in 2027, with opening in 2030."
+  ],
+  "src": "Тоннель Тенде открыли с 6 до 21 часа, на подъезде вместо четырёх серпантинов два"
  }
 }
