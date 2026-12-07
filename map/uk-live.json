@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:58:22.601Z",
+ "updated": "2026-12-07T01:03:18.710Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,32 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 7,
+  "total": 5,
   "items": [
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "проблема с путями",
-    "text": "Не ходит на части линии, проблема с путями",
-    "reason": "Central Line: For the rest of the day, no service between White City and Woodford / Hainault via Newbury Park while emergency services deal with a casualty on the track. SEVERE DELAYS between White City and Ealing Broadway / West Ruislip and between Woodford and Epping / Hainault via Grange Hill. Tickets are being accepted on London Buses. Please use other routes where possible."
-   },
-   {
-    "id": "waterloo-city",
-    "name": "Waterloo & City",
-    "bg": "#95CDBA",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 4,
-    "status": "Закрыта (плановые работы)",
-    "cause": "погода",
-    "text": "Закрыта (плановые работы), погода",
-    "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays."
-   },
    {
     "id": "bakerloo",
     "name": "Bakerloo",
@@ -98,19 +74,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 7,
+  "total": 6,
   "items": [
-   {
-    "badge": "A102",
-    "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.004133,
-     51.506783
-    ]
-   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -134,14 +99,14 @@
     ]
    },
    {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
+    "badge": "A406",
+    "title": "North Circular Road (Redbridge)",
+    "text": "Авария",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.15332,
-     51.504823
+     0.060485,
+     51.559353
     ]
    },
    {
@@ -164,6 +129,17 @@
     "ll": [
      0.058788,
      51.554479
+    ]
+   },
+   {
+    "badge": "A501",
+    "title": "Euston Road (Camden)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 2,
+    "ll": [
+     -0.13151,
+     51.527064
     ]
    }
   ]
