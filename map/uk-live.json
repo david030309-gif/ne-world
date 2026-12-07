@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:25:03.001Z",
+ "updated": "2026-12-07T04:43:14.679Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,21 @@
  },
  "lines": {
   "ok": true,
-  "total": 0,
-  "items": []
+  "total": 1,
+  "items": [
+   {
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Central Line: Minor delays between North Acton and West Ruislip due to train cancellations. GOOD SERVICE on the rest of the line."
+   }
+  ]
  },
  "roads": {
   "ok": true,
