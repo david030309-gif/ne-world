@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:36:35.326Z",
+ "updated": "2026-12-08T20:29:18.248Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -85,17 +85,6 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
-    ]
-   },
-   {
     "badge": "!",
     "title": "College Road (Harrow)",
     "text": "Дорожные работы",
@@ -104,6 +93,17 @@
     "ll": [
      -0.336607,
      51.580077
+    ]
+   },
+   {
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.058788,
+     51.554479
     ]
    }
   ]
