@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:37:28.382Z",
+ "updated": "2026-12-08T18:31:29.342Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 2,
   "items": [
    {
     "id": "central",
@@ -18,9 +18,9 @@
     "mode": "tube",
     "severity": 6,
     "status": "Сильные задержки",
-    "cause": "",
-    "text": "Сильные задержки",
-    "reason": "Central Line: Severe delays due to train cancellations."
+    "cause": "погода",
+    "text": "Сильные задержки, погода",
+    "reason": "Central Line: Severe delays due to train cancellations. Tickets will be accepted on London Buses, Liberty line, Elizabeth line, Chiltern Railways, Great Western Railway and Greater Anglia services via any reasonable route."
    },
    {
     "id": "jubilee",
@@ -30,39 +30,15 @@
     "mode": "tube",
     "severity": 6,
     "status": "Сильные задержки",
-    "cause": "",
-    "text": "Сильные задержки",
-    "reason": "Jubilee Line: Severe delays due to train cancellations."
-   },
-   {
-    "id": "bakerloo",
-    "name": "Bakerloo",
-    "bg": "#B36305",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Bakerloo Line: Minor delays due to an earlier faulty train at Wembley Central."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
     "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "District Line: Minor delays between Turnham Green and Ealing Broadway due to train cancellations. GOOD SERVICE on the rest of the line."
+    "text": "Сильные задержки, погода",
+    "reason": "Jubilee Line: Severe delays due to train cancellations. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern, and Thameslink services via any reasonable route."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 11,
+  "total": 12,
   "items": [
    {
     "badge": "A240",
@@ -109,17 +85,6 @@
     ]
    },
    {
-    "badge": "!",
-    "title": "College Road (Harrow)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.336607,
-     51.580077
-    ]
-   },
-   {
     "badge": "A118",
     "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
@@ -128,6 +93,17 @@
     "ll": [
      0.058788,
      51.554479
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    }
   ]
