@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:22:23.302Z",
+ "updated": "2026-12-08T12:24:06.140Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 4,
   "items": [
-   {
-    "id": "bakerloo",
-    "name": "Bakerloo",
-    "bg": "#B36305",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "неисправность поезда",
-    "text": "Не ходит на части линии, неисправность поезда",
-    "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line while we fix a faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route."
-   },
    {
     "id": "lioness",
     "name": "Lioness",
@@ -32,7 +20,7 @@
     "status": "Не ходит на части линии",
     "cause": "неисправность поезда",
     "text": "Не ходит на части линии, неисправность поезда",
-    "reason": "Lioness Line: No service between Willesden Junction and Watford Junction and SEVERE DELAYS on the rest of the line while we fix a faulty train at Wembley Central. London Underground are accepting tickets via any reasonable route."
+    "reason": "Lioness Line: No service between Willesden Junction and Watford Junction and SEVERE DELAYS on the rest of the line due to an earlier faulty train at Wembley Central. London Underground are accepting tickets via any reasonable route."
    },
    {
     "id": "piccadilly",
@@ -44,7 +32,19 @@
     "status": "Не ходит на части линии",
     "cause": "проблема с путями",
     "text": "Не ходит на части линии, проблема с путями",
-    "reason": "Piccadilly Line: No service between Heathrow Terminals 2 & 3 and Heathrow Terminal 5 while we fix a points failure at Hatton Cross. Tickets are being accepted on London Buses and Elizabeth Line services. GOOD SERVICE on the rest of the line."
+    "reason": "Piccadilly Line: No service between Hatton Cross and Heathrow Terminals and MINOR DELAYS between Hatton Cross and Acton Town while we fix a points failure at Hatton Cross. Tickets are being accepted on London Buses and Elizabeth Line services. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "bakerloo",
+    "name": "Bakerloo",
+    "bg": "#B36305",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "неисправность поезда",
+    "text": "Сильные задержки, неисправность поезда",
+    "reason": "Bakerloo Line: Severe delays due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route."
    },
    {
     "id": "jubilee",
@@ -57,24 +57,12 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Jubilee Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "сбой сигнализации",
-    "text": "Небольшие задержки, сбой сигнализации",
-    "reason": "Mildmay Line: Minor delays due to an earlier signal failure at Canonbury."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 11,
+  "total": 10,
   "items": [
    {
     "badge": "A240",
