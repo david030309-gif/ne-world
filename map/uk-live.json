@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:37:10.316Z",
+ "updated": "2026-12-08T00:27:14.312Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -20,19 +20,7 @@
     "status": "Не ходит",
     "cause": "сбой сигнализации",
     "text": "Не ходит, сбой сигнализации",
-    "reason": "Suffragette Line: No service while we fix a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route."
-   },
-   {
-    "id": "weaver",
-    "name": "Weaver",
-    "bg": "#9B0058",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "сбой сигнализации",
-    "text": "Не ходит на части линии, сбой сигнализации",
-    "reason": "Weaver Line: No service between Hackney Downs and Chingford while we fix a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line."
+    "reason": "Suffragette Line: No service due to a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route."
    },
    {
     "id": "windrush",
@@ -69,12 +57,24 @@
     "cause": "погода",
     "text": "Сильные задержки, погода",
     "reason": "Metropolitan Line: Severe delays between Moor Park and Amersham due to train cancellations. After the 23:18 departure from Amersham, the next southbound train will be at 00:50 and will terminate at Rickmansworth. Tickets are being accepted on Chiltern Railways. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "weaver",
+    "name": "Weaver",
+    "bg": "#9B0058",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "сбой сигнализации",
+    "text": "Сильные задержки, сбой сигнализации",
+    "reason": "Weaver Line: Severe delays between Hackney Downs and Chingford due to a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 7,
+  "total": 8,
   "items": [
    {
     "badge": "A1080",
@@ -110,17 +110,6 @@
     ]
    },
    {
-    "badge": "!",
-    "title": "College Road (Harrow)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.336607,
-     51.580077
-    ]
-   },
-   {
     "badge": "A118",
     "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
@@ -129,6 +118,17 @@
     "ll": [
      0.058788,
      51.554479
+    ]
+   },
+   {
+    "badge": "!",
+    "title": "College Road (Harrow)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.336607,
+     51.580077
     ]
    },
    {
