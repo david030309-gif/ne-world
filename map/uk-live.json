@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:44:53.861Z",
+ "updated": "2026-12-08T14:46:40.572Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -16,11 +16,11 @@
     "bg": "#B36305",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
+    "severity": 9,
+    "status": "Небольшие задержки",
     "cause": "неисправность поезда",
-    "text": "Сильные задержки, неисправность поезда",
-    "reason": "Bakerloo Line: Severe delays due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route."
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Bakerloo Line: Minor delays due to an earlier faulty train at Wembley Central."
    },
    {
     "id": "central",
@@ -35,6 +35,18 @@
     "reason": "Central Line: Minor delays due to train cancellations."
    },
    {
+    "id": "circle",
+    "name": "Circle",
+    "bg": "#FFD300",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Circle Line: Minor delays due to train cancellations."
+   },
+   {
     "id": "jubilee",
     "name": "Jubilee",
     "bg": "#A0A5A9",
@@ -45,24 +57,12 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Jubilee Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "lioness",
-    "name": "Lioness",
-    "bg": "#FAA61A",
-    "fg": "#111",
-    "mode": "overground",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Lioness Line: Minor delays due to an earlier faulty train at Wembley Central."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 9,
+  "total": 8,
   "items": [
    {
     "badge": "A240",
@@ -87,17 +87,6 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.214323,
-     51.465613
-    ]
-   },
-   {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -117,6 +106,17 @@
     "ll": [
      -0.033,
      51.475891
+    ]
+   },
+   {
+    "badge": "!",
+    "title": "College Road (Harrow)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.336607,
+     51.580077
     ]
    },
    {
