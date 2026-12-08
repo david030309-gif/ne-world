@@ -1,4 +1,19 @@
 {
+ "ch-1132": {
+  "src": "Скандал перед выборами в Бундесрат. SVP за два дня сменила кандидата",
+  "t": "Scandal ahead of the Federal Council election: SVP swaps its candidate within two days",
+  "p": [
+   "Tomorrow at 8 a.m., parliament will elect Guy Parmelin’s successor. But three days before the vote, one of the SVP’s two official candidates, Valais MP Michael Graber, unexpectedly withdrew.",
+   "The reason was a 2016 video published by SonntagsBlick. It shows Graber at a family celebration arguing with a man who was then a relative and shoving him. The politician says he was defending his father from an axe attack, but regrets his words. “My loved ones matter more to me than any office,” he said.",
+   "On Monday the parliamentary group hastily nominated Ticino’s Marco Chiesa, the party’s former president, in his place. He is now up against group leader Thomas Aeschi. On Polymarket, Chiesa’s chances are put at more than 80%.",
+   "French-speaking politicians are unhappy, as Romandy has once again been left without a candidate of its own."
+  ],
+  "b": [
+   "Tomorrow at 8 a.m., parliament will elect Guy Parmelin’s successor.",
+   "The reason was a 2016 video published by SonntagsBlick.",
+   "It shows Graber at a family celebration arguing with a man who was then a relative and shoving him."
+  ]
+ },
  "ch-1125": {
   "t": "Around 80 men gathered in central Basel; SRF links them to the “Gen Z mafia”",
   "p": [
@@ -442,21 +457,6 @@
    "The material was analysed by the Tages-Anzeiger, Spiegel, the FT and the NYT"
   ],
   "src": "Deutsche Bank годами обслуживала российских олигархов через Швейцарию"
- },
- "ch-1073": {
-  "t": "Kim Jong Un's daughter skis with a Swiss cross; Stöckli distances itself",
-  "p": [
-   "North Korea has released pictures of Kim Jong Un inspecting a ski resort near the border with China. His daughter Kim Ju Ae, who is about 13, is shown skiing down a slope.",
-   "A Swiss cross is clearly visible on her skis, very similar to the brand of Stöckli from the canton of Lucerne. According to the Yonhap news agency, the Stöckli logo was also on the poles.",
-   "The manufacturer responded briefly. Stöckli sells skis in more than 35 countries but does not export to North Korea and has no business ties there. Whether they are genuine or fake, the company <b>can neither confirm nor deny</b>.",
-   "According to the Korea Herald, the girl's jacket and trousers may have cost up to 1,500 dollars."
-  ],
-  "b": [
-   "North Korea has released pictures of Kim Jong Un inspecting a ski resort near the border…",
-   "His daughter Kim Ju Ae, who is about 13, is shown skiing down a slope",
-   "A Swiss cross is clearly visible on her skis, very similar to the brand of Stöckli from…"
-  ],
-  "src": "Дочь Ким Чен Ына прокатилась на лыжах со швейцарским крестом, Stöckli открещивается"
  },
  "ch-1121": {
   "t": "Britain warns of terror risk at Christmas markets, including in Switzerland",
