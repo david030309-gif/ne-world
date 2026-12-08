@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:44:08.711Z",
+ "updated": "2026-12-08T05:40:01.744Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,33 @@
  },
  "lines": {
   "ok": true,
-  "total": 0,
-  "items": []
+  "total": 2,
+  "items": [
+   {
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Jubilee Line: No service between Willesden Green and Stanmore while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Metropolitan Line: No service between Wembley Park and Aldgate while we fix a points failure at Neasden. GOOD SERVICE on the rest of the line."
+   }
+  ]
  },
  "roads": {
   "ok": true,
@@ -49,17 +74,6 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
-    ]
-   },
-   {
     "badge": "!",
     "title": "College Road (Harrow)",
     "text": "Дорожные работы",
@@ -68,6 +82,17 @@
     "ll": [
      -0.336607,
      51.580077
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    }
   ]
