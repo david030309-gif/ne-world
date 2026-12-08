@@ -1,4 +1,19 @@
 {
+ "uk-234": {
+  "src": "Депутаты поддержали законопроект о сближении Британии с ЕС",
+  "t": "MPs back bill bringing Britain closer to the EU",
+  "p": [
+   "The House of Commons has passed the EU partnership bill at second reading, with 397 MPs voting in favour and 116 against. A Conservative attempt to block the bill was defeated by 400 votes to 116.",
+   "According to the Press Association, the bill is meant to remove most border checks on food and drink and link the British and European emissions trading systems. Business Secretary Jonathan Reynolds says trade will become simpler, faster and cheaper.",
+   "The Tories call the bill a “Trojan horse” and promise to repeal it. Farage called the deal a “democratic outrage”. Steel and tuition fees for Europeans at British universities remain unresolved.",
+   "The bill still faces further scrutiny in Parliament, so it will not come into force straight away."
+  ],
+  "b": [
+   "The House of Commons has passed the EU partnership bill at second reading.",
+   "397 MPs voted in favour and 116 against.",
+   "A Conservative attempt to block the bill was defeated by 400 votes to 116."
+  ]
+ },
  "uk-233": {
   "src": "МИД Великобритании предупредил туристов о угрозе терактов на рождественских ярмарках в Польше",
   "t": "UK Foreign Office warns travellers of terror threat at Christmas markets in Poland",
@@ -459,21 +474,6 @@
    "His fortune is estimated at £22bn, and Britain imposed sanctions on him in 2022…"
   ],
   "src": "Бывшая жена Владимира Потанина требует в Лондоне £600 млн на «разумные нужды»"
- },
- "uk-186": {
-  "t": "Ikea scraps new UK shops because of taxes",
-  "p": [
-   "The Swedish chain has cancelled some of its planned openings in the UK. Ikea UK boss David McCabe told the Guardian that the money will go to other European countries because it is too expensive and complicated here.",
-   "According to him, the British business pays the highest business taxes of all the European countries where Ikea operates; only the US and China are higher. The plans concerned small city-centre stores, and the company has not named the locations. McCabe called Chancellor John Healey's Budget a missed opportunity to support retail.",
-   "Ikea's UK sales grew by just 0.5% in the year to the end of August, to £2.26bn. Shoppers are cutting back and buying a few small items and textiles instead of a new bedroom.",
-   "<b>To win customers back, Ikea spent £54m and cut prices by an average of 20% on 425 products, including the Billy bookcase and the Poäng armchair.</b>"
-  ],
-  "b": [
-   "The Swedish chain has cancelled some of its planned openings in the UK",
-   "Ikea UK boss David McCabe told the Guardian that the money will go to other countries…",
-   "According to him, the British business pays the highest business taxes…"
-  ],
-  "src": "Ikea отказалась от новых магазинов в Британии из-за налогов"
  },
  "uk-220": {
   "t": "Britain moves to ban ticket resale at a mark-up",
