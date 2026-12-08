@@ -53,7 +53,7 @@
     "Голосование в Кнессете — не позднее 14 декабря",
     "У коалиции 47 депутатов плюс поддержка Ра'ам извне"
    ],
-   "img": null,
+   "img": "img/il/il-85.jpg",
    "src": {
     "name": "NEWSru.co.il",
     "url": "https://www.newsru.co.il/israel/8dec2026/k_118.html"
@@ -67,7 +67,13 @@
     31.7767,
     35.2055
    ],
-   "place": "Кнессет"
+   "place": "Кнессет",
+   "credit": {
+    "by": "Gary Todd from Xinzheng, China",
+    "lic": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Knesset_Israeli_Parliament_Building_(41404895850).jpg",
+    "file": "File:Knesset Israeli Parliament Building (41404895850).jpg"
+   }
   },
   {
    "id": "il-84",
