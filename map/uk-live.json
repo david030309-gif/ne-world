@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:08:37.856Z",
+ "updated": "2026-12-08T10:18:38.942Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 6,
+  "total": 5,
   "items": [
    {
     "id": "bakerloo",
@@ -52,11 +52,11 @@
     "bg": "#9B0056",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
+    "severity": 9,
+    "status": "Небольшие задержки",
     "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Metropolitan Line: Severe delays due to an earlier points failure at Neasden. Tickets are being accepted on London Buses, Lioness line, London Northwestern Railway, Chiltern Railway and Thameslink."
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge/Watford due to an earlier points failure at Neasden. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "mildmay",
@@ -64,29 +64,17 @@
     "bg": "#006FE6",
     "fg": "#fff",
     "mode": "overground",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "сбой сигнализации",
-    "text": "Сильные задержки, сбой сигнализации",
-    "reason": "Mildmay Line: Severe delays due to an earlier signal failure at Canonbury. London Underground are accepting tickets via any reasonable route."
-   },
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Central Line: Minor delays due to train cancellations."
+    "cause": "сбой сигнализации",
+    "text": "Небольшие задержки, сбой сигнализации",
+    "reason": "Mildmay Line: Minor delays due to an earlier signal failure at Canonbury."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 9,
+  "total": 11,
   "items": [
    {
     "badge": "A240",
@@ -133,25 +121,25 @@
     ]
    },
    {
-    "badge": "!",
-    "title": "College Road (Harrow)",
-    "text": "Дорожные работы",
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.336607,
-     51.580077
+     -0.15332,
+     51.504823
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
+    "badge": "!",
+    "title": "Station Road (Hillingdon)",
+    "text": "Авария",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     0.058788,
-     51.554479
+     -0.426223,
+     51.498337
     ]
    }
   ]
