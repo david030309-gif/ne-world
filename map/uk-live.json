@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:31:29.342Z",
+ "updated": "2026-12-08T19:36:35.326Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -28,17 +28,17 @@
     "bg": "#A0A5A9",
     "fg": "#111",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "погода",
-    "text": "Сильные задержки, погода",
-    "reason": "Jubilee Line: Severe delays due to train cancellations. Tickets will be accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern, and Thameslink services via any reasonable route."
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Jubilee Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 12,
+  "total": 8,
   "items": [
    {
     "badge": "A240",
@@ -96,14 +96,14 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
+    "badge": "!",
+    "title": "College Road (Harrow)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     -0.336607,
+     51.580077
     ]
    }
   ]
