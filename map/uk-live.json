@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:20:49.664Z",
+ "updated": "2026-12-08T23:22:40.184Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,68 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 8,
   "items": [
+   {
+    "id": "circle",
+    "name": "Circle",
+    "bg": "#FFD300",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 2,
+    "status": "Не ходит",
+    "cause": "проблема с путями",
+    "text": "Не ходит, проблема с путями",
+    "reason": "Circle Line: No service while emergency services deal with a casualty on the track. London Buses are accepting valid tickets via any reasonable route. London Buses are accepting valid tickets via any reasonable route."
+   },
+   {
+    "id": "bakerloo",
+    "name": "Bakerloo",
+    "bg": "#B36305",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone while we fix a points failure at Stonebridge Park. London Buses are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Hammersmith and City Line: No service between King's Cross St. Pancras and Barking while emergency services deal with a casualty on the track. SEVERE DELAYS on the rest of the line. London Buses, DLR and Elizabeth line are accepting valid tickets via any reasonable route."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Metropolitan Line: No service between King's Cross St. Pancras and Aldgate while emergency services deal with a casualty on the track. SEVERE DELAYS on the rest of the line. London Buses, Chiltern Railways, Thameslink and Lioness line are accepting valid tickets via any reasonable route."
+   },
+   {
+    "id": "suffragette",
+    "name": "Suffragette",
+    "bg": "#18A95D",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "сбой сигнализации",
+    "text": "Не ходит на части линии, сбой сигнализации",
+    "reason": "Suffragette Line: No service between Barking and Barking Riverside while we fix a signal failure at Barking Riverside. GOOD SERVICE on the rest of the line."
+   },
    {
     "id": "central",
     "name": "Central",
@@ -23,6 +83,18 @@
     "reason": "Central Line: Severe delays due to train cancellations. Tickets will be accepted on London Buses, Liberty line, Elizabeth line, Chiltern Railways, Great Western Railway and Greater Anglia services via any reasonable route."
    },
    {
+    "id": "lioness",
+    "name": "Lioness",
+    "bg": "#FAA61A",
+    "fg": "#111",
+    "mode": "overground",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "проблема с путями",
+    "text": "Сильные задержки, проблема с путями",
+    "reason": "Lioness Line: Severe delays due to a points failure at Stonebridge Park. London Buses are accepting valid tickets via any reasonable route."
+   },
+   {
     "id": "mildmay",
     "name": "Mildmay",
     "bg": "#006FE6",
@@ -33,24 +105,12 @@
     "cause": "",
     "text": "Сокращённое движение",
     "reason": "MILDMAY LINE: Tuesday 8 December, the 2147 Clapham Junction to Stratford train will not run, the 2148 train from Richmond to Stratford, the 2203 and 2234 trains from Clapham Junction to Stratford, and the 2249 train from Richmond to Stratford will terminate at Willesden Junction."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 7,
   "items": [
    {
     "badge": "A1080",
@@ -97,6 +157,17 @@
     ]
    },
    {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
+    ]
+   },
+   {
     "badge": "!",
     "title": "College Road (Harrow)",
     "text": "Дорожные работы",
@@ -105,17 +176,6 @@
     "ll": [
      -0.336607,
      51.580077
-    ]
-   },
-   {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
     ]
    }
   ]
