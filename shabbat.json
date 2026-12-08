@@ -18,7 +18,7 @@
     "Три навеса на 1750 кв. м и 50 мест для отдыха",
     "Срок — июль 2028 года"
    ],
-   "img": null,
+   "img": "img/il/il-89.jpg",
    "src": {
     "name": "Globes",
     "url": "https://en.globes.co.il/en/article-tel-aviv-port-to-receive-nis-25m-facelift-1001566687"
@@ -32,7 +32,13 @@
     32.0973,
     34.7735
    ],
-   "place": "Тель-Авивский порт"
+   "place": "Тель-Авивский порт",
+   "credit": {
+    "by": "Giladtop",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%A7%D7%A8%D7%95%D7%A1%D7%9C%D7%94_%D7%94%D7%A2%D7%91%D7%A8%D7%99%D7%AA_%D7%94%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%94.jpg",
+    "file": "File:הקרוסלה העברית הראשונה.jpg"
+   }
   },
   {
    "id": "il-88",
