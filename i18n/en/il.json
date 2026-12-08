@@ -91,54 +91,6 @@
   "pl": "Tel Aviv",
   "src": "«Тнува» ищет инвесторов перед IPO: компанию оценивают в 11–13 млрд шекелей"
  },
- "il-28": {
-  "t": "Jerusalem's Green Line tram reaches Gilo on Friday, 4 December",
-  "p": [
-   "Section L4 of the second line of the Jerusalem light rail opens to passengers on Friday, 4 December, the first day of Hanukkah, NEWSru.co.il reports. The branch has passed its tests and received safety certificates from international inspection companies.",
-   "The new stretch, about 5 km long, continues section L3 from Malha, which opened in August. It has 12 new stations: one near Beit Safafa, the rest in Gilo in the south of the city.",
-   "The next stage, about 3 km and five stations up to the Hebrew University campus on Mount Scopus and Hadassah hospital, is promised for the second half of March 2027. The section through ultra-Orthodox neighbourhoods on Bar-Ilan Street has been postponed to 2027.",
-   "The whole 20 km line costs about 14 billion shekels. It was originally planned for 2015, and the deadline has been pushed back many times. Like the rest of the Jerusalem light rail, it does not run on Shabbat."
-  ],
-  "b": [
-   "The section opens on 4 December with 12 new stations up to Gilo.",
-   "The section to Mount Scopus is planned for March 2027.",
-   "The tram does not run on Shabbat."
-  ],
-  "pl": "Gilo, Jerusalem",
-  "src": "Зелёная линия трамвая дойдёт до Гило в пятницу, 4 декабря"
- },
- "il-27": {
-  "t": "Care allowance for the elderly may be cut: what a committee proposes",
-  "p": [
-   "An inter-ministerial committee that studied the rapid growth in spending on the long-term care allowance (gimlat siud) has proposed a set of measures to stop it, NEWSru.co.il writes, citing Calcalist. Most of the changes would affect new recipients.",
-   "At present the first level of the allowance pays about 1,700 shekels a month in cash. The committee proposes limiting it to an hour and a half of care, about 580 shekels, and the second level to three hours. Some of the hours at the basic levels would go to physical and cognitive activity programmes.",
-   "The degree of dependence would be assessed in person in 20% of cases, and in half of them if approvals do not drop noticeably. Clear-cut cases, such as Alzheimer's disease, a wheelchair or cancer, would still be assessed on paper. Relatives would be paid for no more than 4 hours a week, and only if they live nearby.",
-   "Since the 2018 reform the number of recipients has more than doubled, from 180,000 to over 390,000 in 2025, almost 30% of pensioners. Spending has risen from 7 to about 21 billion shekels. These are only recommendations; the government has not decided on them."
-  ],
-  "b": [
-   "The first level could be cut from about 1,700 to 580 shekels.",
-   "A fifth of assessments would be carried out in person.",
-   "The changes would mainly affect new recipients."
-  ],
-  "pl": "Israel",
-  "src": "Пособие по уходу для пожилых могут урезать: что предлагает комиссия"
- },
- "il-26": {
-  "t": "Knesset elects former judge Yosef Elron as State Comptroller",
-  "p": [
-   "On 2 December the Knesset elected former Supreme Court justice Yosef Elron as State Comptroller. The post had been vacant for almost five months, the Times of Israel writes.",
-   "Elron was the only candidate: the right-wing bloc led by Likud did not put forward its own. In a secret ballot 106 of the 120 members voted for him, six against and four abstained. Speaker Matan Kahana banned photographing ballots with phones.",
-   "The previous election in June was won by Michael Rabello, but the High Court of Justice annulled it: several coalition members broke the secrecy of the ballot by showing or photographing their ballots. Elron was a Supreme Court justice from 2017 to 2024 and before that headed the Haifa District Court.",
-   "Gadi Eisenkot's party called the vote a success for the bloc of change, and Democrats leader Yair Golan backed the choice. President Isaac Herzog called the Comptroller's office one of the pillars of Israeli democracy."
-  ],
-  "b": [
-   "He received 106 votes out of 120, and there were no other candidates.",
-   "The June vote was annulled by the High Court of Justice.",
-   "The post had been vacant for almost five months."
-  ],
-  "pl": "Knesset, Jerusalem",
-  "src": "Кнессет избрал государственным контролёром бывшего судью Йосефа Эльрона"
- },
  "il-30": {
   "t": "Downpours continue: red warning, closed highways and a ban on swimming in the sea",
   "p": [
@@ -918,5 +870,53 @@
   ],
   "pl": "Bank of Israel",
   "src": "Валютные резервы Израиля за ноябрь уменьшились на 3 млрд долларов"
+ },
+ "il-89": {
+  "src": "Тель-Авивский порт обновят за 25 млн шекелей: тень, скамейки и зелень к 2028 году",
+  "t": "Tel Aviv Port to get a 25 million shekels makeover: shade, benches and greenery by 2028",
+  "p": [
+   "The Tel Aviv-Yafo municipality and Atarim, the company that manages the port, have announced a major renovation of the public spaces at Namal Tel Aviv. The project costs about 25 million shekels and will be carried out in two phases, with completion expected by July 2028.",
+   "What the port has lacked most in summer is shade. Three large canopies covering about 1,750 sq m in total will be added, along with 50 seating areas and roughly 7,500 sq m of greenery. The project was designed by the firm Mayslits Kassif Roytman.",
+   "The first phase covers the waterfront: the wooden decks, the marina, the square by the market and the northern tip of the port. The second will reach the Yarid HaMizrah complex, Arieh Elhanani Square, the market car park and the entrance from Rokach Street. The southern entrance and the link between the port and the mouth of the Yarkon will also be upgraded.",
+   "The port was built in the 1930s as the country's first Jewish port. Today it covers about 220 dunams and has more than 140 venues and shops."
+  ],
+  "b": [
+   "About 25 million shekels, in two phases.",
+   "Three canopies covering 1,750 sq m and 50 seating areas.",
+   "Due for completion in July 2028."
+  ],
+  "pl": "Tel Aviv Port"
+ },
+ "il-88": {
+  "src": "Банк международных расчётов: Израиль среди восьми стран с самым сильным падением цен на жильё",
+  "t": "Bank for International Settlements: Israel among eight countries with the steepest fall in house prices",
+  "p": [
+   "A study by the Bank for International Settlements (BIS) puts Israel among the eight countries where housing is getting cheaper fastest after inflation. Real prices of new apartments fell by almost 4% between the second quarter of 2025 and the second quarter of 2026, dropping to their lowest level since summer 2022. Third-quarter data has not yet been published.",
+   "For comparison, prices fell by about 7% in China and Canada, about 6% in the Philippines and 2.6% in the US. In Britain prices were unchanged, in the eurozone they rose by 1%, and in Portugal they climbed 13%.",
+   "Financial adviser Israel Atia estimates that the average apartment in Israel costs about 2.3 million shekels and has become roughly 80,000 shekels cheaper, taking prices back to where they were in summer 2024. Rents, meanwhile, are rising: according to the Central Bureau of Statistics, the average rent went up by about 7% over the year, and by 9.2% in the Central District.",
+   "Phoenix chief economist Matan Shitrit believes developers are sitting on about 86,000 unsold apartments and expects a sharper fall in prices in 2027. Some companies are already offering discounts: Geshem is offering 550 apartments at 12–27% off."
+  ],
+  "b": [
+   "New apartments became almost 4% cheaper over the year.",
+   "Rents rose by about 7% over the same period.",
+   "Developers have about 86,000 unsold apartments."
+  ],
+  "pl": "Israel"
+ },
+ "il-87": {
+  "src": "Израильские кибер-стартапы привлекли за год 5,1 млрд долларов, сделок стало меньше",
+  "t": "Israeli cyber startups raised $5.1 billion this year, though deals were fewer",
+  "p": [
+   "Israeli cybersecurity companies have raised $5.1 billion in 96 rounds since the start of 2026. That matches the total for all of 2025 and is the second-best result on record after the record year of 2021. The figures come from the annual report of the YL Ventures fund, Globes reports.",
+   "The number of deals, however, fell noticeably: 96 against 136 a year earlier. Money is increasingly concentrated among the leaders, with the five largest rounds accounting for about 40% of the total. Cyera raised the most, $1 billion across two rounds; Island and Upwind took $400 million each, and Dream $260 million.",
+   "Five unicorns, startups valued at $1 billion or more, emerged this year: Upwind, Torq, Glow, Guardio and Corma. A year ago there was just one. The average seed round grew to $10.8 million, and most new companies work on securing artificial intelligence.",
+   "Israeli cyber companies were acquired 29 times this year, against 23 in 2025. Buyers most often went for startups that protect accounts and access."
+  ],
+  "b": [
+   "$5.1 billion in 96 rounds.",
+   "Five new unicorns, against one a year ago.",
+   "29 company acquisitions this year."
+  ],
+  "pl": "Israel"
  }
 }
