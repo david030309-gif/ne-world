@@ -1,4 +1,62 @@
 {
+ "il-93": {
+  "src": "Жильё в Израиле за год подешевело почти на 4% с учётом инфляции",
+  "t": "Israeli home prices fell almost 4% in a year after inflation",
+  "p": [
+   "The real price takes inflation into account. According to Globes, it is now at its lowest level since the third quarter of 2022. The decline continued in the third quarter of 2026, but the exact figure cannot be calculated yet.",
+   "Rents, meanwhile, are rising. Globes cites these Central Bureau of Statistics figures alongside the review.",
+   "Matan Shitrit, chief economist at Phoenix Financial, believes the steepest fall is still to come and expects a sharp drop in prices in 2027. This is one expert's forecast.",
+   "According to Globes, Geshem Holdings has launched promotions on 550 flats with estimated discounts of 12% to 27%."
+  ],
+  "b": [
+   "Of the markets in the review, only seven fell more than Israel, including China and Canada.",
+   "Average rent rose by about 7% over the same year, and by 9.2% in the Central District.",
+   "Developers have around 86,000 unsold flats, according to Phoenix Financial's chief economist."
+  ]
+ },
+ "il-92": {
+  "src": "Раввин Ландо разрешил «Яадут ха-Тора» продвигать переговоры с Айзенкотом",
+  "t": "Rabbi Landau allows United Torah Judaism to advance talks with Eisenkot",
+  "p": [
+   "Rabbi Dov Landau summoned party chairman Yaakov Asher late on Monday evening. The talks, the party said, will focus first and foremost on the status of Torah students.",
+   "According to Ynet, party sources speak of significant progress, but an agreement may not be signed on Tuesday. Hirsch doubts that a future exemption law would survive in the High Court of Justice.",
+   "The Jerusalem Post writes that the expected deal would allow Haredim to receive exemptions from army service. According to Israeli media reports, the draft still contains enlistment quotas and sanctions for missing them. The final text has not yet been agreed."
+  ],
+  "b": [
+   "The second rabbi, Moshe Hillel Hirsch, remains opposed but has left the decision to Landau.",
+   "The coalition agreement has not been signed yet, and one of the main open issues is the Haredi draft.",
+   "According to Ynet, Eisenkot's bloc wants to hold a Knesset vote on Thursday, 10 December."
+  ]
+ },
+ "il-91": {
+  "src": "Минфин предлагает ввести НДС на овощи и фрукты и урезать льготы на 30 млрд ₪",
+  "t": "Finance Ministry proposes VAT on fruit and vegetables and ₪30 billion in tax-break cuts",
+  "p": [
+   "According to Globes, this is the biggest tax reform since 2012. The committee calculated that tax breaks cost about ₪27.5 billion a year, compared with ₪9 billion in 2011.",
+   "It is also proposed to scrap credit points for discharged soldiers, those who did national service, shift workers and combat reservists. Reservists would instead be compensated from the defence budget. The parental benefit would be kept for mothers of children under 12, and the disability exemption would be replaced by a tax credit.",
+   "In return, the tax brackets would be widened. Rates would start to fall on salaries from ₪8,000 a month, but the main gains would go to the top income groups. This would cost about ₪20 billion a year. A cheaper option involves raising VAT by 1 or 2 percentage points.",
+   "The plan is intended for the new government, which has not yet been sworn in. Globes expects widespread public criticism."
+  ],
+  "b": [
+   "The proposal is to remove all VAT exemptions, including fruit and vegetables, Eilat and parcels from abroad up to $75.",
+   "Periphery tax breaks and a number of credit points, including for academic degrees and military discharge, would be abolished.",
+   "In return, the income tax on salaries would be cut, if the defence budget allows."
+  ]
+ },
+ "il-90": {
+  "src": "Магазины ACE и Beitili перестанут работать по субботам после смены владельца",
+  "t": "ACE and Beitili stores to stop opening on Saturdays after change of ownership",
+  "p": [
+   "The Times of Israel reported this on 8 December. Ganon, a member of the ultra-Orthodox community, also owns the Zol Stock discount chain.",
+   "Multi Retail acknowledges that ending Saturday trading could significantly hit revenue and profit. Longer opening hours are meant to partly make up for it.",
+   "According to Channel 12, 12 ACE branches were open on Saturdays, including stores in Haifa, Kfar Saba, Nazareth, Netanya and Rishon LeZion."
+  ],
+  "b": [
+   "Ganon and his partners bought 72.3% of Multi Retail Group for about ₪173.5 million.",
+   "About half of the group's 66 stores are currently open on Saturdays.",
+   "They promise to stay open until 22:00 on Thursdays and until midnight after Shabbat ends."
+  ]
+ },
  "il-79": {
   "t": "ACE, Auto Depot, Beitili and Urban may close on Shabbat",
   "p": [
@@ -136,67 +194,6 @@
    "Reasons: AI tools and weak games in the portfolio"
   ],
   "src": "Playtika сократит ещё 15% сотрудников, второй раз за год"
- },
- "il-33": {
-  "t": "Knesset Finance Committee blocks 300 million shekel cut to border reconstruction",
-  "p": [
-   "The Finance Ministry wanted to cut 300 million shekels from the authorities rebuilding communities on the Gaza border and in the north, including Tkuma. It is part of an across-the-board 2.6% budget cut the government approved in October to pay for urgent defence procurement, the Times of Israel reports.",
-   "Acting committee chairman Noam Tibon did not put the matter to a vote on 1 December and demanded that the Finance Ministry find at least two other sources of money. Lawmakers from different parties opposed a flat cut.",
-   "Tkuma head Aviad Friedman said the real cut for his agency would be about 12%. A Finance Ministry representative confirmed that the cut cannot go ahead without the committee’s approval and suggested the government might exempt the north and south from it.",
-   "Heads of the border-area councils recalled that they had been promised these programmes would not be touched. The committee will meet again, and the Finance Ministry is to bring a representative of its macroeconomics division."
-  ],
-  "b": [
-   "The Finance Ministry proposed cutting 300 million shekels",
-   "The committee demanded two other sources of money",
-   "The discussion will continue at a new session"
-  ],
-  "pl": "Knesset, Jerusalem",
-  "src": "Финансовая комиссия Кнессета не дала урезать 300 млн шекелей на восстановление приграничья"
- },
- "il-34": {
-  "t": "The average family throws away 4,560 shekels’ worth of food a year",
-  "p": [
-   "In 2025 Israel lost about 2.7 million tonnes of food worth 26.6 billion shekels, or 39% of all food. These figures come from the annual report by Leket Israel and BDO, prepared together with the environment, health and agriculture ministries. As summarised by the Times of Israel.",
-   "The average family threw away 4,560 shekels’ worth of food over the year. The biggest losses occur at the distribution, retail and household stages: 21.2 billion shekels. The authors attribute this partly to supermarket chains wanting full shelves and being able to return surpluses to suppliers.",
-   "At the same time, more than one in four families lack access to adequate nutrition. Rescuing surplus food could save the state 2.2 billion shekels and the economy as a whole about 6.1 billion a year.",
-   "The fruit harvest fell by about 8%: fields near the northern border were inaccessible, and drought hit the Galilee and the Golan. The vegetable harvest was 10% larger than in 2024."
-  ],
-  "b": [
-   "39% of food is lost, worth 26.6 billion shekels a year",
-   "A family throws away 4,560 shekels’ worth of food",
-   "One in four families lacks access to adequate nutrition"
-  ],
-  "src": "Средняя семья выбрасывает еды на 4560 шекелей в год"
- },
- "il-35": {
-  "t": "Mattress chain Hollandia lists in Tel Aviv at a 1 billion shekel valuation",
-  "p": [
-   "Sleep products chain Hollandia has completed its IPO on the Tel Aviv Stock Exchange at a valuation of 1 billion shekels, Globes reports. The company raised no new money: shareholders sold 30% of the shares to the public for 300 million shekels. Trading will begin in the coming days.",
-   "The Green Lantern fund, which bought 75% of the company about two years ago for 292 million shekels, sold shares worth 211 million and will keep about 46%. The founding Barsesat family sold about 56 million worth and will keep about 17%.",
-   "Founded in 1981, Hollandia has 8 own stores, 21 Aeroflex stores and 7 Sealy stores, as well as the online brand Panda. The company puts its market share at 15%. In the first nine months of 2026, revenue rose 18% to 421 million shekels and net profit 67% to 31.7 million.",
-   "Over five years, the company aims to raise revenue to about 800 million shekels and open two to three stores a year."
-  ],
-  "b": [
-   "Valuation of 1 billion shekels, 30% of shares sold",
-   "Nine-month revenue of 421 million shekels, up 18%",
-   "Plan: 2–3 new stores a year"
-  ],
-  "src": "Сеть матрасов Hollandia вышла на биржу в Тель-Авиве с оценкой 1 млрд шекелей"
- },
- "il-36": {
-  "t": "High Court overturns government ban on advertising in and subscriptions to Haaretz",
-  "p": [
-   "On 1 December the High Court of Justice unanimously overturned the government’s November 2024 decision to stop placing advertisements in Haaretz, as well as orders by several ministries barring civil servants from subscribing to the paper at their departments’ expense, the Times of Israel reports.",
-   "The court ruled that the cabinet had acted without a sufficient factual basis and without legal advice, had not given the paper a chance to respond and had not weighed the harm to freedom of expression. Ministers cannot rely solely on their own assessment of articles or of statements by the paper’s staff.",
-   "The government introduced the measures after publisher Amos Schocken’s speech in London in October 2024, which ministers deemed unacceptable; Schocken later clarified his remarks and the newsroom distanced itself from them. The petitions were filed by the Journalists’ Union and the paper’s staff and publisher; the Attorney General supported them, and the government was represented by other lawyers."
-  ],
-  "b": [
-   "The decision was unanimous",
-   "Both the advertising ban and the subscription ban were overturned",
-   "The government’s Attorney General backed the paper’s petition"
-  ],
-  "pl": "Supreme Court, Jerusalem",
-  "src": "БАГАЦ отменил запрет правительства на рекламу и подписку на «Гаарец»"
  },
  "il-37": {
   "t": "Nvidia data centres could eat up to 20% of Israel's electricity",

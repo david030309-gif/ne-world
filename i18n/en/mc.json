@@ -1,4 +1,74 @@
 {
+ "mc-137": {
+  "src": "Парковочное место в Монако стоит как квартира: обычное — от 350 000 €, двойное — больше миллиона",
+  "t": "A parking space in Monaco costs as much as a flat: from €350,000 for a standard one, over a million for a double",
+  "p": [
+   "In Monaco, a single parking space in a residential building sells for €300,000–350,000 on average, Monaco Hebdo reported on 8 December. According to estate agents, double spaces go for more than a million. The only cheaper options are open spaces without a garage box (from €50,000) and tiny bays for a Smart car, which can be had for under €200,000.",
+   "Petrini Exclusive Real Estate says that 60–63% of the flats it sells come with parking, and it bluntly advises against buying without one. The trouble with older buildings is that their spaces were designed for last century's cars. Wide boxes, like those at Château d'Azur, are particularly prized, while at Château Amiral the architecture eats into the usable space.",
+   "Another problem is charging electric cars: some buildings simply do not have enough power for a private socket. The public Monaco On stations help out, and charging there is free for now."
+  ],
+  "b": [
+   "A standard space: €300,000–350,000.",
+   "A double space: more than €1 million.",
+   "A space for a small car: under €200,000."
+  ],
+  "pl": "Monte Carlo"
+ },
+ "mc-136": {
+  "src": "Брюссель вычёркивает Монако из списка стран с высоким риском отмывания денег",
+  "t": "Brussels is taking Monaco off its list of high-risk money-laundering countries",
+  "p": [
+   "The European Commission announced on 7 December that Monaco will be removed from the EU list of countries at high risk of money laundering and terrorist financing. It is the next step after 30 October, when the FATF took the principality off its \"grey\" list.",
+   "Algeria, Côte d'Ivoire, the DR Congo and Namibia are leaving the list along with Monaco, while Iraq, Kuwait and Papua New Guinea are being added. For now, though, this is only the Commission's decision: the European Parliament and the Council of the EU must review the document, and it will take effect 20 days after publication in the Official Journal.",
+   "Until then, European banks and companies are still required to apply enhanced checks to clients and money from Monaco. For residents and property buyers, this means the extra questions on transfers will not disappear straight away."
+  ],
+  "b": [
+   "The FATF grey list was left on 30 October.",
+   "In the EU, the Commission decided on 7 December.",
+   "It takes effect 20 days after publication."
+  ],
+  "pl": "Government of Monaco"
+ },
+ "mc-135": {
+  "src": "Минимальная зарплата в Монако выросла второй раз за полгода — 12,51 € в час",
+  "t": "Monaco's minimum wage rises for the second time in six months, to €12.51 an hour",
+  "p": [
+   "Since 1 December, Monaco's minimum hourly rate has been €12.51 gross, and a full month €2,114.19. It is the second increase in six months: in January it was €12.02, in June €12.31. The reason is that France raised its SMIC a month earlier, and under a 1963 law Monaco follows suit, only calculating on a 39-hour week.",
+   "On top of that, employers must pay a 5% supplement, so the actual minimum is about €13.14 an hour and €2,220 a month. Overtime starts at €15.64. Over the year, the rise comes to 49 cents an hour, roughly €83 a month.",
+   "The unions say this is not enough: the Union des Syndicats de Monaco is demanding a separate Monegasque minimum of €2,680 gross, almost €570 more. No new increase from 1 January has been announced yet."
+  ],
+  "b": [
+   "Hourly: €12.51 (plus a 5% supplement).",
+   "Monthly: €2,114.19 gross.",
+   "The unions want €2,680."
+  ],
+  "pl": "Monaco"
+ },
+ "mc-134": {
+  "src": "Торговый центр Фонвьей обновили за 4 млн €, большая перестройка — не раньше 2028-го",
+  "t": "Fontvieille shopping centre refurbished for €4 million, with a major rebuild not before 2028",
+  "p": [
+   "The Fontvieille shopping centre, home to Monaco's Carrefour, has unveiled the results of a six-month renovation costing more than €4 million. The project was designed by the TAG studio: light-coloured walls, illuminated ceilings, stainless-steel columns, new lighting and signage. Most of the work was done at night so the shops would not have to close.",
+   "That is not the end: in 2027 the entrances and access for people with reduced mobility will be finished, continuing last year's replacement of the travelator and the outdoor escalator. A full rebuild of the centre is still under discussion: a direction will be chosen soon, but construction will not begin before 2028."
+  ],
+  "b": [],
+  "pl": "Fontvieille shopping centre"
+ },
+ "mc-133": {
+  "src": "Закону об оружии 55 лет: депутаты Монако хотят ввести «карту стрелка»",
+  "t": "Monaco's gun law turns 55: MPs want to introduce a \"shooter's card\"",
+  "p": [
+   "Monaco's Law No. 913 on arms and ammunition was passed on 18 June 1971 and has never been amended since. In France, similar rules have been rewritten nine times over the same period. National Council member Fabrice Notari tabled proposal No. 286 on 17 November, Monaco Hebdo reports.",
+   "The main idea is a Monegasque firearms holder's card, valid for five years and renewable. With it, hunters, sport shooters and historical re-enactors would no longer need a separate permit every time they leave Monaco with a weapon. The card would require a recent medical certificate and a hunting or shooting licence; if the government does not respond within three months, that counts as a refusal.",
+   "Hunting rifles would have to be declared within three months. And anyone holding an illegal weapon — inherited, for example — would be able to hand it over to the state for destruction without facing criminal charges. After the vote, the government will have six months to decide whether to turn the text into a bill."
+  ],
+  "b": [
+   "The 1971 law has never been amended.",
+   "The card lasts 5 years and is issued by the Minister of State.",
+   "Illegal weapons can be handed in without penalty."
+  ],
+  "pl": "National Council"
+ },
  "mc-128": {
   "t": "Christmas and New Year fall on Fridays: Monaco gets two long weekends in a row",
   "p": [
@@ -164,22 +234,6 @@
   "pl": "Nice-Ville station",
   "src": "С 13 декабря из Ниццы уйдут три TGV, включая последний поезд из Парижа"
  },
- "mc-74": {
-  "t": "Former Pasteur Hospital care assistant in Nice gets 12 years for raping two patients",
-  "p": [
-   "As France 3 reports, the verdict was delivered on Wednesday at around 1 pm at the Nice courthouse. The trial began on 30 November.",
-   "The defendant admitted the 2023 rape, which was captured in a nine-minute video that was described in court but not shown. He denies the 2021 incident, saying the patient misunderstood a gesture he made while adjusting her catheter.",
-   "One of the two victims has since died. The women's lawyer called the convicted man a serial rapist and believes there may be other victims."
-  ],
-  "b": [
-   "The crimes were committed in 2021 and 2023 in the intensive care unit of Pasteur Hospital.",
-   "The second incident was recorded by a nurse, which triggered the investigation.",
-   "The convicted man is banned for life from medical professions and will be under supervision for five years.",
-   "The prosecutor asked for 10 to 12 years; the court imposed the maximum."
-  ],
-  "pl": "Nice",
-  "src": "Бывший санитар больницы Пастера в Ницце получил 12 лет за два изнасилования пациенток"
- },
  "mc-50": {
   "t": "The world's most expensive flat is in Monaco",
   "p": [
@@ -209,81 +263,6 @@
   "w": "17 December",
   "pl": "Auditorium Rainier III",
   "src": "Григорий Соколов играет в Монако 17 декабря"
- },
- "mc-67": {
-  "t": "Four of Pogačar's bikes go under the hammer in Abu Dhabi. A year ago one sold for $190,500",
-  "p": [
-   "All four lots are offered with no reserve, each with an estimate of $15,000–20,000. But the estimate is unlikely to be the benchmark: last December Pogačar's black Colnago Y1Rs sold for $190,500, almost ten times the top estimate.",
-   "The headline lot is the Y1Rs \"Hautacam\" in world champion rainbow colours, on which the Slovenian won three stages of the 2025 Tour de France. There is also a secret V5Rs prototype in silver foil that he trained on for a month, and a V5Rs built for the World Championships in Rwanda that no one ever rode.",
-   "The fourth bike, a signed C68, was made to mark UAE Team Emirates XRG's 97 wins in 2025. At Pogačar's request, all proceeds from it will go to the memorial foundation of Finlay Tarling, the 19-year-old Welsh rider who died in August at the Volta a Portugal."
-  ],
-  "b": [
-   "Sotheby's auction in Abu Dhabi on 9 December",
-   "4 lots with no reserve, estimate $15,000–20,000 each",
-   "Last year's record: $190,500"
-  ],
-  "pl": "Monaco",
-  "src": "Четыре велосипеда Погачара уйдут с молотка в Абу-Даби. Год назад один такой продали за 190 500 $"
- },
- "mc-71": {
-  "t": "30,000 holiday flats and 22,000 jobs: what keeps Nice going",
-  "p": [
-   "Tourism provides about 22,000 jobs in the Nice Metropolis, 13% of all employees. In 2025 more than 12 million tourists came to the Côte d'Azur, but the load is uneven: summer accounts for 37% of all activity, winter for only 15%.",
-   "Furnished holiday lets are a separate issue: in 2025 there were almost 30,000 of them in the Metropolis. The city and the Metropolis have already introduced quotas in some neighbourhoods so that flats go back to people who live in the city all year round.",
-   "Another threat is heat: in early September the hoteliers' union UMIH warned that the heat was hurting hotel occupancy in Nice. The remedy proposed by the Côte d'Azur France Tourisme 2027 plan is to stretch the season: events, heritage, gastronomy and the mountains in winter. The discussion was held by the Observatory of the Ecological Transition at the Saint-Jean-d'Angély campus."
-  ],
-  "b": [
-   "Tourism accounts for 13% of jobs in the Metropolis.",
-   "There are almost 30,000 holiday flats, with quotas in some neighbourhoods.",
-   "Summer accounts for 37% of activity, winter for 15%."
-  ],
-  "pl": "Promenade des Anglais",
-  "src": "30 тысяч квартир для туристов и 22 тысячи рабочих мест: на чём держится Ницца"
- },
- "mc-72": {
-  "t": "Coupe de France: last season's finalists Nice host Toulouse in the round of 64",
-  "p": [
-   "Last season Nice reached the Coupe de France final, and this time the road again starts against a tough opponent: Toulouse await them in the round of 64. The two sides have not met yet this season; in the league, Nice travel to Toulouse only at the end of January.",
-   "The match will be played at home, at the Allianz Riviera. The federation (FFF) will announce the exact date this week: Friday 18, Saturday 19 or Sunday 20 December are being considered.",
-   "All matches in this round will be shown on beIN SPORTS. The game may also be picked up by free-to-air France Télévisions, which chooses its own broadcasts."
-  ],
-  "b": [
-   "The opponents are Ligue 1 side Toulouse.",
-   "Nice play at home on 18–20 December, with the date to be named this week.",
-   "The match will be broadcast on beIN SPORTS."
-  ],
-  "pl": "Allianz Riviera",
-  "src": "Кубок Франции: прошлогодний финалист «Ницца» в 1/32 примет «Тулузу»"
- },
- "mc-77": {
-  "t": "Nice's new police complex on the former Saint-Roch hospital site cost €309 million and will open in June 2027",
-  "p": [
-   "On the former grounds of the Saint-Roch hospital, a huge building that will bring together Nice's national and municipal police is almost finished. It covers 60,000 square metres, with 900 offices and up to 2,000 staff: about 1,200 from the national police and 800 from the city police.",
-   "Inside there will be a 3,900 m² city CCTV and command centre, two shooting ranges, 48 holding cells, two drone pads, a 200-seat amphitheatre and a 600-space staff car park. The whole project costs €309.4 million including VAT, of which the state pays 73% and the city the rest.",
-   "The construction work itself cost €256 million instead of the planned €232 million. It became more expensive because of weak ground and asbestos, changes requested by the clients and inflation. After 14 December, two months will go on acceptance checks, and in spring 2027 the networks and furniture will be installed."
-  ],
-  "b": [
-   "The complex will open to the public in mid-June 2027.",
-   "Complaints will be taken there from September 2027, when the Foch police station will close.",
-   "The CCTV centre will move between December 2027 and February 2028."
-  ],
-  "pl": "Former Saint-Roch hospital",
-  "src": "Новый полицейский комплекс Ниццы на месте больницы Сен-Рок обошёлся в 309 млн € и откроется в июне 2027-го"
- },
- "mc-76": {
-  "t": "Luxury real estate agency Zingraf fined €510,000 for weak anti-money laundering safeguards",
-  "p": [
-   "Michaël Zingraf Real Estate is one of the best-known luxury property agencies on the Riviera; since 2012 it has represented Christie's International Real Estate across the whole of southern France. The commission's decision is dated 1 October and was reported on 1 December.",
-   "The agency itself will pay €350,000, while its president Heinz Michael Zingraf will pay €100,000 and has received a one-year ban, not suspended, on selling and letting property. The CEO and the France director got off with fines of €50,000 and €10,000 and suspended bans.",
-   "The inspection found poor risk assessment, weak checks on clients and on the real owners behind deals, and insufficiently trained staff. All five breaches for which the agency had already been penalised in 2015 were repeated. According to news.mc, Monaco refused Zingraf permission to open a branch in the Principality several years ago."
-  ],
-  "b": [
-   "The fines total €510,000.",
-   "The agency itself received a 12-month suspended ban.",
-   "In Monaco, estate agents in this area are supervised by AMSF."
-  ],
-  "pl": "Cannes",
-  "src": "Агентство элитной недвижимости Zingraf оштрафовали на 510 000 € за слабую защиту от отмывания денег"
  },
  "mc-78": {
   "t": "EuroLeague could return to Monaco: Israel's Hapoel wants to play home games at the Salle Gaston Médecin",
