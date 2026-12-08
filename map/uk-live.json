@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:23:29.144Z",
+ "updated": "2026-12-08T22:20:49.664Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 1,
+  "total": 3,
   "items": [
    {
     "id": "central",
@@ -21,6 +21,30 @@
     "cause": "погода",
     "text": "Сильные задержки, погода",
     "reason": "Central Line: Severe delays due to train cancellations. Tickets will be accepted on London Buses, Liberty line, Elizabeth line, Chiltern Railways, Great Western Railway and Greater Anglia services via any reasonable route."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 7,
+    "status": "Сокращённое движение",
+    "cause": "",
+    "text": "Сокращённое движение",
+    "reason": "MILDMAY LINE: Tuesday 8 December, the 2147 Clapham Junction to Stratford train will not run, the 2148 train from Richmond to Stratford, the 2203 and 2234 trains from Clapham Junction to Stratford, and the 2249 train from Richmond to Stratford will terminate at Willesden Junction."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -73,6 +97,17 @@
     ]
    },
    {
+    "badge": "!",
+    "title": "College Road (Harrow)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.336607,
+     51.580077
+    ]
+   },
+   {
     "badge": "A118",
     "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
@@ -81,17 +116,6 @@
     "ll": [
      0.058788,
      51.554479
-    ]
-   },
-   {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
     ]
    }
   ]
