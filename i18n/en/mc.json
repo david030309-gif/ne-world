@@ -195,21 +195,6 @@
   "pl": "Le Renzo building, Mareterra",
   "src": "Самая дорогая квартира в мире находится в Монако"
  },
- "mc-52": {
-  "t": "Philippe Starck's villa on Cap-Ferrat sold for €44.5 million",
-  "p": [
-   "On the Saint-Jean-Cap-Ferrat peninsula, between Nice and Monaco, Villa Alpha has been sold: a 900 m² modernist house with a pool pavilion and its own access to the sea at the Les Flots Bleus cove.",
-   "The house was completely redesigned by Philippe Starck: glass and concrete in Californian style, one of the first such buildings on the cape. The sale price was €44.5 million. The names of the seller and buyer have not been disclosed; the deal was handled by the agency Douglas Elliman France-Monaco.",
-   "Cap-Ferrat remains one of Europe's most expensive addresses. The record here is held by Villa Les Cèdres, the former residence of Belgian King Leopold II, which was sold for about €200 million."
-  ],
-  "b": [
-   "€44.5 million",
-   "900 m², direct sea access",
-   "Redesign by Philippe Starck"
-  ],
-  "pl": "Saint-Jean-Cap-Ferrat",
-  "src": "Виллу Филиппа Старка на Кап-Ферра продали за 44,5 млн €"
- },
  "mc-42": {
   "t": "Grigory Sokolov plays Monaco on 17 December",
   "p": [
@@ -224,38 +209,6 @@
   "w": "17 December",
   "pl": "Auditorium Rainier III",
   "src": "Григорий Соколов играет в Монако 17 декабря"
- },
- "mc-56": {
-  "t": "Former Nice mayor Christian Estrosi and his wife to stand trial",
-  "p": [
-   "A three-year investigation has ended with the case being sent to the criminal court: Christian Estrosi, Nice's long-serving mayor, and his wife, TV presenter Laura Tenoudji, will stand trial on charges of illegal conflict of interest (prise illégale d'intérêts).",
-   "The case concerns how the Nice Climate Summit, run by the newspaper La Tribune, was organised, as well as several France Télévisions programmes. Left-wing city councillors filed a complaint with the prosecutor in September 2023; Estrosi himself calls the case political. By law, the offence carries up to five years in prison and a fine of up to €500,000.",
-   "No trial date has been set yet. Until the court rules, Estrosi and Tenoudji are presumed innocent."
-  ],
-  "b": [
-   "The charge is illegal conflict of interest.",
-   "The case concerns the Nice Climate Summit and France TV broadcasts.",
-   "The trial date is not yet known."
-  ],
-  "pl": "Palace of Justice, Nice",
-  "src": "Бывшего мэра Ниццы Кристиана Эстрози и его жену будут судить"
- },
- "mc-64": {
-  "t": "From Nice to the slopes by bus for €14: services to Auron and Isola 2000 from 5 December",
-  "p": [
-   "According to Nice Mag, Lignes d'Azur buses from Nice Vauban will run again for the 2026-2027 season from 5 December. The timetable is provisional, and the opening of the resorts depends on snow.",
-   "The fare includes hand luggage and one set of skis or a snowboard with equipment. An extra bag costs €7 on a separate ticket. Ski passes are not included.",
-   "Return tickets must be booked on the Lignes d'Azur website by noon the day before travel. A personalised e-ticket is sent by email and shown to the driver. It is best to arrive at the stop 10 minutes before departure so that luggage can be loaded.",
-   "Free shuttles will run within Auron and Isola 2000, including to the ski lifts."
-  ],
-  "b": [
-   "A single ticket costs €10, a return €14.",
-   "Auron daily until 11 April, Isola 2000 until 18 April.",
-   "La Colmiane at weekends and on public holidays until 21 March.",
-   "Online booking is mandatory and closes at noon the day before."
-  ],
-  "pl": "Nice",
-  "src": "Из Ниццы на лыжах на автобусе за 14 €. Рейсы на Орон и Изола 2000 с 5 декабря"
  },
  "mc-67": {
   "t": "Four of Pogačar's bikes go under the hammer in Abu Dhabi. A year ago one sold for $190,500",
@@ -516,22 +469,6 @@
   "w": "20 December",
   "pl": "Stade Charles-Ehrmann",
   "src": "Кубок Франции: «Монако» сыграет с клубом из Вильфранша и Больё, который на четыре лиги ниже"
- },
- "mc-87": {
-  "t": "A \"Paul Newman\" Daytona and a cardinal's crosses: Wannenes brings watches, jewellery and bags to auction in Monaco",
-  "p": [
-   "The Italian auction house Wannenes is holding three winter sales at the Hôtel Métropole Monte-Carlo on 7 and 8 December. Jewellery goes under the hammer on Monday; on Tuesday it is luxury bags and accessories, followed by collectors' watches.",
-   "Highlights include a signed and numbered Belle Époque brooch by Georges Fouquet, a four-coil gold snake bracelet with diamonds by Attilio Codognato, and the episcopal crosses and rings of an Italian cardinal.",
-   "For watch lovers there is a steel Rolex Cosmograph Daytona in the \"Paul Newman\" version, a gold Daytona 16528 and a Jaeger-LeCoultre Tubogas. The bag section includes several Hermès Kelly bags, a crocodile Gucci and a python evening bag by Chanel. Monaco Life does not give estimates for the lots."
-  ],
-  "b": [
-   "7 December is jewellery, 8 December bags and watches.",
-   "The venue is the Hôtel Métropole Monte-Carlo.",
-   "Lots include a \"Paul Newman\" Rolex Daytona and Hermès Kelly bags."
-  ],
-  "w": "7–8 December",
-  "pl": "Hôtel Métropole",
-  "src": "«Пол Ньюман» Daytona и кресты кардинала: Wannenes выставляет в Монако часы, украшения и сумки"
  },
  "mc-92": {
   "t": "Nice's Nicexpo association closes down, ending the Foire de Nice",
@@ -909,5 +846,62 @@
    "The defence is seeking a lighter sentence to avoid a \"whole-life\" term"
   ],
   "src": "Теракт в базилике Ниццы 2020 года, апелляционный процесс стартовал в Париже"
+ },
+ "mc-129": {
+  "src": "Чотти сокращает 206 должностей в мэрии и метрополии Ниццы, профсоюзы против",
+  "t": "Ciotti cuts 206 posts at Nice city hall and the Métropole, unions object",
+  "p": [
+   "Eric Ciotti, mayor of Nice and president of the Métropole, defended the plan on 5 December: in 2027 the city and Métropole administration will have 206 fewer posts. No layoffs are promised: the jobs will be freed up naturally — retirees will not be replaced and some fixed-term contracts will not be renewed. Staff moved to equivalent jobs will keep their allowances.",
+   "The joint administration of Nice and the Métropole currently has more than 140 departments, and Ciotti wants to cut their number by two thirds. He cites an EY audit: according to him, Nice has 11% more staff than comparable cities. At the same time, hiring continues where city hall sees a need — the municipal police, for example, will take on 200 people.",
+   "The unions are not convinced. According to the CGT, not a single union backed the reorganisation at the meeting on 30 November, and the CFTC warns of a hiring freeze and the demotion of 171 department heads. Black cloth has been hung on the doors of some offices. Back in November the opposition criticised the 2027 budget: €40 million in new borrowing and a €60 million savings plan that has still not been spelled out."
+  ],
+  "b": [
+   "206 posts will go in 2027, with no layoffs",
+   "Departments: more than 140 now, a third as many later",
+   "The police will hire 200 people"
+  ],
+  "pl": "Nice City Hall"
+ },
+ "mc-130": {
+  "src": "Монако вышло из «серого» списка, а проверки не ослабли: как теперь покупают квартиры",
+  "t": "Monaco is off the grey list, but checks have not eased: how flats are bought now",
+  "p": [
+   "Monaco was put on the FATF grey list on 28 June 2024 and has since come off it. But, as estate agencies told Monaco Hebdo, life has not got any easier: customer due diligence (KYC) has become a routine part of every deal. Miells checks every buyer and anyone renting a home for more than about €10,000 a month. A bank transfer for a deal, which used to take a few days, at one point took two to three weeks.",
+   "Particular attention goes to clients from high-risk countries (including Russia, Iran and North Korea) and to sectors where big money circulates: property, yachts, jewellery and watches. Penalties, however, are rare: according to Florian Valery of Barnes, there have been only a few fines and one administrative sanction — an agency's operations were temporarily suspended.",
+   "So that the same papers do not have to be gathered for every bank, notary and estate agent, the MonaFile platform was launched on 20 October 2026. It was created by a group of market players together with the Chamber of Real Estate: the client uploads documents once and chooses who to share them with."
+  ],
+  "b": [
+   "KYC checks for every buyer",
+   "Rentals from ~€10,000 a month are checked too",
+   "MonaFile: documents are uploaded once"
+  ],
+  "pl": "Monte Carlo"
+ },
+ "mc-131": {
+  "src": "Князь Альбер стал почётным гражданином итальянского Лимоне-Пьемонте",
+  "t": "Prince Albert made an honorary citizen of Italy's Limone Piemonte",
+  "p": [
+   "On Friday, 5 December, Prince Albert II was made an honorary citizen of Limone Piemonte, a ski resort in the Italian Alps reached from the Roya valley through the Tende tunnel. The ceremony took place at the Alla Confraternita theatre, and the title was presented by mayor Massimo Riberi. According to the palace, the town honoured the prince's contribution to protecting nature and sustainable development.",
+   "The same day the prince inspected the tunnel itself. Its 3.2 km bore was dug back in 1882; after Storm Alex in October 2020 the road was closed, and the new tube opened to cars only in June 2025. Work is still under way, so traffic is allowed only at certain hours. \"The mountains and the sea share a common destiny,\" Albert said."
+  ],
+  "b": [
+   "The title was presented on 5 December",
+   "Tende tunnel: 3.2 km, opened in 1882"
+  ],
+  "pl": "Limone Piemonte"
+ },
+ "mc-132": {
+  "src": "Женская баскетбольная команда Монако проиграла впервые за сезон — на глазах у князя",
+  "t": "Monaco's women's basketball team loses for the first time this season — in front of the Prince",
+  "p": [
+   "The women's club Monaco Basket Association, leaders of France's second division (LF2), lost for the first time this season on Saturday, 5 December — at home in the Gaston-Médecin hall to Voiron, 82–90. Monaco came back from 12 points down and even led in the fourth quarter, but the visitors scored the last seven points. Monaco lost first place.",
+   "More than 800 spectators came to watch, among them Minister of State Christophe Mirmand; Prince Albert II watched the first half. Turnovers decided the game: the visitors scored 28 points off Monaco's mistakes. Voiron's best player was Nabala Fofana, with 30 points and 10 rebounds. Next games: 9 December away at Montbrison and 12 December at home against Roche Vendée."
+  ],
+  "b": [
+   "82–90 — the first defeat after 9 wins",
+   "Voiron scored 28 points off Monaco's turnovers",
+   "12 December — home game against Roche Vendée"
+  ],
+  "pl": "Gaston-Médecin hall"
  }
 }

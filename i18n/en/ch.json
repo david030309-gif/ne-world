@@ -458,21 +458,6 @@
   ],
   "src": "Дочь Ким Чен Ына прокатилась на лыжах со швейцарским крестом, Stöckli открещивается"
  },
- "ch-1072": {
-  "t": "A degree but no job: why it is so hard for young people in Switzerland to find work",
-  "p": [
-   "Unemployment among young people aged 15 to 24 is <b>at a record high</b>, with 75,548 people in the third quarter. With a vocational qualification, a bachelor's or even a master's degree, many hear the same rejection: no experience.",
-   "Patrick Chuard-Keller, chief economist at the Employers' Association, blames the economy. Because of tariffs and uncertainty, firms are more cautious about hiring, there are fewer vacancies, and more experienced specialists are looking for work than three years ago. Employers find them easier to assess.",
-   "There are also more university graduates: the number of master's graduates in computer science has almost tripled since 2015. Even so, a year after their master's almost 95% of those looking for work have a job.",
-   "In his view, experience can also come from internships, part-time work as a waiter or shop assistant, and volunteering. Those willing to change sector, region or starting position have better chances. It was the same after the dotcom crash and the financial crisis, and the market recovered along with the economy."
-  ],
-  "b": [
-   "Unemployment among young people aged 15 to 24 is at a record high, in the third…",
-   "With a vocational qualification, a bachelor's or even a master's degree, many hear the same rejection…",
-   "Patrick Chuard-Keller, chief economist at the Employers' Association, blames the economy"
-  ],
-  "src": "Диплом есть, работы нет. Почему молодым в Швейцарии так трудно устроиться"
- },
  "ch-1121": {
   "t": "Britain warns of terror risk at Christmas markets, including in Switzerland",
   "p": [
@@ -570,6 +555,21 @@
   "b": [
    "The Zurich cantonal police are investigating the incident.",
    "According to available information, four minors have been detained."
+  ]
+ },
+ "ch-1131": {
+  "src": "Хакеры требуют от Nestlé 80 миллионов долларов",
+  "t": "Hackers demand $80 million from Nestlé",
+  "p": [
+   "A hacker group claims to have stolen about 360,000 files from the Swiss company. It is believed to be the Emperador group.",
+   "According to the hackers themselves, they include staff personnel files, customer data, 138,000 portrait photos and details of the internal payment system. If the ransom is not paid, they threaten to publish the data on 26 December.",
+   "Nestlé neither confirms nor denies the reports. The company said it is investigating a possible cybersecurity incident.",
+   "Last week hackers used similar threats to put pressure on Roche."
+  ],
+  "b": [
+   "A hacker group claims to have stolen about 360,000 files from the Swiss company.",
+   "It is believed to be the Emperador group.",
+   "If the ransom is not paid, they threaten to publish the data on 26 December."
   ]
  }
 }
