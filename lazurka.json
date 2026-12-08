@@ -17,7 +17,7 @@
     "Отделов: было больше 140, станет втрое меньше",
     "В полицию наберут 200 человек"
    ],
-   "img": null,
+   "img": "img/mc/mc-129.jpg",
    "src": {
     "name": "Riviera Radio",
     "url": "https://www.rivieraradio.mc/article/eric-ciotti-defends-plans-to-cut-206-administrative-posts-in-nice-in-2027-5Hjdp6T_2/"
@@ -32,7 +32,13 @@
     7.2776
    ],
    "place": "Мэрия Ниццы",
-   "pic": "Hôtel de ville de Nice"
+   "pic": "Hôtel de ville de Nice",
+   "credit": {
+    "by": "Disdéri, André-Adolphe-Eugène (Paris, 28–03–1819 - Nice, 04–",
+    "lic": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel-de-Ville,_Paris_Mus%C3%A9es_20230607181426.jpg",
+    "file": "File:Hôtel-de-Ville, Paris Musées 20230607181426.jpg"
+   }
   },
   {
    "id": "mc-130",
@@ -51,7 +57,7 @@
     "Аренда от ~10 000 € в месяц — тоже с проверкой",
     "MonaFile: документы загружаются один раз"
    ],
-   "img": null,
+   "img": "img/mc/mc-130.jpg",
    "src": {
     "name": "Monaco Hebdo",
     "url": "https://monaco-hebdo.com/economie/conformite-un-fardeau-devenu-routine/"
@@ -66,7 +72,13 @@
     7.4283
    ],
    "place": "Монте-Карло",
-   "pic": "Monte-Carlo Monaco buildings"
+   "pic": "Monte-Carlo Monaco buildings",
+   "credit": {
+    "by": "José Luiz",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%C3%93pera_de_Monte_Carlo_-_Casino_de_Monte_Carlo_-_Monaco_2014.jpg",
+    "file": "File:Ópera de Monte Carlo - Casino de Monte Carlo - Monaco 2014.jpg"
+   }
   },
   {
    "id": "mc-131",
@@ -83,7 +95,7 @@
     "Звание вручено 5 декабря",
     "Тоннель Тенде: 3,2 км, открыт в 1882 году"
    ],
-   "img": null,
+   "img": "img/mc/mc-131.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/prince-albert-ii-made-honorary-citizen-of-limone-piemonte/"
@@ -98,7 +110,13 @@
     7.5764
    ],
    "place": "Лимоне-Пьемонте",
-   "pic": "Limone Piemonte"
+   "pic": "Limone Piemonte",
+   "credit": {
+    "by": "Andrea Levico",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Limone_Piemonte_panorama.jpg",
+    "file": "File:Limone Piemonte panorama.jpg"
+   }
   },
   {
    "id": "mc-132",
@@ -116,7 +134,7 @@
     "28 очков Voiron набрал после потерь Монако",
     "12 декабря — домашний матч с Roche Vendée"
    ],
-   "img": null,
+   "img": "img/mc/mc-132.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/monaco-lose-top-spot-after-first-defeat-of-the-season/"
@@ -131,7 +149,13 @@
     7.4155
    ],
    "place": "Зал Гастон-Медсен",
-   "pic": "Stade Louis II Monaco"
+   "pic": "Stade Louis II Monaco",
+   "credit": {
+    "by": "Kranjo at Italian Wikipedia",
+    "lic": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Stade_Louis_II_(esterno).JPG",
+    "file": "File:Stade Louis II (esterno).JPG"
+   }
   },
   {
    "id": "mc-128",
