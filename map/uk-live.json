@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:05:50.122Z",
+ "updated": "2026-12-08T09:08:37.856Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -11,18 +11,6 @@
   "total": 6,
   "items": [
    {
-    "id": "lioness",
-    "name": "Lioness",
-    "bg": "#FAA61A",
-    "fg": "#111",
-    "mode": "overground",
-    "severity": 2,
-    "status": "Не ходит",
-    "cause": "неисправность поезда",
-    "text": "Не ходит, неисправность поезда",
-    "reason": "Lioness Line: No service while we fix a faulty train at Wembley Central. London Underground are accepting tickets via any reasonable route."
-   },
-   {
     "id": "bakerloo",
     "name": "Bakerloo",
     "bg": "#B36305",
@@ -33,6 +21,18 @@
     "cause": "неисправность поезда",
     "text": "Не ходит на части линии, неисправность поезда",
     "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line while we fix a faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route."
+   },
+   {
+    "id": "lioness",
+    "name": "Lioness",
+    "bg": "#FAA61A",
+    "fg": "#111",
+    "mode": "overground",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "неисправность поезда",
+    "text": "Не ходит на части линии, неисправность поезда",
+    "reason": "Lioness Line: No service between Willesden Junction and Watford Junction and SEVERE DELAYS on the rest of the line while we fix a faulty train at Wembley Central. London Underground are accepting tickets via any reasonable route."
    },
    {
     "id": "jubilee",
@@ -68,7 +68,7 @@
     "status": "Сильные задержки",
     "cause": "сбой сигнализации",
     "text": "Сильные задержки, сбой сигнализации",
-    "reason": "Mildmay Line: Severe delays while we fix a signal failure at Canonbury. London Underground are accepting tickets via any reasonable route."
+    "reason": "Mildmay Line: Severe delays due to an earlier signal failure at Canonbury. London Underground are accepting tickets via any reasonable route."
    },
    {
     "id": "central",
@@ -88,6 +88,17 @@
   "ok": true,
   "total": 9,
   "items": [
+   {
+    "badge": "A240",
+    "title": "Kingston Road (Kingston upon Thames,UNK)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.277156,
+     51.375679
+    ]
+   },
    {
     "badge": "A219",
     "title": "Putney High Street (Wandsworth)",
@@ -141,17 +152,6 @@
     "ll": [
      0.058788,
      51.554479
-    ]
-   },
-   {
-    "badge": "A3031",
-    "title": "Albert Bridge Road (Kensington & Chelsea,Wandsworth)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.167217,
-     51.48322
     ]
    }
   ]
