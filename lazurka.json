@@ -25,13 +25,19 @@
    "digest": false,
    "london": false,
    "urgent": false,
-   "img": null,
+   "img": "img/mc/mc-137.jpg",
    "pic": "Monte-Carlo buildings",
    "geo": [
     43.7406,
     7.427
    ],
-   "place": "Монте-Карло"
+   "place": "Монте-Карло",
+   "credit": {
+    "by": "Alexkom000",
+    "lic": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2024-09-22_Monte_Carlo_3.jpg",
+    "file": "File:2024-09-22 Monte Carlo 3.jpg"
+   }
   },
   {
    "id": "mc-136",
@@ -58,13 +64,19 @@
    "digest": false,
    "london": false,
    "urgent": false,
-   "img": null,
+   "img": "img/mc/mc-136.jpg",
    "pic": "Ministère d'État Monaco",
    "geo": [
     43.731,
     7.4207
    ],
-   "place": "Правительство Монако"
+   "place": "Правительство Монако",
+   "credit": {
+    "by": "Uhooep",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Minist%C3%A8re_d%27%C3%89tat,_Monaco.jpg",
+    "file": "File:Ministère d'État, Monaco.jpg"
+   }
   },
   {
    "id": "mc-135",
@@ -91,13 +103,19 @@
    "digest": false,
    "london": false,
    "urgent": false,
-   "img": null,
+   "img": "img/mc/mc-135.jpg",
    "pic": "Monaco Monte-Carlo",
    "geo": [
     43.7384,
     7.4246
    ],
-   "place": "Монако"
+   "place": "Монако",
+   "credit": {
+    "by": "Martinp1",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monaco_Monte_Carlo_1.jpg",
+    "file": "File:Monaco Monte Carlo 1.jpg"
+   }
   },
   {
    "id": "mc-134",
@@ -152,13 +170,19 @@
    "digest": false,
    "london": false,
    "urgent": false,
-   "img": null,
+   "img": "img/mc/mc-133.jpg",
    "pic": "Conseil National Monaco",
    "geo": [
     43.7313,
     7.4227
    ],
-   "place": "Национальный совет"
+   "place": "Национальный совет",
+   "credit": {
+    "by": "Steven Lek",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:National_Council_of_the_Slovak_Republic_Bratislava_2019.jpg",
+    "file": "File:National Council of the Slovak Republic Bratislava 2019.jpg"
+   }
   },
   {
    "id": "mc-129",
