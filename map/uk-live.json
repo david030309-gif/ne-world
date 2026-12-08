@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:24:06.140Z",
+ "updated": "2026-12-08T13:44:53.861Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -10,30 +10,6 @@
   "ok": true,
   "total": 4,
   "items": [
-   {
-    "id": "lioness",
-    "name": "Lioness",
-    "bg": "#FAA61A",
-    "fg": "#111",
-    "mode": "overground",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "неисправность поезда",
-    "text": "Не ходит на части линии, неисправность поезда",
-    "reason": "Lioness Line: No service between Willesden Junction and Watford Junction and SEVERE DELAYS on the rest of the line due to an earlier faulty train at Wembley Central. London Underground are accepting tickets via any reasonable route."
-   },
-   {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "проблема с путями",
-    "text": "Не ходит на части линии, проблема с путями",
-    "reason": "Piccadilly Line: No service between Hatton Cross and Heathrow Terminals and MINOR DELAYS between Hatton Cross and Acton Town while we fix a points failure at Hatton Cross. Tickets are being accepted on London Buses and Elizabeth Line services. GOOD SERVICE on the rest of the line."
-   },
    {
     "id": "bakerloo",
     "name": "Bakerloo",
@@ -47,6 +23,18 @@
     "reason": "Bakerloo Line: Severe delays due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route."
    },
    {
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Central Line: Minor delays due to train cancellations."
+   },
+   {
     "id": "jubilee",
     "name": "Jubilee",
     "bg": "#A0A5A9",
@@ -57,12 +45,24 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Jubilee Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "lioness",
+    "name": "Lioness",
+    "bg": "#FAA61A",
+    "fg": "#111",
+    "mode": "overground",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Lioness Line: Minor delays due to an earlier faulty train at Wembley Central."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 9,
   "items": [
    {
     "badge": "A240",
@@ -73,6 +73,17 @@
     "ll": [
      -0.277156,
      51.375679
+    ]
+   },
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.15332,
+     51.504823
     ]
    },
    {
@@ -109,25 +120,14 @@
     ]
    },
    {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.15332,
-     51.504823
-    ]
-   },
-   {
-    "badge": "!",
-    "title": "Station Road (Hillingdon)",
-    "text": "Авария",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.426223,
-     51.498337
+     0.058788,
+     51.554479
     ]
    }
   ]
