@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:18:38.942Z",
+ "updated": "2026-12-08T11:22:23.302Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -35,28 +35,28 @@
     "reason": "Lioness Line: No service between Willesden Junction and Watford Junction and SEVERE DELAYS on the rest of the line while we fix a faulty train at Wembley Central. London Underground are accepting tickets via any reasonable route."
    },
    {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Piccadilly Line: No service between Heathrow Terminals 2 & 3 and Heathrow Terminal 5 while we fix a points failure at Hatton Cross. Tickets are being accepted on London Buses and Elizabeth Line services. GOOD SERVICE on the rest of the line."
+   },
+   {
     "id": "jubilee",
     "name": "Jubilee",
     "bg": "#A0A5A9",
     "fg": "#111",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Jubilee Line: Severe delays due to an earlier points failure at Neasden. Tickets are being accepted on London Buses and Thameslink, Mildmay line, Elizabeth line, C2C and DLR."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge/Watford due to an earlier points failure at Neasden. GOOD SERVICE on the rest of the line."
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Jubilee Line: Minor delays due to train cancellations."
    },
    {
     "id": "mildmay",
