@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:13:35.523Z",
+ "updated": "2026-12-09T09:13:41.694Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -23,44 +23,88 @@
     "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
    },
    {
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
     "id": "windrush",
     "name": "Windrush",
     "bg": "#DC241F",
     "fg": "#fff",
     "mode": "overground",
-    "severity": 6,
-    "status": "Сильные задержки",
+    "severity": 9,
+    "status": "Небольшие задержки",
     "cause": "происшествие с пассажиром",
-    "text": "Сильные задержки, происшествие с пассажиром",
-    "reason": "Windrush Line: Severe delays between Sydenham and West Croydon due to an earlier customer incident. GOOD SERVICE on the rest of the line"
-   },
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 7,
-    "status": "Сокращённое движение",
-    "cause": "",
-    "text": "Сокращённое движение",
-    "reason": "MILDMAY LINE: Tuesday 8 and Wednesday 9 December, the 0558 first train from Richmond to Stratford will not run. Customers from Richmond should use the next train at 0608. The 0705 train from Stratford to Richmond will start from Dalston Kingsland at 0718"
+    "text": "Небольшие задержки, происшествие с пассажиром",
+    "reason": "Windrush Line: Minor delays due to an earlier customer incident."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 7,
+  "total": 10,
   "items": [
    {
     "badge": "A406",
     "title": "North Circular Road (Barnet)",
     "text": "Авария, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
+    "severity": "Severe",
+    "rank": 8,
     "ll": [
      -0.177305,
      51.598962
+    ]
+   },
+   {
+    "badge": "A10",
+    "title": "Great Cambridge Road (Enfield)",
+    "text": "Авария, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     -0.0592,
+     51.660057
+    ]
+   },
+   {
+    "badge": "A205",
+    "title": "Upper Richmond Road (Wandsworth)",
+    "text": "Авария",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.217111,
+     51.460773
+    ]
+   },
+   {
+    "badge": "A240",
+    "title": "Kingston Road (Kingston upon Thames,UNK)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.277156,
+     51.375679
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    },
    {
@@ -72,50 +116,6 @@
     "ll": [
      -0.098252,
      51.593518
-    ]
-   },
-   {
-    "badge": "A2",
-    "title": "New Cross Road (Lewisham)",
-    "text": "Asset issues",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.033,
-     51.475891
-    ]
-   },
-   {
-    "badge": "A240",
-    "title": "Kingston Road (Kingston upon Thames,UNK)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.277156,
-     51.375679
-    ]
-   },
-   {
-    "badge": "!",
-    "title": "College Road (Harrow)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.336607,
-     51.580077
-    ]
-   },
-   {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
     ]
    }
   ]
