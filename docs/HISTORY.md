@@ -269,3 +269,4 @@
 - David: a «Все страны» button bottom left that appears when the reader stops scrolling (hidden while scrolling), with an animation of our globe mark rolling into the button. First floating button, deliberate exception to «no floating buttons».
 - David: loading a country shows our turning globe with «Загружаем…» instead of plain text.
 - «British news did not update»: the bot was fine (uk-236, uk-237 were on the site), but both posts have no photo in Telegram and the home lead only took photo stories, so a day-old Banksy story stayed on top. Now a photo lead older than 24 h gives way to the newest story of the last 12 h, and «Также важно» starts with the last 12 h.
+- David: a phone mock-up page to check the app from a computer: `phone.html` (frame + the real app inside).

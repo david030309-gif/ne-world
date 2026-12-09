@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ne Globus — просмотр на телефоне</title>
+<link rel="icon" href="icons/icon-32.png">
+<style>
+@font-face{font-family:Onest;src:local('Onest')}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:radial-gradient(1200px 800px at 50% 30%,#1d2233,#0a0b10 70%);color:#e9e8e4;font:14px/1.4 Onest,system-ui,-apple-system,'Segoe UI',sans-serif;
+ display:flex;align-items:center;justify-content:center;gap:40px;overflow:hidden}
+body.lt{background:radial-gradient(1200px 800px at 50% 30%,#f4f2ec,#cfcdc6 75%);color:#1b1b1d}
+#stage{position:relative;flex:none}
+#dev{position:absolute;left:0;top:0;transform-origin:0 0}
+.frame{position:relative;border-radius:var(--r);background:#111;padding:var(--b);
+ box-shadow:0 0 0 2px #3a3b40,0 0 0 4px #1a1b1e,0 40px 90px rgba(0,0,0,.55),inset 0 0 0 1px #000}
+body.lt .frame{box-shadow:0 0 0 2px #b9b8b3,0 0 0 4px #8d8c88,0 40px 90px rgba(0,0,0,.25)}
+.btn{position:absolute;width:4px;background:#2b2c30;border-radius:2px}
+.screen{position:relative;width:var(--w);height:var(--h);border-radius:calc(var(--r) - var(--b));overflow:hidden;background:#000}
+.sb{position:absolute;left:0;right:0;top:0;height:var(--sb);display:flex;align-items:center;justify-content:space-between;padding:0 30px 0 38px;
+ font:600 16px/1 -apple-system,'SF Pro Text',Onest,system-ui,sans-serif;color:#fff;z-index:3;pointer-events:none;background:#0B0B0C}
+.sb.lt{color:#000;background:#f7f6f2}
+.sb .ic{display:flex;gap:6px;align-items:center}
+.island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:122px;height:35px;border-radius:20px;background:#000;z-index:4}
+.island.notch{top:0;width:160px;height:30px;border-radius:0 0 20px 20px}
+iframe{position:absolute;left:0;top:var(--sb);width:100%;height:calc(100% - var(--sb));border:0;background:#0B0B0C}
+.home{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:rgba(255,255,255,.85);z-index:4;pointer-events:none;mix-blend-mode:difference}
+.panel{width:250px;display:flex;flex-direction:column;gap:18px}
+.panel h1{margin:0;font-size:20px;font-weight:700}
+.panel p{margin:0;opacity:.65;font-size:13px}
+.grp{display:flex;flex-direction:column;gap:6px}
+.grp b{font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.55;font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:6px}
+button,select{font:inherit;color:inherit;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:4px;padding:7px 10px;cursor:pointer}
+body.lt button,body.lt select{background:rgba(0,0,0,.05);border-color:rgba(0,0,0,.15)}
+button:hover{border-color:currentColor}
+button.on{background:#e9e8e4;color:#111}
+body.lt button.on{background:#1b1b1d;color:#fff}
+select option{color:#111}
+.url{font:12px/1.3 ui-monospace,Menlo,monospace;opacity:.6;word-break:break-all}
+@media (max-width:760px){.panel{display:none}}
+</style>
+</head>
+<body>
+<div id="stage"><div id="dev">
+  <div class="frame" id="frame">
+    <span class="btn" style="left:-4px;top:150px;height:32px"></span>
+    <span class="btn" style="left:-4px;top:210px;height:62px"></span>
+    <span class="btn" style="left:-4px;top:285px;height:62px"></span>
+    <span class="btn" style="right:-4px;top:230px;height:96px"></span>
+    <div class="screen" id="screen">
+      <div class="sb" id="sb"><span id="clock">9:41</span><span class="ic">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="currentColor"><path d="M8 2.2c2.3 0 4.4.9 6 2.4l1.2-1.2A10.2 10.2 0 0 0 8 .5C5.2.5 2.6 1.6.8 3.4L2 4.6a8.5 8.5 0 0 1 6-2.4Zm0 3.4c1.4 0 2.6.5 3.6 1.4l1.2-1.2A6.8 6.8 0 0 0 8 3.9c-1.8 0-3.5.7-4.8 1.9L4.4 7A5.1 5.1 0 0 1 8 5.6Zm0 3.4c.5 0 1 .2 1.3.5L8 10.8 6.7 9.5c.3-.3.8-.5 1.3-.5Z"/></svg>
+        <svg width="27" height="13" viewBox="0 0 27 13" fill="none"><rect x=".5" y=".5" width="23" height="12" rx="3.5" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="17" height="9" rx="2" fill="currentColor"/><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" fill="currentColor" opacity=".4"/></svg>
+      </span></div>
+      <div class="island" id="island"></div>
+      <iframe id="app" title="Ne Globus на телефоне" allow="geolocation; clipboard-write; web-share; fullscreen"></iframe>
+      <div class="home"></div>
+    </div>
+  </div>
+</div></div>
+
+<aside class="panel">
+  <div><h1>Ne Globus на телефоне</h1><p>Приложение работает по-настоящему: листай колесиком, нажимай, крути глобус мышкой.</p></div>
+  <div class="grp"><b>Открыть</b><div class="row" id="go">
+    <button data-h="#globe">Глобус</button><button data-h="#ch">Швейцария</button><button data-h="#uk">Британия</button>
+    <button data-h="#mc">Лазурка</button><button data-h="#il">Израиль</button><button data-h="#ae">Дубай</button>
+    <button data-h="#ch-dvizh">Движ</button><button data-h="#uk-map">Карта UK</button>
+  </div></div>
+  <div class="grp"><b>Телефон</b><select id="model">
+    <option value="393x852:island">6,1″ с островком (393×852)</option>
+    <option value="430x932:island">6,7″ большой (430×932)</option>
+    <option value="390x844:notch">6,1″ с вырезом (390×844)</option>
+    <option value="375x667:none">Маленький с кнопкой (375×667)</option>
+  </select></div>
+  <div class="grp"><b>Тема</b><div class="row"><button id="thD">Тёмная</button><button id="thL">Светлая</button><button id="thA">Как в системе</button></div></div>
+  <div class="grp"><b>Действия</b><div class="row"><button id="back">← Назад</button><button id="reload">Обновить</button><button id="fresh">Заново с заставкой</button></div></div>
+  <div class="url" id="url"></div>
+</aside>
+
+<script>
+const $=s=>document.querySelector(s),app=$('#app'),base=new URL('./',location.href).href;
+let W=393,H=852,kind='island';
+function start(h){app.src=base+'index.html'+(h||location.hash||'#globe')}
+function layout(){
+  const r=document.documentElement.style,b=14,small=kind==='none';
+  r.setProperty('--w',W+'px');r.setProperty('--h',H+'px');r.setProperty('--b',(small?16:b)+'px');
+  r.setProperty('--r',(small?42:58)+'px');r.setProperty('--sb',(kind==='island'?54:kind==='notch'?47:20)+'px');
+  const isl=$('#island');isl.hidden=small;isl.classList.toggle('notch',kind==='notch');
+  $('.home').hidden=small;$('#sb').style.padding=small?'0 10px':'';$('#sb').style.fontSize=small?'12px':'';
+  const fw=W+2*(small?16:b),fh=H+2*(small?16:b);
+  const pw=innerWidth>760?innerWidth-330:innerWidth;const sc=Math.min(1,(innerHeight-48)/fh,(pw-40)/fw);
+  $('#dev').style.transform=`scale(${sc})`;$('#stage').style.width=fw*sc+'px';$('#stage').style.height=fh*sc+'px';
+}
+$('#model').onchange=e=>{const[v,k]=e.target.value.split(':');[W,H]=v.split('x').map(Number);kind=k;try{localStorage.setItem('nwPhoneModel',e.target.value)}catch(_){};layout()};
+try{const m=localStorage.getItem('nwPhoneModel');if(m){$('#model').value=m;$('#model').onchange({target:$('#model')})}}catch(_){}
+addEventListener('resize',layout);layout();
+// clock
+const tick=()=>{const d=new Date();$('#clock').textContent=d.getHours()+':'+String(d.getMinutes()).padStart(2,'0')};tick();setInterval(tick,15e3);
+// navigation
+$('#go').onclick=e=>{const h=e.target.dataset.h;if(!h)return;try{app.contentWindow.location.hash=h}catch(_){start(h)}};
+$('#back').onclick=()=>{try{app.contentWindow.history.back()}catch(_){}};
+$('#reload').onclick=()=>{try{app.contentWindow.location.reload()}catch(_){start()}};
+$('#fresh').onclick=()=>{try{app.contentWindow.sessionStorage.removeItem('nwIntro')}catch(_){}let h='#globe';try{h=app.contentWindow.location.hash||h}catch(_){}app.src='about:blank';setTimeout(()=>start('#globe'),50)};
+// theme: the app keeps it in localStorage.nwTheme (same origin, so we can set it)
+function theme(v){try{v?localStorage.setItem('nwTheme',v):localStorage.removeItem('nwTheme')}catch(_){}
+  ['thD','thL','thA'].forEach(id=>$('#'+id).classList.toggle('on',id===(v==='light'?'thL':v==='dark'?'thD':'thA')));
+  try{app.contentWindow.location.reload()}catch(_){}}
+$('#thD').onclick=()=>theme('dark');$('#thL').onclick=()=>theme('light');$('#thA').onclick=()=>theme('');
+{let v='';try{v=localStorage.getItem('nwTheme')||''}catch(_){}['thD','thL','thA'].forEach(id=>$('#'+id).classList.toggle('on',id===(v==='light'?'thL':v==='dark'?'thD':'thA')))}
+// keep status bar and page tint in step with the app's theme; show the app's address
+setInterval(()=>{try{const d=app.contentDocument,lt=d.documentElement.classList.contains('lt'),map=d.documentElement.classList.contains('onmap');
+  $('#sb').classList.toggle('lt',lt&&!map);document.body.classList.toggle('lt',lt);
+  const bg=getComputedStyle(d.body).backgroundColor;if(bg&&bg!=='rgba(0, 0, 0, 0)')$('#sb').style.background=lt&&!map?'#f7f6f2':'#0B0B0C';
+  const h=app.contentWindow.location.hash;$('#url').textContent='Адрес: '+(h||'#globe');if(location.hash!==h&&h)history.replaceState(null,'',h)}catch(_){}},400);
+start();
+</script>
+</body>
+</html>
