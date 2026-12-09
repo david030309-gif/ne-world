@@ -1,6 +1,41 @@
 {
  "mc": [
   {
+   "id": "mc-147",
+   "date": "2026-12-09T23:55:18+01:00",
+   "views": 0,
+   "city": "Ницца",
+   "cat": "Происшествия",
+   "title": "В Ницце задержали 12 человек по делу о грабежах на авеню Жан-Медсен 17 октября",
+   "paras": [
+    "Операцию 9 декабря провела полиция в рамках расследования беспорядков 17 октября на авеню Жан-Медсен в Ницце. Её подтвердила прокуратура Ниццы. Тогда на фоне акции протеста против дороговизны жизни разбили витрину магазина JD Sports и вынесли товары.",
+    "По данным прокуратуры, похищены несколько тысяч вещей и наличные, ущерб около 135 000 евро. Подозреваемых установили по видео с места событий и данным телефонной связи. У четверых есть судимости, один уже отбывает наказание по приговору от 20 октября.",
+    "В тот же день разграбили ещё несколько магазинов, среди них Micromania и Decathlon City. По делу о Decathlon 4 ноября уже задерживали девять человек. Расследование продолжается, вещи, которые нельзя вернуть владельцам, передадут благотворительным организациям."
+   ],
+   "bullets": [
+    "Среди задержанных 10 взрослых от 18 до 48 лет и двое подростков 2011 года рождения",
+    "Аресты прошли в Ницце, Каннах, Кань-сюр-Мер и в департаменте Вар",
+    "Часть задержанных признала участие, при обысках нашли похищенные вещи",
+    "Трое задержанных признаны непричастными и отпущены"
+   ],
+   "img": null,
+   "src": {
+    "name": "France 3 Provence-Alpes-Côte d'Azur",
+    "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/pillages-du-17-octobre-a-nice-une-vague-d-interpellations-suite-aux-degradations-d-un-magasin-avenue-jean-medecin-3463637.html"
+   },
+   "tg": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/pillages-du-17-octobre-a-nice-une-vague-d-interpellations-suite-aux-degradations-d-un-magasin-avenue-jean-medecin-3463637.html",
+   "digest": false,
+   "london": false,
+   "urgent": false,
+   "lead": "Полиция задержала 12 человек по делу о разгроме магазина JD Sports во время беспорядков 17 октября, ущерб оценивают примерно в 135 000 евро.",
+   "geo": [
+    43.6985,
+    7.265
+   ],
+   "place": "Авеню Жан-Медсен, Ницца",
+   "pic": "Авеню Жан-Медсен, Ницца"
+  },
+  {
    "id": "mc-146",
    "date": "2026-12-09T15:30:00+01:00",
    "views": 0,
@@ -2309,41 +2344,6 @@
     "url": "https://commons.wikimedia.org/wiki/File:Le_Renzo,_Mareterra,_Monaco_(cropped).jpg",
     "file": "File:Le Renzo, Mareterra, Monaco (cropped).jpg"
    }
-  },
-  {
-   "id": "mc-42",
-   "date": "2026-11-30T07:25:00+01:00",
-   "views": 0,
-   "city": "Монако",
-   "cat": "Афиша",
-   "title": "Григорий Соколов играет в Монако 17 декабря",
-   "paras": [
-    "В четверг, 17 декабря, в Auditorium Rainier III на бульваре Луи II выступит Григорий Соколов — один из самых почитаемых пианистов мира, на чьи сольные вечера публика едет из других стран.",
-    "Начало в 19:30, концерт идёт около двух часов. Билеты на такие вечера в Монако расходятся быстро, так что лучше брать заранее."
-   ],
-   "bullets": [
-    "Чт, 17 декабря, 19:30",
-    "Auditorium Rainier III",
-    "Сольный фортепианный вечер"
-   ],
-   "img": null,
-   "src": {
-    "name": "Principocket",
-    "url": "https://www.principocket.com/en/events/9c0065265f8e36959dc64970bac74c4f-Piano-Recital-Grigory-Sokolov"
-   },
-   "tg": "https://www.principocket.com/en/events/9c0065265f8e36959dc64970bac74c4f-Piano-Recital-Grigory-Sokolov",
-   "digest": false,
-   "london": false,
-   "urgent": false,
-   "pic": "Auditorium Rainier III Monaco",
-   "geo": [
-    43.7405,
-    7.429
-   ],
-   "place": "Auditorium Rainier III",
-   "when": "17 декабря",
-   "start": "2026-12-17T19:30:00+01:00",
-   "end": "2026-12-17T21:30:00+01:00"
   }
  ]
 }
