@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:57:02.726Z",
+ "updated": "2026-12-09T12:24:05.780Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -11,6 +11,18 @@
   "total": 2,
   "items": [
    {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "нехватка персонала",
+    "text": "Не ходит на части линии, нехватка персонала",
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+   },
+   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
@@ -20,25 +32,13 @@
     "status": "Сильные задержки",
     "cause": "сбой сигнализации",
     "text": "Сильные задержки, сбой сигнализации",
-    "reason": "Central Line: Severe delays while we fix a signal failure at Queensway. Tickets are being accepted on London Buses, Elizabeth Line, Chiltern Railways and Greater Anglia services via any reasonable route."
-   },
-   {
-    "id": "windrush",
-    "name": "Windrush",
-    "bg": "#DC241F",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "происшествие с пассажиром",
-    "text": "Небольшие задержки, происшествие с пассажиром",
-    "reason": "Windrush Line: Minor delays due to an earlier customer incident."
+    "reason": "Central Line: Severe delays due to an earlier signal failure at Queensway. Tickets are being accepted on London Buses, Elizabeth Line, Chiltern Railways and Greater Anglia services via any reasonable route."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 13,
+  "total": 12,
   "items": [
    {
     "badge": "A406",
@@ -49,6 +49,17 @@
     "ll": [
      -0.177305,
      51.598962
+    ]
+   },
+   {
+    "badge": "!",
+    "title": "Cannon Street (City of London)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     -0.095174,
+     51.512662
     ]
    },
    {
@@ -74,6 +85,17 @@
     ]
    },
    {
+    "badge": "!",
+    "title": "the Mall (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.138844,
+     51.502582
+    ]
+   },
+   {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -82,28 +104,6 @@
     "ll": [
      -0.098252,
      51.593518
-    ]
-   },
-   {
-    "badge": "A2",
-    "title": "New Cross Road (Lewisham)",
-    "text": "Asset issues",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.033,
-     51.475891
-    ]
-   },
-   {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.15332,
-     51.504823
     ]
    }
   ]
