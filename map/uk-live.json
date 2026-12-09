@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:52:35.328Z",
+ "updated": "2026-12-09T22:53:19.184Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -50,7 +50,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 11,
   "items": [
    {
     "badge": "!",
@@ -61,17 +61,6 @@
     "ll": [
      -0.095174,
      51.512662
-    ]
-   },
-   {
-    "badge": "A240",
-    "title": "Kingston Road (Kingston upon Thames,UNK)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.277156,
-     51.375679
     ]
    },
    {
@@ -97,6 +86,17 @@
     ]
    },
    {
+    "badge": "A240",
+    "title": "Kingston Road (Kingston upon Thames,UNK)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.277156,
+     51.375679
+    ]
+   },
+   {
     "badge": "A4202",
     "title": "Park Lane (Westminster)",
     "text": "Мероприятие",
@@ -108,14 +108,14 @@
     ]
    },
    {
-    "badge": "!",
-    "title": "College Road (Harrow)",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.336607,
-     51.580077
+     0.058788,
+     51.554479
     ]
    }
   ]
