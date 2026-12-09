@@ -886,19 +886,20 @@
   "pl": "Le Renzo building, Mareterra",
   "src": "Самая дорогая квартира в мире находится в Монако"
  },
- "mc-42": {
-  "t": "Grigory Sokolov plays Monaco on 17 December",
+ "mc-147": {
+  "src": "В Ницце задержали 12 человек по делу о грабежах на авеню Жан-Медсен 17 октября",
+  "t": "Nice: 12 arrested over the looting on Avenue Jean-Médecin on 17 October",
   "p": [
-   "On Thursday, 17 December, Grigory Sokolov — one of the world's most revered pianists, whose solo recitals draw audiences from other countries — performs at the Auditorium Rainier III on boulevard Louis II.",
-   "It starts at 19:30 and lasts about two hours. Tickets for evenings like this in Monaco sell fast, so it is best to buy early."
+   "Police carried out the operation on 9 December as part of the investigation into the unrest of 17 October on Avenue Jean-Médecin in Nice. The Nice prosecutor's office confirmed it. On that day, during a protest against the cost of living, the window of a JD Sports shop was smashed and goods were carried off.",
+   "According to the prosecutor's office, several thousand items and cash were stolen, with damage of about €135,000. The suspects were identified from video footage of the scene and phone data. Four have criminal records, and one is already serving a sentence handed down on 20 October.",
+   "Several other shops were looted the same day, including Micromania and Decathlon City. Nine people were already arrested on 4 November in the Decathlon case. The investigation continues; items that cannot be returned to their owners will be given to charities."
   ],
   "b": [
-   "Thu, 17 December, 19:30",
-   "Auditorium Rainier III",
-   "Solo piano recital"
+   "Those arrested include 10 adults aged 18 to 48 and two teenagers born in 2011",
+   "The arrests took place in Nice, Cannes, Cagnes-sur-Mer and the Var department",
+   "Some of those arrested admitted taking part, and searches turned up stolen goods",
+   "Three of those arrested were found not to be involved and were released"
   ],
-  "w": "17 December",
-  "pl": "Auditorium Rainier III",
-  "src": "Григорий Соколов играет в Монако 17 декабря"
+  "pl": "Avenue Jean-Médecin, Nice"
  }
 }

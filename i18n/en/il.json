@@ -781,36 +781,6 @@
   ],
   "src": "Водители автобусов грозят остановить все линии страны с 1 января"
  },
- "il-46": {
-  "t": "Cellcom to buy Apple importer iCon and the iDigital chain for 500 million shekels",
-  "p": [
-   "Cellcom told the Tel Aviv Stock Exchange that it is buying iCon Group for 500 million shekels in cash. After the deal, iCon will become a privately held subsidiary of Cellcom.",
-   "iCon sells Apple products in Israel and runs the iDigital chain, and it also supplies Lenovo, Asus and HP computers. The company is currently owned by the Sky fund, Pitango partners and Poalim Equity.",
-   "According to Globes, Cellcom beat several other bidders. The deal needs approval from the antitrust commissioner, iCon's shareholder meeting and third parties. Cellcom expects it to widen the choice of devices for customers and strengthen its business position."
-  ],
-  "b": [
-   "The deal must be approved by the antitrust commissioner and iCon's shareholders.",
-   "iCon will be delisted, and the iDigital chain will join Dynamica's retail business.",
-   "iCon's annual revenue is 1.8 billion shekels, with net profit of 55 million.",
-   "It is Cellcom's biggest deal since it bought Golan Telecom in 2020."
-  ],
-  "src": "Cellcom покупает импортёра Apple iCon и сеть iDigital за 500 млн шекелей"
- },
- "il-45": {
-  "t": "Bennett splits from Beyachad as six MKs negotiate with Eisenkot on their own",
-  "p": [
-   "According to Globes, Naftali Bennett said last night that he would not back a 48-seat coalition relying on outside support from the United Arab List. This made it harder for Gadi Eisenkot to form a government without the parties of Netanyahu's bloc.",
-   "In the morning, six Beyachad MKs announced that they would continue negotiations with Yashar on their own. They did not say whether they would vote against Bennett's position.",
-   "Under the coalition agreement signed this week, Bennett was to head the Finance Ministry. Now the names mentioned for the post are Keren Terner, the ministry's former director-general, or Liran Avisar Ben-Horin. Eisenkot must form a government by Sunday."
-  ],
-  "b": [
-   "Bennett said he would not back a coalition with outside support from the United Arab List.",
-   "Six Beyachad MKs refused to follow him.",
-   "Bennett had been tipped as finance minister; the post may now go to Keren Terner.",
-   "After the news, the Tel Aviv stock exchange rose and the shekel strengthened."
-  ],
-  "src": "Партию «Беяхад» покинул Беннет, шесть депутатов ведут переговоры с Айзенкотом сами"
- },
  "il-99": {
   "src": "Коалиционные соглашения в Кнессете: присяга правительства Айзенкота перенесена на 17:30 четверга",
   "t": "Coalition agreements reach the Knesset: Eisenkot government's swearing-in moved to 17:30 on Thursday",
@@ -902,5 +872,54 @@
    "13 new gas-fired power stations by 2040."
   ],
   "pl": "Hadera"
+ },
+ "il-107": {
+  "src": "Порт Тель-Авива обновят за 25 млн шекелей, тень и зелень появятся к июлю 2028",
+  "t": "Tel Aviv Port to get a ₪25 million upgrade, with shade and greenery by July 2028",
+  "p": [
+   "Tel Aviv City Hall and Atarim, the company that runs the port, announced a project worth about ₪25 million on 8 December. The port was redeveloped about 20 years ago; now the aim is to make it more pleasant for walking and shadier.",
+   "Three canopies will cover the market square, the main wooden boardwalk and the northern part of the port. Some of the paving at the Levant Fair grounds will be removed to plant trees and bring down the heat. The southern entrance, the entrance from Kaf-Gimel Yordei HaSira Street and the link to the mouth of the Yarkon River will also be upgraded.",
+   "The first stage covers the promenade, the boardwalks and the marina. The second stage deals with the Levant Fair grounds, Arieh Elhanani Square and the entrance from Rokach Street. The project was designed by Mayslits Kassif Roytman Architects."
+  ],
+  "b": [
+   "Three sun canopies covering about 1,750 sq m in total",
+   "50 seating spots and about 7,500 sq m of greenery will be added",
+   "The first stage covers the promenade, the second the Levant Fair grounds",
+   "Work is due to be completed by July 2028"
+  ],
+  "pl": "Tel Aviv Port"
+ },
+ "il-106": {
+  "src": "Тель-Авив расширит набережную, на улице Герберта Сэмюэла останется две полосы",
+  "t": "Tel Aviv to widen its seafront promenade, leaving Herbert Samuel Street with two lanes",
+  "p": [
+   "According to Globes, the Tel Aviv-Jaffa municipality is advancing a plan that gives pedestrians more space on the seafront promenade. The roadway of Herbert Samuel Street will be cut to two lanes.",
+   "The eastern service road with its parking spaces will be replaced by a footpath with trees, shade canopies, lawns and seating. The buildings along the street will be linked to the promenade by grassy slopes, steps and tiered benches.",
+   "The southern section, about 700 metres long, runs from HaCarmel Street to Opera Square at the junction with Allenby Street. The northern section, about 1.1 kilometres, stretches from Opera Square to Shlag Street. The article gives no timeline for the northern part.",
+   "Bus stops, water, sewage and lighting networks and city cameras will also be upgraded. Side streets up to HaYarkon Street will get wider pavements and new trees."
+  ],
+  "b": [
+   "The project covers about 100 dunams from HaCarmel Street to Shlag Street",
+   "The southern section of about 700 metres comes first, with work from early 2028 to mid-2029",
+   "Crossings on Herbert Samuel Street will be every 100 metres instead of the current 200",
+   "Parking and the eastern service road will give way to a pedestrian zone with trees and shade"
+  ],
+  "pl": "Tel Aviv, Herbert Samuel Street"
+ },
+ "il-105": {
+  "src": "По коалиционным соглашениям бюджет 2027 года пойдёт на голосование после закона о службе",
+  "t": "Under the coalition agreements, the 2027 budget will go to a vote after the service law",
+  "p": [
+   "According to Globes, the agreements state that the budget will be put to a vote only after the conscription law is passed. This refers to the Basic Law on service, which enshrines the status of Torah students.",
+   "The first reading of this law is scheduled for 120 days after the government is formed. A public committee will also be set up to prepare recommendations within two months.",
+   "The law on soldiers gives priority to those who have served. Service will count towards benefits and grants, and those who served will get discounts on municipal tax, electricity, water and public transport.",
+   "The parties agreed on a two-year budget. ₪1.4 billion is earmarked for yeshivas for 2027 and 2028. The status quo on Shabbat, the Western Wall, conversion and the Law of Return is maintained."
+  ],
+  "b": [
+   "The Knesset is to pass the Basic Law on service within 90 days of the government being formed",
+   "The 2027 budget and the Economic Arrangements Law will go to second and third readings only after it",
+   "The two-year budget is to be approved within 145 days of the government being formed",
+   "Those who served are promised discounts on arnona, electricity, water and fares"
+  ]
  }
 }
