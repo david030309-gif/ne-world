@@ -1,4 +1,18 @@
 {
+ "uk-236": {
+  "src": "В Британии обвинили мужчину в слежке за сотрудниками МИД в интересах Ирана",
+  "t": "UK man charged with spying on Foreign Office staff for Iran",
+  "p": [
+   "Siavash Rastinifard, 45, from Borehamwood, has been charged under the National Security Act 2023. Prosecutors allege that between May 2025 and March 2026 he carried out surveillance of Foreign Office staff in Britain and assisted a foreign intelligence service. He was arrested on 2 December and is due to appear at Westminster Magistrates’ Court today.",
+   "A 28-year-old woman was detained with him; she has been released on bail until January. The Foreign Secretary expressed shock and summoned the Iranian ambassador. The Metropolitan Police’s Counter Terrorism Command says there is no direct threat to the public and that the case is not linked to the recent incident at RAF Fairford, The Independent reports.",
+   "Police note that the number of such Iran-linked cases has risen markedly since 2022."
+  ],
+  "b": [
+   "He was arrested on 2 December and is due to appear at Westminster Magistrates’ Court today.",
+   "A 28-year-old woman was detained with him; she has been released on bail until January.",
+   "The Foreign Secretary expressed shock and summoned the Iranian ambassador."
+  ]
+ },
  "uk-235": {
   "src": "Бэнкси откликнулся на смерть Майкла Кейна рисунком на стене в Уайтхолле",
   "t": "Banksy marks Michael Caine’s death with a mural on a Whitehall wall",
@@ -460,20 +474,6 @@
    "Instead there will be commonhold, under which residents collectively own and…"
   ],
   "src": "Британия начинает отменять лизхолд, плату за землю ограничат £250 в год"
- },
- "uk-188": {
-  "t": "Britain will not be left without power tomorrow: the \"National Grid warning\" is fake",
-  "p": [
-   "An image supposedly from National Grid has been shared thousands of times on Facebook and Instagram. It claimed that on Thursday 19 November, from 4pm, most of the country would be without electricity because of a \"critical fault\" in the grid. People were advised to charge their phones, get out a torch and not open the fridge.",
-   "National Grid responded that the post is false and no power cuts are expected. The company asks people to ignore it and report such posts on social media. The fact-checking service Full Fact examined the image on 17 November and found it to be fake. The link in it leads to a page that does not exist.",
-   "<b>If your power does go off, call 105. It is the single number for power cuts in England, Scotland and Wales.</b>"
-  ],
-  "b": [
-   "An image supposedly from National Grid has been shared thousands of times on Facebook and Instagram",
-   "It claimed that on Thursday 19 November, from 4pm, most of the country…",
-   "People were advised to charge their phones, get out a torch and not open the fridge"
-  ],
-  "src": "Завтра Британия не останется без света, «предупреждение National Grid» оказалось фейком"
  },
  "uk-220": {
   "t": "Britain moves to ban ticket resale at a mark-up",
