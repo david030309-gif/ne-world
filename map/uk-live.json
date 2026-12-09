@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:14:06.265Z",
+ "updated": "2026-12-09T15:52:20.747Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,43 +8,31 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "items": [
-   {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "нехватка персонала",
-    "text": "Не ходит на части линии, нехватка персонала",
-    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
-   },
    {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "сбой сигнализации",
-    "text": "Сильные задержки, сбой сигнализации",
-    "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park. MINOR DELAYS on the rest of the line due to an earlier signal failure at Queensway. Tickets are being accepted on London Buses, Elizabeth Line, Chiltern Railways and Greater Anglia services via any reasonable route."
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Central Line: Minor delays due to train cancellations."
    },
    {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
     "fg": "#fff",
-    "mode": "overground",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Mildmay Line: Severe delays while we fix a points failure at Stratford."
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "нехватка персонала",
+    "text": "Небольшие задержки, нехватка персонала",
+    "reason": "Piccadilly Line: Minor delays between Rayners Lane and Uxbridge due to earlier shortage of available trains caused by significant leaf fall. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -61,6 +49,17 @@
     "ll": [
      -0.095174,
      51.512662
+    ]
+   },
+   {
+    "badge": "A13",
+    "title": "Ripple Road (Barking & Dagenham)",
+    "text": "Сломанная машина",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     0.127094,
+     51.531591
     ]
    },
    {
@@ -105,17 +104,6 @@
     "ll": [
      -0.033,
      51.475891
-    ]
-   },
-   {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.15332,
-     51.504823
     ]
    }
   ]
