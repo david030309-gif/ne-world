@@ -18,7 +18,7 @@
     "Закон о призыве — за 90 дней, бюджеты — за 145 дней",
     "На ешивы — по 1,4 млрд шекелей в год в 2027–2028 годах"
    ],
-   "img": null,
+   "img": "img/il/il-99.jpg",
    "src": {
     "name": "NEWSru.co.il",
     "url": "https://www.newsru.co.il/israel/9dec2026/coalition_agreements_002.html"
@@ -34,7 +34,13 @@
     31.7759,
     35.2048
    ],
-   "place": "Кнессет"
+   "place": "Кнессет",
+   "credit": {
+    "by": "Immanuel Giel",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Knesset_Menorah_02.jpg",
+    "file": "File:Knesset Menorah 02.jpg"
+   }
   },
   {
    "id": "il-100",
@@ -53,7 +59,7 @@
     "Новое место — гендиректор компании «Баран»",
     "Новым министром транспорта ожидается Керен Тернер"
    ],
-   "img": null,
+   "img": "img/il/il-100.jpg",
    "src": {
     "name": "NEWSru.co.il",
     "url": "https://www.newsru.co.il/finance/9dec2026/transp307.html"
@@ -69,7 +75,13 @@
     31.7892,
     35.2033
    ],
-   "place": "Иерусалим"
+   "place": "Иерусалим",
+   "credit": {
+    "by": "User IgKh on en.wikipedia",
+    "lic": "CC BY-SA 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Jerusalem-Central-bus-station.jpg",
+    "file": "File:Jerusalem-Central-bus-station.jpg"
+   }
   },
   {
    "id": "il-101",
@@ -124,7 +136,7 @@
     "Потолок льготных взносов — 200 тыс. шекелей вместо ~83 тыс.",
     "Минфин считает, что конкуренция снизит цены"
    ],
-   "img": null,
+   "img": "img/il/il-102.jpg",
    "src": {
     "name": "Globes",
     "url": "https://en.globes.co.il/en/article-Regulator-warns-management-fees-will-surge-under-investment-reform-1001566837"
@@ -140,7 +152,13 @@
     31.7811,
     35.2042
    ],
-   "place": "Минфин"
+   "place": "Минфин",
+   "credit": {
+    "by": "מקף־עברי",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Israeli_Ministry_of_Finance_viewed_from_the_Wohl_Rose_Park,_Jerusalem,_April_2025.jpg",
+    "file": "File:Israeli Ministry of Finance viewed from the Wohl Rose Park, Jerusalem, April 2025.jpg"
+   }
   },
   {
    "id": "il-103",
@@ -159,7 +177,7 @@
     "Показ — во время Хануки, по регистрации",
     "Ханука в этом году заканчивается 12 декабря"
    ],
-   "img": null,
+   "img": "img/il/il-103.jpg",
    "src": {
     "name": "The Times of Israel",
     "url": "https://www.timesofisrael.com/ancient-oil-lamp-menorah-stamped-weight-among-hanukkah-related-antiquities-finds/"
@@ -175,7 +193,13 @@
     31.7767,
     35.2345
    ],
-   "place": "Стена Плача"
+   "place": "Стена Плача",
+   "credit": {
+    "by": "יהודה גרינברג",
+    "lic": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_47231_Revealing_of_the_Western_Wall_.jpg",
+    "file": "File:PikiWiki Israel 47231 Revealing of the Western Wall .jpg"
+   }
   },
   {
    "id": "il-104",
@@ -194,7 +218,7 @@
     "Дата-центры — до 20% потребления страны",
     "13 новых газовых станций к 2040 году"
    ],
-   "img": null,
+   "img": "img/il/il-104.jpg",
    "src": {
     "name": "Globes",
     "url": "https://en.globes.co.il/en/article-nvidia-exposes-strains-on-israels-electricity-grid-1001566117"
@@ -210,7 +234,13 @@
     32.4706,
     34.8858
    ],
-   "place": "Хадера"
+   "place": "Хадера",
+   "credit": {
+    "by": "Shabatashtiot",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Orot_rabin_power_station_01.jpg",
+    "file": "File:Orot rabin power station 01.jpg"
+   }
   },
   {
    "id": "il-94",
