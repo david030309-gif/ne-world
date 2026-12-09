@@ -18,7 +18,7 @@
     "Крайний срок представить правительство Кнессету — понедельник, 14 декабря",
     "Депутат «Яшар» Хили Тропер подала в отставку, Элиясаф Перец пока не решил, как голосовать"
    ],
-   "img": null,
+   "img": "img/il/il-94.jpg",
    "src": {
     "name": "NEWSru.co.il",
     "url": "https://www.newsru.co.il/israel/9dec2026/k_107.html"
@@ -34,7 +34,13 @@
     31.7767,
     35.2052
    ],
-   "place": "Кнессет"
+   "place": "Кнессет",
+   "credit": {
+    "by": "Clema12",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Knesset_front_side_-_2022.jpg",
+    "file": "File:Knesset front side - 2022.jpg"
+   }
   },
   {
    "id": "il-95",
@@ -54,7 +60,7 @@
     "Обмен на рейс в Европу ±3 дня от даты — без сбора и доплаты",
     "FlyDubai уже летает: 3 рейса в день, с середины декабря до 5"
    ],
-   "img": null,
+   "img": "img/il/il-95.jpg",
    "src": {
     "name": "NEWSru.co.il",
     "url": "https://www.newsru.co.il/finance/9dec2026/elal302.html"
@@ -70,7 +76,13 @@
     32.0055,
     34.8854
    ],
-   "place": "Бен-Гурион"
+   "place": "Бен-Гурион",
+   "credit": {
+    "by": "Tomás Del Coro from Las Vegas, Nevada, USA",
+    "lic": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:4X-EDD_El_Al_Israel_Airlines_Boeing_787-9_Dreamliner_s.n_63392_Haifa_(48063297278).jpg",
+    "file": "File:4X-EDD El Al Israel Airlines Boeing 787-9 Dreamliner s.n 63392 Haifa (48063297278).jpg"
+   }
   },
   {
    "id": "il-96",
@@ -89,7 +101,7 @@
     "Кафе в зоне E терминала 3, на месте Binz",
     "Цены на базовые товары задаёт Управление аэропортов"
    ],
-   "img": null,
+   "img": "img/il/il-96.jpg",
    "src": {
     "name": "NEWSru.co.il",
     "url": "https://www.newsru.co.il/finance/9dec2026/metuka303.html"
@@ -105,7 +117,13 @@
     32.0055,
     34.8854
    ],
-   "place": "Бен-Гурион"
+   "place": "Бен-Гурион",
+   "credit": {
+    "by": "Yair-haklai",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ben_Gurion_International_Airport_terminal_3_%22Boulevard%22.jpg",
+    "file": "File:Ben Gurion International Airport terminal 3 \"Boulevard\".jpg"
+   }
   },
   {
    "id": "il-97",
@@ -125,7 +143,7 @@
     "Снег: 40 см наверху, около 20 см внизу",
     "Билеты на подъёмник — только в кассе на месте"
    ],
-   "img": null,
+   "img": "img/il/il-97.jpg",
    "src": {
     "name": "NEWSru.co.il",
     "url": "https://www.newsru.co.il/israel/9dec2026/hermon_106.html"
@@ -141,7 +159,13 @@
     33.3076,
     35.7858
    ],
-   "place": "Хермон"
+   "place": "Хермон",
+   "credit": {
+    "by": "Jakednb",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mount_Hermon_034.jpg",
+    "file": "File:Mount Hermon 034.jpg"
+   }
   },
   {
    "id": "il-98",
@@ -161,7 +185,7 @@
     "Грузовой отсек на 25% больше, дальность 500–600 км",
     "Готовность к эксплуатации — по плану в 2028 году"
    ],
-   "img": null,
+   "img": "img/il/il-98.jpg",
    "src": {
     "name": "NEWSru.co.il",
     "url": "https://www.newsru.co.il/finance/9dec2026/hawk301.html"
@@ -177,7 +201,13 @@
     32.0853,
     34.7818
    ],
-   "place": "Израиль"
+   "place": "Израиль",
+   "credit": {
+    "by": "Oleg Yunakov",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sikorsky_UH-60_Black_Hawk_-_04.jpg",
+    "file": "File:Sikorsky UH-60 Black Hawk - 04.jpg"
+   }
   },
   {
    "id": "il-93",
