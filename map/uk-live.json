@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:06:15.460Z",
+ "updated": "2026-12-09T05:34:59.569Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,21 @@
  },
  "lines": {
   "ok": true,
-  "total": 0,
-  "items": []
+  "total": 1,
+  "items": [
+   {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "нехватка персонала",
+    "text": "Не ходит на части линии, нехватка персонала",
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+   }
+  ]
  },
  "roads": {
   "ok": true,
@@ -49,17 +62,6 @@
     ]
    },
    {
-    "badge": "!",
-    "title": "College Road (Harrow)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.336607,
-     51.580077
-    ]
-   },
-   {
     "badge": "A219",
     "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы",
@@ -79,6 +81,17 @@
     "ll": [
      0.058788,
      51.554479
+    ]
+   },
+   {
+    "badge": "!",
+    "title": "College Road (Harrow)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.336607,
+     51.580077
     ]
    }
   ]
