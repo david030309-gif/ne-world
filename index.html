@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,700&family=Onest:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=26">
+<link rel="stylesheet" href="app.css?v=27">
 <script>/* theme before first paint, so a light-mode phone never flashes dark */try{const t=localStorage.getItem('nwTheme');if(t?t==='light':matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.classList.add('lt')}catch(e){}</script>
 <script>/* start downloading the open country's news right away, before the app code arrives */try{const h=location.hash.slice(1),k=(h.match(/^(ch|uk|mc|il|ae|eho)/)||[])[1]||(h===''?localStorage.getItem('region'):null),F={ch:['data/ch.json','data/eho.json'],eho:['data/ch.json','data/eho.json'],uk:['data/uk.json'],mc:['lazurka.json'],il:['shabbat.json']};
  if(k&&F[k])window.__pre=Object.fromEntries(F[k].map(u=>[u,fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]))}catch(e){}</script>
@@ -36,7 +36,7 @@
 <script>/* globe libraries: loaded on demand (window.__lib), and right away only when the page opens on the globe */
 window.__lib=function(s){var L=window.__libs||(window.__libs={});return L[s]||(L[s]=new Promise(function(ok,no){var e=document.createElement('script');e.src=s;e.onload=ok;e.onerror=function(){delete L[s];no()};document.head.appendChild(e)}))};
 try{var gh=location.hash.slice(1);if(gh===''&&!localStorage.getItem('region')||gh==='globe'){__lib('d3.min.js');__lib('topojson-client.min.js')}}catch(e){}</script>
-<script defer src="app.js?v=36"></script>
+<script defer src="app.js?v=37"></script>
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
@@ -93,6 +93,7 @@ try{var gh=location.hash.slice(1);if(gh===''&&!localStorage.getItem('region')||g
     <div id="feed"></div>
     <article id="post" hidden></article>
   </main>
+  <a id="toGlobe" class="toglobe" href="#globe" aria-label="Все страны на глобусе" tabindex="-1"><span class="tgm"><img src="brand/ne-globus-mark.webp" data-lg="brand/ne-globus-mark.webp" alt="" width="40" height="40" decoding="async"></span><span class="tgt">Все страны</span></a>
   <footer class="foot">
     <div class="fin"><span id="foot"></span>
       <nav aria-label="О сайте"><a href="about.html">О проекте</a><a href="contacts.html">Контакты</a><a href="ads.html">Реклама в Ne Globus</a><a href="privacy.html">Конфиденциальность</a><a href="impressum.html">Импрессум</a></nav>

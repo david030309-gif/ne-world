@@ -38,6 +38,18 @@ img{max-width:100%}
 .lnk{font:600 14px var(--sans);color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;min-height:32px;display:inline-flex;align-items:center}
 .lnk:hover{color:var(--acc)}
 .loading,.empty{color:var(--mut);padding:var(--s3) 0}
+.loading{display:flex;flex-direction:column;align-items:center;gap:14px;padding:18vh 0 30vh;font:500 14px/1 var(--sans);letter-spacing:.02em}
+.ldg{width:84px;height:84px;overflow:visible;animation:ldin .5s ease-out both}
+.ldg .o{fill:none;stroke:var(--ink);stroke-width:2}
+.ldg .l{fill:none;stroke:var(--mut);stroke-width:1;opacity:.6}
+.ldg .m{fill:none;stroke:var(--acc);stroke-width:1.6}
+:root:not([data-r]) .ldg .m,:root[data-r=""] .ldg .m{stroke:var(--ink)}
+.ldg .dot{fill:var(--acc);animation:ldp 1.2s ease-in-out infinite}
+.loading span{animation:ldt 1.6s ease-in-out infinite}
+@keyframes ldin{from{opacity:0;transform:scale(.7) rotate(-30deg)}}
+@keyframes ldp{50%{opacity:.25}}
+@keyframes ldt{50%{opacity:.45}}
+@media (prefers-reduced-motion:reduce){.ldg animate{display:none}.ldg,.ldg .dot,.loading span{animation:none}}
 .empty a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 
 /* ---------- globe page ---------- */
@@ -593,3 +605,20 @@ html.vt-back::view-transition-new(root){animation-name:vtInL}
 .vplay span{width:0;height:0;border-style:solid;border-width:15px 0 15px 25px;border-color:transparent transparent transparent #fff;margin-left:6px}
 .vfig.load .vplay span{border:3px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;width:30px;height:30px;margin:0;animation:vspin .8s linear infinite}
 @keyframes vspin{to{transform:rotate(360deg)}}
+
+/* «Все страны» button: bottom left, appears when scrolling stops (app.js, #toGlobe) */
+.toglobe{position:fixed;left:max(14px,env(safe-area-inset-left));bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;height:50px;padding:4px;border-radius:25px;
+ background:var(--glass,rgba(14,18,30,.6));-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);border:1px solid var(--glassb,rgba(255,255,255,.12));
+ color:var(--ink);text-decoration:none;font:600 14px/1 var(--sans);opacity:0;transform:translateY(24px) scale(.5);transform-origin:25px 25px;pointer-events:none;
+ transition:opacity .2s ease,transform .45s cubic-bezier(.2,1.5,.4,1)}
+.toglobe.on{opacity:1;transform:none;pointer-events:auto}
+.tgm{width:40px;height:40px;border-radius:50%;overflow:hidden;flex:none;background:#000}
+:root.lt .tgm{background:#fff}
+.tgm img{display:block;width:100%;height:100%}
+.toglobe.on .tgm img{animation:tgroll .75s cubic-bezier(.2,.9,.25,1)}
+@keyframes tgroll{from{transform:rotate(-270deg) scale(.3)}}
+.tgt{max-width:0;overflow:hidden;white-space:nowrap;padding-left:0;transition:max-width .45s ease .28s,padding .45s ease .28s}
+.toglobe.on .tgt{max-width:140px;padding:0 14px 0 10px}
+.toglobe:hover{border-color:var(--acc)}
+@media (prefers-reduced-motion:reduce){.toglobe,.tgt{transition:opacity .2s}.toglobe.on .tgm img{animation:none}}
+@media print{.toglobe{display:none}}

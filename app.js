@@ -187,11 +187,13 @@ function dayLabel(iso,tz){const d=new Date(iso),k=x=>DTF('ru-RU',{timeZone:tz}).
 const shownName=x=>{const L=window.NWI18N;return L&&L.lang!=='ru'?L.tr(x.label):x.label};
 const abc=list=>list.slice().sort((a,b)=>shownName(a).localeCompare(shownName(b),(window.NWI18N&&window.NWI18N.lang)||'ru'));
 function others(){return `<section class="others"><h2 class="sec">Другие страны</h2><ul>${abc(Object.values(R)).filter(r=>r.id!==region).map(r=>`<li><a href="#${r.id}"><span class="oname">${esc(r.label)}</span><span class="otag">${esc(r.tag)}</span></a></li>`).join('')}<li><a href="#globe"><span class="oname">Все страны на глобусе</span><span class="otag">Германия и Франция скоро</span></a></li></ul></section>`}
+/* loading: our globe turning (meridians sweep), instead of a bare «Загружаем…» (David, 09.12.2026) */
+const LDHTML=`<div class="loading" role="status"><svg class="ldg" viewBox="0 0 64 64" aria-hidden="true"><circle class="o" cx="32" cy="32" r="27"/><path class="l" d="M5 32h54M8.6 19h46.8M8.6 45h46.8"/>${[0,1,2,3].map(i=>`<ellipse class="m" cx="32" cy="32" rx="27" ry="27"><animate attributeName="rx" values="27;0;27" keyTimes="0;.5;1" dur="2.4s" begin="${-i*.6}s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></ellipse>`).join('')}<circle class="dot" cx="32" cy="32" r="3"/></svg><span>Загружаем…</span></div>`;
 function renderFeed(){
  const r=R[region],tz=r.tz;
  renderChips();
  const feed=$('#feed');
- if(!LOADED[region]){feed.innerHTML=`<p class="loading">Загружаем…</p>`;return}
+ if(!LOADED[region]){feed.innerHTML=LDHTML;return}
  let ps=filtered();
  const h1=`<h1 class="vh" tabindex="-1">${esc(r.title)}</h1>`;
  if(!ps.length){feed.innerHTML=h1+mapStrip()+`<p class="empty">${query?'По запросу «'+esc(query)+'» ничего не нашли.':'В этой рубрике пока нет новостей.'} <a href="#${region}" data-chip="Главная" data-clear>Все новости ${esc(r.in)}</a></p>`;return}
@@ -202,8 +204,13 @@ function renderFeed(){
      carousel), then the rest by day. */
   const main=ps.filter(p=>!p.digest),dig=ps.find(p=>p.digest);
   const pool=main.filter(p=>Date.now()-new Date(p.date)<3*864e5);
-  const lead=[...(pool.length?pool:main)].filter(p=>p.img).sort((a,b)=>score(b)-score(a))[0]||main[0]||ps[0];
-  const also=[...(pool.length>4?pool:main)].filter(p=>p!==lead).sort((a,b)=>score(b)-score(a)).slice(0,4);
+  /* fresh stories (12 h) always reach the top even without a photo (David, 09.12.2026: UK posts without photos sank below
+     a day-old photo story): a photo lead older than a day gives way to the newest story, and «Также важно» starts with them */
+  const age=p=>Date.now()-new Date(p.date),fresh=main.filter(p=>age(p)<12*36e5).sort((a,b)=>age(a)-age(b));
+  let lead=[...(pool.length?pool:main)].filter(p=>p.img).sort((a,b)=>score(b)-score(a))[0]||main[0]||ps[0];
+  if(fresh.length&&!fresh.includes(lead)&&age(lead)>24*36e5)lead=fresh.find(p=>p.img)||fresh[0];
+  const also=[...fresh.filter(p=>p!==lead),...[...(pool.length>4?pool:main)].filter(p=>p!==lead).sort((a,b)=>score(b)-score(a))]
+    .filter((p,i,a)=>a.indexOf(p)===i).slice(0,4);
   // the lead's own package: 1–2 more stories from its rubric right under it
   const pkg=main.filter(p=>p!==lead&&!also.includes(p)&&p.cat&&p.cat===lead.cat&&Date.now()-new Date(p.date)<7*864e5).slice(0,2);
   html+=`<section class="top"><div class="leadc">${hero(lead,tz)}${pkg.length?`<div class="pkg">${pkg.map(side).join('')}</div>`:''}</div>
@@ -321,7 +328,7 @@ function tile(p){const tz=R.ch.tz,m=`<span class="tm">${when(p.date,tz)}${p.view
  return `<a class="tile" href="#${p.id}"><span class="tim"><img src="${esc(sized(p.img,'t'))}" data-f="${esc(p.img)}" onerror="if(this.dataset.f){this.src=this.dataset.f;this.dataset.f=''}" alt="" loading="lazy" decoding="async" style="aspect-ratio:${p.ar||1.25}">${badge}</span><span class="tt">${T(p.title)}</span>${m}</a>`}
 function renderDvizh(){
  renderChips();
- const feed=$('#feed');if(!LOADED.ch){feed.innerHTML=`<p class="loading">Загружаем…</p>`;return}
+ const feed=$('#feed');if(!LOADED.ch){feed.innerHTML=LDHTML;return}
  const ps=dzList();
  feed.innerHTML=`<h1 class="vh" tabindex="-1">Движ — ehoschweiz</h1>
   <div class="dztop"><p><b>ehoschweiz</b> — видео, фото и истории молодёжной Швейцарии. Есть своё видео?</p><a class="btn" href="https://t.me/ehochweiz?direct" target="_blank" rel="noopener">Прислать видео в Telegram ↗</a></div>
@@ -1015,7 +1022,7 @@ function paint(v){v=v||parseHash(location.hash.slice(1));if(!v)return;
  if(p){renderPost(p,v.k);return}
  setMeta(v.dz?'Движ — ehoschweiz · Ne Alpy':v.map?`${MAPS[region].title} — ${r.name}`:r.title,r.desc,BASE);
  if(v.post&&LOADED[region]){document.title=tr('Новость не найдена')+' — '+r.name;$('#feed').innerHTML=`<h1 tabindex="-1" class="vh">Новость не найдена</h1><p class="empty">Этой новости больше нет на сайте. <a href="#${region}">Все новости ${esc(r.in)}</a></p>`;return}
- if(v.map&&!LOADED[region]){$('#feed').innerHTML='<p class="loading">Загружаем…</p>';return}
+ if(v.map&&!LOADED[region]){$('#feed').innerHTML=LDHTML;return}
  if(v.dz)renderDvizh();else if(v.map&&MAPS[region])renderMap();else renderFeed();
 }
 function paintNow(){const v=parseHash(location.hash.slice(1));if(v&&!v.post&&!v.dz&&!v.map&&LOADED[region]&&chip==='Главная'&&!query){const n=$('#feed .now');if(n){const t=document.createElement('div');t.innerHTML=mapStrip();const nn=t.querySelector('.now');if(nn){const ov=n.querySelector('.nmedia'),nv=nn.querySelector('.nmedia');if(ov&&nv)nv.replaceWith(ov);n.replaceWith(nn)}}}
@@ -1364,6 +1371,14 @@ $('#searchBtn').onclick=()=>{const s=$('#search'),open=s.hidden;s.hidden=!open;$
 $('#q').addEventListener('input',e=>{query=e.target.value.trim();shown=PAGE;paint()});
 $('#cmore').onclick=()=>{const n=$('#chips');n.scrollBy({left:n.clientWidth*.7,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
 $('#chips').addEventListener('scroll',catMore,{passive:true});addEventListener('resize',catMore);
+/* «Все страны» button (David, 09.12.2026): bottom left, hidden while the reader scrolls, it comes in (the globe mark rolls in,
+   then the label slides out) once scrolling stops somewhere down a feed or an article. Not on map pages. */
+{const tg=$('#toGlobe'),im=tg.querySelector('img');let t=0;im.src=LG(im.dataset.lg);
+ const off=()=>{tg.classList.remove('on');tg.tabIndex=-1};
+ const idle=()=>{const h=document.documentElement;if($('#feedview').hidden||h.classList.contains('onmap')||scrollY<240)return off();tg.classList.add('on');tg.tabIndex=0};
+ addEventListener('scroll',()=>{off();clearTimeout(t);t=setTimeout(idle,420)},{passive:true});
+ addEventListener('hashchange',()=>{off();clearTimeout(t)});
+ tg.addEventListener('click',off)}
 {let lastY=0;addEventListener('scroll',()=>{if($('#feedview').hidden)return;const y=scrollY,sub=$('#sub');
   if(innerWidth<760&&y>160&&y>lastY+6)sub.classList.add('up');else if(y<lastY-6||y<160)sub.classList.remove('up');lastY=y},{passive:true})}
 
@@ -1398,7 +1413,7 @@ document.addEventListener('click',e=>{
   if(cs&&mn){const i=+cs.dataset.cset;heroSet(mn.dataset.r,i<0?null:HERO[mn.dataset.r].list[i]);return}
   if(cf&&mn){const f=heroFound[+cf.dataset.cfound];if(f)heroSet(mn.dataset.r,f.slice(0,3));return}
   if(e.target.closest('[data-cgeo]')){chGeo();return}if(mn)return}
- if(e.target.closest('[data-retry]')){$('#feed').innerHTML='<p class="loading">Загружаем…</p>';route();return}
+ if(e.target.closest('[data-retry]')){$('#feed').innerHTML=LDHTML;route();return}
  const gz=e.target.closest('[data-gz]');if(gz){globe.zoom(+gz.dataset.gz);return}
  const ph=e.target.closest('#phint');if(ph){const l=$('#choices');if(l)scrollTo({top:l.getBoundingClientRect().top+scrollY-12,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return}
  const nx=e.target.closest('[data-next]');if(nx){globe.peek(nx.dataset.next);return}
