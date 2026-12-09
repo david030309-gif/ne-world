@@ -88,6 +88,7 @@ const W=`Главная|Top stories|Top|À la une
 О проекте|About|Über uns|À propos
 Контакты|Contact|Kontakt|Contact
 Все|All|Alle|Tout
+Нажмите на значок, чтобы увидеть событие.|Tap a marker to see the event.|Tippen Sie auf ein Symbol, um das Ereignis zu sehen.|Touchez un marqueur pour voir l’événement.
 Все новости|All news|Alle Nachrichten|Toutes les actualités
 Читать брифинг|Read the briefing|Briefing lesen|Lire le briefing
 Реклама в Ne Globus|Advertise with Ne Globus|Werben auf Ne Globus|Publicité sur Ne Globus
@@ -267,6 +268,14 @@ UV-индекс|UV index|UV-Index|Indice UV
 Данные о трассах загружаются…|Motorway data is loading…|Autobahndaten werden geladen…|Données autoroutes en cours de chargement…
 Погода|Weather|Wetter|Météo
 Наводнения|Floods|Hochwasser|Inondations
+Погодные предупреждения|Weather warnings|Wetterwarnungen|Alertes météo
+Данные ЦГМ сейчас недоступны.|IMS data is not available right now.|IMS-Daten sind gerade nicht verfügbar.|Les données de l’IMS ne sont pas disponibles.
+Трассы: ограничения|Motorways: restrictions|Autobahnen: Einschränkungen|Autoroutes : restrictions
+Трассы: перекрыто|Motorways: closed|Autobahnen: gesperrt|Autoroutes : fermées
+Наводнение|Flood|Hochwasser|Inondation
+предупреждений Met Office нет|no Met Office warnings|keine Met-Office-Warnungen|aucune alerte du Met Office
+предупреждений нет|no warnings|keine Warnungen|aucune alerte
+Карта, железная дорога и лёгкое метро © OpenStreetMap · поезда live — данные Минтранса Израиля через Open Bus (Ха-Садна), задержка 1–2 мин · погода, море, воздух и UV — Open-Meteo · землетрясения — USGS · время шаббата рассчитано по закату (Open-Meteo) · новости — по источникам в каждой статье|Map, railway and light rail © OpenStreetMap · live trains: Israeli Ministry of Transport data via Open Bus (Hasadna), 1–2 min delay · weather, sea, air and UV: Open-Meteo · earthquakes: USGS · Shabbat times from sunset (Open-Meteo) · news: sources in each article|Karte, Bahn und Stadtbahn © OpenStreetMap · Live-Züge: Daten des israelischen Verkehrsministeriums über Open Bus (Hasadna), 1–2 Min. Verzögerung · Wetter, Meer, Luft und UV: Open-Meteo · Erdbeben: USGS · Schabbatzeiten nach Sonnenuntergang (Open-Meteo) · Nachrichten: Quellen in jedem Artikel|Carte, train et tramway © OpenStreetMap · trains en direct : données du ministère israélien des Transports via Open Bus (Hasadna), 1–2 min de retard · météo, mer, air et UV : Open-Meteo · séismes : USGS · horaires du Chabbat selon le coucher du soleil (Open-Meteo) · actualités : sources dans chaque article
 Где может подняться вода|Where flooding is possible|Wo Hochwasser möglich ist|Où une inondation est possible
 Лондон|London|London|Londres
 Хитроу|Heathrow|Heathrow|Heathrow
@@ -295,6 +304,8 @@ UV-индекс|UV index|UV-Index|indice UV
 Английская наб.|Promenade des Anglais|Promenade des Anglais|Promenade des Anglais
 пл. Массена|Place Masséna|Place Masséna|Place Masséna
 Симье|Cimiez|Cimiez|Cimiez
+Либерасьон|Libération|Libération|Libération
+Мон-Борон|Mont Boron|Mont Boron|Mont Boron
 Ближайшие события|Coming up|Demnächst|Prochainement
 Фото:|Photo:|Foto:|Photo :
 дождь|rain|Regen|pluie

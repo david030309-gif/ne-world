@@ -79,7 +79,7 @@ for (const [key, file, wrap, m] of SRC) {
   if (!Array.isArray(list)) continue;
   const keep = new Set();
   for (const p of list) {
-    if (!p || !p.id || isAd(p)) continue;
+    if (!p || !p.id || isAd(p) || p.cat === 'Служебное') continue;   // channel service posts (cats.json) get no page
     const num = p.id.split('-')[1]; if (!/^\d+$/.test(num)) continue;
     keep.add(num);
     await mkdir(`${key}/${num}`, { recursive: true });

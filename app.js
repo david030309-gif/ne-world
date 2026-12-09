@@ -60,7 +60,7 @@ const LANG=(window.NWI18N&&NWI18N.lang)||'ru',tr=s=>window.NWI18N?NWI18N.tr(s):s
 function translate(list,T){if(!T)return list.map(p=>Object.assign({},p,{_ru:1}));return list.map(p=>{const x=T[p.id];if(!x)return Object.assign({},p,{_ru:1});
  return Object.assign({},p,{title:x.t||p.title,paras:x.p||p.paras,bullets:x.b||p.bullets,when:x.w||p.when,place:x.pl||p.place})})}
 function loadRegion(k){if(LOADED[k])return Promise.resolve();if(LOADING[k])return LOADING[k];
- return LOADING[k]=Promise.all(R[k].files.map(([u,key,wrapped])=>Promise.all([fetchJSON(u),LANG==='ru'?null:fetch(`i18n/${LANG}/${key}.json`,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([j,T])=>{let list=wrapped?(j&&j[key]):j;if(Array.isArray(list)){list=list.filter(p=>!HIDDEN.has(p.id)).sort(byDate);DATA[key]=(LANG==='ru'?list:translate(list,T)).map(tidyPost)}})))
+ return LOADING[k]=Promise.all(R[k].files.map(([u,key,wrapped])=>Promise.all([fetchJSON(u),LANG==='ru'?null:fetch(`i18n/${LANG}/${key}.json`,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([j,T])=>{let list=wrapped?(j&&j[key]):j;if(Array.isArray(list)){list=list.filter(p=>!HIDDEN.has(p.id)&&p.cat!=='Служебное').sort(byDate);DATA[key]=(LANG==='ru'?list:translate(list,T)).map(tidyPost)}})))
   .then(()=>{LOADED[k]=true;DATA=mergeLive(DATA)}).finally(()=>{delete LOADING[k]})}
 
 /* full history (David, 10.12.2026): data/<key>.json holds the newest 60 posts, data/<key>-all.json every post ever published.
@@ -70,7 +70,7 @@ const archDone=()=>(R[region].files||[]).every(f=>!ARCHK.includes(f[1])||ARCH[f[
 function loadArchive(){const ks=(R[region].files||[]).map(f=>f[1]).filter(k=>ARCHK.includes(k)&&!ARCH[k]);
  if(!ks.length)return Promise.resolve(false);
  return Promise.all(ks.map(k=>ARCH[k]=fetchJSON(`data/${k}-all.json`).then(a=>{if(!Array.isArray(a))return 0;const have=new Set((DATA[k]||[]).map(p=>p.id));
-   const add=a.filter(p=>!have.has(p.id)&&!HIDDEN.has(p.id)).map(p=>tidyPost(LANG==='ru'?p:Object.assign({},p,{_ru:1})));
+   const add=a.filter(p=>!have.has(p.id)&&!HIDDEN.has(p.id)&&p.cat!=='Служебное').map(p=>tidyPost(LANG==='ru'?p:Object.assign({},p,{_ru:1})));
    if(add.length)DATA[k]=(DATA[k]||[]).concat(add).sort(byDate);return add.length}).catch(()=>{delete ARCH[k];return 0})))
   .then(n=>n.some(Boolean))}
 /* ---------- dates ---------- */
@@ -101,9 +101,10 @@ function safe(h){return String(h).replace(/<\/?([a-z0-9]+)([^>]*)>/gi,(t,n,a)=>{
    emoji, link-only paragraphs, «&amp;amp;»; summary bullets that start mid-sentence are left out */
 const EMOJI_RE=/[\p{Extended_Pictographic}\p{Regional_Indicator}\u{FE0F}\u{200D}\u{20E3}]/gu,POLL_RE=/^(да|нет|не знаю|затрудняюсь ответить|возможно|скорее да|скорее нет)[.!]?$/i;
 const lineTxt=l=>l.replace(/<[^>]+>/g,'').replace(EMOJI_RE,'').replace(/\s+/g,' ').trim();
+const SIGN_RE=/^(не\s*альпы|ne\s*alpy|ne\s*m[aа]y?fair(\s*\|\s*news)?|echo\s*schweiz|ehoschweiz|echoschweiz)(\s*(&amp;|&|и)\s*(ne\s*alpy|не\s*альпы))?[.!]?$/i;   // channel signature lines (mirrors SIGN in tg-core.mjs)
 function tidyParas(ps){const out=[];for(let p of ps||[]){p=String(p).replace(/&amp;(amp;)+/g,'&amp;').replace(EMOJI_RE,'').replace(/<b>\s*<\/b>/g,'');let L=p.split('<br>');
   if(L.length>=2&&POLL_RE.test(lineTxt(L[L.length-1]))){while(L.length&&POLL_RE.test(lineTxt(L[L.length-1])))L.pop();if(L.length&&/\?$/.test(lineTxt(L[L.length-1])))L.pop()}
-  L=L.filter(l=>lineTxt(l)&&!/^https?:\/\/\S+$/.test(lineTxt(l)));if(L.length)out.push(L.join('<br>'))}return out}
+  L=L.filter(l=>lineTxt(l)&&!/^https?:\/\/\S+$/.test(lineTxt(l))&&!SIGN_RE.test(lineTxt(l)));if(L.length)out.push(L.join('<br>'))}return out}
 const unent=s=>String(s).replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>');
 function tidyPost(p){if(p.src||p.ad)return p;const q=Object.assign({},p,{paras:tidyParas(p.paras),title:String(p.title||'').replace(EMOJI_RE,'').trim()});
  if(q.bullets)q.bullets=q.bullets.map(b=>unent(String(b).replace(EMOJI_RE,'')).trim()).filter(b=>b.length>=25&&!/^[\d,;:)–—-]|^[а-яё]/.test(b)&&!/\b[A-Z]{1,3}\.$/.test(b)&&!/^https?:/.test(b));return q}
@@ -124,9 +125,11 @@ const QAL={zurich:'цюрих',zürich:'цюрих',zuerich:'цюрих',geneva:
 const qn=s=>String(s).toLowerCase().replace(/ё/g,'е');
 function qmatch(p,q){const t=qn(p.title+' '+(p.paras||[]).join(' ')+' '+(p.city||'')+' '+(p.place||''));
  return qn(q).split(/\s+/).filter(Boolean).every(w=>t.includes(w)||(QAL[w]&&t.includes(QAL[w])))}
+/* the channels sometimes posted the same story twice: one copy only (same title and same opening) */
+const dupKey=p=>String(p.title||'').toLowerCase().replace(/[^а-яёa-z0-9]/g,'')+'|'+String((p.paras||[])[0]||'').replace(/<[^>]+>/g,'').toLowerCase().replace(/[^а-яёa-z0-9]/g,'').slice(0,60);
 function filtered(){
  const r=R[region];const seen=new Set(),mt=MAPS[region]&&MAPS[region].tg;
- let ps=(DATA[region]||[]).filter(p=>!isAd(p)&&p.tg!==mt&&!seen.has(p.title)&&seen.add(p.title));
+ let ps=(DATA[region]||[]).filter(p=>!isAd(p)&&p.tg!==mt&&!seen.has(dupKey(p))&&seen.add(dupKey(p)));
  if(chip===r.home)ps=ps.filter(p=>p.cat!=='Мир');
  else if(chip==='Лондон')ps=ps.filter(p=>p.london);
  else if(r.cities&&r.cities.includes(chip))ps=ps.filter(p=>p.city===chip);
@@ -298,11 +301,11 @@ function renderPost(p,k){
  const rel=list.filter(x=>x!==p&&x.cat&&x.cat===p.cat).slice(0,3);
  const next=list[i+1]||list[0]!==p&&list[0];
  const url=pageURL(p),txt=p.title;
- const src=p.src?`<a class="src" href="${esc(p.src.url)}" target="_blank" rel="noopener">Источник: ${esc(p.src.name)} ↗</a>`:(p.tg&&(k==='eho'||p.video)?`<a class="src" href="${esc(p.tg)}" target="_blank" rel="noopener">${p.video?'Смотреть видео в Telegram ↗':'Читать в Telegram ↗'}</a>`:'');
+ const src=p.src?`<a class="src" href="${esc(p.src.url)}" target="_blank" rel="noopener">Источник: ${esc(p.src.name)} ↗</a>`:(p.tg&&(k==='eho'||p.video||!(p.paras||[]).length)?`<a class="src" href="${esc(p.tg)}" target="_blank" rel="noopener">${p.video?'Смотреть видео в Telegram ↗':'Читать в Telegram ↗'}</a>`:'');
  $('#post').innerHTML=`<a class="backl" href="${backTo[0]}">← ${backTo[1]}</a>
   ${kick(p,tz)}<h1 class="ah" tabindex="-1">${T(p.title)}</h1>
   <p class="ameta">${when(p.date,tz,p.urgent)} · ${p.src?esc(p.src.name):(k==='eho'?'ehoschweiz':esc(r.name))}${!p.src&&k==='eho'&&p.views?' · '+views(p.views)+' '+pl(p.views,['просмотр','просмотра','просмотров']):''}</p>
-  ${p.video&&p.tg?`<figure class="afig vfig">${p.img?`<img src="${esc(sized(p.img,'m'))}" data-f="${esc(p.img)}" onerror="if(this.dataset.f){this.src=this.dataset.f;this.dataset.f=''}" alt="" fetchpriority="high" decoding="async" width="1200" height="800">`:'<div class="vblank"></div>'}<button type="button" class="vplay" data-tgv="${esc(p.tg)}" aria-label="Смотреть видео"><span aria-hidden="true"></span></button></figure>`:p.img?`<figure class="afig"><img src="${esc(sized(p.img,'m'))}" data-f="${esc(p.img)}" onerror="if(this.dataset.f){this.src=this.dataset.f;this.dataset.f=''}" alt="" fetchpriority="high" decoding="async" width="1200" height="800">${p.credit?`<figcaption class="cred">Фото: <a href="${esc(p.credit.url)}" target="_blank" rel="noopener">${esc(p.credit.by)}</a>, ${esc(p.credit.lic)} · Wikimedia Commons</figcaption>`:''}</figure>`:''}
+  ${p.video&&p.tg?`<figure class="afig vfig">${p.img?`<img src="${esc(sized(p.img,'m'))}" data-f="${esc(p.img)}" onerror="if(this.dataset.f){this.src=this.dataset.f;this.dataset.f=''}" alt="" fetchpriority="high" decoding="async" width="1200" height="800">`:'<div class="vblank"></div>'}<button type="button" class="vplay" data-tgv="${esc(p.tg)}" aria-label="Смотреть видео"><span aria-hidden="true"></span></button></figure>`:p.img?`<figure class="afig"><img src="${esc(sized(p.img,'m'))}" data-f="${esc(p.img)}" onerror="if(this.dataset.f){this.src=this.dataset.f;this.dataset.f=''}" alt="" fetchpriority="high" decoding="async" width="1200" height="800">${p.credit?`<figcaption class="cred">Фото: <a href="${esc(p.credit.url)}" target="_blank" rel="noopener">${esc(LANG==='ru'?p.credit.by:p.credit.by.replace(', автор ',', by '))}</a>, ${esc(p.credit.lic)} · Wikimedia Commons</figcaption>`:''}</figure>`:''}
   <div class="body">${p.paras.map(x=>`<p>${nb(safe(x))}</p>`).join('')}</div>
   <p class="asrc">${src}</p>
   <div class="share" aria-label="Поделиться"><span class="shl">Поделиться</span>
@@ -321,7 +324,7 @@ const GIVE={title:'Scally Milano — Цюрих',prize:'2 билета на ко
  steps:[['ehoschweiz','https://t.me/ehochweiz'],['Ne Alpy','https://t.me/golosswiss'],['Ne Mayfair','https://t.me/NeMyfair']]};
 let dzf='Всё';
 const DZF=['Всё','Видео','Фото','От подписчиков','Срочно'];
-function dzList(){let ps=DATA.eho||[];
+function dzList(){const seen=new Set();let ps=(DATA.eho||[]).filter(p=>!seen.has(dupKey(p))&&seen.add(dupKey(p)));
  if(dzf==='Видео')ps=ps.filter(p=>p.video);else if(dzf==='Фото')ps=ps.filter(p=>p.img&&!p.video);else if(dzf==='От подписчиков')ps=ps.filter(p=>p.sub);else if(dzf==='Срочно')ps=ps.filter(p=>p.urgent);
  if(query)ps=ps.filter(p=>qmatch(p,query));return ps}
 function giveaway(){const days=Math.ceil((new Date(GIVE.date)-Date.now())/864e5);if(days<0)return '';
@@ -641,7 +644,7 @@ function mcWxTiles(){const t=[];
 function mcPaint(){document.querySelectorAll('.mcwx,[data-nw=mc]').forEach(e=>e.textContent=mcWxLine());document.querySelectorAll('.mcwt').forEach(e=>e.innerHTML=mcWxTiles())}
 const mcEvents=()=>DATA.mc.filter(p=>p.start&&new Date(p.end||p.start)>Date.now()).sort((a,b)=>new Date(a.start)-new Date(b.start));
 const mcNow=p=>p.start&&new Date(p.start)<=Date.now()&&Date.now()<new Date(p.end||p.start);
-function mcDate(p){const d=new Date(p.start),o=k=>DTF('ru-RU',{timeZone:MCTZ,...k}).format(d);return [o({day:'numeric'}),o({month:'short'}).replace('.','')]}
+function mcDate(p){const d=new Date(p.start),parts=DTF('ru-RU',{timeZone:MCTZ,day:'numeric',month:'short'}).formatToParts(d),g=t=>(parts.find(x=>x.type===t)||{}).value||'';return [g('day'),g('month').replace('.','')]}   // day and month together: «3 июл», not the standalone «июль»
 function mcCard(p){const [d,m]=mcDate(p),now=mcNow(p);
  return `<a class="ev2" href="#${p.id}">${pic(p,'eth',240,180)}<span class="kick">${now?'Идёт сейчас':`${d} ${m}`} · ${esc(p.cat)}</span><span class="st">${T(p.title)}</span><span class="meta">${esc(p.place||p.city)}</span></a>`}
 function mcTop(){const ev=mcEvents(),n=ev.filter(mcNow).length;loadMCW().then(mcPaint);
@@ -1392,12 +1395,12 @@ $('#chips').addEventListener('scroll',catMore,{passive:true});addEventListener('
  const idle=()=>{const h=document.documentElement,post=inPost();
   if($('#feedview').hidden||h.classList.contains('onmap')||scrollY<(post?80:240))return off();
   tg.classList.toggle('back',post);const L=tr(post?'Назад':'Все страны');if(lab.textContent!==L)lab.textContent=L;
-  tg.setAttribute('aria-label',tr(post?'Назад к ленте':'Все страны на глобусе'));tg.href=post?'#'+region:'#globe';
+  tg.setAttribute('aria-label',tr(post?'Назад к ленте':'Все страны на глобусе'));
   tg.classList.add('on');tg.tabIndex=0};
  addEventListener('scroll',()=>{off();clearTimeout(t);t=setTimeout(idle,420)},{passive:true});
  addEventListener('hashchange',()=>{off();clearTimeout(t)});
- tg.addEventListener('click',e=>{off();if(!tg.classList.contains('back'))return;e.preventDefault();
-  const prev=NAV[NAV.length-2];if(prev&&!/-\d+$/.test(prev.h))history.back();else location.hash='#'+(region)})}
+ tg.addEventListener('click',()=>{off();if(!tg.classList.contains('back')){location.hash='#globe';return}
+  const prev=NAV[NAV.length-2];if(prev&&!/-\d+$/.test(prev.h))history.back();else location.hash='#'+region})}
 {let lastY=0;addEventListener('scroll',()=>{if($('#feedview').hidden)return;const y=scrollY,sub=$('#sub');
   if(innerWidth<760&&y>160&&y>lastY+6)sub.classList.add('up');else if(y<lastY-6||y<160)sub.classList.remove('up');lastY=y},{passive:true})}
 

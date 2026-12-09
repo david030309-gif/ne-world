@@ -31,6 +31,8 @@ const unent = s => s.replace(/&amp;(?=(?:amp|lt|gt|quot|#\d+);)/g, '&').replace(
  *  no double-escaped «&amp;amp;». Mirrored in app.js (tidyParas) for posts already stored. */
 const POLL = /^(да|нет|не знаю|затрудняюсь ответить|возможно|скорее да|скорее нет)[.!]?$/i;
 const strip = l => l.replace(/<[^>]+>/g, '').replace(EMOJI, '').replace(/\s+/g, ' ').trim();
+// a line that is only the channel's signature («Не Альпы», «Ne Mayfair | NEWS», «echoschweiz») is not text
+export const SIGN = /^(не\s*альпы|ne\s*alpy|ne\s*m[aа]y?fair(\s*\|\s*news)?|echo\s*schweiz|ehoschweiz|echoschweiz)(\s*(&amp;|&|и)\s*(ne\s*alpy|не\s*альпы))?[.!]?$/i;
 export function tidyParas(paras) {
   const out = [];
   for (let p of paras || []) {
@@ -40,7 +42,7 @@ export function tidyParas(paras) {
       while (lines.length && POLL.test(strip(lines[lines.length - 1]))) lines.pop();
       if (lines.length && /\?$/.test(strip(lines[lines.length - 1]))) lines.pop();
     }
-    lines = lines.filter(l => strip(l) && !/^https?:\/\/\S+$/.test(strip(l)));
+    lines = lines.filter(l => strip(l) && !/^https?:\/\/\S+$/.test(strip(l)) && !SIGN.test(strip(l)));
     if (lines.length) out.push(lines.join('<br>'));
   }
   return out;

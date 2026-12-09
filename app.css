@@ -607,7 +607,7 @@ html.vt-back::view-transition-new(root){animation-name:vtInL}
 @keyframes vspin{to{transform:rotate(360deg)}}
 
 /* «Все страны» button: bottom left, appears when scrolling stops (app.js, #toGlobe) */
-.toglobe{position:fixed;left:max(14px,env(safe-area-inset-left));bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;height:50px;padding:4px;border-radius:25px;
+.toglobe{appearance:none;-webkit-appearance:none;cursor:pointer;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;position:fixed;left:max(14px,env(safe-area-inset-left));bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;height:50px;padding:4px;border-radius:25px;
  background:var(--glass,rgba(14,18,30,.6));-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);border:1px solid var(--glassb,rgba(255,255,255,.12));
  color:var(--ink);text-decoration:none;font:600 14px/1 var(--sans);opacity:0;transform:translateY(24px) scale(.5);transform-origin:25px 25px;pointer-events:none;
  transition:opacity .2s ease,transform .45s cubic-bezier(.2,1.5,.4,1)}
@@ -629,3 +629,13 @@ html.vt-back::view-transition-new(root){animation-name:vtInL}
 .toglobe:hover{border-color:var(--acc)}
 @media (prefers-reduced-motion:reduce){.toglobe,.tgt{transition:opacity .2s}.toglobe.on .tgm img{animation:none}}
 @media print{.toglobe{display:none}}
+
+/* app feel on phones (David, 10.12.2026): a long press on an in-app link or button must not open the iOS link preview
+   (it opened a second copy of the app) or the «save image» menu; links to other sites keep the normal menu */
+@media (hover:none){
+ a[href^="#"],a[href^="#"] img,button,.crow,.lth img,.sth img,#chips a,#seg a{-webkit-touch-callout:none}
+ a[href^="#"],button{-webkit-tap-highlight-color:transparent}
+}
+/* tap sizes (audit 10.12.2026): giveaway steps and short rubric chips («Все»/«All») get a 32 px+ target */
+.tsteps a{display:inline-block;padding:6px 0}
+#chips a{min-width:32px;text-align:center}

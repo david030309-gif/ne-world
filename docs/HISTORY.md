@@ -278,3 +278,4 @@
 - David: no random default photos for posts without a photo (they looked bad in the Telegram bots before).
 - Dubai: no bots yet, the app is not launched there; later.
 - Trust pages (about, contacts, ads, privacy, impressum) to be rewritten together with David: now too thin and unprofessional.
+- David: a long press on «Все страны» opened the app a second time (iOS link preview). Fixed, plus a full audit: duplicate reposts shown once, channel signature lines removed from texts, 52 service posts (subscribe/boost/greetings/party and service ads) hidden as «Служебное», «3 июль» → «3 июл» on the Lazurka map, empty posts link to Telegram, small tap targets enlarged, missing English map labels.
