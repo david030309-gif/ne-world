@@ -1,7 +1,7 @@
 {
  "il-94": {
-  "src": "Правительство Айзенкота хотят привести к присяге в четверг в 13:30",
-  "t": "Eisenkot government expected to be sworn in on Thursday at 13:30",
+  "src": "Правительство Айзенкота хотят привести к присяге в четверг",
+  "t": "Eisenkot government expected to be sworn in on Thursday",
   "p": [
    "Talks between Gadi Eisenkot's Yashar party and United Torah Judaism went on through Tuesday night at a hotel in Herzliya. The sticking points are army deferments for yeshiva students, the independence of the ultra-Orthodox school system and the share-out of ministries.",
    "Coalition agreements must be submitted to the Knesset at least 24 hours before the vote, so they have to be finished on Wednesday. Yashar says the details of the deals published in the media are incomplete and inaccurate.",
@@ -9,7 +9,7 @@
    "According to media reports, Liran Avisar Ben-Horin may become finance minister, Avigdor Liberman defence minister and Yair Lapid foreign minister. United Torah Judaism is discussing the Interior Ministry, the Construction Ministry and the Jerusalem Affairs Ministry. Shas does not intend to join the coalition."
   ],
   "b": [
-   "The swearing-in is planned for Thursday, 10 December, at 13:30.",
+   "The swearing-in is planned for Thursday, 10 December (according to the latest reports, at 17:30).",
    "The deadline to present the government to the Knesset is Monday, 14 December.",
    "Yashar MK Hili Tropper has resigned, and Eliyasaf Peretz has not yet decided how to vote."
   ],
@@ -183,22 +183,6 @@
    "29 company acquisitions this year."
   ],
   "pl": "Israel"
- },
- "il-86": {
-  "t": "Cold, storms and snow on Mount Hermon: the forecast for Tuesday 8 December",
-  "p": [
-   "According to the Israel Meteorological Service, Tuesday will be colder than usual. Rain will fall in the north and centre, with possible flooding in low-lying areas. Snow is falling on Mount Hermon and the Golan Heights, and a storm is hitting the Mediterranean coast; it will ease towards evening.",
-   "Jerusalem can expect 4 to 8 degrees, Tel Aviv 10 to 15, Haifa 9 to 13, Beersheba 9 to 14 and Eilat 11 to 18. Waves at sea will reach 1 to 3.5 metres, and swimming is extremely dangerous.",
-   "The Mount Hermon ski resort is closed to visitors on Tuesday. Snow covers both the upper station (2,040 m) and the lower one (1,600 m); staff are clearing roads and preparing the lifts. It is around −3 degrees at the top and could drop to −7 on Wednesday. The management will announce the opening date separately.",
-   "On Wednesday and Thursday the rain will ease, but it will stay cool; Friday will be partly cloudy. The rain returns from Saturday to Monday."
-  ],
-  "b": [
-   "Jerusalem 4–8°, Tel Aviv 10–15°, Haifa 9–13°",
-   "Waves up to 3.5 m, swimming is dangerous",
-   "Mount Hermon is closed, opening date to follow"
-  ],
-  "pl": "Mount Hermon",
-  "src": "Холод, шторм и снег на Хермоне: прогноз на вторник, 8 декабря"
  },
  "il-85": {
   "t": "United Torah Judaism to answer Eisenkot by Thursday, swearing-in may slip to next week",
@@ -827,96 +811,96 @@
   ],
   "src": "Партию «Беяхад» покинул Беннет, шесть депутатов ведут переговоры с Айзенкотом сами"
  },
- "il-44": {
-  "t": "Orange alert: Gush Dan and the Sharon could flood on Friday",
+ "il-99": {
+  "src": "Коалиционные соглашения в Кнессете: присяга правительства Айзенкота перенесена на 17:30 четверга",
+  "t": "Coalition agreements reach the Knesset: Eisenkot government's swearing-in moved to 17:30 on Thursday",
   "p": [
-   "Israel's Meteorological Service has declared an orange weather warning for Friday, December 4: from 8:00 to 22:00 flooding is possible in Gush Dan, the northern Sharon and the northern Shfela, NEWSru.co.il reports.",
-   "The heaviest downpours are expected on the coast and in the Shfela, with possible thunderstorms. The risk of flash floods remains in the Jordan Valley, the northern Judean Desert and near the Dead Sea. The Hermon resort is closed on Friday and Saturday, and it is snowing at the summit.",
-   "On Saturday the rain will continue from the north down to the northern Negev and may intensify on the coast overnight. The start of next week will also be rainy; dry, cool weather is forecast only by Wednesday and Thursday.",
-   "Forecasters advise not driving onto flooded roads or into underpasses and underground car parks, and keeping away from streambeds. Information on closed roads is available by calling 110."
+   "The documents divide up the ministries. Avigdor Liberman's Yisrael Beiteinu gets defence, justice, and aliyah and integration; the defence minister will also serve as acting prime minister. The Democrats get national security, labour and welfare, culture and sport, and communications. Yesh Atid and the MKs who left Beyachad get foreign affairs, finance (Liran Avisar Ben-Horin), transport (Keren Terner), health, environmental protection and tourism. Eisenkot himself keeps the Interior Ministry.",
+   "United Torah Judaism gets the Construction Ministry, the Jerusalem Affairs Ministry, the Ministry for the Development of the Negev, Galilee and the Periphery, and a minister's post in the Prime Minister's Office; Yaakov Asher will become deputy interior minister with the rank of minister.",
+   "The main budget commitments concern ultra-Orthodox education: an extra 1.4 billion shekels a year for yeshivas in 2027 and 2028, at least 440 million for the Ofek Hadash programme in kindergartens, and funds for girls' schools, culture and youth organisations.",
+   "The government undertakes to pass a military service law within 90 days and the 2027–2028 budgets within 145 days. If the deadlines are missed, economic reforms will be frozen and United Torah Judaism may refuse to vote for the budget. Within ten days of the swearing-in the parties must sign a supplementary agreement; otherwise United Torah Judaism is entitled to leave the coalition without notice."
   ],
   "b": [
-   "The warning is in force from 8:00 to 22:00.",
-   "Hermon is closed on Friday and Saturday.",
-   "It will only turn dry by Wednesday."
+   "The swearing-in is on Thursday, 10 December, at 17:30.",
+   "The draft law is due within 90 days, the budgets within 145 days.",
+   "Yeshivas get 1.4 billion shekels a year in 2027–2028."
   ],
-  "pl": "Gush Dan",
-  "src": "Оранжевое предупреждение: в пятницу Гуш-Дан и Шарон могут затопить"
+  "pl": "Knesset"
  },
- "il-43": {
-  "t": "Electricity to cost 2.17% more from January 1",
+ "il-100": {
+  "src": "Глава Управления общественного транспорта Идан Муалем уходит в отставку",
+  "t": "Public Transport Authority head Idan Mualem steps down",
   "p": [
-   "Israel's electricity tariff will rise by 2.17% from January 1, 2027, the Electricity Authority announced on December 3. According to Kan, the average household will pay about 8.6 shekels a month more for power.",
-   "The tariff is recalculated automatically every six months using a fixed formula that includes Bank of Israel and Central Bureau of Statistics indicators.",
-   "This time the price was pushed up by rising macroeconomic indicators, more expensive coal, a stronger dollar and a change in the excise duty on gas.",
-   "It comes on top of other price rises at the start of the year that we have reported on: bus fares, water and arnona."
+   "Mualem is leaving his post as the government changes: according to media reports, the new transport minister will be Keren Terner, a former director general of the transport and finance ministries.",
+   "Terner is reported to plan to appoint Uri Apelbaum as the ministry's director general, and replacing Mualem would be one of his first steps.",
+   "Mualem is seen as close to the outgoing transport minister, Miri Regev. At Baran he will succeed Itzik Frank."
   ],
   "b": [
-   "A 2.17% rise from January 1.",
-   "About 8.6 shekels a month for the average household.",
-   "The tariff is reviewed every six months."
+   "Mualem led the authority for three years.",
+   "His new job is CEO of the Baran company.",
+   "Keren Terner is expected to become the new transport minister."
   ],
-  "src": "С 1 января электричество подорожает на 2,17%"
+  "pl": "Jerusalem"
  },
- "il-42": {
-  "t": "Banks won't switch customers from paper letters to digital for now",
+ "il-101": {
+  "src": "В Эльаде остановили весь общественный транспорт после нападения на водителя автобуса",
+  "t": "All public transport halted in Elad after attack on bus driver",
   "p": [
-   "The Bank of Israel's Banking Supervision Department has frozen for a year a directive that would have let banks stop sending customers paper letters by default and switch to digital notices. The decision was announced on the evening of December 3.",
-   "The draft drew many objections: responses said it did not suit older people or those who don't use digital services. Knesset members and mailing companies also approached the supervisor.",
-   "Under the draft, the rule would not have applied to customers over 70 or to those who had not logged into the bank's website or app for a year. For the next year, banks may offer the switch to electronic mail only on a voluntary basis.",
-   "The regulator is not changing its course towards digital: about 92% of banking transactions in Israel already go through websites, apps and other remote channels."
+   "At around 22:00 the previous evening, teenagers attacked the driver of a Metropoline route 180 bus after he told them off for running into the road. They knocked the driver to the ground and sprayed pepper spray in his face.",
+   "Magen David Adom treated him at the scene before he was taken to Beilinson Hospital with bruises and burns to his eyes.",
+   "Transport workers' union chairman Eyal Yadin said drivers would be protected, up to a complete halt of services. The Histadrut calls the strike a warning: services will stop again if drivers are not given protection."
   ],
   "b": [
-   "The directive is frozen for a year.",
-   "Customers can switch to digital only if they choose to.",
-   "92% of transactions are already online."
+   "Buses in Elad have been off the road since 11:00 on Wednesday.",
+   "The Metropoline driver is in Beilinson Hospital.",
+   "The Histadrut threatens further stoppages."
   ],
-  "src": "Банки пока не переведут клиентов с бумажных писем на цифру"
+  "pl": "Elad"
  },
- "il-41": {
-  "t": "F5 is buying Tel Aviv's Zenity for 900 million dollars",
+ "il-102": {
+  "src": "Реформа сбережений: регулятор предупреждает, что комиссии вырастут на 300 млн шекелей в год",
+  "t": "Savings reform: regulator warns fees will rise by 300 million shekels a year",
   "p": [
-   "US software company F5 is buying Tel Aviv startup Zenity for 900 million dollars, 750 million in cash and 150 million in shares, Globes reports. Zenity secures corporate AI agents and the applications employees build without programmers.",
-   "The company was founded five years ago by Microsoft alumni Ben Kliger (CEO) and Michael Bargury (CTO). It has 260 employees. In August Zenity raised money at a 500 million dollar valuation, so its value nearly doubled in less than four months.",
-   "Each founder holds about 10% of the shares; according to Globes, each will receive about 100 million dollars in cash plus tens of millions more in F5 shares. The largest investor, the Vertex fund with a stake of about 15%, will earn 20 to 30 times what it put in.",
-   "In its 2021 seed round, Zenity was valued at 15 million dollars. In total the company raised about 185 million."
+   "The Finance Ministry wants to include the reform, unveiled in July, in the Economic Arrangements Law accompanying the 2027 budget. It proposes raising the ceiling on tax-advantaged contributions to 200,000 shekels, from about 83,000 a year now.",
+   "Under the regulator's main scenario, the extra costs would come to 310–340 million shekels a year, 183 million of it from higher management fees. If all the money moved to investment accounts, the costs would exceed 900 million.",
+   "An example from the document: someone with 200,000 shekels in an investment provident fund (kupat gemel) would pay 1,280–1,640 shekels a year more after switching to a comparable mutual fund. The estimate covers products with assets of around 235 billion shekels.",
+   "The Finance Ministry replied that the analysis ignores the benefits of competition and that the reform should lower costs for consumers."
   ],
   "b": [
-   "The deal: 750 million in cash and 150 million in shares.",
-   "Its valuation nearly doubled in four months.",
-   "260 employees, founded five years ago."
+   "An extra 310–340 million shekels a year under the main scenario.",
+   "The ceiling on tax-advantaged contributions rises to 200,000 shekels from about 83,000.",
+   "The Finance Ministry believes competition will bring prices down."
   ],
-  "pl": "Tel Aviv",
-  "src": "F5 покупает тель-авивскую Zenity за 900 млн долларов"
+  "pl": "Finance Ministry"
  },
- "il-40": {
-  "t": "Israel now has 41 billionaires, and their wealth is up by a quarter",
+ "il-103": {
+  "src": "Лампу времён Первого Храма покажут на Хануку под площадью Стены Плача",
+  "t": "First Temple-era lamp to go on show for Hanukkah beneath the Western Wall Plaza",
   "p": [
-   "Israel has 41 dollar billionaires in 2026, up from 36 a year ago, according to UBS's annual report cited by NEWSru.co.il. Their combined wealth grew by 25.3%, from 108.1 to 135.4 billion dollars.",
-   "Eight new Israelis joined the list and three dropped off it. 73% of Israeli billionaires made their fortunes themselves rather than inheriting them.",
-   "In the Middle East and Africa region, Israel ranks second by total billionaire wealth after the UAE, which now has 24 billionaires whose wealth rose by 47% to 248 billion dollars. Saudi Arabia has 16 billionaires, and their wealth fell by 6.9%.",
-   "Worldwide, there are more than three thousand billionaires for the first time: 3,302 people with a combined fortune of about 19.7 trillion dollars."
+   "The lamp will be displayed during the holiday at the New Discoveries of the Western Wall archaeological site. It is open to the public for a limited time, with entry by advance registration.",
+   "The foundation links the find to Hanukkah: the holiday commemorates the Maccabean revolt of 167–160 BCE and the rekindling of the Temple menorah.",
+   "It is not the season's only \"Hanukkah\" find: a week earlier, a bronze coin bearing a war elephant and the name of Antiochus IV Epiphanes was announced."
   ],
   "b": [
-   "41 billionaires, up from 36 a year ago.",
-   "73% made their fortunes themselves.",
-   "Israel is second in the region after the UAE."
+   "The lamp was found beneath the Western Wall Plaza.",
+   "It will be on show during Hanukkah, by registration.",
+   "This year Hanukkah ends on 12 December."
   ],
-  "src": "Миллиардеров в Израиле стало 41, их состояние выросло на четверть"
+  "pl": "Western Wall"
  },
- "il-39": {
-  "t": "Victory drops its bid for Carrefour Israel",
+ "il-104": {
+  "src": "200 тысяч чипов Nvidia: дата-центры могут забрать до 20% электричества Израиля",
+  "t": "200,000 Nvidia chips: data centres could take up to 20% of Israel's electricity",
   "p": [
-   "The Victory supermarket chain told the Tel Aviv Stock Exchange on December 3 that it is no longer considering buying shares in Carrefour Israel, Globes reports. The company said the decision was made for \"purely business reasons\".",
-   "The day before, the Competition Authority suspended its review of possible mergers with Carrefour Israel until it sees a signed agreement that the chain itself has consented to.",
-   "In November, Victory owner Eyal Ravid wanted to buy about 30% of the company that runs Carrefour in Israel, then merge the chains and turn the Carrefour stores into Victory stores. Together they would have had 210 outlets and about 5.8 billion shekels in annual sales.",
-   "The Sapir group (the Super Sapir and Neto Discount chains) has also shown interest in taking control of Carrefour Israel. During its share offering, the company was valued at roughly 800 million shekels."
+   "By estimates, such a load is about 400 megawatts, roughly half a typical power station. Together, all the planned data centres could consume up to 20% of the country's electricity.",
+   "Under a government decision, 13 new gas-fired power stations are to be built by 2040; six have secured financing, and the first, Kesem, will supply power from 2029. The Israel Electric Corporation invested 5.3 billion shekels in the grid in 2024 and 5.5 billion in 2025, against a plan of about 5.8 billion a year.",
+   "Because electricity prices are the same for everyone, the cost of expanding the grid will fall on all consumers. Some experts also fear \"indirect export\" of gas through data centres. The article was published on 3 December."
   ],
   "b": [
-   "Victory pulled out of the deal on December 3.",
-   "The combined chain would have had 210 stores.",
-   "The Sapir group remains in talks."
+   "200,000 GPUs ≈ 400 MW of load.",
+   "Data centres could account for up to 20% of national consumption.",
+   "13 new gas-fired power stations by 2040."
   ],
-  "src": "Victory отказалась от борьбы за Carrefour Israel"
+  "pl": "Hadera"
  }
 }

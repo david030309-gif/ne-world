@@ -460,21 +460,6 @@
   ],
   "src": "Завтра с полудня встанет вся линия Piccadilly, в Хитроу лучше ехать на Elizabeth line"
  },
- "uk-189": {
-  "t": "Britain begins abolishing leasehold, with ground rent capped at £250 a year",
-  "p": [
-   "Housing minister Matthew Pennycook is today introducing a bill in Parliament to reform leasehold in England and Wales. According to the BBC and the Guardian, new flats will almost no longer be sold as leasehold. Instead there will be commonhold, under which residents collectively own and run their building.",
-   "Ground rent for existing owners will be capped at £250 a year and will become a peppercorn after 40 years. The minister says the cap will come into force in 2028. Switching to commonhold will require the consent of half the residents of a building rather than all of them. Freeholders will also lose the right to take back a flat over small debts.",
-   "According to Pennycook, the ban on new leasehold flats will only take effect after the next election. Freeholders are threatening legal action and say investors will lose £18.7bn.",
-   "<b>If you own a leasehold flat, nothing changes immediately. But from 2028 you will not have to pay more than £250 a year in ground rent.</b>"
-  ],
-  "b": [
-   "Housing minister Matthew Pennycook is today introducing a bill in Parliament…",
-   "According to the BBC and the Guardian, new flats will almost no longer be sold as leasehold",
-   "Instead there will be commonhold, under which residents collectively own and…"
-  ],
-  "src": "Британия начинает отменять лизхолд, плату за землю ограничат £250 в год"
- },
  "uk-220": {
   "t": "Britain moves to ban ticket resale at a mark-up",
   "p": [
@@ -588,5 +573,19 @@
    "Around 150,000 sixteen- and seventeen-year-olds who have no such document will have to get one."
   ],
   "src": "В Британии готовят запрет соцсетей для детей до 16 лет"
+ },
+ "uk-237": {
+  "src": "В Найтсбридже грабители таранили магазин ради покемонов на £50 000",
+  "t": "Raiders ram Knightsbridge shop to steal £50,000 of Pokémon cards",
+  "p": [
+   "At around 3:40am on Wednesday the Metropolitan Police were called to the Statement shop on Brompton Road, a stone's throw from Harrods. It sells designer clothing and trainers. The raiders drove a car into the shop front, took rare Pokémon cards worth about £50,000 and escaped on mopeds.",
+   "According to a source, the car had been stolen. Officers arrived within four minutes and cordoned off the scene. No arrests have been made so far, and the Met is pursuing several lines of inquiry.",
+   "The same source says thieves are increasingly targeting Pokémon cards in particular."
+  ],
+  "b": [
+   "It sells designer clothing and trainers.",
+   "According to a source, the car had been stolen.",
+   "Officers arrived within four minutes and cordoned off the scene."
+  ]
  }
 }

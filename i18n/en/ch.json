@@ -447,18 +447,6 @@
   ],
   "src": "Самосуд в приюте для беженцев в Менцингене"
  },
- "ch-1082": {
-  "t": "Protests expected in 11 Swiss cities on Friday",
-  "p": [
-   "A youth strike against the rising military budget and cuts to social spending will take place on 20 November. It is organised by JUSO, the Young Greens, GSoA, Klimastreik and the VPOD union. They are calling for investment, instead of weapons, in…"
-  ],
-  "b": [
-   "On 20 November there will be a youth strike against the rising military budget and…",
-   "It is organised by JUSO, the Young Greens, GSoA, Klimastreik and the VPOD union",
-   "They are calling for investment, instead of weapons, in…"
-  ],
-  "src": "В пятницу ожидаются протесты в 11 городах Швейцарии"
- },
  "ch-1121": {
   "t": "Britain warns of terror risk at Christmas markets, including in Switzerland",
   "p": [
@@ -571,6 +559,20 @@
    "A hacker group claims to have stolen about 360,000 files from the Swiss company.",
    "It is believed to be the Emperador group.",
    "If the ransom is not paid, they threaten to publish the data on 26 December."
+  ]
+ },
+ "ch-1138": {
+  "src": "В Швейцарии началась грипп-волна, а Covid ещё не пошёл на спад",
+  "t": "Flu wave begins in Switzerland while Covid has yet to ease",
+  "p": [
+   "The FOPH has officially declared the start of the flu season. In one week 344 laboratory-confirmed cases were recorded, 51% more than the week before. Around 16% of tests are positive, a rate that has doubled in two weeks, 20 Minuten reports.",
+   "Meanwhile, coronavirus is gaining ground. In one week the FOPH counted 854 cases, against 691 the week before. There are no signs yet that the peak has passed. Two new variants, ST.1 and PJ.2.1, account for a growing share.",
+   "The FOPH warns that the two waves overlapping could strain hospitals, partly because of staff sickness. People in risk groups are advised to get vaccinated against flu and Covid-19."
+  ],
+  "b": [
+   "The FOPH has officially declared the start of the flu season.",
+   "In one week 344 laboratory-confirmed cases were recorded, 51% more than the week before.",
+   "Around 16% of tests are positive, a rate that has doubled in two weeks, 20 Minuten reports."
   ]
  }
 }
