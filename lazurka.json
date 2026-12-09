@@ -25,13 +25,19 @@
    "digest": false,
    "london": false,
    "urgent": false,
-   "img": null,
+   "img": "img/mc/mc-142.jpg",
    "pic": "Ministère d'État Monaco",
    "geo": [
     43.7307,
     7.421
    ],
-   "place": "Министерство государства"
+   "place": "Министерство государства",
+   "credit": {
+    "by": "Aimelaime",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monaco_minist%C3%A8re_d%27%C3%A9tat.jpg",
+    "file": "File:Monaco ministère d'état.jpg"
+   }
   },
   {
    "id": "mc-141",
@@ -58,13 +64,19 @@
    "digest": false,
    "london": false,
    "urgent": false,
-   "img": null,
+   "img": "img/mc/mc-141.jpg",
    "pic": "Port Lympia Nice",
    "geo": [
     43.6955,
     7.2858
    ],
-   "place": "Порт Лимпиа, Ницца"
+   "place": "Порт Лимпиа, Ницца",
+   "credit": {
+    "by": "Pierrette13",
+    "lic": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Port_Lympia_Nice.jpg",
+    "file": "File:Port Lympia Nice.jpg"
+   }
   },
   {
    "id": "mc-140",
@@ -91,13 +103,19 @@
    "digest": false,
    "london": false,
    "urgent": false,
-   "img": null,
+   "img": "img/mc/mc-140.jpg",
    "pic": "Monte-Carlo",
    "geo": [
     43.7396,
     7.4246
    ],
-   "place": "Монте-Карло"
+   "place": "Монте-Карло",
+   "credit": {
+    "by": "Alexkom000",
+    "lic": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2024-09-22_Monte_Carlo_1.jpg",
+    "file": "File:2024-09-22 Monte Carlo 1.jpg"
+   }
   },
   {
    "id": "mc-139",
@@ -124,13 +142,19 @@
    "digest": false,
    "london": false,
    "urgent": false,
-   "img": null,
+   "img": "img/mc/mc-139.jpg",
    "pic": "Stade Louis II",
    "geo": [
     43.7277,
     7.4156
    ],
-   "place": "Стад Луи II"
+   "place": "Стад Луи II",
+   "credit": {
+    "by": "Uhooep",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Arches_of_Stade_Louis_II.jpg",
+    "file": "File:Arches of Stade Louis II.jpg"
+   }
   },
   {
    "id": "mc-138",
@@ -157,7 +181,7 @@
    "digest": false,
    "london": false,
    "urgent": false,
-   "img": null,
+   "img": "img/mc/mc-138.jpg",
    "pic": "Sporting Monte-Carlo",
    "geo": [
     43.7493,
@@ -166,7 +190,13 @@
    "place": "Sporting Monte-Carlo",
    "start": "2026-12-12T18:00:00+01:00",
    "end": "2026-12-12T23:30:00+01:00",
-   "when": "12 декабря"
+   "when": "12 декабря",
+   "credit": {
+    "by": "Resilentos",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monte_Carlo_Sporting_Club_in_2023.jpg",
+    "file": "File:Monte Carlo Sporting Club in 2023.jpg"
+   }
   },
   {
    "id": "mc-137",
