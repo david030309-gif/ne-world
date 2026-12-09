@@ -1,4 +1,19 @@
 {
+ "ch-1136": {
+  "src": "Швейцария выбирает нового министра, лидирует Марко Кьеза",
+  "t": "Switzerland elects a new minister, Marco Chiesa in the lead",
+  "p": [
+   "Today Parliament is electing a new member of the Federal Council, Switzerland's seven-member government. The seat is being vacated by Guy Parmelin of the SVP, who steps down at the end of the year. By long-standing tradition the seat stays with the SVP, and the party has put forward two candidates.",
+   "In the first round, Marco Chiesa from Ticino received 82 votes and Thomas Aeschi from Zug 79. Winning requires more than half of the valid ballots, so MPs are voting again.",
+   "The Greens put forward their own candidate, who received 35 votes, but the party withdrew her after the first round.",
+   "The second round is under way now. We will report as soon as the new minister is known."
+  ],
+  "b": [
+   "The seat is being vacated by Guy Parmelin of the SVP, who steps down at the end of the year.",
+   "By long-standing tradition the seat stays with the SVP, and the party has put forward two candidates.",
+   "In the first round, Marco Chiesa from Ticino received 82 votes and Thomas Aeschi from Zug 79."
+  ]
+ },
  "ch-1135": {
   "src": "БЛИЖАЙШЕЕ БУДУЩЕЕ АРХИТЕКТУРЫ — уже тут!",
   "t": "THE NEAR FUTURE OF ARCHITECTURE is already here!",
@@ -444,21 +459,6 @@
    "In Switzerland, trains are running as normal"
   ],
   "src": "Забастовка в Италии. На выходных поезда TILO не будут ходить в Италию"
- },
- "ch-1079": {
-  "t": "Protests expected in 11 Swiss cities on Friday",
-  "p": [
-   "A youth strike against the rising military budget and cuts to social spending will take place on 20 November. It is organised by JUSO, the Young Greens, GSoA, Klimastreik and the VPOD union. They are calling for investment in affordable housing, education, the climate and healthcare instead of weapons.",
-   "<b>🕑</b> Basel at 14:00, De-Wette-Park<br><b>🕔</b> Zurich at 17:00, by the Landesmuseum<br><b>🕠</b> Bern and St. Gallen at 17:30, Münsterplatz and Kornhausplatz<br><b>🕕</b> Geneva and Neuchâtel at 18:00<br><b>🕡</b> Lausanne at 18:30, Montbenon",
-   "Actions are also expected in Bellinzona, Winterthur, Biel and Lugano. In Zurich, police have not allowed the march to pass through the centre, because demonstrations there are not approved during Advent.",
-   "The protest is linked to a wave across Europe. In October, a demonstration in Paris turned into riots and more than 1,200 people were arrested. Organisers promise peaceful actions, but police in the cities are preparing for anything."
-  ],
-  "b": [
-   "On 20 November there will be a youth strike against the rising military budget and…",
-   "It is organised by JUSO, the Young Greens, GSoA, Klimastreik and the VPOD union",
-   "They are calling for investment, instead of weapons, in affordable housing, education, the climate and…"
-  ],
-  "src": "В пятницу ожидаются протесты в 11 городах Швейцарии"
  },
  "ch-1121": {
   "t": "Britain warns of terror risk at Christmas markets, including in Switzerland",
