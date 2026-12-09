@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:34:45.579Z",
+ "updated": "2026-12-09T19:43:23.540Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -11,6 +11,18 @@
   "total": 5,
   "items": [
    {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "нехватка персонала",
+    "text": "Не ходит на части линии, нехватка персонала",
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+   },
+   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
@@ -20,7 +32,7 @@
     "status": "Сильные задержки",
     "cause": "",
     "text": "Сильные задержки",
-    "reason": "Central Line: Severe delays between North Acton and Eaki8ng Broadway/West Ruislip and Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line."
+    "reason": "Central Line: Severe delays between North Acton and Ealing Broadway/West Ruislip and Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line."
    },
    {
     "id": "district",
@@ -30,9 +42,9 @@
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "District Line: Minor delays between Earl's Court and Ealing Broadway/Richmond due to train cancellations."
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "District Line: Minor delays between Earl's Court and Ealing Broadway / Richmond. Between Upminster and Barking due to train cancellations. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "jubilee",
@@ -57,18 +69,6 @@
     "cause": "проблема с путями",
     "text": "Небольшие задержки, проблема с путями",
     "reason": "Mildmay Line: Minor delays due to an earlier points failure at Stratford."
-   },
-   {
-    "id": "victoria",
-    "name": "Victoria",
-    "bg": "#0098D4",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Victoria Line: Minor delays due to train cancellations."
    }
   ]
  },
