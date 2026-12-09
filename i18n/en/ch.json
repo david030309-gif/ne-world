@@ -1,4 +1,19 @@
 {
+ "ch-1137": {
+  "src": "Марко Кьеза стал новым министром Швейцарии",
+  "t": "Marco Chiesa becomes Switzerland's new minister",
+  "p": [
+   "Parliament has elected Marco Chiesa from Ticino to the Federal Council, Switzerland's seven-member government. He will replace Guy Parmelin of the SVP, who steps down at the end of the year.",
+   "It took three rounds. In the third, Chiesa won 132 votes, beating the SVP's other candidate, Thomas Aeschi from Zug. In protest, some MPs voted for Céline Amaudruz from Geneva, who was not among the official candidates.",
+   "Chiesa accepted his election and was immediately sworn in in Italian, German and French. He promised to bring all of the country's language regions together.",
+   "The government will decide later which ministry he will head."
+  ],
+  "b": [
+   "He will replace Guy Parmelin of the SVP, who steps down at the end of the year.",
+   "In the third round, Chiesa won 132 votes, beating the SVP's other candidate, Thomas Aeschi from Zug.",
+   "Chiesa accepted his election and was immediately sworn in in Italian, German and French."
+  ]
+ },
  "ch-1136": {
   "src": "Швейцария выбирает нового министра, лидирует Марко Кьеза",
   "t": "Switzerland elects a new minister, Marco Chiesa in the lead",
@@ -443,22 +458,6 @@
    "They are calling for investment, instead of weapons, in…"
   ],
   "src": "В пятницу ожидаются протесты в 11 городах Швейцарии"
- },
- "ch-1081": {
-  "t": "Strike in Italy: TILO trains will not run into Italy this weekend",
-  "p": [
-   "Unions have called a nationwide rail strike <b>from 9pm on Friday until 8pm on Saturday</b>. During that time TILO lines RE80, S30, S40 and S50 will not run on Italian territory. In Switzerland, trains are running as normal.",
-   "Direct buses from Stabio to Malpensa airport will replace the S50. Buses will also replace trains to the airport from Milan's Cadorna station.",
-   "Some SBB trains to Milan will still run, for example EC 61 from Basel at 6:30, EC 65 from Basel at 12:30 and EC 29 from Zurich at 18:33. If a train is cancelled, a ticket bought in Switzerland can usually be exchanged free of charge for the same day or refunded.",
-   "On Friday there is also a 24-hour general strike in Italy, bringing buses, trams, the metro and taxis to a halt. And on Sunday air traffic controllers at Malpensa may strike from 13:00 to 17:00.",
-   "If you are travelling to Italy this weekend, check the timetable in advance."
-  ],
-  "b": [
-   "Unions have called a nationwide rail strike from 9pm…",
-   "During that time TILO lines RE80, S30, S40 and S50 will not run on Italian…",
-   "In Switzerland, trains are running as normal"
-  ],
-  "src": "Забастовка в Италии. На выходных поезда TILO не будут ходить в Италию"
  },
  "ch-1121": {
   "t": "Britain warns of terror risk at Christmas markets, including in Switzerland",
