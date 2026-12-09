@@ -63,6 +63,16 @@ function loadRegion(k){if(LOADED[k])return Promise.resolve();if(LOADING[k])retur
  return LOADING[k]=Promise.all(R[k].files.map(([u,key,wrapped])=>Promise.all([fetchJSON(u),LANG==='ru'?null:fetch(`i18n/${LANG}/${key}.json`,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([j,T])=>{let list=wrapped?(j&&j[key]):j;if(Array.isArray(list)){list=list.filter(p=>!HIDDEN.has(p.id)).sort(byDate);DATA[key]=(LANG==='ru'?list:translate(list,T)).map(tidyPost)}})))
   .then(()=>{LOADED[k]=true;DATA=mergeLive(DATA)}).finally(()=>{delete LOADING[k]})}
 
+/* full history (David, 10.12.2026): data/<key>.json holds the newest 60 posts, data/<key>-all.json every post ever published.
+   It is fetched only when the reader goes further: «Показать ещё» past the newest, a rubric, a search, or an old link. */
+const ARCH={},ARCHK=['ch','uk','eho'];
+const archDone=()=>(R[region].files||[]).every(f=>!ARCHK.includes(f[1])||ARCH[f[1]]);
+function loadArchive(){const ks=(R[region].files||[]).map(f=>f[1]).filter(k=>ARCHK.includes(k)&&!ARCH[k]);
+ if(!ks.length)return Promise.resolve(false);
+ return Promise.all(ks.map(k=>ARCH[k]=fetchJSON(`data/${k}-all.json`).then(a=>{if(!Array.isArray(a))return 0;const have=new Set((DATA[k]||[]).map(p=>p.id));
+   const add=a.filter(p=>!have.has(p.id)&&!HIDDEN.has(p.id)).map(p=>tidyPost(LANG==='ru'?p:Object.assign({},p,{_ru:1})));
+   if(add.length)DATA[k]=(DATA[k]||[]).concat(add).sort(byDate);return add.length}).catch(()=>{delete ARCH[k];return 0})))
+  .then(n=>n.some(Boolean))}
 /* ---------- dates ---------- */
 /* David (30.11.2026): no publication times, only the date. A breaking (live) story from today
    says when it was last updated instead. */
@@ -194,6 +204,7 @@ function renderFeed(){
  renderChips();
  const feed=$('#feed');
  if(!LOADED[region]){feed.innerHTML=LDHTML;return}
+ if((chip!=='Главная'||query||shown>PAGE)&&!archDone()){const reg=region;loadArchive().then(ch=>{if(ch&&reg===region&&!$('#feed').hidden){const y=scrollY;renderFeed();scrollTo(0,y)}})}
  let ps=filtered();
  const h1=`<h1 class="vh" tabindex="-1">${esc(r.title)}</h1>`;
  if(!ps.length){feed.innerHTML=h1+mapStrip()+`<p class="empty">${query?'По запросу «'+esc(query)+'» ничего не нашли.':'В этой рубрике пока нет новостей.'} <a href="#${region}" data-chip="Главная" data-clear>Все новости ${esc(r.in)}</a></p>`;return}
@@ -235,7 +246,7 @@ function renderFeed(){
  const vis=rest.slice(0,shown);
  const groups=[];for(const p of vis){const d=dayLabel(p.date,tz);let g=groups[groups.length-1];if(!g||g.d!==d){g={d,ps:[]};groups.push(g)}g.ps.push(p)}
  if(groups.length)html+=`<section class="grp alln">${groups.map(g=>{const big=g.ps.length>2&&g.ps.find(p=>p.img);return `<h2 class="day">${g.d}</h2>${big?bigCard(big):''}${g.ps.filter(p=>p!==big).map(row).join('')}`}).join('')}</section>`;
- html+=rest.length>shown?`<div class="more"><button type="button" class="btn" data-more>Показать ещё ${Math.min(PAGE,rest.length-shown)} ${pl(Math.min(PAGE,rest.length-shown),['новость','новости','новостей'])}</button></div>`:others();
+ html+=rest.length>shown?`<div class="more"><button type="button" class="btn" data-more>Показать ещё ${Math.min(PAGE,rest.length-shown)} ${pl(Math.min(PAGE,rest.length-shown),['новость','новости','новостей'])}</button></div>`:!archDone()?`<div class="more"><button type="button" class="btn" data-more>Показать более ранние новости</button></div>`:others();
  feed.innerHTML=html;nowFilm();fxFill();
 }
 function renderChips(){const r=R[region],dz=/-dvizh$|^eho-/.test(location.hash.slice(1));
@@ -1021,6 +1032,7 @@ function paint(v){v=v||parseHash(location.hash.slice(1));if(!v)return;
  applyTheme();glassBg();$('#themeBtn').hidden=!!v.map&&!p;   // map pages are always dark: no theme switch there
  if(p){renderPost(p,v.k);return}
  setMeta(v.dz?'Движ — ehoschweiz · Ne Alpy':v.map?`${MAPS[region].title} — ${r.name}`:r.title,r.desc,BASE);
+ if(v.post&&LOADED[region]&&!archDone()){$('#feed').innerHTML=LDHTML;$('#feed').hidden=false;$('#post').hidden=true;loadArchive().then(()=>paint());return}
  if(v.post&&LOADED[region]){document.title=tr('Новость не найдена')+' — '+r.name;$('#feed').innerHTML=`<h1 tabindex="-1" class="vh">Новость не найдена</h1><p class="empty">Этой новости больше нет на сайте. <a href="#${region}">Все новости ${esc(r.in)}</a></p>`;return}
  if(v.map&&!LOADED[region]){$('#feed').innerHTML=LDHTML;return}
  if(v.dz)renderDvizh();else if(v.map&&MAPS[region])renderMap();else renderFeed();

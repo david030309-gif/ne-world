@@ -3,6 +3,14 @@ on:
   schedule:
     - cron: "3,13,23,33,43,53 * * * *"
   workflow_dispatch:
+    inputs:
+      backfill:
+        description: "Read every channel back to its first post (once)"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: [cats.json, hidden.json]
 permissions:
   contents: write
 concurrency:
@@ -11,7 +19,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -21,6 +29,8 @@ jobs:
         run: npm i --no-save --silent cheerio@1
       - name: Read the public channel pages (t.me/s/...)
         run: node scripts/update-posts.mjs
+        env:
+          BACKFILL: ${{ inputs.backfill && '1' || '' }}
       - name: Smaller copies of the photos (img/t, img/m)
         run: |
           python3 -c "import PIL" 2>/dev/null || python3 -m pip install --quiet --break-system-packages pillow || python3 -m pip install --quiet pillow

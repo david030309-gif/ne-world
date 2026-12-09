@@ -271,3 +271,10 @@
 - «British news did not update»: the bot was fine (uk-236, uk-237 were on the site), but both posts have no photo in Telegram and the home lead only took photo stories, so a day-old Banksy story stayed on top. Now a photo lead older than 24 h gives way to the newest story of the last 12 h, and «Также важно» starts with the last 12 h.
 - David: a phone mock-up page to check the app from a computer: `phone.html` (frame + the real app inside).
 - David: inside an article the bottom-left button is «Назад» (back to the feed at the exact spot), in feeds it stays «Все страны».
+
+## 10.12.2026
+- David: every published post must stay (full history). The bot no longer trims; data/<key>-all.json holds everything, the app loads it on demand; a one-time backfill reads the channels back to their first post. 25 posts that had been trimmed since 28.11 were restored from git history.
+- David: Claude is responsible for correct rubrics. cats.json overrides the keyword rules; all 98 Ne Alpy / Ne Mayfair posts were re-sorted by hand (e.g. Banksy was «Экономика», now «Афиша»); a scheduled Claude task keeps sorting new posts.
+- David: no random default photos for posts without a photo (they looked bad in the Telegram bots before).
+- Dubai: no bots yet, the app is not launched there; later.
+- Trust pages (about, contacts, ads, privacy, impressum) to be rewritten together with David: now too thin and unprofessional.

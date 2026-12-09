@@ -21,9 +21,9 @@ async function get(url, tries = 3) {
 }
 
 // ---------- one channel ----------
-async function readChannel(channel) {
+async function readChannel(channel, before) {
   if (SOURCE) return readFile(`${SOURCE}/${channel}.html`, 'utf8');
-  return (await get(`https://t.me/s/${channel}`)).text();
+  return (await get(`https://t.me/s/${channel}${before ? '?before=' + before : ''}`)).text();
 }
 /** cheerio adapter: pull each message out of the t.me/s page for the shared rules in tg-core.mjs */
 function parse(html, channel) {
@@ -61,36 +61,54 @@ async function saveImage(url, path) {
 }
 
 // ---------- main ----------
+// Every post stays (David, 10.12.2026: «всё, что мы публикуем, должно оставаться»): posts.json keeps the whole history,
+// data/<key>.json holds the newest FEED posts (what the app loads first), data/<key>-all.json all of them (loaded on demand).
+// BACKFILL=1 (workflow input) also walks the channel back page by page (t.me/s/<channel>?before=N) to its first post.
+// cats.json: rubric chosen by the editor (Claude's scheduled task «Ne Globus — рубрики»), {id: "Рубрика"} or
+// {id: "Рубрика|Лондон"}; it wins over the keyword rules every run.
+const FEED = 60, BACKFILL = !!process.env.BACKFILL;
 const data = JSON.parse(await readFile(FILE, 'utf8'));
 // posts removed by hand stay removed: list their ids in hidden.json, e.g. ["ch-1101"]
 const HIDDEN = new Set(JSON.parse(await readFile('hidden.json', 'utf8').catch(() => '[]')));
+const CATO = JSON.parse(await readFile('cats.json', 'utf8').catch(() => '{}'));
 await mkdir('img', { recursive: true });
 const report = {};
-for (const { key, channel, keep } of CHANNELS) {
+for (const { key, channel } of CHANNELS) {
   const list = data[key] || (data[key] = []);
   const byId = new Map(list.map(p => [p.id, p]));
-  let html; try { html = await readChannel(channel); } catch (e) { report[key] = 'error: ' + e.message; continue; }
-  const posts = parse(html, channel);
-  let added = 0;
-  for (const p of posts) {
-    const id = `${key}-${p.num}`, old = byId.get(id);
-    if (HIDDEN.has(id)) continue;
-    if (old) {   // known post: refresh the view count and the text (edited in Telegram, or parsed better now)
-      if (p.views > (old.views || 0)) old.views = p.views;
-      if (p.ad && !old.ad) old.ad = true;
-      if (p.title !== old.title || JSON.stringify(p.paras) !== JSON.stringify(old.paras)) { const f = toPost(p, key, channel, old.img); old.title = f.title; old.paras = f.paras; if (f.bullets) old.bullets = f.bullets; }
-      continue; }
-    let img = null;
-    if (p.img) { const path = `img/${id}.jpg`; if (await saveImage(p.img, path)) img = path; }
-    const post = toPost(p, key, channel, img);
-    list.push(post); byId.set(id, post); added++;
+  let added = 0, read = 0, before = 0, pages = 0;
+  for (;;) {
+    let html; try { html = await readChannel(channel, before); } catch (e) { report[key] = 'error: ' + e.message; break; }
+    const posts = parse(html, channel); read += posts.length; pages++;
+    for (const p of posts) {
+      const id = `${key}-${p.num}`, old = byId.get(id);
+      if (HIDDEN.has(id)) continue;
+      if (old) {   // known post: refresh the view count and the text (edited in Telegram, or parsed better now)
+        if (p.views > (old.views || 0)) old.views = p.views;
+        if (p.ad && !old.ad) old.ad = true;
+        if (p.title !== old.title || JSON.stringify(p.paras) !== JSON.stringify(old.paras)) { const f = toPost(p, key, channel, old.img); old.title = f.title; old.paras = f.paras; if (f.bullets) old.bullets = f.bullets; }
+        continue; }
+      let img = null;
+      if (p.img) { const path = `img/${id}.jpg`; if (await saveImage(p.img, path)) img = path; }
+      const post = toPost(p, key, channel, img);
+      list.push(post); byId.set(id, post); added++;
+    }
+    if (!BACKFILL || SOURCE) break;
+    const oldest = Math.min(...posts.map(p => p.num));
+    if (!posts.length || !isFinite(oldest) || oldest <= 1 || (before && oldest >= before) || pages > 400) break;
+    before = oldest; await new Promise(r => setTimeout(r, 700));
   }
+  for (const p of list) { const o = CATO[p.id]; if (!o) continue; const [c, l] = String(o).split('|');
+    if (c) { p.cat = c; p.digest = c === 'Главное за ночь'; } if (key === 'uk') p.london = l === 'Лондон' || (l == null && p.london); }
   list.sort((a, b) => new Date(b.date) - new Date(a.date));
-  data[key] = list.filter(p => !HIDDEN.has(p.id)).slice(0, keep);
-  report[key] = `${posts.length} read, ${added} new`;
+  data[key] = list.filter(p => !HIDDEN.has(p.id));
+  if (!report[key]) report[key] = `${read} read${BACKFILL ? ` (${pages} pages)` : ''}, ${added} new, ${data[key].length} kept`;
 }
 await writeFile(FILE, JSON.stringify(data));
-// the site loads one small file per country (data/ch.json …), only when that country is opened
+// the site loads one small file per country (data/ch.json …), only when that country is opened; the full history on demand
 await mkdir('data', { recursive: true });
-for (const k of Object.keys(data)) await writeFile(`data/${k}.json`, JSON.stringify(data[k]));
+for (const k of Object.keys(data)) {
+  await writeFile(`data/${k}.json`, JSON.stringify(data[k].slice(0, FEED)));
+  await writeFile(`data/${k}-all.json`, JSON.stringify(data[k]));
+}
 console.log(JSON.stringify(report));
