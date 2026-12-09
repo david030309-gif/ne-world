@@ -1371,14 +1371,21 @@ $('#searchBtn').onclick=()=>{const s=$('#search'),open=s.hidden;s.hidden=!open;$
 $('#q').addEventListener('input',e=>{query=e.target.value.trim();shown=PAGE;paint()});
 $('#cmore').onclick=()=>{const n=$('#chips');n.scrollBy({left:n.clientWidth*.7,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
 $('#chips').addEventListener('scroll',catMore,{passive:true});addEventListener('resize',catMore);
-/* «Все страны» button (David, 09.12.2026): bottom left, hidden while the reader scrolls, it comes in (the globe mark rolls in,
-   then the label slides out) once scrolling stops somewhere down a feed or an article. Not on map pages. */
-{const tg=$('#toGlobe'),im=tg.querySelector('img');let t=0;im.src=LG(im.dataset.lg);
+/* bottom-left button (David, 09.12.2026): hidden while the reader scrolls, it rolls in once scrolling stops.
+   In a feed: «Все страны» → the globe. In an article: «Назад» → back to the feed exactly where the reader left it
+   (history.back, so NAV restores the rubric and scroll; opened straight from a link: the country's feed). Not on map pages. */
+{const tg=$('#toGlobe'),im=tg.querySelector('img'),lab=$('#tgt');let t=0;im.src=LG(im.dataset.lg);
+ const inPost=()=>!$('#post').hidden;
  const off=()=>{tg.classList.remove('on');tg.tabIndex=-1};
- const idle=()=>{const h=document.documentElement;if($('#feedview').hidden||h.classList.contains('onmap')||scrollY<240)return off();tg.classList.add('on');tg.tabIndex=0};
+ const idle=()=>{const h=document.documentElement,post=inPost();
+  if($('#feedview').hidden||h.classList.contains('onmap')||scrollY<(post?80:240))return off();
+  tg.classList.toggle('back',post);const L=tr(post?'Назад':'Все страны');if(lab.textContent!==L)lab.textContent=L;
+  tg.setAttribute('aria-label',tr(post?'Назад к ленте':'Все страны на глобусе'));tg.href=post?'#'+region:'#globe';
+  tg.classList.add('on');tg.tabIndex=0};
  addEventListener('scroll',()=>{off();clearTimeout(t);t=setTimeout(idle,420)},{passive:true});
  addEventListener('hashchange',()=>{off();clearTimeout(t)});
- tg.addEventListener('click',off)}
+ tg.addEventListener('click',e=>{off();if(!tg.classList.contains('back'))return;e.preventDefault();
+  const prev=NAV[NAV.length-2];if(prev&&!/-\d+$/.test(prev.h))history.back();else location.hash='#'+(region)})}
 {let lastY=0;addEventListener('scroll',()=>{if($('#feedview').hidden)return;const y=scrollY,sub=$('#sub');
   if(innerWidth<760&&y>160&&y>lastY+6)sub.classList.add('up');else if(y<lastY-6||y<160)sub.classList.remove('up');lastY=y},{passive:true})}
 

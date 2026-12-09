@@ -62,6 +62,8 @@ const W=`Главная|Top stories|Top|À la une
 Другие страны|Other countries|Andere Länder|Autres pays
 Все страны на глобусе|All countries on the globe|Alle Länder auf dem Globus|Tous les pays sur le globe
 Все страны|All countries|Alle Länder|Tous les pays
+Назад|Back|Zurück|Retour
+Назад к ленте|Back to the feed|Zurück zum Feed|Retour au fil
 Германия и Франция скоро|Germany and France coming soon|Deutschland und Frankreich folgen bald|Allemagne et France bientôt
 Загружаем…|Loading…|Wird geladen…|Chargement…
 В этой рубрике пока нет новостей.|No news in this section yet.|In dieser Rubrik gibt es noch keine News.|Pas encore d'actualités dans cette rubrique.

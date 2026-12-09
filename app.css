@@ -614,7 +614,14 @@ html.vt-back::view-transition-new(root){animation-name:vtInL}
 .toglobe.on{opacity:1;transform:none;pointer-events:auto}
 .tgm{width:40px;height:40px;border-radius:50%;overflow:hidden;flex:none;background:#000}
 :root.lt .tgm{background:#fff}
-.tgm img{display:block;width:100%;height:100%}
+.tgm{position:relative}
+.tgm img{display:block;width:100%;height:100%;transition:opacity .2s}
+.tga{position:absolute;inset:8px;width:24px;height:24px;fill:none;stroke:var(--acc);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;opacity:0;transition:opacity .2s}
+.toglobe.back .tgm{background:transparent;border:1.5px solid var(--acc)}
+.toglobe.back .tgm img{opacity:0}
+.toglobe.back .tga{opacity:1}
+.toglobe.back.on .tga{animation:tgback .5s cubic-bezier(.2,1.4,.4,1)}
+@keyframes tgback{from{transform:translateX(14px);opacity:0}}
 .toglobe.on .tgm img{animation:tgroll .75s cubic-bezier(.2,.9,.25,1)}
 @keyframes tgroll{from{transform:rotate(-270deg) scale(.3)}}
 .tgt{max-width:0;overflow:hidden;white-space:nowrap;padding-left:0;transition:max-width .45s ease .28s,padding .45s ease .28s}
