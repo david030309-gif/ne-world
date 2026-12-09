@@ -1,4 +1,80 @@
 {
+ "mc-142": {
+  "src": "Бюджет Монако на 2027 год: НДС проседает на 74 млн €, спасают сделки с недвижимостью",
+  "t": "Monaco's 2027 budget: VAT down €74m, property deals save the day",
+  "p": [
+   "The Monaco government has tabled its draft budget for 2027: revenue of €2.343bn and spending of €2.339bn. The surplus is symbolic — €3.6m, against €8.8m in this year's budget. The document is analysed by the magazine Monaco Economie.",
+   "The main worry is tax. VAT is expected to bring in €73.6m less (−6.4%), and corporate tax €29.8m less (−10%). Transaction duties come to the rescue: from sales of flats and houses, the treasury expects to earn €40m more than in 2026 (+18%).",
+   "Spending, meanwhile, will rise: operating costs grow by 5.5% to €918.7m, civil service salaries will take €32m more, and construction and equipment €856m. Around €280m will go on housing for Monegasques. The National Council, led by Thomas Brezzo, is unhappy with how the government conducts its dialogue with it, so the vote promises to be tense."
+  ],
+  "b": [
+   "Surplus: €3.6m instead of €8.8m",
+   "VAT: −€73.6m",
+   "Duties on property sales: +€40m"
+  ],
+  "pl": "Ministry of State"
+ },
+ "mc-141": {
+  "src": "Чотти обещает Ницце миллиард евро вложений к 2032 году: конгресс-центр, «своя Salle des Étoiles» и трамвай до Драпа",
+  "t": "Ciotti promises Nice a billion euros of investment by 2032: a congress centre, its own \"Salle des Étoiles\" and a tram to Drap",
+  "p": [
+   "Nice mayor Éric Ciotti has set out how he wants to spend more than a billion euros by the end of his term in 2032. He presented the list on Ici Azur; Nice Mag reports the details.",
+   "In the west of the city, on the site of the MIN wholesale market, a new congress centre with an exhibition park could appear. The mayor proposes turning the temporary OcéaNice hall at Port Lympia into a permanent concert venue modelled on Monaco's Salle des Étoiles. The plans also include a new sports arena and a renovation of the Leyrit hall in the Saint-Roch district.",
+   "Moving the Théâtre National de Nice to the Gare du Sud is only being studied for now, and a tram from Nice to Drap via La Trinité is still on the cards. The city hall has not yet worked out what each project costs or where the money will come from. The 2027 budget's priorities are finishing the new police building and installing air conditioning in schools."
+  ],
+  "b": [
+   "More than €1bn by 2032",
+   "OcéaNice at the port — a permanent venue",
+   "Nice–Drap tram still in the plans"
+  ],
+  "pl": "Port Lympia, Nice"
+ },
+ "mc-140": {
+  "src": "Дидье Дешам получил в Монако награду «Чемпион мира» — за детей, а не за футбол",
+  "t": "Didier Deschamps receives Monaco's \"Champion of the World\" award — for children, not football",
+  "p": [
+   "Didier Deschamps, who won the World Cup both as a player (1998) and as a coach (2018), has been named 2026 \"Champion of the World\" by the Monaco organisation Peace and Sport. Prince Albert II presented the award to him on 7 December.",
+   "The award was not for trophies. For many years Deschamps has helped children's hospitals through the Pièces Jaunes campaign and supported the association Les Amis du Liban. He was joined at the ceremony by his long-time assistant Guy Stéphan.",
+   "Peace and Sport is a Monaco-based organisation that promotes sport as a way of bringing people together. The evening with Deschamps opened the celebrations of its 20th anniversary, which falls in 2027."
+  ],
+  "b": [
+   "Presented by Prince Albert II on 7 December",
+   "For helping children and Lebanon",
+   "Peace and Sport turns 20 in 2027"
+  ],
+  "pl": "Monte Carlo"
+ },
+ "mc-139": {
+  "src": "«Монако» застрял в Англии: после матча с «Брайтоном» нет рейсов, команда остаётся в Льюисе",
+  "t": "AS Monaco stuck in England: no flights after the Brighton match, the team stays in Lewes",
+  "p": [
+   "After their European match against Brighton, AS Monaco will not fly home: on Thursday evening, 10 December, there were simply no suitable flights for the team. L'Équipe reports this.",
+   "Instead of flying, the club has extended its training camp in England — the team is staying in the town of Lewes near Brighton, training and recovering there. On Saturday, 12 December, the players will fly straight to Brittany.",
+   "There, on Sunday, 13 December, Monaco play Rennes in Ligue 1. After their win over Angers the team sits in the top three of the league, so an extra day of rest before the trip may come in handy."
+  ],
+  "b": [
+   "Brighton match on Thursday, 10 December",
+   "Training camp in Lewes until Saturday",
+   "13 December: Rennes v Monaco"
+  ],
+  "pl": "Stade Louis II"
+ },
+ "mc-138": {
+  "src": "Бокс в Salle des Étoiles: британец Лиддард бьётся за титул IBO 12 декабря",
+  "t": "Boxing at the Salle des Étoiles: Britain's Liddard fights for the IBO title on 12 December",
+  "p": [
+   "On Saturday, 12 December, the Salle des Étoiles at the Sporting Monte-Carlo hosts the seventh Monte-Carlo Boxing Showdown from Matchroom and SBM. Doors open at 18:00, the first fight is at 19:00.",
+   "The main event is for the IBO middleweight belt: 24-year-old Briton George Liddard (15 wins, no defeats, crowned European champion this summer) against 39-year-old champion Michel Soro (39 wins). There are five professional bouts on the card in total, including an interim WBA title fight between Josh Padley and Moussa Gholam.",
+   "The press conference on 10 December and the weigh-in on the 11th take place in the Salle des Palmiers, also at the Sporting. The evening will be shown on DAZN."
+  ],
+  "b": [
+   "12 December, starts at 19:00",
+   "Liddard v Soro, IBO title",
+   "Broadcast on DAZN"
+  ],
+  "w": "12 December",
+  "pl": "Sporting Monte-Carlo"
+ },
  "mc-137": {
   "src": "Парковочное место в Монако стоит как квартира: обычное — от 350 000 €, двойное — больше миллиона",
   "t": "A parking space in Monaco costs as much as a flat: from €350,000 for a standard one, over a million for a double",
@@ -279,36 +355,6 @@
   "pl": "Salle Gaston Médecin, Stade Louis II",
   "src": "Евролига может вернуться в Монако: израильский «Хапоэль» хочет играть домашние матчи в зале Гастона Медсена"
  },
- "mc-79": {
-  "t": "Michael Caine has died. What tied him to Monaco and the Riviera",
-  "p": [
-   "Sir Michael Caine died on 1 December at his home in London, aged 93. Over seven decades he appeared in around 160 films and won two Oscars, for \"Hannah and Her Sisters\" and \"The Cider House Rules\".",
-   "His name is linked to Monaco through the legendary Maona club at the Monte-Carlo Beach, which opened in 1962. When SBM revived it in 2023, Caine was named among the stars who had been there, alongside Jerry Lewis, Josephine Baker, Omar Sharif and Yves Montand.",
-   "In \"The Actors\" (2003) he played an ageing action star, in a story set in Monaco. And the comedy \"Dirty Rotten Scoundrels\" (1988), with Steve Martin, was shot in Beaulieu, Antibes, Saint-Jean-Cap-Ferrat and Nice."
-  ],
-  "b": [
-   "Caine was 93.",
-   "The Maona club at the Monte-Carlo Beach opened in 1962 and returned in 2023.",
-   "\"Dirty Rotten Scoundrels\" was shot in Beaulieu and on Cap Ferrat."
-  ],
-  "pl": "Monte-Carlo Beach",
-  "src": "Умер Майкл Кейн. Что связывало его с Монако и Лазурным берегом"
- },
- "mc-80": {
-  "t": "Monaco business signs an agreement with Cambodia and eyes Vietnam",
-  "p": [
-   "The Monaco Economic Board, the principality's main business chamber, came back from a tour of Southeast Asia with a memorandum in hand. On 14–16 November its director Guillaume Rose and deputy Justin Hyman were in Phnom Penh for the sixth meeting of French-speaking entrepreneurs: almost 3,000 participants from 42 countries, the first time it was held in the region.",
-   "There the chamber signed an agreement with the Council for the Development of Cambodia, the state investment agency. The document sets a framework for trade and joint projects. In the summer the chamber joined the Alliance of French-speaking Employers, and this is its first major trip as a member.",
-   "Hyman then travelled with twenty business representatives to Ho Chi Minh City: the French consulate, the company QIMA, and the Gemalink container terminal in Cai Mep, a joint venture with CMA CGM. The chamber is considering making Ho Chi Minh City the base for a large Monaco business mission to Vietnam in 2028."
-  ],
-  "b": [
-   "The memorandum with the Council for the Development of Cambodia was signed in November.",
-   "The next forum of French-speaking entrepreneurs will be in Mauritius in September 2027.",
-   "A business mission to Vietnam is planned for 2028."
-  ],
-  "pl": "Fontvieille",
-  "src": "Бизнес Монако подписал соглашение с Камбоджей и присматривается к Вьетнаму"
- },
  "mc-81": {
   "t": "Magritte in Monaco: in summer 2027 the Grimaldi Forum will show more than a hundred works, and tickets are half price for now",
   "p": [
@@ -356,21 +402,6 @@
   ],
   "pl": "Monaco",
   "src": "Монако впервые сыграет в квалификации Кубка Дэвиса — и сразу дома против Бельгии"
- },
- "mc-84": {
-  "t": "The world's best Fairmont is in Monte Carlo: hotel beats The Plaza and The Savoy",
-  "p": [
-   "Fairmont Monte Carlo has won its chain's top annual award, the title of \"Fairmont Hotel of the Year 2026\". Almost a hundred of the brand's hotels were in contention, including The Plaza in New York and The Savoy in London. The award was presented on 23 November in Tokyo at Fairmont's annual leadership summit.",
-   "The trophy was received by the hotel's general manager Alexandre Ariel from Accor chief Sébastien Bazin and Raffles & Fairmont CEO Omer Acar. Everything was assessed: financial results, service, guest experience and teamwork. Ariel himself said the award bears the hotel's name but honours Monaco.",
-   "Since 1975 the hotel has stood on the waterfront by the famous hairpin of the Grand Prix circuit, between Monte Carlo and the new Mareterra district. It has 596 recently renovated rooms, two pools, a spa, more than 5,000 m² of event space, as well as Nobu, Nikki Beach and Amù."
-  ],
-  "b": [
-   "The award was presented on 23 November 2026 in Tokyo.",
-   "596 rooms and more than 5,000 m² of conference space.",
-   "The hotel has operated in Monaco since 1975."
-  ],
-  "pl": "Fairmont Monte Carlo, avenue des Spélugues",
-  "src": "Лучший Fairmont мира — в Монте-Карло: отель обошёл The Plaza и The Savoy"
  },
  "mc-83": {
   "t": "Monaco softens its company law reform: existing SAMs can keep their current board",
@@ -510,21 +541,6 @@
   ],
   "pl": "Prince's Palace",
   "src": "Князь Альбер и Кэтрин Зета-Джонс спасают валлийский регбийный клуб"
- },
- "mc-95": {
-  "t": "Golf at the Games of the Small States for the first time: Monte-Carlo Golf Club bets on children",
-  "p": [
-   "In May 2027 Monaco will host the 21st Games of the Small States of Europe (17–23 May), and for the first time golf will be on the programme: four rounds on the Monte-Carlo Golf Club course on Mont Agel. The 18th hole will be renovated by Christmas.",
-   "The club, founded by the British in 1911, has renamed its junior academy The Youth Golf School. Since 2024 any schoolchild in Monaco can sign up, and the bus from the Les Salines car park is paid for by the Olympic Committee. In two years the number of pupils has risen from 26 to 55, more than half of them not children of club members.",
-   "A year of lessons costs €500, with training on Wednesdays and Saturdays. For the club, whose president since 2025 has been Michel Dotta, it is a way to develop its own players for the home Games."
-  ],
-  "b": [
-   "The Games of the Small States take place in Monaco on 17–23 May 2027.",
-   "The junior golf school has 55 pupils aged 7 to 18.",
-   "A year of lessons costs €500."
-  ],
-  "pl": "Mont Agel",
-  "src": "Гольф впервые на Играх малых государств: Монте-Карло Гольф-клуб делает ставку на детей"
  },
  "mc-96": {
   "t": "Monaco's athletes told: match-fixing means a lifetime ban and court",
