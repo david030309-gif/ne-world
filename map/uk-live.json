@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:17:21.140Z",
+ "updated": "2026-12-09T18:34:45.579Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -11,28 +11,16 @@
   "total": 5,
   "items": [
    {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Metropolitan Line: Severe delays between Harrow-on the-Hill and Uxbridge due to an earlier obstruction on the track at Ruislip. GOOD SERVICE on the rest of the line."
-   },
-   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
+    "severity": 6,
+    "status": "Сильные задержки",
     "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Central Line: Minor delays due to train cancellations."
+    "text": "Сильные задержки",
+    "reason": "Central Line: Severe delays between North Acton and Eaki8ng Broadway/West Ruislip and Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line."
    },
    {
     "id": "district",
@@ -42,9 +30,9 @@
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "District Line: Minor delays between Earl's Court and Richmond due to an earlier faulty train at Hammersmith. GOOD SERVICE on the rest of the line."
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "District Line: Minor delays between Earl's Court and Ealing Broadway/Richmond due to train cancellations."
    },
    {
     "id": "jubilee",
@@ -57,6 +45,18 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Jubilee Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Mildmay Line: Minor delays due to an earlier points failure at Stratford."
    },
    {
     "id": "victoria",
@@ -74,8 +74,19 @@
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 11,
   "items": [
+   {
+    "badge": "!",
+    "title": "Cannon Street (City of London)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     -0.095174,
+     51.512662
+    ]
+   },
    {
     "badge": "A13",
     "title": "Ripple Road (Barking & Dagenham)",
@@ -118,17 +129,6 @@
     "ll": [
      -0.214323,
      51.465613
-    ]
-   },
-   {
-    "badge": "!",
-    "title": "Cannon Street (City of London)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.095174,
-     51.512662
     ]
    },
    {
