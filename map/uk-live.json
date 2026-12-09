@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:13:41.694Z",
+ "updated": "2026-12-09T10:57:02.726Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,31 +8,19 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "items": [
-   {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "нехватка персонала",
-    "text": "Не ходит на части линии, нехватка персонала",
-    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
-   },
    {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "сбой сигнализации",
+    "text": "Сильные задержки, сбой сигнализации",
+    "reason": "Central Line: Severe delays while we fix a signal failure at Queensway. Tickets are being accepted on London Buses, Elizabeth Line, Chiltern Railways and Greater Anglia services via any reasonable route."
    },
    {
     "id": "windrush",
@@ -50,39 +38,17 @@
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 13,
   "items": [
    {
     "badge": "A406",
     "title": "North Circular Road (Barnet)",
     "text": "Авария, дорога частично перекрыта",
-    "severity": "Severe",
-    "rank": 8,
-    "ll": [
-     -0.177305,
-     51.598962
-    ]
-   },
-   {
-    "badge": "A10",
-    "title": "Great Cambridge Road (Enfield)",
-    "text": "Авария, дорога частично перекрыта",
     "severity": "Serious",
     "rank": 6,
     "ll": [
-     -0.0592,
-     51.660057
-    ]
-   },
-   {
-    "badge": "A205",
-    "title": "Upper Richmond Road (Wandsworth)",
-    "text": "Авария",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.217111,
-     51.460773
+     -0.177305,
+     51.598962
     ]
    },
    {
@@ -116,6 +82,28 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "A2",
+    "title": "New Cross Road (Lewisham)",
+    "text": "Asset issues",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.033,
+     51.475891
+    ]
+   },
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.15332,
+     51.504823
     ]
    }
   ]
