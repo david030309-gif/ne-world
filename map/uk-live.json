@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:45:40.875Z",
+ "updated": "2026-12-09T02:51:21.332Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -13,7 +13,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 7,
+  "total": 6,
   "items": [
    {
     "badge": "A1080",
@@ -49,17 +49,6 @@
     ]
    },
    {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.15332,
-     51.504823
-    ]
-   },
-   {
     "badge": "!",
     "title": "College Road (Harrow)",
     "text": "Дорожные работы",
@@ -79,6 +68,17 @@
     "ll": [
      -0.214323,
      51.465613
+    ]
+   },
+   {
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.058788,
+     51.554479
     ]
    }
   ]
