@@ -1,4 +1,83 @@
 {
+ "il-94": {
+  "src": "Правительство Айзенкота хотят привести к присяге в четверг в 13:30",
+  "t": "Eisenkot government expected to be sworn in on Thursday at 13:30",
+  "p": [
+   "Talks between Gadi Eisenkot's Yashar party and United Torah Judaism went on through Tuesday night at a hotel in Herzliya. The sticking points are army deferments for yeshiva students, the independence of the ultra-Orthodox school system and the share-out of ministries.",
+   "Coalition agreements must be submitted to the Knesset at least 24 hours before the vote, so they have to be finished on Wednesday. Yashar says the details of the deals published in the media are incomplete and inaccurate.",
+   "The four parties of the future coalition hold 47 seats between them, or 54 with United Torah Judaism. It would be a minority government: approval needs more votes for than against, not 61. Ra'am (8 seats) is ready to back the approval without joining the coalition. The parties of Netanyahu's bloc, with 46 MKs, plan to vote against.",
+   "According to media reports, Liran Avisar Ben-Horin may become finance minister, Avigdor Liberman defence minister and Yair Lapid foreign minister. United Torah Judaism is discussing the Interior Ministry, the Construction Ministry and the Jerusalem Affairs Ministry. Shas does not intend to join the coalition."
+  ],
+  "b": [
+   "The swearing-in is planned for Thursday, 10 December, at 13:30.",
+   "The deadline to present the government to the Knesset is Monday, 14 December.",
+   "Yashar MK Hili Tropper has resigned, and Eliyasaf Peretz has not yet decided how to vote."
+  ],
+  "pl": "Knesset"
+ },
+ "il-95": {
+  "src": "El Al не полетит в Дубай до конца января",
+  "t": "El Al will not fly to Dubai until the end of January",
+  "p": [
+   "This is not the first time El Al has postponed its Dubai flights: first they were cancelled until the end of November, then until 15 December, and in November the airline said it would not return there before the end of the year.",
+   "Passengers with tickets for January will receive a cancellation notice. They can switch free of charge to an El Al or Sun d'Or flight to Europe within three days before or after the cancelled date, in the same class; the airline covers any fare difference. This can also be done through a travel agent.",
+   "Extras paid for separately — seat selection, baggage, extra-legroom seats, El Al Protect — do not transfer and will be refunded.",
+   "Meanwhile, the Emirati carrier FlyDubai has resumed flights to Israel after a two-month break. It is allowed up to 42 flights a week: currently three flights a day in each direction, with five planned from mid-December."
+  ],
+  "b": [
+   "The pause has been extended up to and including 31 January 2027.",
+   "Switching to a flight to Europe within ±3 days of the date is free, with no fee or fare difference.",
+   "FlyDubai is already flying: 3 flights a day, rising to 5 from mid-December."
+  ],
+  "pl": "Ben Gurion Airport"
+ },
+ "il-96": {
+  "src": "Капучино за 12 шекелей: в Бен-Гурионе открылось кафе «Метука»",
+  "t": "Cappuccino for 12 shekels: Metuka café opens at Ben Gurion",
+  "p": [
+   "Metuka won the tender to operate at the airport and says it invested several million shekels in the café. It is in area E of Terminal 3, where the Binz café used to be.",
+   "Prices for several basic items are set on the instructions of the Airports Authority: a 240 ml cappuccino costs 12 shekels, a 0.5 l bottle of mineral water 8 shekels and a 750 ml bottle 10 shekels.",
+   "The chain has been running for more than 30 years and has 12 outlets. Next week it plans to open a café in the Azrieli Rakafot mall in Rishon LeZion, and several more are under construction."
+  ],
+  "b": [
+   "A 240 ml cappuccino is 12 ₪, and a 0.5 l bottle of water is 8 ₪.",
+   "The café is in area E of Terminal 3, in the former Binz spot.",
+   "Prices for basic items are set by the Airports Authority."
+  ],
+  "pl": "Ben Gurion Airport"
+ },
+ "il-97": {
+  "src": "Хермон снова открыт: на вершине 40 см снега",
+  "t": "Hermon reopens with 40 cm of snow at the top",
+  "p": [
+   "According to the resort's website, entry is free, but visitor numbers are limited. Tickets for the lift and attractions are sold only on site and cannot be bought online.",
+   "On the afternoon of 8 December there was 40 cm of snow at the upper station (2,040 m above sea level) and about 20 cm at the lower station (1,600 m).",
+   "The chairlift is running (up to two people per chair; children under 9 and shorter than 125 cm only with an adult), as are the extreme sled and a virtual reality ride. The children's sledging area is only at the top.",
+   "Lift operations depend on the weather. Snow is expected on the Golan Heights and Hermon on Wednesday, with rain in the centre and north and possible flooding in low-lying areas."
+  ],
+  "b": [
+   "Entry is free, but visitor numbers are limited.",
+   "There is 40 cm of snow at the top and about 20 cm at the bottom.",
+   "Lift tickets are sold only at the ticket office on site."
+  ],
+  "pl": "Mount Hermon"
+ },
+ "il-98": {
+  "src": "Израиль ведёт переговоры о покупке беспилотных вертолётов Black Hawk",
+  "t": "Israel in talks to buy uncrewed Black Hawk helicopters",
+  "p": [
+   "The U-Hawk is being developed by Lockheed's subsidiary Sikorsky. It is made from used UH-60Ls from the 1980s: the cockpit is removed, and swing-out doors and a ramp, fly-by-wire controls and the MATRIX autonomy system are added. The helicopter is controlled from a tablet.",
+   "A new UH-60M costs about $25 million; Sikorsky estimates the conversion at about $5 million. Without a cockpit the cargo bay is 25% larger, and the range is 500–600 km.",
+   "According to Globes, the subject was discussed at a senior leadership meeting at the end of November. The Defence Ministry wants more uncrewed systems to cut costs and the risk to soldiers.",
+   "The U-Hawk has not yet officially made its first flight. According to the manufacturer's schedule, testing will take place in 2027, with initial operational capability in 2028."
+  ],
+  "b": [
+   "Converting one helicopter costs about $5 million, against $25 million for a new one.",
+   "The cargo bay is 25% larger, and the range is 500–600 km.",
+   "Operational readiness is planned for 2028."
+  ],
+  "pl": "Israel"
+ },
  "il-93": {
   "src": "Жильё в Израиле за год подешевело почти на 4% с учётом инфляции",
   "t": "Israeli home prices fell almost 4% in a year after inflation",
@@ -57,708 +136,53 @@
    "They promise to stay open until 22:00 on Thursdays and until midnight after Shabbat ends."
   ]
  },
- "il-79": {
-  "t": "ACE, Auto Depot, Beitili and Urban may close on Shabbat",
+ "il-89": {
+  "src": "Тель-Авивский порт обновят за 25 млн шекелей: тень, скамейки и зелень к 2028 году",
+  "t": "Tel Aviv Port to get a 25-million-shekel makeover: shade, benches and greenery by 2028",
   "p": [
-   "The proposal is still preliminary, and the merger needs regulatory approval. Kan was the first to report it, NEWSru.co.il writes.",
-   "Zol Stock has about 90 branches, and according to the chain its turnover has exceeded NIS 400 million a year since 2025. The combined group would have about 145 stores and a turnover of about NIS 1.7 billion.",
-   "The new schedule would be as follows: Multi Retail branches close for Shabbat and reopen after it ends, staying open until midnight. ACE stores will be open until 22:00 on Wednesdays and Thursdays.",
-   "The companies say the merger will make joint purchasing and logistics cheaper."
+   "The Tel Aviv-Yafo municipality and Atarim, the company that manages the port, have announced a major renovation of the public spaces at Namal Tel Aviv. The project costs about 25 million shekels and will be carried out in two phases, with completion expected by July 2028.",
+   "What the port has lacked most in summer is shade. Three large canopies covering about 1,750 sq m in total will be added, along with 50 seating areas and roughly 7,500 sq m of greenery. The project was designed by the firm Mayslits Kassif Roytman.",
+   "The first phase covers the waterfront: the wooden decks, the marina, the square by the market and the northern tip of the port. The second will reach the Yarid HaMizrah complex, Arieh Elhanani Square, the market car park and the entrance from Rokach Street. The southern entrance and the link between the port and the mouth of the Yarkon will also be upgraded.",
+   "The port was built in the 1930s as the country's first Jewish port. Today it covers about 220 dunams and has more than 140 venues and shops."
   ],
   "b": [
-   "The deal is preliminary and needs regulatory approval.",
-   "Together they would have about 145 stores and a turnover of about ₪1.7 billion.",
-   "On Saturdays, stores would open after Shabbat ends and stay open until midnight."
+   "About 25 million shekels, in two phases.",
+   "Three canopies covering 1,750 sq m and 50 seating areas.",
+   "Due for completion in July 2028."
   ],
-  "pl": "Israel",
-  "src": "ACE, Auto Depot, «Бейтили» и Urban могут закрываться на шаббат"
+  "pl": "Tel Aviv Port"
  },
- "il-78": {
-  "t": "Scammers write straight into GOV.IL conversations and demand payment of a fine",
+ "il-88": {
+  "src": "Банк международных расчётов: Израиль среди восьми стран с самым сильным падением цен на жильё",
+  "t": "Bank for International Settlements: Israel among eight countries with the steepest fall in house prices",
   "p": [
-   "The messages threaten further penalties if the fine is not paid at once and include a link for paying by card. NEWSru.co.il reports.",
-   "The National Cyber Directorate advises against opening the link and against sharing card details or verification codes with anyone. Any demand for payment is best checked by going to the government services portal yourself, and a suspicious link can be checked with the scanning service on the national cyber portal.",
-   "A similar wave of messages in the name of the police was spotted on 24 November, and in October ReasonLabs researchers uncovered a whole network of fake \"fine payment\" sites."
+   "A study by the Bank for International Settlements (BIS) puts Israel among the eight countries where housing is getting cheaper fastest after inflation. Real prices of new apartments fell by almost 4% between the second quarter of 2025 and the second quarter of 2026, dropping to their lowest level since summer 2022. Third-quarter data has not yet been published.",
+   "For comparison, prices fell by about 7% in China and Canada, about 6% in the Philippines and 2.6% in the US. In Britain prices were unchanged, in the eurozone they rose by 1%, and in Portugal they climbed 13%.",
+   "Financial adviser Israel Atia estimates that the average apartment in Israel costs about 2.3 million shekels and has become roughly 80,000 shekels cheaper, taking prices back to where they were in summer 2024. Rents, meanwhile, are rising: according to the Central Bureau of Statistics, the average rent went up by about 7% over the year, and by 9.2% in the Central District.",
+   "Phoenix chief economist Matan Shitrit believes developers are sitting on about 86,000 unsold apartments and expects a sharper fall in prices in 2027. Some companies are already offering discounts: Geshem is offering 550 apartments at 12–27% off."
   ],
   "b": [
-   "Do not open the link or enter card details or codes.",
-   "If you have entered them, call your bank or credit card company immediately.",
-   "Report fraud on the 119 hotline."
+   "New apartments became almost 4% cheaper over the year.",
+   "Rents rose by about 7% over the same period.",
+   "Developers have about 86,000 unsold apartments."
   ],
-  "pl": "Israel",
-  "src": "Мошенники пишут прямо в переписку на GOV.IL и требуют оплатить штраф"
+  "pl": "Israel"
  },
- "il-77": {
-  "t": "Jerusalem light rail Brown Line: plan opened to residents' objections",
+ "il-87": {
+  "src": "Израильские кибер-стартапы привлекли за год 5,1 млрд долларов, сделок стало меньше",
+  "t": "Israeli cyber startups raised $5.1 billion this year, though deals were fewer",
   "p": [
-   "The line will link the Atarot industrial zone, Beit Hanina and Shuafat with the eastern part of the city centre. Atarot will have the terminus and the depot. The project is being promoted by the Jerusalem municipality and the Transport Ministry, NEWSru.co.il writes.",
-   "The plan covers about 565 dunams and includes additional tracks along Levi Eshkol Boulevard, which will complement part of the northern section of the Green Line. The exact position of the tracks and stops may change during detailed design.",
-   "Once the committee's conditions are met, the plan will be published, and residents and business owners will usually have 60 days to object, which can be extended to three months. No cost or opening date has been given yet."
+   "Israeli cybersecurity companies have raised $5.1 billion in 96 rounds since the start of 2026. That matches the total for all of 2025 and is the second-best result on record after the record year of 2021. The figures come from the annual report of the YL Ventures fund, Globes reports.",
+   "The number of deals, however, fell noticeably: 96 against 136 a year earlier. Money is increasingly concentrated among the leaders, with the five largest rounds accounting for about 40% of the total. Cyera raised the most, $1 billion across two rounds; Island and Upwind took $400 million each, and Dream $260 million.",
+   "Five unicorns, startups valued at $1 billion or more, emerged this year: Upwind, Torq, Glow, Guardio and Corma. A year ago there was just one. The average seed round grew to $10.8 million, and most new companies work on securing artificial intelligence.",
+   "Israeli cyber companies were acquired 29 times this year, against 23 in 2025. Buyers most often went for startups that protect accounts and access."
   ],
   "b": [
-   "About 8 km and 13 stops.",
-   "The route runs Atarot – Beit Hanina – Shuafat – eastern city centre.",
-   "Objections can usually be filed for 60 days after publication."
-  ],
-  "pl": "Jerusalem, Shuafat",
-  "src": "Коричневая линия иерусалимского трамвая: план вынесен на возражения жителей"
- },
- "il-76": {
-  "t": "Tax breaks on electric cars, butter and home purchases extended to 10 February",
-  "p": [
-   "The basis is Section 38 of the Basic Law: The Knesset; the Tax Authority published its guidance back at the end of October, NEWSru.co.il writes.",
-   "Electric cars keep the reduced purchase tax of 48% instead of 83% (a saving of no more than NIS 22,000), commercial vehicles 35% instead of 48%, and motorcycles and scooters up to 125 cc 25% instead of 40%.",
-   "There will be no duty on imported butter (normally 160%), and duty-free quotas on honey, potatoes, tomatoes, cucumbers, onions, eggs, raisins and a number of other products have been extended. For a second home and for non-resident buyers, the starting rate of purchase tax stays at 8%.",
-   "The period during which new immigrants and returning residents receive additional tax benefits has also been extended. After 10 February, each break will need a new decision."
-  ],
-  "b": [
-   "Electric cars: purchase tax of 48% instead of 83%.",
-   "Butter stays duty-free, and quotas on vegetables and eggs have been extended.",
-   "Second home: purchase tax from 8%."
-  ],
-  "pl": "Israel",
-  "src": "Льготы на электромобили, масло и покупку квартир продлены до 10 февраля"
- },
- "il-75": {
-  "t": "Stalled building project in Tel Aviv: Supreme Court orders financiers to pay buyers' rent",
-  "p": [
-   "The developer went bankrupt, handover of the flats was delayed by more than a year and a half, and in May 2026 the court appointed a receiver to finish the building in about a year. In August the district court allowed the buyers to call on their bank guarantees and pull out of the deal, NEWSru.co.il writes.",
-   "The financiers, the insurer Clal and the Michlol fund, appealed against that ruling, arguing that it undermines the system of guarantees on home sales. Until the appeal is heard, payment under the guarantees has been put on hold.",
-   "In return, they must pay the buyers the rent they are actually paying, backdated to May 2026. The eight months owed are due within 30 days, and after that payments are monthly, on the first of the month. About NIS 6 million is at stake."
-  ],
-  "b": [
-   "The guarantees are frozen until the appeal is decided.",
-   "The financiers pay rent from May 2026 until the flats are handed over.",
-   "The ruling could set an example for other stalled projects."
-  ],
-  "pl": "Tel Aviv, Shlonsky Street",
-  "src": "Застрявшая стройка в Тель-Авиве: Верховный суд обязал финансистов платить покупателям аренду"
- },
- "il-74": {
-  "t": "Tnuva seeks investors ahead of IPO, valued at NIS 11–13 billion",
-  "p": [
-   "China's Bright Food currently owns 76% of Tnuva and the kibbutz purchasing organisations own 24%. Before and during the listing, the shareholders may sell up to 20% of the company. Bank Leumi's investment arm has shown interest, and Clal may join.",
-   "Until recently the company was valued at NIS 9–10 billion. Its competitor Strauss is worth NIS 13.3 billion on the stock exchange. Bright Food bought control of Tnuva in 2014 for about NIS 8.6 billion.",
-   "In 2025 Tnuva's revenue was about NIS 8 billion and its net profit more than NIS 500 million. The company has no debt and pays out half of its profit in dividends. The IPO is aimed for mid-2027, but the board has not yet formally approved it."
-  ],
-  "b": [
-   "The valuation is ₪11–13 billion, up from the earlier ₪9–10 billion.",
-   "Up to 20% of the shares are up for sale.",
-   "The IPO is expected by mid-2027."
-  ],
-  "pl": "Tel Aviv",
-  "src": "«Тнува» ищет инвесторов перед IPO: компанию оценивают в 11–13 млрд шекелей"
- },
- "il-30": {
-  "t": "Downpours continue: red warning, closed highways and a ban on swimming in the sea",
-  "p": [
-   "Heavy rain with thunderstorms and wind flooded streets in several parts of the country on Wednesday, 2 December, NEWSru.co.il reports. By 14:00, 78 mm of rain had fallen in Palmachim, 55 mm in Ashdod, 42 mm in Tel Aviv and 31 mm in Jerusalem. Snow fell on Mount Hermon.",
-   "Police closed Highways 90, 234 and 40; the stretch of Route 40 near Ein Avdat was later reopened. In Jerusalem, light rail lines L1 and L3 briefly stopped in the morning, and neighbourhoods of East Jerusalem near the Kidron Valley were flooded.",
-   "The Meteorological Service expects 150–200 mm over several days in the Sharon, Gush Dan, the Shfela and the southern coast. The flash flood warning for the south remains in force until 14:00 on Thursday. On Friday, 4 December, the rain will intensify from the north to the northern Negev, and Saturday will bring showers with sunny spells.",
-   "The Health Ministry urged people not to swim at any Mediterranean beach, as polluted storm water is running into the sea. Emergency numbers: roads 110, police 100, ambulance 101, fire service 102."
-  ],
-  "b": [
-   "The red storm warning remains in force",
-   "A new wave of downpours with thunderstorms is due on Friday",
-   "The Health Ministry advises against swimming in the Mediterranean"
-  ],
-  "src": "Ливни продолжаются: красное предупреждение, закрытые трассы и запрет купаться в море"
- },
- "il-31": {
-  "t": "Eisenkot coalition: Bennett sets a condition, talks with United Torah Judaism continue",
-  "p": [
-   "On the evening of 2 December, Naftali Bennett said he would not support a 48-seat government that depends on the votes of the Joint List. He did not rule out cooperation with Ra’am and the ultra-Orthodox parties, NEWSru.co.il reports.",
-   "Yair Lapid said Yesh Atid would under no circumstances join a government with Netanyahu, that there were no talks with the Joint List, and that the party sees Eisenkot as prime minister. Eisenkot himself confirmed that negotiations are continuing.",
-   "Two options are being discussed: a minority cabinet of 48 seats, or of 55 together with the seven members of United Torah Judaism. Lawyers have drafted a document on the limits of concessions on the draft law, but the rabbis have not yet approved it. Ousting the current government through a constructive no-confidence vote requires 61 votes.",
-   "Netanyahu and Likud oppose a coalition that relies on Arab parties and held a rally outside the Knesset the day before. Eisenkot’s initial mandate from President Herzog is running out; he can ask for a 14-day extension. As of the morning of 3 December, there was still no agreement with United Torah Judaism."
-  ],
-  "b": [
-   "Bennett opposes a cabinet that depends on the Joint List",
-   "Options: 48 seats, or 55 with United Torah Judaism",
-   "Eisenkot’s mandate can be extended by 14 days"
-  ],
-  "pl": "Knesset, Jerusalem",
-  "src": "Коалиция Айзенкота: Беннет ставит условие, переговоры с «Яадут ха-Тора» идут"
- },
- "il-32": {
-  "t": "Playtika to cut another 15% of staff, the second time this year",
-  "p": [
-   "Playtika has told employees it will cut around 15% of its workforce, Globes reports, citing an internal letter. This is the second round this year: in January the company already laid off a similar share, about 500 people. This time, according to the paper’s estimate, more than 400 employees are affected.",
-   "The letter does not say how many of the layoffs will be in Israel or which teams are affected. Management explains the decision by a shift to small, autonomous teams: almost all employees already work daily with AI tools and agents.",
-   "The second reason is an uneven games portfolio. SuperPlay and June’s Journey are growing, and Disney Solitaire revenue rose 88% to 111 million dollars in the third quarter, while Bingo Blitz fell 18% to 133 million. Total revenue for the quarter was 674 million dollars, with net profit of 40 million.",
-   "The board has finished reviewing strategic options: the company will remain independent and continue to trade on the stock exchange."
-  ],
-  "b": [
-   "More than 400 people will be affected by the cuts",
-   "Playtika already laid off about 500 employees in January",
-   "Reasons: AI tools and weak games in the portfolio"
-  ],
-  "src": "Playtika сократит ещё 15% сотрудников, второй раз за год"
- },
- "il-37": {
-  "t": "Nvidia data centres could eat up to 20% of Israel's electricity",
-  "p": [
-   "According to Globes, Nvidia's deliveries for the AI centres being built in Israel are forcing the authorities to speed up the expansion of the power grid. Estimates put the load from 200,000 processors at around 400 MW.",
-   "Demand is rising even without them, driven by electric cars, population and the economy. A government decision provides for 13 new gas-fired power stations by 2040; six have secured financing, and the first, Kesem, will start supplying power in 2029. Some of the projects have not yet signed gas supply contracts.",
-   "Israel's market is closed and prices are uniform, so grid costs and availability payments to power stations are shared between data centres and households. Government officials and the organisation Lobby 99 fear the gas will last less than the 20 years estimated by the Dayan Commission.",
-   "The paper also points to the upsides. Data centres are seen as a strategic asset, including for the Defence Ministry, which will not have to move its data abroad."
-  ],
-  "b": [
-   "Centres with 200,000 processors will need around 400 MW, half the capacity of a typical power station.",
-   "In the future, data centres could account for up to 20% of all electricity consumption in Israel.",
-   "By 2040 summer peak demand will almost double, and the government plans 13 new gas-fired power stations.",
-   "There is no separate tariff for data centres, so grid costs will fall on both them and households."
-  ],
-  "src": "Дата-центры Nvidia могут съесть до 20% электричества Израиля"
- },
- "il-38": {
-  "t": "Average wage in Israel rose 4.9% in October to 14,197 shekels",
-  "p": [
-   "According to the Central Bureau of Statistics, the average monthly wage of employees in October 2026 was 14,197 shekels. That is 4.9% higher than in October 2025.",
-   "Annual inflation in October was 1.1%, so wage growth is clearly outpacing it. The number of salaried jobs reached 4.16 million.",
-   "Globes links the trend to a tight labour market. With low unemployment, employers are forced to raise pay to attract staff."
-  ],
-  "b": [
-   "Inflation over the same period was only 1.1%, so real wages are rising.",
-   "There are 4.16 million salaried jobs, 1.6% more than a year ago.",
-   "By September 2026 the number of such jobs had grown by 1.1%."
-  ],
-  "src": "Средняя зарплата в Израиле в октябре выросла на 4,9%, до 14 197 шекелей"
- },
- "il-39": {
-  "t": "Victory drops its bid for Carrefour Israel",
-  "p": [
-   "The Victory supermarket chain told the Tel Aviv Stock Exchange on December 3 that it is no longer considering buying shares in Carrefour Israel, Globes reports. The company said the decision was made for \"purely business reasons\".",
-   "The day before, the Competition Authority suspended its review of possible mergers with Carrefour Israel until it sees a signed agreement that the chain itself has consented to.",
-   "In November, Victory owner Eyal Ravid wanted to buy about 30% of the company that runs Carrefour in Israel, then merge the chains and turn the Carrefour stores into Victory stores. Together they would have had 210 outlets and about 5.8 billion shekels in annual sales.",
-   "The Sapir group (the Super Sapir and Neto Discount chains) has also shown interest in taking control of Carrefour Israel. During its share offering, the company was valued at roughly 800 million shekels."
-  ],
-  "b": [
-   "Victory pulled out of the deal on December 3.",
-   "The combined chain would have had 210 stores.",
-   "The Sapir group remains in talks."
-  ],
-  "src": "Victory отказалась от борьбы за Carrefour Israel"
- },
- "il-40": {
-  "t": "Israel now has 41 billionaires, and their wealth is up by a quarter",
-  "p": [
-   "Israel has 41 dollar billionaires in 2026, up from 36 a year ago, according to UBS's annual report cited by NEWSru.co.il. Their combined wealth grew by 25.3%, from 108.1 to 135.4 billion dollars.",
-   "Eight new Israelis joined the list and three dropped off it. 73% of Israeli billionaires made their fortunes themselves rather than inheriting them.",
-   "In the Middle East and Africa region, Israel ranks second by total billionaire wealth after the UAE, which now has 24 billionaires whose wealth rose by 47% to 248 billion dollars. Saudi Arabia has 16 billionaires, and their wealth fell by 6.9%.",
-   "Worldwide, there are more than three thousand billionaires for the first time: 3,302 people with a combined fortune of about 19.7 trillion dollars."
-  ],
-  "b": [
-   "41 billionaires, up from 36 a year ago.",
-   "73% made their fortunes themselves.",
-   "Israel is second in the region after the UAE."
-  ],
-  "src": "Миллиардеров в Израиле стало 41, их состояние выросло на четверть"
- },
- "il-41": {
-  "t": "F5 is buying Tel Aviv's Zenity for 900 million dollars",
-  "p": [
-   "US software company F5 is buying Tel Aviv startup Zenity for 900 million dollars, 750 million in cash and 150 million in shares, Globes reports. Zenity secures corporate AI agents and the applications employees build without programmers.",
-   "The company was founded five years ago by Microsoft alumni Ben Kliger (CEO) and Michael Bargury (CTO). It has 260 employees. In August Zenity raised money at a 500 million dollar valuation, so its value nearly doubled in less than four months.",
-   "Each founder holds about 10% of the shares; according to Globes, each will receive about 100 million dollars in cash plus tens of millions more in F5 shares. The largest investor, the Vertex fund with a stake of about 15%, will earn 20 to 30 times what it put in.",
-   "In its 2021 seed round, Zenity was valued at 15 million dollars. In total the company raised about 185 million."
-  ],
-  "b": [
-   "The deal: 750 million in cash and 150 million in shares.",
-   "Its valuation nearly doubled in four months.",
-   "260 employees, founded five years ago."
-  ],
-  "pl": "Tel Aviv",
-  "src": "F5 покупает тель-авивскую Zenity за 900 млн долларов"
- },
- "il-42": {
-  "t": "Banks won't switch customers from paper letters to digital for now",
-  "p": [
-   "The Bank of Israel's Banking Supervision Department has frozen for a year a directive that would have let banks stop sending customers paper letters by default and switch to digital notices. The decision was announced on the evening of December 3.",
-   "The draft drew many objections: responses said it did not suit older people or those who don't use digital services. Knesset members and mailing companies also approached the supervisor.",
-   "Under the draft, the rule would not have applied to customers over 70 or to those who had not logged into the bank's website or app for a year. For the next year, banks may offer the switch to electronic mail only on a voluntary basis.",
-   "The regulator is not changing its course towards digital: about 92% of banking transactions in Israel already go through websites, apps and other remote channels."
-  ],
-  "b": [
-   "The directive is frozen for a year.",
-   "Customers can switch to digital only if they choose to.",
-   "92% of transactions are already online."
-  ],
-  "src": "Банки пока не переведут клиентов с бумажных писем на цифру"
- },
- "il-43": {
-  "t": "Electricity to cost 2.17% more from January 1",
-  "p": [
-   "Israel's electricity tariff will rise by 2.17% from January 1, 2027, the Electricity Authority announced on December 3. According to Kan, the average household will pay about 8.6 shekels a month more for power.",
-   "The tariff is recalculated automatically every six months using a fixed formula that includes Bank of Israel and Central Bureau of Statistics indicators.",
-   "This time the price was pushed up by rising macroeconomic indicators, more expensive coal, a stronger dollar and a change in the excise duty on gas.",
-   "It comes on top of other price rises at the start of the year that we have reported on: bus fares, water and arnona."
-  ],
-  "b": [
-   "A 2.17% rise from January 1.",
-   "About 8.6 shekels a month for the average household.",
-   "The tariff is reviewed every six months."
-  ],
-  "src": "С 1 января электричество подорожает на 2,17%"
- },
- "il-44": {
-  "t": "Orange alert: Gush Dan and the Sharon could flood on Friday",
-  "p": [
-   "Israel's Meteorological Service has declared an orange weather warning for Friday, December 4: from 8:00 to 22:00 flooding is possible in Gush Dan, the northern Sharon and the northern Shfela, NEWSru.co.il reports.",
-   "The heaviest downpours are expected on the coast and in the Shfela, with possible thunderstorms. The risk of flash floods remains in the Jordan Valley, the northern Judean Desert and near the Dead Sea. The Hermon resort is closed on Friday and Saturday, and it is snowing at the summit.",
-   "On Saturday the rain will continue from the north down to the northern Negev and may intensify on the coast overnight. The start of next week will also be rainy; dry, cool weather is forecast only by Wednesday and Thursday.",
-   "Forecasters advise not driving onto flooded roads or into underpasses and underground car parks, and keeping away from streambeds. Information on closed roads is available by calling 110."
-  ],
-  "b": [
-   "The warning is in force from 8:00 to 22:00.",
-   "Hermon is closed on Friday and Saturday.",
-   "It will only turn dry by Wednesday."
-  ],
-  "pl": "Gush Dan",
-  "src": "Оранжевое предупреждение: в пятницу Гуш-Дан и Шарон могут затопить"
- },
- "il-46": {
-  "t": "Cellcom to buy Apple importer iCon and the iDigital chain for 500 million shekels",
-  "p": [
-   "Cellcom told the Tel Aviv Stock Exchange that it is buying iCon Group for 500 million shekels in cash. After the deal, iCon will become a privately held subsidiary of Cellcom.",
-   "iCon sells Apple products in Israel and runs the iDigital chain, and it also supplies Lenovo, Asus and HP computers. The company is currently owned by the Sky fund, Pitango partners and Poalim Equity.",
-   "According to Globes, Cellcom beat several other bidders. The deal needs approval from the antitrust commissioner, iCon's shareholder meeting and third parties. Cellcom expects it to widen the choice of devices for customers and strengthen its business position."
-  ],
-  "b": [
-   "The deal must be approved by the antitrust commissioner and iCon's shareholders.",
-   "iCon will be delisted, and the iDigital chain will join Dynamica's retail business.",
-   "iCon's annual revenue is 1.8 billion shekels, with net profit of 55 million.",
-   "It is Cellcom's biggest deal since it bought Golan Telecom in 2020."
-  ],
-  "src": "Cellcom покупает импортёра Apple iCon и сеть iDigital за 500 млн шекелей"
- },
- "il-45": {
-  "t": "Bennett splits from Beyachad as six MKs negotiate with Eisenkot on their own",
-  "p": [
-   "According to Globes, Naftali Bennett said last night that he would not back a 48-seat coalition relying on outside support from the United Arab List. This made it harder for Gadi Eisenkot to form a government without the parties of Netanyahu's bloc.",
-   "In the morning, six Beyachad MKs announced that they would continue negotiations with Yashar on their own. They did not say whether they would vote against Bennett's position.",
-   "Under the coalition agreement signed this week, Bennett was to head the Finance Ministry. Now the names mentioned for the post are Keren Terner, the ministry's former director-general, or Liran Avisar Ben-Horin. Eisenkot must form a government by Sunday."
-  ],
-  "b": [
-   "Bennett said he would not back a coalition with outside support from the United Arab List.",
-   "Six Beyachad MKs refused to follow him.",
-   "Bennett had been tipped as finance minister; the post may now go to Keren Terner.",
-   "After the news, the Tel Aviv stock exchange rose and the shekel strengthened."
-  ],
-  "src": "Партию «Беяхад» покинул Беннет, шесть депутатов ведут переговоры с Айзенкотом сами"
- },
- "il-49": {
-  "t": "Israel Museum opens exhibition on Leviathan, a group of 1970s immigrant artists",
-  "p": [
-   "Since 1 December the Israel Museum in Jerusalem has been showing “Reverse Sky”, an exhibition devoted to the Leviathan group, an association of artists that stood out in Israeli art in the 1970s and 80s.",
-   "The group included Mikhail Grobman, Avraham Ofek and Shmuel Ackerman; Boris Yukhvets and Lena Zaidel joined later. Most members had immigrated in the 1970s, and back in the 1960s Grobman had been part of Moscow's unofficial art scene. Leviathan combined Jewish themes with contemporary art, and its actions sparked a debate in the press over what art should be: universal or distinctly one's own, national.",
-   "The exhibition features wall-sized photographs of the group's performances in the Judean Desert and by the Dead Sea, drawings, paintings and prints from those years, as well as a scroll several metres long that Ackerman recreated especially for the show. The curator is Galia Bar Or. A catalogue with texts by Grobman and the group's manifestos accompanies the exhibition."
-  ],
-  "b": [
-   "The exhibition runs until 30 June 2027.",
-   "Wall-sized photos of actions in the desert and by the Dead Sea.",
-   "A catalogue with the group's manifestos and texts by Grobman."
-  ],
-  "w": "until 30 June 2027",
-  "pl": "Israel Museum",
-  "src": "В Музее Израиля открылась выставка «Левиафана» — группы художников-репатриантов 70-х"
- },
- "il-48": {
-  "t": "Why Israel copes so badly with floods: a Ben-Gurion University study",
-  "p": [
-   "After a week of heavy downpours, Ben-Gurion University published a policy paper on why the country suffers so much from floods. The author, Nadav Bahar of the National Institute for Climate and Environmental Policy, names four reasons: climate change, rapid construction that leaves the ground nowhere to absorb water, fragmented management and years of underfunding.",
-   "Weather forecasts come from the Meteorological Service, while rainwater is handled by three ministries at once — Finance, Environmental Protection and Agriculture — plus the Planning Administration, Netivei Israel, Israel Railways, 11 drainage authorities and the municipalities. There is no single body responsible for the water's entire path. Drainage is still under the Agriculture Ministry, based on a 1957 decision.",
-   "In 2025 the State Comptroller put the necessary investment in drainage at 7 billion shekels, while 1.5 billion was allocated for 2022–2026. Bahar points out that 2026 is an El Niño year, and that the major floods of 1987, 1994 and 1997 also fell in such years. He cites Nahariya as an example: within three years it built reservoirs and bypass channels."
-  ],
-  "b": [
-   "Three ministries and dozens of agencies are responsible for rainwater.",
-   "7 billion shekels are needed, 1.5 billion have been allocated.",
-   "The author proposes enshrining the budget in law and appointing a single responsible body."
-  ],
-  "src": "Почему Израиль плохо справляется с наводнениями: исследование Университета Бен-Гуриона"
- },
- "il-47": {
-  "t": "Bus drivers threaten to halt every line in the country from 1 January",
-  "p": [
-   "The bus drivers' organisation within the Histadrut Leumit labour federation has launched a “2027 without buses” campaign and issued an ultimatum to the Finance Ministry. If the government does not find around 1 billion shekels by 31 December to solve the sector's problems, buses across the country could stop from 1 January 2027.",
-   "According to the drivers' representatives, the country is short of around 5,000 drivers. As a result, operators cancel trips, timetables fall apart and buses run overcrowded. About 60,000 people hold a bus licence, but only around 17,000 work in the profession, and 60% of them have less than 10 years' experience.",
-   "The drivers are demanding higher wages, permanent funding for a project protecting them from attacks by passengers, rest areas and toilets at terminal stops, and written agreements with deadlines. They fear that the National Public Transport Authority's plan to improve working conditions, which is awaiting Finance Ministry approval, will get lost during the change of government. No final decision on a strike has been taken yet, and negotiations are continuing."
-  ],
-  "b": [
-   "Ultimatum to the Finance Ministry: around 1 billion shekels by 31 December.",
-   "The country is short of around 5,000 drivers.",
-   "The strike has not yet been approved; negotiations are under way."
-  ],
-  "src": "Водители автобусов грозят остановить все линии страны с 1 января"
- },
- "il-52": {
-  "t": "Mandate runs out on Sunday: Eisenkot may announce a government even without the ultra-Orthodox",
-  "p": [
-   "The deadline for Yashar party leader Gadi Eisenkot to tell President Isaac Herzog whether he has managed to form a government expires on Sunday. The law allows him to ask for another 14 days. According to Israeli TV channels, Eisenkot plans to declare on Saturday evening or on Sunday that he has a coalition.",
-   "In the 27 October election his bloc won 48 seats, Netanyahu's outgoing coalition 53 and the two Arab parties 19. Eisenkot therefore needs votes from outside: talks are under way with United Torah Judaism and, separately, with six Beyachad MKs who have split from Bennett. The bloc also includes Lieberman's Yisrael Beytenu, Lapid's Yesh Atid and Golan's Democrats.",
-   "According to media reports, the draft agreement with the ultra-Orthodox is a new Basic Law on service: deferrals will go to those who genuinely study in a yeshiva, the criteria will be set by a commission headed by reserve Maj. Gen. Eliezer Shkedi, and civilian service options will be created for Jews and Arabs. If the number of Haredi conscripts does not rise within a year, Eisenkot has reportedly promised to dissolve the government and call an election.",
-   "Netanyahu has again proposed a unity government: freezing the judicial overhaul and setting up a state commission of inquiry into 7 October headed by an agreed judge. Eisenkot called this an attempt to mislead the public. Yashar also complains that Netanyahu's people are phoning relatives of its MKs; Likud has not commented."
-  ],
-  "b": [
-   "The mandate expires on Sunday, with a possible 14-day extension",
-   "Eisenkot's bloc has 48 seats, Netanyahu's coalition 53",
-   "The draft deal with the Haredim includes a new Basic Law on service"
-  ],
-  "pl": "Knesset",
-  "src": "Срок мандата истекает в воскресенье: Айзенкот может объявить о правительстве и без ультраортодоксов"
- },
- "il-51": {
-  "t": "Volunteer doctors treat the homeless on the streets of Tel Aviv: patient numbers up 45%",
-  "p": [
-   "Twice a week the organisation Street Medicine Tel Aviv goes on rounds in south Tel Aviv: doctors, nurses and medical students treat homeless people free of charge right where they live, for example in the car park under the overpass by HaHagana station. Most often it is wounds, burns and skin ulcers.",
-   "In 2025 the team helped 684 people, up from 471 a year earlier, a rise of 45%. Each round now sees an average of 9.2 patients instead of 5.7. According to the organisation's founder, social worker Ronni-Li Sne, homelessness has grown since 7 October and the start of the war. About 95% of her patients are Israeli Jews.",
-   "Official estimates put the number of homeless people in Israel at about 4,000, around 1,200 of them in Tel Aviv, but Sne believes the real figure may be several times higher. The organisation has been working since 2020, receives no state funding and relies on donations and more than 60 volunteers. Over five years it has helped 1,550 people.",
-   "The Health Ministry says it values the work of civil society organisations. It runs the Levinsky clinic in Tel Aviv and, together with the municipality, refers people to free detox, while the ministry's mobile street clinics operate in Jerusalem, Haifa and Beersheba."
-  ],
-  "b": [
-   "In 2025 there were 684 patients, 45% more than in 2024",
-   "Official figures put Tel Aviv's homeless population at about 1,200",
-   "The organisation lives on donations and has more than 60 volunteers"
-  ],
-  "pl": "South Tel Aviv",
-  "src": "Врачи-волонтёры лечат бездомных прямо на улицах Тель-Авива: пациентов стало на 45% больше"
- },
- "il-50": {
-  "t": "Germany allows Israel to sell bonds in the European Union again",
-  "p": [
-   "On 3 December the German financial regulator BaFin approved the base prospectus for Israeli government bonds. Without such approval from an EU regulator, Israel Bonds, the company that sells Israel's debt securities, cannot offer them to investors in the European Union.",
-   "This role used to be played by the Central Bank of Ireland; in 2025 it passed to Luxembourg, and in September 2026 Luxembourg withdrew too. In both cases the decisions followed public pressure, with critics arguing that the bonds finance the war in Gaza. EUobserver estimates that Israel raises about 2 billion euros a year in Europe through the scheme.",
-   "To switch regulators, Israel raised the minimum bond denomination to 1,000 euros. The approval is valid for one year, and the bonds can be sold in Germany, Austria, France and the Netherlands. BaFin stressed that it checks only formal requirements and does not assess the moral or political side."
-  ],
-  "b": [
-   "BaFin has approved Israel's bond prospectus for one year",
-   "Sales are possible in Germany, Austria, France and the Netherlands",
-   "The minimum denomination is now 1,000 euros"
-  ],
-  "src": "Германия разрешила Израилю снова продавать облигации в Евросоюзе"
- },
- "il-53": {
-  "t": "Israeli startup TerraWave drills through basalt with a laser, no drill bit",
-  "p": [
-   "Israeli company TerraWave Energy says it has, for the first time in public, drilled through solid basalt without a mechanical bit. In tests in September it made a vertical borehole 1 m deep and 10 cm wide.",
-   "A laser on the surface sends energy through a fibre-optic cable to a head at the bottom of the hole, and the rock breaks apart from the heat. A special fluid cools the equipment and carries the debris out. The system is designed for rock at temperatures up to 450 °C, and in short tests it drilled at up to 47.5 m an hour.",
-   "CEO Hagai Carmi says the goal is to make drilling at least 20 times cheaper than the best conventional methods. That matters above all for geothermal energy, where deep wells in hard, hot rock are very expensive. The company plans a field demonstration in 2027 and raised $22 million in its seed round."
-  ],
-  "b": [
-   "A 1 m borehole in basalt, with no mechanical drill",
-   "The goal is drilling 20 times cheaper",
-   "A $22 million seed round, field tests in 2027"
-  ],
-  "src": "Израильский стартап TerraWave пробурил базальт лазером, без бура"
- },
- "il-54": {
-  "t": "Highway 6 to be extended 22 km north to Beit HaEmek",
-  "p": [
-   "On Thursday, 3 December, the state signed a concession with the Shapir company to extend Highway 6 (the Trans-Israel Highway) northwards. The new section, about 22 km long, will run from the Somech interchange to Beit HaEmek, with three lanes in each direction. The investment is estimated at about 2 billion shekels, and traffic is due to start in 2030.",
-   "Three new interchanges will be built on the road: Ibillin, Makr and Beit HaEmek. A strip of land along the road will be kept for a future railway.",
-   "The project is run by the Transport Ministry, the Finance Ministry’s Accountant General department and the Netivei Israel company as a public-private partnership. The new road should ease traffic on Highways 4, 70 and 22 and make trips from the Haifa area to Nahariya, Akko, Shefa-Amr, Karmiel, Tamra and Julis easier."
-  ],
-  "b": [
-   "The new section is about 22 km long, with three lanes in each direction",
-   "It costs about 2 billion shekels and opens in 2030",
-   "It will ease traffic on Highways 4, 70 and 22"
-  ],
-  "pl": "Highway 6, north",
-  "src": "Шоссе 6 продлят на 22 км на север, до Бейт-ха-Эмека"
- },
- "il-55": {
-  "t": "Wettest start to winter in 35 years: Tel Aviv already has 40% of its annual rainfall",
-  "p": [
-   "The Israel Meteorological Service says this rainy season has started as the wettest in 35 years, above all in the centre and south of the coastal plain and in the Shephelah. Similar totals by early December were last seen in the winter of 1991–1992. Ashdod has already had more than half of its annual average, Tel Aviv about 40%.",
-   "Since the evening of 2 December, Nitzan has had 185 mm of rain, Ashkelon 151, Modiin 130, Beit Dagan 125, Tel Aviv and Herzliya 108 each and Jerusalem 93 mm. The service’s director, Amir Givati, links the pattern to El Niño but warns that a wet start does not mean the whole season will be above average.",
-   "An orange flood warning is in force for Gush Dan and the southern coastal plain until 19:00 on Sunday: up to 100 mm may fall within 24 hours. The rain and cold will last until 9 December, easing on the 8th, and it will get warmer by the weekend.",
-   "About 5 cm of snow fell on Mount Hermon overnight into Saturday. On Sunday the resort reopened to visitors, entry is free, and the lifts run depending on the weather."
-  ],
-  "b": [
-   "Ashdod has already had more than 50% of its annual rainfall",
-   "An orange warning is in force in Gush Dan until 19:00 on Sunday",
-   "Mount Hermon is open, entry is free"
-  ],
-  "pl": "Tel Aviv",
-  "src": "Самое дождливое начало зимы за 35 лет: в Тель-Авиве уже 40% годовой нормы"
- },
- "il-56": {
-  "t": "Liran Avisar Ben-Horin set to become finance minister in Eisenkot’s government",
-  "p": [
-   "Gadi Eisenkot has agreed with the six MKs who joined him from Beyachad that Liran Avisar Ben-Horin will get the post of finance minister in the future government. NEWSru.co.il reported this overnight into Sunday. She currently chairs the Knesset’s interim Finance Committee.",
-   "Keren Turner was also considered for finance minister, but she reportedly preferred the Transport Ministry herself.",
-   "Avisar Ben-Horin’s appointment to the Finance Committee had already raised questions about a possible conflict of interest: her husband owns half of a PR firm whose clients include the Fox group, Mizrahi-Tefahot Bank, Strauss and Teva. Finance Ministry decisions may affect these companies, so, according to the outlet, lawyers will have to review the matter.",
-   "For now this is an agreement within the future coalition: the government has not yet been presented to the president or approved by the Knesset."
-  ],
-  "b": [
-   "The candidate for finance minister is Liran Avisar Ben-Horin",
-   "Keren Turner reportedly chose the Transport Ministry",
-   "Lawyers will review the conflict-of-interest question"
-  ],
-  "pl": "Knesset",
-  "src": "Министром финансов в правительстве Айзенкота должна стать Лиран Ависар Бен-Хорин"
- },
- "il-57": {
-  "t": "Last day of the mandate: Eisenkot set to announce a government, Haredim have not answered yet",
-  "p": [
-   "The mandate President Isaac Herzog gave Yashar leader Gadi Eisenkot expires on Sunday, 6 December, at 23:59. According to Ynet, Eisenkot intends to tell the president before then that he has a government, even if United Torah Judaism does not give a final answer. According to media reports, he will not ask for a 14-day extension.",
-   "Overnight into Sunday, rabbis Dov Landau and Moshe Hillel Hirsch discussed the terms for United Torah Judaism joining the coalition, but, according to i24NEWS, made no decision. The main dispute is over the law on conscripting yeshiva students; funding for Haredi institutions and the status quo on religious matters are also being discussed.",
-   "On Friday, six MKs from the Beyachad faction who split from Naftali Bennett joined Yashar, which now has 27 seats, as many as Likud. Bennett criticised Eisenkot for a minority government relying on Arab parties and a deal with the Haredim. Joint Arab List leader Youssef Jabareen said his 11 MKs would act together against a Netanyahu government but did not say whether they would back Eisenkot or abstain.",
-   "If no deal with the Haredim is reached, Eisenkot, according to the media, will put an interim “national emergency government” to a vote and continue negotiating. Approval needs more votes for than against, so a lot will depend on abstentions. Eisenkot’s camp hopes to have the government sworn in on Monday, 7 December."
-  ],
-  "b": [
-   "The mandate expires on 6 December at 23:59",
-   "After the merger, Yashar has 27 seats, as many as Likud",
-   "The fallback is an interim government without the Haredim"
-  ],
-  "pl": "Knesset",
-  "src": "Последний день мандата: Айзенкот собирается объявить о правительстве, харедим ещё не ответили"
- },
- "il-60": {
-  "t": "Six of Bennett's MKs merge with Eisenkot's Yashar, putting the party level with Likud",
-  "p": [
-   "Six MKs from the former Beyachad announced on Saturday evening that they are joining Yashar. They broke with Bennett after he said he opposed a minority government backed by the Joint List. Bennett remains the only MK in his faction, and Lapid is back to five seats in Yesh Atid.",
-   "According to Ynet, Karine Turner will keep the transport portfolio, Liran Avisar-Ben-Horin could become Israel's first woman finance minister, and Eitan Ginzburg health minister. The merger must be approved by the Knesset House Committee; no plenary vote is needed.",
-   "Eisenkot does not want to ask President Herzog to extend his mandate. The Degel HaTorah rabbis have not yet given an answer; the dispute centres on the framework for military conscription. Whether the Haredim will join the government is still unknown."
-  ],
-  "b": [
-   "Yashar now has 27 seats, and so does Likud.",
-   "According to Ynet, Karine Turner remains transport minister.",
-   "Eitan Ginzburg is set to become health minister.",
-   "Eisenkot's mandate expires at midnight, and Degel HaTorah has not answered yet."
-  ],
-  "src": "Шестеро депутатов Беннета слились с «Яшар» Айзенкота, партия сравнялась с «Ликудом»"
- },
- "il-59": {
-  "t": "Jerusalem opens light rail line L4 to Gilo",
-  "pl": "Jerusalem, Gilo and Jaffa Road",
-  "p": [
-   "According to the Times of Israel, the city is opening a new section of the light rail network on Friday. The new L4 line links the south-western neighbourhood of Gilo with the Central Bus Station, the city centre, the government complex and the Hebrew University campus at Givat Ram.",
-   "The route runs from HaTurim station on Jaffa Road. The line has 22 stations, 12 of them new. It shares the section between Gonenim and HaTurim with the L3 line, so trains there will run more often.",
-   "Jerusalem Mayor Moshe Lion said in a statement that the launch was a revolution in residents' quality of life. The L3 line started running a few months ago, and the Blue Line is due to be completed by 2030.",
-   "The article does not give the construction cost or the fares. On Wednesday morning the existing lines were halted for five hours because of a communications failure near City Hall."
-  ],
-  "b": [
-   "The line runs from HaTurim station on Jaffa Road to the Gilo neighbourhood.",
-   "The route is 10 kilometres long, with 22 stations in total, 12 of them new.",
-   "The ten stations between Gonenim and HaTurim are shared with the L3 line, where trains will run more often.",
-   "The Blue Line is promised to be completed by 2030."
-  ],
-  "src": "В Иерусалиме открылась линия лёгкого метро L4 до района Гило"
- },
- "il-58": {
-  "t": "F5 buys Israeli cyber company Zenity for $900 million",
-  "p": [
-   "F5 is buying Israel's Zenity for $900 million. According to Globes, $750 million will be paid in cash and $150 million in F5 shares.",
-   "Zenity was founded five years ago and works on the security of AI agents in organisations. In August it raised money at a valuation of around $500 million, which means its valuation almost doubled in four months.",
-   "Founders Ben Kliger and Michael Bargury each own 10 percent of the company and will receive about $100 million each in cash plus shares. The Vertex fund holds about 15 percent. According to PitchBook, the company has raised $185 million in total.",
-   "The article does not say when the deal will close."
-  ],
-  "b": [
-   "$750 million in cash and $150 million in F5 shares.",
-   "Zenity's founders each hold a 10 percent stake.",
-   "The company employs 260 people.",
-   "Its valuation in August was $500 million."
-  ],
-  "src": "F5 покупает израильскую кибер-компанию Zenity за 900 млн долларов"
- },
- "il-61": {
-  "t": "Police warn of flooding over the next three days: up to 100 mm of rain in central Israel",
-  "p": [
-   "On Sunday, 6 December, the Israel Police issued a warning that heavy downpours are expected in the centre of the country over the next three days. According to the updated forecast, around 100 mm of rain could fall on the coastal plain, in the Shfela, Jerusalem, Gush Dan and the Sharon.",
-   "The highest risk of flooding is in the southern coastal plain, in areas near the Gaza Strip border, in the Shfela and in Gush Dan. In the Sorek, Lachish and Shikma river basins, water may spill onto roads, and flash floods are possible in stream beds near the Dead Sea from Sunday to Monday.",
-   "Police are asking people not to drive or walk into flooded stretches of road, not to go down into underground car parks or basements, and not to use lifts to underground floors during flooding, and to avoid hiking in riverbeds. Information on road closures is available on 110 and through the police chatbot; the emergency number is 100.",
-   "On Sunday afternoon a waterspout was seen off the coast near Tel Aviv. This occasionally happens off the eastern Mediterranean coast in November and December; no injuries or damage were reported."
-  ],
-  "b": [
-   "About 100 mm of rain is expected in central Israel over three days.",
-   "Do not drive onto flooded roads or into underground car parks.",
-   "Road closures: call 110; emergencies: 100."
-  ],
-  "pl": "Central Israel",
-  "src": "Полиция предупреждает о наводнениях на ближайшие три дня: до 100 мм дождя в центре страны"
- },
- "il-62": {
-  "t": "Nutrilon baby formula to cost 9% more from January",
-  "p": [
-   "Teva, which supplies Nutrilon formula to the Israeli market, has announced that prices for the brand's baby food will rise by 9% from the start of 2027.",
-   "Teva attributes the increase to higher purchase prices and says only part of the additional costs is being passed on to customers.",
-   "The increase will not apply to special formulas: Nutrilon AR for babies who often spit up, and Nutrilon Pepti for children with cow's milk protein allergy.",
-   "Other things in Israel are also getting more expensive from 1 January: electricity (by 2.17%), bus fares and vehicle inspections."
-  ],
-  "b": [
-   "Prices rise by 9% from January 2027.",
-   "According to Teva, the reason is higher purchase prices.",
-   "Nutrilon AR and Pepti will not get more expensive."
-  ],
-  "pl": "Israel",
-  "src": "Детская смесь Nutrilon с января подорожает на 9%"
- },
- "il-63": {
-  "t": "Spain's MatHolding buys Netafim: the inventor of drip irrigation valued at $1.2 billion",
-  "p": [
-   "The Spanish family company MatHolding has signed a binding agreement with Mexico's Orbia to buy a controlling stake in Netafim. The deal values the Israeli company at $1.2 billion, Globes reports.",
-   "MatHolding will receive 70% of the shares, while Kibbutz Hatzerim, where Netafim was founded in 1965, will increase its stake from 20% to 30%. The deal is expected to close by mid-2027, after regulatory approval.",
-   "Orbia bought 80% of Netafim in 2018 at a valuation of around $1.9 billion, so the current price is roughly a third lower. The business is doing well, however: in 2025 revenue grew by 5.5% to $1.1 billion, and by a further 7.3% in the first nine months of 2026.",
-   "Netafim operates in more than 100 countries and has 21 factories and about 4,500 employees. Barcelona-based MatHolding already owns the Israeli valve makers Dorot and A.R.I."
-  ],
-  "b": [
-   "MatHolding takes 70% and Kibbutz Hatzerim 30%.",
-   "The valuation is a third lower than when Orbia bought in 2018.",
-   "The deal is due to close by mid-2027."
-  ],
-  "pl": "Kibbutz Hatzerim",
-  "src": "Испанская MatHolding покупает Netafim: изобретателя капельного орошения оценили в 1,2 млрд долларов"
- },
- "il-64": {
-  "t": "Talbiyeh apartment sells for NIS 17.35 million to a buyer living abroad",
-  "p": [
-   "A 198 sq m apartment on the fifth floor of the new Talbiya Residences project on Mordechai Zvi Mane Street in Jerusalem's Talbiyeh neighbourhood has been sold for NIS 17.35 million, Globes reports. The buyer is a foreign resident.",
-   "Excluding two balconies (24 sq m), that is about NIS 88,000 per square metre. A few weeks ago, a second-floor apartment of about 210 sq m in the same building sold for NIS 16.8 million, and a 512 sq m penthouse with a view of the Old City is on the market for NIS 50 million.",
-   "Talbiyeh is one of the city's most expensive neighbourhoods: buildings there are no taller than 3–4 storeys, and a third of the deals near this building exceeded NIS 10 million. Older apartments cost NIS 50,000–60,000 per square metre, and those in new projects from NIS 90,000.",
-   "According to the developer, most buyers in the project are religious Jews from the US. Appraisers say a view of the Old City adds 20–25% to the price."
-  ],
-  "b": [
-   "198 sq m for NIS 17.35 million.",
-   "About NIS 88,000 per square metre excluding balconies.",
-   "A penthouse in the same building is listed for NIS 50 million."
-  ],
-  "pl": "Talbiyeh, Jerusalem",
-  "src": "Квартира в Тальбие ушла за 17,35 млн шекелей: покупатель живёт за границей"
- },
- "il-65": {
-  "t": "Two thirds of new cars in November were Chinese, while Japanese brands saw their biggest fall in a decade",
-  "p": [
-   "In November, Chinese cars made up about 67% of all new vehicles delivered to buyers in Israel, the fourth month in a row above 60%. From January to November around 142,000 were sold, 45.9% more than a year earlier and more than in 2020–2024 combined, Globes reports.",
-   "Sales of Japanese cars fell by 21% over the same period, the steepest drop in a decade. Toyota and Lexus sold 33,593 cars (−8.1%), and the Hyundai group 49,348 (−10.1%).",
-   "Chery became the country's largest car group with 66,133 vehicles and a share of about 22%, led by its Jaecoo and Omoda brands. Chinese brands account for 73% of electric cars, but Tesla is the top seller.",
-   "Advanced urban self-driving systems may arrive in Israel in 2027: Tesla is already testing FSD on the roads with Transport Ministry permission, and XPeng promises to start selling its system in the first quarter."
-  ],
-  "b": [
-   "Chinese cars took 67% of sales in November.",
-   "Japanese brands are down 21% over 11 months.",
-   "Chery is the largest car group, with about 22% of the market."
-  ],
-  "pl": "Israel",
-  "src": "Две трети новых машин в ноябре — китайские, японские марки упали сильнее всего за десять лет"
- },
- "il-66": {
-  "t": "Eisenkot tells Herzog he has formed a government: a Knesset vote now decides",
-  "pl": "Knesset",
-  "p": [
-   "Yashar leader Gadi Eisenkot informed President Isaac Herzog on Sunday evening, 6 December, less than three hours before his mandate expired, that he had managed to form a government. Herzog wished him success. Eisenkot did not ask for an extension.",
-   "It will be a minority government: Eisenkot is backed by the four parties of his bloc, which by the Times of Israel's count hold 47 seats. Ra'am is ready to support the government from outside, and the United Arab List \"if necessary\"; together they have 19 seats. United Torah Judaism did not join the coalition: the rabbis of Degel HaTorah were divided, and faction chairman Yaakov Asher reportedly said its MKs would vote against a minority government as long as there is no coalition agreement.",
-   "Next, Knesset Speaker Matan Kahana must notify the plenum, after which parliament has seven days to hold a confidence vote. Approval requires a simple majority, meaning more votes for than against, not 61 out of 120. Coalition agreements must be submitted at least 24 hours before the swearing-in. Until the government is sworn in, Benjamin Netanyahu remains interim prime minister.",
-   "Yair Lapid and Yair Golan welcomed the announcement. Likud criticised Eisenkot for relying on Arab parties and urged MKs not to abstain or resign, but to vote against. Bezalel Smotrich and Itamar Ben-Gvir also came out against the new government. According to Israeli media, Liran Avisar Ben-Horin may get the finance ministry; the cabinet line-up has not yet been officially announced."
-  ],
-  "b": [
-   "Eisenkot made it three hours before his mandate ran out.",
-   "Approval needs a simple majority within 7 days of the notification.",
-   "United Torah Judaism stayed out, and Likud is urging a vote against."
-  ],
-  "src": "Айзенкот сообщил Герцогу, что сформировал правительство: теперь решает голосование в Кнессете"
- },
- "il-67": {
-  "t": "No trains from Yitzhak Navon station on Tuesday nights: next closure on 8 December",
-  "pl": "Yitzhak Navon station",
-  "p": [
-   "Israel Railways is halting night-time service at Jerusalem's Yitzhak Navon station several times for fire and rescue service drills. Trains do not run from about 23:00 until the end of service, and service resumes at 5:00 in the morning.",
-   "The closures fall on Tuesdays: 8, 22 and 29 December 2026 and 5 January 2027. The first took place on 1 December. Anyone coming back late from Tel Aviv or the airport should check the timetable in advance.",
-   "Buses are being stepped up during the drills, above all route 480 between Jerusalem and Tel Aviv. Information is available on the Israel Railways number *5770 and the Transport Ministry number *8787."
-  ],
-  "b": [
-   "There are no trains from 23:00 to 5:00 in the morning.",
-   "The dates are 8, 22 and 29 December and 5 January.",
-   "A reinforced bus 480 runs instead of the train."
-  ],
-  "src": "Ночью по вторникам поезда не ходят со станции Ицхак Навон: ближайшее закрытие 8 декабря"
- },
- "il-68": {
-  "t": "\"Holiday of Holidays\" in Haifa: concerts, tours and a scout parade from 10 to 20 December",
-  "w": "10–20 December",
-  "pl": "German Colony, Haifa",
-  "p": [
-   "On Sunday, 6 December, Haifa mayor Yona Yahav lit a Hanukkah menorah, a Christmas tree and a crescent on HaMeginim Square in the German Colony. This opened the season of the \"Holiday of Holidays\", which the city has held since 1993 together with the Beit HaGefen centre: in December, Hanukkah, Christmas and Muslim holidays are celebrated here.",
-   "The main programme runs from 10 to 20 December: concerts, including in churches, performances, workshops, city tours and activities for children. Most events take place at Beit HaGefen at 33–35 HaZionut Boulevard. Tickets for paid events cost roughly 50 to 160 shekels.",
-   "The highlight is the traditional Christmas parade of scout bands on 19 December at 14:30, admission free. The German Colony stays decorated and lit up until 1 January 2027, so an evening stroll there is still possible after the festival."
-  ],
-  "b": [
-   "The festival runs from 10 to 20 December.",
-   "The scout parade is on 19 December at 14:30 and is free.",
-   "The German Colony stays lit up until 1 January."
-  ],
-  "src": "«Праздник праздников» в Хайфе: с 10 по 20 декабря концерты, экскурсии и парад скаутов"
- },
- "il-69": {
-  "t": "Cellcom launches home internet that stays on when the fibre goes down",
-  "p": [
-   "Operator Cellcom has unveiled Cellcom8200, a backup channel for home internet. If the fibre stops working, for example because of a local outage or a damaged cable in the building, the router automatically switches to mobile data from the customer's smartphone, and all devices in the flat stay online over Wi-Fi.",
-   "The service costs 19.90 shekels a month on top of the current plan. For another 9.90 shekels a month, customers can add a backup battery that keeps the router running during a power cut. Up to five phones from any operator can be connected to the system.",
-   "A compatible Cellcom router and the app are required; router models are being added gradually. The company also promises compensation if home internet is down for more than 15 minutes because of a local fibre outage."
-  ],
-  "b": [
-   "The backup channel costs 19.90 shekels a month.",
-   "A router battery costs another 9.90 shekels.",
-   "Up to five phones from any operator can be connected."
-  ],
-  "src": "Cellcom запустила домашний интернет, который не отключается при обрыве оптики"
- },
- "il-70": {
-  "t": "Israeli start-up Ora raises 75 million dollars in a few months",
-  "p": [
-   "Israeli company Ora, founded this year, has raised 75 million dollars in two rounds, CTech reported on 2 December. In September it was a 25 million dollar seed round led by Sequoia and Index Ventures, and in November a 50 million dollar Series A led by Bessemer Venture Partners.",
-   "Ora builds infrastructure that lets AI agents carry out tasks on ordinary websites: filling in forms, placing orders, working with accounts. The company names Google, Anthropic, Vercel, MongoDB, Auth0 and Stripe among its partners and says more than 100,000 companies use its technology.",
-   "CEO Assaf Elovic is the author of the open-source project GPT Researcher and a co-founder of Tavily, which Nebius bought this year. The CTO is Liad Yosef. The Israeli team currently has 15 people."
-  ],
-  "b": [
-   "Ora raised 75 million dollars in two rounds within a few months.",
-   "Its investors are Sequoia, Index Ventures and Bessemer.",
-   "The Israeli team has 15 employees."
-  ],
-  "src": "Израильский стартап Ora за несколько месяцев привлёк 75 млн долларов"
- },
- "il-73": {
-  "t": "More than half of Israeli start-ups survive ten years, but only a handful grow big",
-  "p": [
-   "The study was prepared by the Finance Ministry’s chief economist department using Tax Authority data, Calcalist reports.",
-   "Companies with more than four employees survived noticeably more often than one-person firms, by a margin of about 20 percentage points.",
-   "62% of the companies raised investment at least once. According to the same data, the number of new high-tech firms has been gradually declining since 2014."
-  ],
-  "b": [
-   "Fewer than 3% of the companies, just 261, reached annual revenue of ₪100 million",
-   "About 52 companies, or 0.6%, grew to 250 or more employees",
-   "In its 14th year, the median company has 12 employees and revenue of about ₪2.5 million"
-  ],
-  "src": "Больше половины израильских стартапов живут 10 лет, но крупными становятся единицы"
- },
- "il-72": {
-  "t": "Almost half of the new cars in Israel this year were made in China",
-  "p": [
-   "In November the share of Chinese-made cars reached about 67%. It is the fourth month in a row above 60%.",
-   "Hyundai Motor Group has 49,348 cars, with deliveries down 10.1%. Toyota and Lexus have 33,593 cars, down 8.1%.",
-   "Among fully electric cars, Chinese brands accounted for 73.2% of deliveries. Tesla is first in electric car deliveries, Globes writes, followed by XPeng."
-  ],
-  "b": [
-   "About 142,000 cars from China were delivered in 11 months, 45.9% more than a year earlier",
-   "China’s Chery became the largest group on the market, with 66,133 cars and about 22%",
-   "Deliveries of Japanese cars fell more steeply than in any year of the past decade"
-  ],
-  "src": "Почти половина новых машин в Израиле в этом году сделана в Китае"
- },
- "il-71": {
-  "t": "Eisenkot announces he has formed a government, vote expected no earlier than Thursday",
-  "p": [
-   "Eisenkot announced the government less than three hours before his mandate was due to expire, the Times of Israel reports. Coalition talks had lasted four weeks.",
-   "The government needs the confidence of the Knesset, for which a simple majority of those voting is enough. According to Ynet’s count, Eisenkot’s bloc together with the Ra’am party has 55 seats, and Netanyahu’s bloc with United Torah Judaism has 53.",
-   "Some Yashar MKs have voiced doubts about relying on Arab parties, so the outcome of the vote is not yet guaranteed.",
-   "Until the new cabinet is sworn in, Benjamin Netanyahu remains head of the caretaker government. Likud sharply criticised Eisenkot’s plan."
-  ],
-  "b": [
-   "Eisenkot’s bloc has 47 MKs, and he is counting on support from Arab parties outside the coalition",
-   "No agreement could be reached with United Torah Judaism on the law on drafting the ultra-Orthodox",
-   "According to Ynet, the swearing-in will not take place before Thursday 10 December"
-  ],
-  "src": "Айзенкот объявил о создании правительства, голосование ждут не раньше четверга"
+   "$5.1 billion in 96 rounds.",
+   "Five new unicorns, against one a year ago.",
+   "29 company acquisitions this year."
+  ],
+  "pl": "Israel"
  },
  "il-86": {
   "t": "Cold, storms and snow on Mount Hermon: the forecast for Tuesday 8 December",
@@ -868,52 +292,631 @@
   "pl": "Bank of Israel",
   "src": "Валютные резервы Израиля за ноябрь уменьшились на 3 млрд долларов"
  },
- "il-89": {
-  "src": "Тель-Авивский порт обновят за 25 млн шекелей: тень, скамейки и зелень к 2028 году",
-  "t": "Tel Aviv Port to get a 25-million-shekel makeover: shade, benches and greenery by 2028",
+ "il-79": {
+  "t": "ACE, Auto Depot, Beitili and Urban may close on Shabbat",
   "p": [
-   "The Tel Aviv-Yafo municipality and Atarim, the company that manages the port, have announced a major renovation of the public spaces at Namal Tel Aviv. The project costs about 25 million shekels and will be carried out in two phases, with completion expected by July 2028.",
-   "What the port has lacked most in summer is shade. Three large canopies covering about 1,750 sq m in total will be added, along with 50 seating areas and roughly 7,500 sq m of greenery. The project was designed by the firm Mayslits Kassif Roytman.",
-   "The first phase covers the waterfront: the wooden decks, the marina, the square by the market and the northern tip of the port. The second will reach the Yarid HaMizrah complex, Arieh Elhanani Square, the market car park and the entrance from Rokach Street. The southern entrance and the link between the port and the mouth of the Yarkon will also be upgraded.",
-   "The port was built in the 1930s as the country's first Jewish port. Today it covers about 220 dunams and has more than 140 venues and shops."
+   "The proposal is still preliminary, and the merger needs regulatory approval. Kan was the first to report it, NEWSru.co.il writes.",
+   "Zol Stock has about 90 branches, and according to the chain its turnover has exceeded NIS 400 million a year since 2025. The combined group would have about 145 stores and a turnover of about NIS 1.7 billion.",
+   "The new schedule would be as follows: Multi Retail branches close for Shabbat and reopen after it ends, staying open until midnight. ACE stores will be open until 22:00 on Wednesdays and Thursdays.",
+   "The companies say the merger will make joint purchasing and logistics cheaper."
   ],
   "b": [
-   "About 25 million shekels, in two phases.",
-   "Three canopies covering 1,750 sq m and 50 seating areas.",
-   "Due for completion in July 2028."
+   "The deal is preliminary and needs regulatory approval.",
+   "Together they would have about 145 stores and a turnover of about ₪1.7 billion.",
+   "On Saturdays, stores would open after Shabbat ends and stay open until midnight."
   ],
-  "pl": "Tel Aviv Port"
+  "pl": "Israel",
+  "src": "ACE, Auto Depot, «Бейтили» и Urban могут закрываться на шаббат"
  },
- "il-88": {
-  "src": "Банк международных расчётов: Израиль среди восьми стран с самым сильным падением цен на жильё",
-  "t": "Bank for International Settlements: Israel among eight countries with the steepest fall in house prices",
+ "il-78": {
+  "t": "Scammers write straight into GOV.IL conversations and demand payment of a fine",
   "p": [
-   "A study by the Bank for International Settlements (BIS) puts Israel among the eight countries where housing is getting cheaper fastest after inflation. Real prices of new apartments fell by almost 4% between the second quarter of 2025 and the second quarter of 2026, dropping to their lowest level since summer 2022. Third-quarter data has not yet been published.",
-   "For comparison, prices fell by about 7% in China and Canada, about 6% in the Philippines and 2.6% in the US. In Britain prices were unchanged, in the eurozone they rose by 1%, and in Portugal they climbed 13%.",
-   "Financial adviser Israel Atia estimates that the average apartment in Israel costs about 2.3 million shekels and has become roughly 80,000 shekels cheaper, taking prices back to where they were in summer 2024. Rents, meanwhile, are rising: according to the Central Bureau of Statistics, the average rent went up by about 7% over the year, and by 9.2% in the Central District.",
-   "Phoenix chief economist Matan Shitrit believes developers are sitting on about 86,000 unsold apartments and expects a sharper fall in prices in 2027. Some companies are already offering discounts: Geshem is offering 550 apartments at 12–27% off."
+   "The messages threaten further penalties if the fine is not paid at once and include a link for paying by card. NEWSru.co.il reports.",
+   "The National Cyber Directorate advises against opening the link and against sharing card details or verification codes with anyone. Any demand for payment is best checked by going to the government services portal yourself, and a suspicious link can be checked with the scanning service on the national cyber portal.",
+   "A similar wave of messages in the name of the police was spotted on 24 November, and in October ReasonLabs researchers uncovered a whole network of fake \"fine payment\" sites."
   ],
   "b": [
-   "New apartments became almost 4% cheaper over the year.",
-   "Rents rose by about 7% over the same period.",
-   "Developers have about 86,000 unsold apartments."
+   "Do not open the link or enter card details or codes.",
+   "If you have entered them, call your bank or credit card company immediately.",
+   "Report fraud on the 119 hotline."
   ],
-  "pl": "Israel"
+  "pl": "Israel",
+  "src": "Мошенники пишут прямо в переписку на GOV.IL и требуют оплатить штраф"
  },
- "il-87": {
-  "src": "Израильские кибер-стартапы привлекли за год 5,1 млрд долларов, сделок стало меньше",
-  "t": "Israeli cyber startups raised $5.1 billion this year, though deals were fewer",
+ "il-77": {
+  "t": "Jerusalem light rail Brown Line: plan opened to residents' objections",
   "p": [
-   "Israeli cybersecurity companies have raised $5.1 billion in 96 rounds since the start of 2026. That matches the total for all of 2025 and is the second-best result on record after the record year of 2021. The figures come from the annual report of the YL Ventures fund, Globes reports.",
-   "The number of deals, however, fell noticeably: 96 against 136 a year earlier. Money is increasingly concentrated among the leaders, with the five largest rounds accounting for about 40% of the total. Cyera raised the most, $1 billion across two rounds; Island and Upwind took $400 million each, and Dream $260 million.",
-   "Five unicorns, startups valued at $1 billion or more, emerged this year: Upwind, Torq, Glow, Guardio and Corma. A year ago there was just one. The average seed round grew to $10.8 million, and most new companies work on securing artificial intelligence.",
-   "Israeli cyber companies were acquired 29 times this year, against 23 in 2025. Buyers most often went for startups that protect accounts and access."
+   "The line will link the Atarot industrial zone, Beit Hanina and Shuafat with the eastern part of the city centre. Atarot will have the terminus and the depot. The project is being promoted by the Jerusalem municipality and the Transport Ministry, NEWSru.co.il writes.",
+   "The plan covers about 565 dunams and includes additional tracks along Levi Eshkol Boulevard, which will complement part of the northern section of the Green Line. The exact position of the tracks and stops may change during detailed design.",
+   "Once the committee's conditions are met, the plan will be published, and residents and business owners will usually have 60 days to object, which can be extended to three months. No cost or opening date has been given yet."
   ],
   "b": [
-   "$5.1 billion in 96 rounds.",
-   "Five new unicorns, against one a year ago.",
-   "29 company acquisitions this year."
+   "About 8 km and 13 stops.",
+   "The route runs Atarot – Beit Hanina – Shuafat – eastern city centre.",
+   "Objections can usually be filed for 60 days after publication."
   ],
-  "pl": "Israel"
+  "pl": "Jerusalem, Shuafat",
+  "src": "Коричневая линия иерусалимского трамвая: план вынесен на возражения жителей"
+ },
+ "il-76": {
+  "t": "Tax breaks on electric cars, butter and home purchases extended to 10 February",
+  "p": [
+   "The basis is Section 38 of the Basic Law: The Knesset; the Tax Authority published its guidance back at the end of October, NEWSru.co.il writes.",
+   "Electric cars keep the reduced purchase tax of 48% instead of 83% (a saving of no more than NIS 22,000), commercial vehicles 35% instead of 48%, and motorcycles and scooters up to 125 cc 25% instead of 40%.",
+   "There will be no duty on imported butter (normally 160%), and duty-free quotas on honey, potatoes, tomatoes, cucumbers, onions, eggs, raisins and a number of other products have been extended. For a second home and for non-resident buyers, the starting rate of purchase tax stays at 8%.",
+   "The period during which new immigrants and returning residents receive additional tax benefits has also been extended. After 10 February, each break will need a new decision."
+  ],
+  "b": [
+   "Electric cars: purchase tax of 48% instead of 83%.",
+   "Butter stays duty-free, and quotas on vegetables and eggs have been extended.",
+   "Second home: purchase tax from 8%."
+  ],
+  "pl": "Israel",
+  "src": "Льготы на электромобили, масло и покупку квартир продлены до 10 февраля"
+ },
+ "il-75": {
+  "t": "Stalled building project in Tel Aviv: Supreme Court orders financiers to pay buyers' rent",
+  "p": [
+   "The developer went bankrupt, handover of the flats was delayed by more than a year and a half, and in May 2026 the court appointed a receiver to finish the building in about a year. In August the district court allowed the buyers to call on their bank guarantees and pull out of the deal, NEWSru.co.il writes.",
+   "The financiers, the insurer Clal and the Michlol fund, appealed against that ruling, arguing that it undermines the system of guarantees on home sales. Until the appeal is heard, payment under the guarantees has been put on hold.",
+   "In return, they must pay the buyers the rent they are actually paying, backdated to May 2026. The eight months owed are due within 30 days, and after that payments are monthly, on the first of the month. About NIS 6 million is at stake."
+  ],
+  "b": [
+   "The guarantees are frozen until the appeal is decided.",
+   "The financiers pay rent from May 2026 until the flats are handed over.",
+   "The ruling could set an example for other stalled projects."
+  ],
+  "pl": "Tel Aviv, Shlonsky Street",
+  "src": "Застрявшая стройка в Тель-Авиве: Верховный суд обязал финансистов платить покупателям аренду"
+ },
+ "il-74": {
+  "t": "Tnuva seeks investors ahead of IPO, valued at NIS 11–13 billion",
+  "p": [
+   "China's Bright Food currently owns 76% of Tnuva and the kibbutz purchasing organisations own 24%. Before and during the listing, the shareholders may sell up to 20% of the company. Bank Leumi's investment arm has shown interest, and Clal may join.",
+   "Until recently the company was valued at NIS 9–10 billion. Its competitor Strauss is worth NIS 13.3 billion on the stock exchange. Bright Food bought control of Tnuva in 2014 for about NIS 8.6 billion.",
+   "In 2025 Tnuva's revenue was about NIS 8 billion and its net profit more than NIS 500 million. The company has no debt and pays out half of its profit in dividends. The IPO is aimed for mid-2027, but the board has not yet formally approved it."
+  ],
+  "b": [
+   "The valuation is ₪11–13 billion, up from the earlier ₪9–10 billion.",
+   "Up to 20% of the shares are up for sale.",
+   "The IPO is expected by mid-2027."
+  ],
+  "pl": "Tel Aviv",
+  "src": "«Тнува» ищет инвесторов перед IPO: компанию оценивают в 11–13 млрд шекелей"
+ },
+ "il-73": {
+  "t": "More than half of Israeli start-ups survive ten years, but only a handful grow big",
+  "p": [
+   "The study was prepared by the Finance Ministry’s chief economist department using Tax Authority data, Calcalist reports.",
+   "Companies with more than four employees survived noticeably more often than one-person firms, by a margin of about 20 percentage points.",
+   "62% of the companies raised investment at least once. According to the same data, the number of new high-tech firms has been gradually declining since 2014."
+  ],
+  "b": [
+   "Fewer than 3% of the companies, just 261, reached annual revenue of ₪100 million",
+   "About 52 companies, or 0.6%, grew to 250 or more employees",
+   "In its 14th year, the median company has 12 employees and revenue of about ₪2.5 million"
+  ],
+  "src": "Больше половины израильских стартапов живут 10 лет, но крупными становятся единицы"
+ },
+ "il-72": {
+  "t": "Almost half of the new cars in Israel this year were made in China",
+  "p": [
+   "In November the share of Chinese-made cars reached about 67%. It is the fourth month in a row above 60%.",
+   "Hyundai Motor Group has 49,348 cars, with deliveries down 10.1%. Toyota and Lexus have 33,593 cars, down 8.1%.",
+   "Among fully electric cars, Chinese brands accounted for 73.2% of deliveries. Tesla is first in electric car deliveries, Globes writes, followed by XPeng."
+  ],
+  "b": [
+   "About 142,000 cars from China were delivered in 11 months, 45.9% more than a year earlier",
+   "China’s Chery became the largest group on the market, with 66,133 cars and about 22%",
+   "Deliveries of Japanese cars fell more steeply than in any year of the past decade"
+  ],
+  "src": "Почти половина новых машин в Израиле в этом году сделана в Китае"
+ },
+ "il-71": {
+  "t": "Eisenkot announces he has formed a government, vote expected no earlier than Thursday",
+  "p": [
+   "Eisenkot announced the government less than three hours before his mandate was due to expire, the Times of Israel reports. Coalition talks had lasted four weeks.",
+   "The government needs the confidence of the Knesset, for which a simple majority of those voting is enough. According to Ynet’s count, Eisenkot’s bloc together with the Ra’am party has 55 seats, and Netanyahu’s bloc with United Torah Judaism has 53.",
+   "Some Yashar MKs have voiced doubts about relying on Arab parties, so the outcome of the vote is not yet guaranteed.",
+   "Until the new cabinet is sworn in, Benjamin Netanyahu remains head of the caretaker government. Likud sharply criticised Eisenkot’s plan."
+  ],
+  "b": [
+   "Eisenkot’s bloc has 47 MKs, and he is counting on support from Arab parties outside the coalition",
+   "No agreement could be reached with United Torah Judaism on the law on drafting the ultra-Orthodox",
+   "According to Ynet, the swearing-in will not take place before Thursday 10 December"
+  ],
+  "src": "Айзенкот объявил о создании правительства, голосование ждут не раньше четверга"
+ },
+ "il-66": {
+  "t": "Eisenkot tells Herzog he has formed a government: a Knesset vote now decides",
+  "pl": "Knesset",
+  "p": [
+   "Yashar leader Gadi Eisenkot informed President Isaac Herzog on Sunday evening, 6 December, less than three hours before his mandate expired, that he had managed to form a government. Herzog wished him success. Eisenkot did not ask for an extension.",
+   "It will be a minority government: Eisenkot is backed by the four parties of his bloc, which by the Times of Israel's count hold 47 seats. Ra'am is ready to support the government from outside, and the United Arab List \"if necessary\"; together they have 19 seats. United Torah Judaism did not join the coalition: the rabbis of Degel HaTorah were divided, and faction chairman Yaakov Asher reportedly said its MKs would vote against a minority government as long as there is no coalition agreement.",
+   "Next, Knesset Speaker Matan Kahana must notify the plenum, after which parliament has seven days to hold a confidence vote. Approval requires a simple majority, meaning more votes for than against, not 61 out of 120. Coalition agreements must be submitted at least 24 hours before the swearing-in. Until the government is sworn in, Benjamin Netanyahu remains interim prime minister.",
+   "Yair Lapid and Yair Golan welcomed the announcement. Likud criticised Eisenkot for relying on Arab parties and urged MKs not to abstain or resign, but to vote against. Bezalel Smotrich and Itamar Ben-Gvir also came out against the new government. According to Israeli media, Liran Avisar Ben-Horin may get the finance ministry; the cabinet line-up has not yet been officially announced."
+  ],
+  "b": [
+   "Eisenkot made it three hours before his mandate ran out.",
+   "Approval needs a simple majority within 7 days of the notification.",
+   "United Torah Judaism stayed out, and Likud is urging a vote against."
+  ],
+  "src": "Айзенкот сообщил Герцогу, что сформировал правительство: теперь решает голосование в Кнессете"
+ },
+ "il-67": {
+  "t": "No trains from Yitzhak Navon station on Tuesday nights: next closure on 8 December",
+  "pl": "Yitzhak Navon station",
+  "p": [
+   "Israel Railways is halting night-time service at Jerusalem's Yitzhak Navon station several times for fire and rescue service drills. Trains do not run from about 23:00 until the end of service, and service resumes at 5:00 in the morning.",
+   "The closures fall on Tuesdays: 8, 22 and 29 December 2026 and 5 January 2027. The first took place on 1 December. Anyone coming back late from Tel Aviv or the airport should check the timetable in advance.",
+   "Buses are being stepped up during the drills, above all route 480 between Jerusalem and Tel Aviv. Information is available on the Israel Railways number *5770 and the Transport Ministry number *8787."
+  ],
+  "b": [
+   "There are no trains from 23:00 to 5:00 in the morning.",
+   "The dates are 8, 22 and 29 December and 5 January.",
+   "A reinforced bus 480 runs instead of the train."
+  ],
+  "src": "Ночью по вторникам поезда не ходят со станции Ицхак Навон: ближайшее закрытие 8 декабря"
+ },
+ "il-68": {
+  "t": "\"Holiday of Holidays\" in Haifa: concerts, tours and a scout parade from 10 to 20 December",
+  "w": "10–20 December",
+  "pl": "German Colony, Haifa",
+  "p": [
+   "On Sunday, 6 December, Haifa mayor Yona Yahav lit a Hanukkah menorah, a Christmas tree and a crescent on HaMeginim Square in the German Colony. This opened the season of the \"Holiday of Holidays\", which the city has held since 1993 together with the Beit HaGefen centre: in December, Hanukkah, Christmas and Muslim holidays are celebrated here.",
+   "The main programme runs from 10 to 20 December: concerts, including in churches, performances, workshops, city tours and activities for children. Most events take place at Beit HaGefen at 33–35 HaZionut Boulevard. Tickets for paid events cost roughly 50 to 160 shekels.",
+   "The highlight is the traditional Christmas parade of scout bands on 19 December at 14:30, admission free. The German Colony stays decorated and lit up until 1 January 2027, so an evening stroll there is still possible after the festival."
+  ],
+  "b": [
+   "The festival runs from 10 to 20 December.",
+   "The scout parade is on 19 December at 14:30 and is free.",
+   "The German Colony stays lit up until 1 January."
+  ],
+  "src": "«Праздник праздников» в Хайфе: с 10 по 20 декабря концерты, экскурсии и парад скаутов"
+ },
+ "il-69": {
+  "t": "Cellcom launches home internet that stays on when the fibre goes down",
+  "p": [
+   "Operator Cellcom has unveiled Cellcom8200, a backup channel for home internet. If the fibre stops working, for example because of a local outage or a damaged cable in the building, the router automatically switches to mobile data from the customer's smartphone, and all devices in the flat stay online over Wi-Fi.",
+   "The service costs 19.90 shekels a month on top of the current plan. For another 9.90 shekels a month, customers can add a backup battery that keeps the router running during a power cut. Up to five phones from any operator can be connected to the system.",
+   "A compatible Cellcom router and the app are required; router models are being added gradually. The company also promises compensation if home internet is down for more than 15 minutes because of a local fibre outage."
+  ],
+  "b": [
+   "The backup channel costs 19.90 shekels a month.",
+   "A router battery costs another 9.90 shekels.",
+   "Up to five phones from any operator can be connected."
+  ],
+  "src": "Cellcom запустила домашний интернет, который не отключается при обрыве оптики"
+ },
+ "il-70": {
+  "t": "Israeli start-up Ora raises 75 million dollars in a few months",
+  "p": [
+   "Israeli company Ora, founded this year, has raised 75 million dollars in two rounds, CTech reported on 2 December. In September it was a 25 million dollar seed round led by Sequoia and Index Ventures, and in November a 50 million dollar Series A led by Bessemer Venture Partners.",
+   "Ora builds infrastructure that lets AI agents carry out tasks on ordinary websites: filling in forms, placing orders, working with accounts. The company names Google, Anthropic, Vercel, MongoDB, Auth0 and Stripe among its partners and says more than 100,000 companies use its technology.",
+   "CEO Assaf Elovic is the author of the open-source project GPT Researcher and a co-founder of Tavily, which Nebius bought this year. The CTO is Liad Yosef. The Israeli team currently has 15 people."
+  ],
+  "b": [
+   "Ora raised 75 million dollars in two rounds within a few months.",
+   "Its investors are Sequoia, Index Ventures and Bessemer.",
+   "The Israeli team has 15 employees."
+  ],
+  "src": "Израильский стартап Ora за несколько месяцев привлёк 75 млн долларов"
+ },
+ "il-61": {
+  "t": "Police warn of flooding over the next three days: up to 100 mm of rain in central Israel",
+  "p": [
+   "On Sunday, 6 December, the Israel Police issued a warning that heavy downpours are expected in the centre of the country over the next three days. According to the updated forecast, around 100 mm of rain could fall on the coastal plain, in the Shfela, Jerusalem, Gush Dan and the Sharon.",
+   "The highest risk of flooding is in the southern coastal plain, in areas near the Gaza Strip border, in the Shfela and in Gush Dan. In the Sorek, Lachish and Shikma river basins, water may spill onto roads, and flash floods are possible in stream beds near the Dead Sea from Sunday to Monday.",
+   "Police are asking people not to drive or walk into flooded stretches of road, not to go down into underground car parks or basements, and not to use lifts to underground floors during flooding, and to avoid hiking in riverbeds. Information on road closures is available on 110 and through the police chatbot; the emergency number is 100.",
+   "On Sunday afternoon a waterspout was seen off the coast near Tel Aviv. This occasionally happens off the eastern Mediterranean coast in November and December; no injuries or damage were reported."
+  ],
+  "b": [
+   "About 100 mm of rain is expected in central Israel over three days.",
+   "Do not drive onto flooded roads or into underground car parks.",
+   "Road closures: call 110; emergencies: 100."
+  ],
+  "pl": "Central Israel",
+  "src": "Полиция предупреждает о наводнениях на ближайшие три дня: до 100 мм дождя в центре страны"
+ },
+ "il-62": {
+  "t": "Nutrilon baby formula to cost 9% more from January",
+  "p": [
+   "Teva, which supplies Nutrilon formula to the Israeli market, has announced that prices for the brand's baby food will rise by 9% from the start of 2027.",
+   "Teva attributes the increase to higher purchase prices and says only part of the additional costs is being passed on to customers.",
+   "The increase will not apply to special formulas: Nutrilon AR for babies who often spit up, and Nutrilon Pepti for children with cow's milk protein allergy.",
+   "Other things in Israel are also getting more expensive from 1 January: electricity (by 2.17%), bus fares and vehicle inspections."
+  ],
+  "b": [
+   "Prices rise by 9% from January 2027.",
+   "According to Teva, the reason is higher purchase prices.",
+   "Nutrilon AR and Pepti will not get more expensive."
+  ],
+  "pl": "Israel",
+  "src": "Детская смесь Nutrilon с января подорожает на 9%"
+ },
+ "il-63": {
+  "t": "Spain's MatHolding buys Netafim: the inventor of drip irrigation valued at $1.2 billion",
+  "p": [
+   "The Spanish family company MatHolding has signed a binding agreement with Mexico's Orbia to buy a controlling stake in Netafim. The deal values the Israeli company at $1.2 billion, Globes reports.",
+   "MatHolding will receive 70% of the shares, while Kibbutz Hatzerim, where Netafim was founded in 1965, will increase its stake from 20% to 30%. The deal is expected to close by mid-2027, after regulatory approval.",
+   "Orbia bought 80% of Netafim in 2018 at a valuation of around $1.9 billion, so the current price is roughly a third lower. The business is doing well, however: in 2025 revenue grew by 5.5% to $1.1 billion, and by a further 7.3% in the first nine months of 2026.",
+   "Netafim operates in more than 100 countries and has 21 factories and about 4,500 employees. Barcelona-based MatHolding already owns the Israeli valve makers Dorot and A.R.I."
+  ],
+  "b": [
+   "MatHolding takes 70% and Kibbutz Hatzerim 30%.",
+   "The valuation is a third lower than when Orbia bought in 2018.",
+   "The deal is due to close by mid-2027."
+  ],
+  "pl": "Kibbutz Hatzerim",
+  "src": "Испанская MatHolding покупает Netafim: изобретателя капельного орошения оценили в 1,2 млрд долларов"
+ },
+ "il-64": {
+  "t": "Talbiyeh apartment sells for NIS 17.35 million to a buyer living abroad",
+  "p": [
+   "A 198 sq m apartment on the fifth floor of the new Talbiya Residences project on Mordechai Zvi Mane Street in Jerusalem's Talbiyeh neighbourhood has been sold for NIS 17.35 million, Globes reports. The buyer is a foreign resident.",
+   "Excluding two balconies (24 sq m), that is about NIS 88,000 per square metre. A few weeks ago, a second-floor apartment of about 210 sq m in the same building sold for NIS 16.8 million, and a 512 sq m penthouse with a view of the Old City is on the market for NIS 50 million.",
+   "Talbiyeh is one of the city's most expensive neighbourhoods: buildings there are no taller than 3–4 storeys, and a third of the deals near this building exceeded NIS 10 million. Older apartments cost NIS 50,000–60,000 per square metre, and those in new projects from NIS 90,000.",
+   "According to the developer, most buyers in the project are religious Jews from the US. Appraisers say a view of the Old City adds 20–25% to the price."
+  ],
+  "b": [
+   "198 sq m for NIS 17.35 million.",
+   "About NIS 88,000 per square metre excluding balconies.",
+   "A penthouse in the same building is listed for NIS 50 million."
+  ],
+  "pl": "Talbiyeh, Jerusalem",
+  "src": "Квартира в Тальбие ушла за 17,35 млн шекелей: покупатель живёт за границей"
+ },
+ "il-65": {
+  "t": "Two thirds of new cars in November were Chinese, while Japanese brands saw their biggest fall in a decade",
+  "p": [
+   "In November, Chinese cars made up about 67% of all new vehicles delivered to buyers in Israel, the fourth month in a row above 60%. From January to November around 142,000 were sold, 45.9% more than a year earlier and more than in 2020–2024 combined, Globes reports.",
+   "Sales of Japanese cars fell by 21% over the same period, the steepest drop in a decade. Toyota and Lexus sold 33,593 cars (−8.1%), and the Hyundai group 49,348 (−10.1%).",
+   "Chery became the country's largest car group with 66,133 vehicles and a share of about 22%, led by its Jaecoo and Omoda brands. Chinese brands account for 73% of electric cars, but Tesla is the top seller.",
+   "Advanced urban self-driving systems may arrive in Israel in 2027: Tesla is already testing FSD on the roads with Transport Ministry permission, and XPeng promises to start selling its system in the first quarter."
+  ],
+  "b": [
+   "Chinese cars took 67% of sales in November.",
+   "Japanese brands are down 21% over 11 months.",
+   "Chery is the largest car group, with about 22% of the market."
+  ],
+  "pl": "Israel",
+  "src": "Две трети новых машин в ноябре — китайские, японские марки упали сильнее всего за десять лет"
+ },
+ "il-60": {
+  "t": "Six of Bennett's MKs merge with Eisenkot's Yashar, putting the party level with Likud",
+  "p": [
+   "Six MKs from the former Beyachad announced on Saturday evening that they are joining Yashar. They broke with Bennett after he said he opposed a minority government backed by the Joint List. Bennett remains the only MK in his faction, and Lapid is back to five seats in Yesh Atid.",
+   "According to Ynet, Karine Turner will keep the transport portfolio, Liran Avisar-Ben-Horin could become Israel's first woman finance minister, and Eitan Ginzburg health minister. The merger must be approved by the Knesset House Committee; no plenary vote is needed.",
+   "Eisenkot does not want to ask President Herzog to extend his mandate. The Degel HaTorah rabbis have not yet given an answer; the dispute centres on the framework for military conscription. Whether the Haredim will join the government is still unknown."
+  ],
+  "b": [
+   "Yashar now has 27 seats, and so does Likud.",
+   "According to Ynet, Karine Turner remains transport minister.",
+   "Eitan Ginzburg is set to become health minister.",
+   "Eisenkot's mandate expires at midnight, and Degel HaTorah has not answered yet."
+  ],
+  "src": "Шестеро депутатов Беннета слились с «Яшар» Айзенкота, партия сравнялась с «Ликудом»"
+ },
+ "il-59": {
+  "t": "Jerusalem opens light rail line L4 to Gilo",
+  "pl": "Jerusalem, Gilo and Jaffa Road",
+  "p": [
+   "According to the Times of Israel, the city is opening a new section of the light rail network on Friday. The new L4 line links the south-western neighbourhood of Gilo with the Central Bus Station, the city centre, the government complex and the Hebrew University campus at Givat Ram.",
+   "The route runs from HaTurim station on Jaffa Road. The line has 22 stations, 12 of them new. It shares the section between Gonenim and HaTurim with the L3 line, so trains there will run more often.",
+   "Jerusalem Mayor Moshe Lion said in a statement that the launch was a revolution in residents' quality of life. The L3 line started running a few months ago, and the Blue Line is due to be completed by 2030.",
+   "The article does not give the construction cost or the fares. On Wednesday morning the existing lines were halted for five hours because of a communications failure near City Hall."
+  ],
+  "b": [
+   "The line runs from HaTurim station on Jaffa Road to the Gilo neighbourhood.",
+   "The route is 10 kilometres long, with 22 stations in total, 12 of them new.",
+   "The ten stations between Gonenim and HaTurim are shared with the L3 line, where trains will run more often.",
+   "The Blue Line is promised to be completed by 2030."
+  ],
+  "src": "В Иерусалиме открылась линия лёгкого метро L4 до района Гило"
+ },
+ "il-58": {
+  "t": "F5 buys Israeli cyber company Zenity for $900 million",
+  "p": [
+   "F5 is buying Israel's Zenity for $900 million. According to Globes, $750 million will be paid in cash and $150 million in F5 shares.",
+   "Zenity was founded five years ago and works on the security of AI agents in organisations. In August it raised money at a valuation of around $500 million, which means its valuation almost doubled in four months.",
+   "Founders Ben Kliger and Michael Bargury each own 10 percent of the company and will receive about $100 million each in cash plus shares. The Vertex fund holds about 15 percent. According to PitchBook, the company has raised $185 million in total.",
+   "The article does not say when the deal will close."
+  ],
+  "b": [
+   "$750 million in cash and $150 million in F5 shares.",
+   "Zenity's founders each hold a 10 percent stake.",
+   "The company employs 260 people.",
+   "Its valuation in August was $500 million."
+  ],
+  "src": "F5 покупает израильскую кибер-компанию Zenity за 900 млн долларов"
+ },
+ "il-57": {
+  "t": "Last day of the mandate: Eisenkot set to announce a government, Haredim have not answered yet",
+  "p": [
+   "The mandate President Isaac Herzog gave Yashar leader Gadi Eisenkot expires on Sunday, 6 December, at 23:59. According to Ynet, Eisenkot intends to tell the president before then that he has a government, even if United Torah Judaism does not give a final answer. According to media reports, he will not ask for a 14-day extension.",
+   "Overnight into Sunday, rabbis Dov Landau and Moshe Hillel Hirsch discussed the terms for United Torah Judaism joining the coalition, but, according to i24NEWS, made no decision. The main dispute is over the law on conscripting yeshiva students; funding for Haredi institutions and the status quo on religious matters are also being discussed.",
+   "On Friday, six MKs from the Beyachad faction who split from Naftali Bennett joined Yashar, which now has 27 seats, as many as Likud. Bennett criticised Eisenkot for a minority government relying on Arab parties and a deal with the Haredim. Joint Arab List leader Youssef Jabareen said his 11 MKs would act together against a Netanyahu government but did not say whether they would back Eisenkot or abstain.",
+   "If no deal with the Haredim is reached, Eisenkot, according to the media, will put an interim “national emergency government” to a vote and continue negotiating. Approval needs more votes for than against, so a lot will depend on abstentions. Eisenkot’s camp hopes to have the government sworn in on Monday, 7 December."
+  ],
+  "b": [
+   "The mandate expires on 6 December at 23:59",
+   "After the merger, Yashar has 27 seats, as many as Likud",
+   "The fallback is an interim government without the Haredim"
+  ],
+  "pl": "Knesset",
+  "src": "Последний день мандата: Айзенкот собирается объявить о правительстве, харедим ещё не ответили"
+ },
+ "il-56": {
+  "t": "Liran Avisar Ben-Horin set to become finance minister in Eisenkot’s government",
+  "p": [
+   "Gadi Eisenkot has agreed with the six MKs who joined him from Beyachad that Liran Avisar Ben-Horin will get the post of finance minister in the future government. NEWSru.co.il reported this overnight into Sunday. She currently chairs the Knesset’s interim Finance Committee.",
+   "Keren Turner was also considered for finance minister, but she reportedly preferred the Transport Ministry herself.",
+   "Avisar Ben-Horin’s appointment to the Finance Committee had already raised questions about a possible conflict of interest: her husband owns half of a PR firm whose clients include the Fox group, Mizrahi-Tefahot Bank, Strauss and Teva. Finance Ministry decisions may affect these companies, so, according to the outlet, lawyers will have to review the matter.",
+   "For now this is an agreement within the future coalition: the government has not yet been presented to the president or approved by the Knesset."
+  ],
+  "b": [
+   "The candidate for finance minister is Liran Avisar Ben-Horin",
+   "Keren Turner reportedly chose the Transport Ministry",
+   "Lawyers will review the conflict-of-interest question"
+  ],
+  "pl": "Knesset",
+  "src": "Министром финансов в правительстве Айзенкота должна стать Лиран Ависар Бен-Хорин"
+ },
+ "il-55": {
+  "t": "Wettest start to winter in 35 years: Tel Aviv already has 40% of its annual rainfall",
+  "p": [
+   "The Israel Meteorological Service says this rainy season has started as the wettest in 35 years, above all in the centre and south of the coastal plain and in the Shephelah. Similar totals by early December were last seen in the winter of 1991–1992. Ashdod has already had more than half of its annual average, Tel Aviv about 40%.",
+   "Since the evening of 2 December, Nitzan has had 185 mm of rain, Ashkelon 151, Modiin 130, Beit Dagan 125, Tel Aviv and Herzliya 108 each and Jerusalem 93 mm. The service’s director, Amir Givati, links the pattern to El Niño but warns that a wet start does not mean the whole season will be above average.",
+   "An orange flood warning is in force for Gush Dan and the southern coastal plain until 19:00 on Sunday: up to 100 mm may fall within 24 hours. The rain and cold will last until 9 December, easing on the 8th, and it will get warmer by the weekend.",
+   "About 5 cm of snow fell on Mount Hermon overnight into Saturday. On Sunday the resort reopened to visitors, entry is free, and the lifts run depending on the weather."
+  ],
+  "b": [
+   "Ashdod has already had more than 50% of its annual rainfall",
+   "An orange warning is in force in Gush Dan until 19:00 on Sunday",
+   "Mount Hermon is open, entry is free"
+  ],
+  "pl": "Tel Aviv",
+  "src": "Самое дождливое начало зимы за 35 лет: в Тель-Авиве уже 40% годовой нормы"
+ },
+ "il-54": {
+  "t": "Highway 6 to be extended 22 km north to Beit HaEmek",
+  "p": [
+   "On Thursday, 3 December, the state signed a concession with the Shapir company to extend Highway 6 (the Trans-Israel Highway) northwards. The new section, about 22 km long, will run from the Somech interchange to Beit HaEmek, with three lanes in each direction. The investment is estimated at about 2 billion shekels, and traffic is due to start in 2030.",
+   "Three new interchanges will be built on the road: Ibillin, Makr and Beit HaEmek. A strip of land along the road will be kept for a future railway.",
+   "The project is run by the Transport Ministry, the Finance Ministry’s Accountant General department and the Netivei Israel company as a public-private partnership. The new road should ease traffic on Highways 4, 70 and 22 and make trips from the Haifa area to Nahariya, Akko, Shefa-Amr, Karmiel, Tamra and Julis easier."
+  ],
+  "b": [
+   "The new section is about 22 km long, with three lanes in each direction",
+   "It costs about 2 billion shekels and opens in 2030",
+   "It will ease traffic on Highways 4, 70 and 22"
+  ],
+  "pl": "Highway 6, north",
+  "src": "Шоссе 6 продлят на 22 км на север, до Бейт-ха-Эмека"
+ },
+ "il-53": {
+  "t": "Israeli startup TerraWave drills through basalt with a laser, no drill bit",
+  "p": [
+   "Israeli company TerraWave Energy says it has, for the first time in public, drilled through solid basalt without a mechanical bit. In tests in September it made a vertical borehole 1 m deep and 10 cm wide.",
+   "A laser on the surface sends energy through a fibre-optic cable to a head at the bottom of the hole, and the rock breaks apart from the heat. A special fluid cools the equipment and carries the debris out. The system is designed for rock at temperatures up to 450 °C, and in short tests it drilled at up to 47.5 m an hour.",
+   "CEO Hagai Carmi says the goal is to make drilling at least 20 times cheaper than the best conventional methods. That matters above all for geothermal energy, where deep wells in hard, hot rock are very expensive. The company plans a field demonstration in 2027 and raised $22 million in its seed round."
+  ],
+  "b": [
+   "A 1 m borehole in basalt, with no mechanical drill",
+   "The goal is drilling 20 times cheaper",
+   "A $22 million seed round, field tests in 2027"
+  ],
+  "src": "Израильский стартап TerraWave пробурил базальт лазером, без бура"
+ },
+ "il-52": {
+  "t": "Mandate runs out on Sunday: Eisenkot may announce a government even without the ultra-Orthodox",
+  "p": [
+   "The deadline for Yashar party leader Gadi Eisenkot to tell President Isaac Herzog whether he has managed to form a government expires on Sunday. The law allows him to ask for another 14 days. According to Israeli TV channels, Eisenkot plans to declare on Saturday evening or on Sunday that he has a coalition.",
+   "In the 27 October election his bloc won 48 seats, Netanyahu's outgoing coalition 53 and the two Arab parties 19. Eisenkot therefore needs votes from outside: talks are under way with United Torah Judaism and, separately, with six Beyachad MKs who have split from Bennett. The bloc also includes Lieberman's Yisrael Beytenu, Lapid's Yesh Atid and Golan's Democrats.",
+   "According to media reports, the draft agreement with the ultra-Orthodox is a new Basic Law on service: deferrals will go to those who genuinely study in a yeshiva, the criteria will be set by a commission headed by reserve Maj. Gen. Eliezer Shkedi, and civilian service options will be created for Jews and Arabs. If the number of Haredi conscripts does not rise within a year, Eisenkot has reportedly promised to dissolve the government and call an election.",
+   "Netanyahu has again proposed a unity government: freezing the judicial overhaul and setting up a state commission of inquiry into 7 October headed by an agreed judge. Eisenkot called this an attempt to mislead the public. Yashar also complains that Netanyahu's people are phoning relatives of its MKs; Likud has not commented."
+  ],
+  "b": [
+   "The mandate expires on Sunday, with a possible 14-day extension",
+   "Eisenkot's bloc has 48 seats, Netanyahu's coalition 53",
+   "The draft deal with the Haredim includes a new Basic Law on service"
+  ],
+  "pl": "Knesset",
+  "src": "Срок мандата истекает в воскресенье: Айзенкот может объявить о правительстве и без ультраортодоксов"
+ },
+ "il-51": {
+  "t": "Volunteer doctors treat the homeless on the streets of Tel Aviv: patient numbers up 45%",
+  "p": [
+   "Twice a week the organisation Street Medicine Tel Aviv goes on rounds in south Tel Aviv: doctors, nurses and medical students treat homeless people free of charge right where they live, for example in the car park under the overpass by HaHagana station. Most often it is wounds, burns and skin ulcers.",
+   "In 2025 the team helped 684 people, up from 471 a year earlier, a rise of 45%. Each round now sees an average of 9.2 patients instead of 5.7. According to the organisation's founder, social worker Ronni-Li Sne, homelessness has grown since 7 October and the start of the war. About 95% of her patients are Israeli Jews.",
+   "Official estimates put the number of homeless people in Israel at about 4,000, around 1,200 of them in Tel Aviv, but Sne believes the real figure may be several times higher. The organisation has been working since 2020, receives no state funding and relies on donations and more than 60 volunteers. Over five years it has helped 1,550 people.",
+   "The Health Ministry says it values the work of civil society organisations. It runs the Levinsky clinic in Tel Aviv and, together with the municipality, refers people to free detox, while the ministry's mobile street clinics operate in Jerusalem, Haifa and Beersheba."
+  ],
+  "b": [
+   "In 2025 there were 684 patients, 45% more than in 2024",
+   "Official figures put Tel Aviv's homeless population at about 1,200",
+   "The organisation lives on donations and has more than 60 volunteers"
+  ],
+  "pl": "South Tel Aviv",
+  "src": "Врачи-волонтёры лечат бездомных прямо на улицах Тель-Авива: пациентов стало на 45% больше"
+ },
+ "il-50": {
+  "t": "Germany allows Israel to sell bonds in the European Union again",
+  "p": [
+   "On 3 December the German financial regulator BaFin approved the base prospectus for Israeli government bonds. Without such approval from an EU regulator, Israel Bonds, the company that sells Israel's debt securities, cannot offer them to investors in the European Union.",
+   "This role used to be played by the Central Bank of Ireland; in 2025 it passed to Luxembourg, and in September 2026 Luxembourg withdrew too. In both cases the decisions followed public pressure, with critics arguing that the bonds finance the war in Gaza. EUobserver estimates that Israel raises about 2 billion euros a year in Europe through the scheme.",
+   "To switch regulators, Israel raised the minimum bond denomination to 1,000 euros. The approval is valid for one year, and the bonds can be sold in Germany, Austria, France and the Netherlands. BaFin stressed that it checks only formal requirements and does not assess the moral or political side."
+  ],
+  "b": [
+   "BaFin has approved Israel's bond prospectus for one year",
+   "Sales are possible in Germany, Austria, France and the Netherlands",
+   "The minimum denomination is now 1,000 euros"
+  ],
+  "src": "Германия разрешила Израилю снова продавать облигации в Евросоюзе"
+ },
+ "il-49": {
+  "t": "Israel Museum opens exhibition on Leviathan, a group of 1970s immigrant artists",
+  "p": [
+   "Since 1 December the Israel Museum in Jerusalem has been showing “Reverse Sky”, an exhibition devoted to the Leviathan group, an association of artists that stood out in Israeli art in the 1970s and 80s.",
+   "The group included Mikhail Grobman, Avraham Ofek and Shmuel Ackerman; Boris Yukhvets and Lena Zaidel joined later. Most members had immigrated in the 1970s, and back in the 1960s Grobman had been part of Moscow's unofficial art scene. Leviathan combined Jewish themes with contemporary art, and its actions sparked a debate in the press over what art should be: universal or distinctly one's own, national.",
+   "The exhibition features wall-sized photographs of the group's performances in the Judean Desert and by the Dead Sea, drawings, paintings and prints from those years, as well as a scroll several metres long that Ackerman recreated especially for the show. The curator is Galia Bar Or. A catalogue with texts by Grobman and the group's manifestos accompanies the exhibition."
+  ],
+  "b": [
+   "The exhibition runs until 30 June 2027.",
+   "Wall-sized photos of actions in the desert and by the Dead Sea.",
+   "A catalogue with the group's manifestos and texts by Grobman."
+  ],
+  "w": "until 30 June 2027",
+  "pl": "Israel Museum",
+  "src": "В Музее Израиля открылась выставка «Левиафана» — группы художников-репатриантов 70-х"
+ },
+ "il-48": {
+  "t": "Why Israel copes so badly with floods: a Ben-Gurion University study",
+  "p": [
+   "After a week of heavy downpours, Ben-Gurion University published a policy paper on why the country suffers so much from floods. The author, Nadav Bahar of the National Institute for Climate and Environmental Policy, names four reasons: climate change, rapid construction that leaves the ground nowhere to absorb water, fragmented management and years of underfunding.",
+   "Weather forecasts come from the Meteorological Service, while rainwater is handled by three ministries at once — Finance, Environmental Protection and Agriculture — plus the Planning Administration, Netivei Israel, Israel Railways, 11 drainage authorities and the municipalities. There is no single body responsible for the water's entire path. Drainage is still under the Agriculture Ministry, based on a 1957 decision.",
+   "In 2025 the State Comptroller put the necessary investment in drainage at 7 billion shekels, while 1.5 billion was allocated for 2022–2026. Bahar points out that 2026 is an El Niño year, and that the major floods of 1987, 1994 and 1997 also fell in such years. He cites Nahariya as an example: within three years it built reservoirs and bypass channels."
+  ],
+  "b": [
+   "Three ministries and dozens of agencies are responsible for rainwater.",
+   "7 billion shekels are needed, 1.5 billion have been allocated.",
+   "The author proposes enshrining the budget in law and appointing a single responsible body."
+  ],
+  "src": "Почему Израиль плохо справляется с наводнениями: исследование Университета Бен-Гуриона"
+ },
+ "il-47": {
+  "t": "Bus drivers threaten to halt every line in the country from 1 January",
+  "p": [
+   "The bus drivers' organisation within the Histadrut Leumit labour federation has launched a “2027 without buses” campaign and issued an ultimatum to the Finance Ministry. If the government does not find around 1 billion shekels by 31 December to solve the sector's problems, buses across the country could stop from 1 January 2027.",
+   "According to the drivers' representatives, the country is short of around 5,000 drivers. As a result, operators cancel trips, timetables fall apart and buses run overcrowded. About 60,000 people hold a bus licence, but only around 17,000 work in the profession, and 60% of them have less than 10 years' experience.",
+   "The drivers are demanding higher wages, permanent funding for a project protecting them from attacks by passengers, rest areas and toilets at terminal stops, and written agreements with deadlines. They fear that the National Public Transport Authority's plan to improve working conditions, which is awaiting Finance Ministry approval, will get lost during the change of government. No final decision on a strike has been taken yet, and negotiations are continuing."
+  ],
+  "b": [
+   "Ultimatum to the Finance Ministry: around 1 billion shekels by 31 December.",
+   "The country is short of around 5,000 drivers.",
+   "The strike has not yet been approved; negotiations are under way."
+  ],
+  "src": "Водители автобусов грозят остановить все линии страны с 1 января"
+ },
+ "il-46": {
+  "t": "Cellcom to buy Apple importer iCon and the iDigital chain for 500 million shekels",
+  "p": [
+   "Cellcom told the Tel Aviv Stock Exchange that it is buying iCon Group for 500 million shekels in cash. After the deal, iCon will become a privately held subsidiary of Cellcom.",
+   "iCon sells Apple products in Israel and runs the iDigital chain, and it also supplies Lenovo, Asus and HP computers. The company is currently owned by the Sky fund, Pitango partners and Poalim Equity.",
+   "According to Globes, Cellcom beat several other bidders. The deal needs approval from the antitrust commissioner, iCon's shareholder meeting and third parties. Cellcom expects it to widen the choice of devices for customers and strengthen its business position."
+  ],
+  "b": [
+   "The deal must be approved by the antitrust commissioner and iCon's shareholders.",
+   "iCon will be delisted, and the iDigital chain will join Dynamica's retail business.",
+   "iCon's annual revenue is 1.8 billion shekels, with net profit of 55 million.",
+   "It is Cellcom's biggest deal since it bought Golan Telecom in 2020."
+  ],
+  "src": "Cellcom покупает импортёра Apple iCon и сеть iDigital за 500 млн шекелей"
+ },
+ "il-45": {
+  "t": "Bennett splits from Beyachad as six MKs negotiate with Eisenkot on their own",
+  "p": [
+   "According to Globes, Naftali Bennett said last night that he would not back a 48-seat coalition relying on outside support from the United Arab List. This made it harder for Gadi Eisenkot to form a government without the parties of Netanyahu's bloc.",
+   "In the morning, six Beyachad MKs announced that they would continue negotiations with Yashar on their own. They did not say whether they would vote against Bennett's position.",
+   "Under the coalition agreement signed this week, Bennett was to head the Finance Ministry. Now the names mentioned for the post are Keren Terner, the ministry's former director-general, or Liran Avisar Ben-Horin. Eisenkot must form a government by Sunday."
+  ],
+  "b": [
+   "Bennett said he would not back a coalition with outside support from the United Arab List.",
+   "Six Beyachad MKs refused to follow him.",
+   "Bennett had been tipped as finance minister; the post may now go to Keren Terner.",
+   "After the news, the Tel Aviv stock exchange rose and the shekel strengthened."
+  ],
+  "src": "Партию «Беяхад» покинул Беннет, шесть депутатов ведут переговоры с Айзенкотом сами"
+ },
+ "il-44": {
+  "t": "Orange alert: Gush Dan and the Sharon could flood on Friday",
+  "p": [
+   "Israel's Meteorological Service has declared an orange weather warning for Friday, December 4: from 8:00 to 22:00 flooding is possible in Gush Dan, the northern Sharon and the northern Shfela, NEWSru.co.il reports.",
+   "The heaviest downpours are expected on the coast and in the Shfela, with possible thunderstorms. The risk of flash floods remains in the Jordan Valley, the northern Judean Desert and near the Dead Sea. The Hermon resort is closed on Friday and Saturday, and it is snowing at the summit.",
+   "On Saturday the rain will continue from the north down to the northern Negev and may intensify on the coast overnight. The start of next week will also be rainy; dry, cool weather is forecast only by Wednesday and Thursday.",
+   "Forecasters advise not driving onto flooded roads or into underpasses and underground car parks, and keeping away from streambeds. Information on closed roads is available by calling 110."
+  ],
+  "b": [
+   "The warning is in force from 8:00 to 22:00.",
+   "Hermon is closed on Friday and Saturday.",
+   "It will only turn dry by Wednesday."
+  ],
+  "pl": "Gush Dan",
+  "src": "Оранжевое предупреждение: в пятницу Гуш-Дан и Шарон могут затопить"
+ },
+ "il-43": {
+  "t": "Electricity to cost 2.17% more from January 1",
+  "p": [
+   "Israel's electricity tariff will rise by 2.17% from January 1, 2027, the Electricity Authority announced on December 3. According to Kan, the average household will pay about 8.6 shekels a month more for power.",
+   "The tariff is recalculated automatically every six months using a fixed formula that includes Bank of Israel and Central Bureau of Statistics indicators.",
+   "This time the price was pushed up by rising macroeconomic indicators, more expensive coal, a stronger dollar and a change in the excise duty on gas.",
+   "It comes on top of other price rises at the start of the year that we have reported on: bus fares, water and arnona."
+  ],
+  "b": [
+   "A 2.17% rise from January 1.",
+   "About 8.6 shekels a month for the average household.",
+   "The tariff is reviewed every six months."
+  ],
+  "src": "С 1 января электричество подорожает на 2,17%"
+ },
+ "il-42": {
+  "t": "Banks won't switch customers from paper letters to digital for now",
+  "p": [
+   "The Bank of Israel's Banking Supervision Department has frozen for a year a directive that would have let banks stop sending customers paper letters by default and switch to digital notices. The decision was announced on the evening of December 3.",
+   "The draft drew many objections: responses said it did not suit older people or those who don't use digital services. Knesset members and mailing companies also approached the supervisor.",
+   "Under the draft, the rule would not have applied to customers over 70 or to those who had not logged into the bank's website or app for a year. For the next year, banks may offer the switch to electronic mail only on a voluntary basis.",
+   "The regulator is not changing its course towards digital: about 92% of banking transactions in Israel already go through websites, apps and other remote channels."
+  ],
+  "b": [
+   "The directive is frozen for a year.",
+   "Customers can switch to digital only if they choose to.",
+   "92% of transactions are already online."
+  ],
+  "src": "Банки пока не переведут клиентов с бумажных писем на цифру"
+ },
+ "il-41": {
+  "t": "F5 is buying Tel Aviv's Zenity for 900 million dollars",
+  "p": [
+   "US software company F5 is buying Tel Aviv startup Zenity for 900 million dollars, 750 million in cash and 150 million in shares, Globes reports. Zenity secures corporate AI agents and the applications employees build without programmers.",
+   "The company was founded five years ago by Microsoft alumni Ben Kliger (CEO) and Michael Bargury (CTO). It has 260 employees. In August Zenity raised money at a 500 million dollar valuation, so its value nearly doubled in less than four months.",
+   "Each founder holds about 10% of the shares; according to Globes, each will receive about 100 million dollars in cash plus tens of millions more in F5 shares. The largest investor, the Vertex fund with a stake of about 15%, will earn 20 to 30 times what it put in.",
+   "In its 2021 seed round, Zenity was valued at 15 million dollars. In total the company raised about 185 million."
+  ],
+  "b": [
+   "The deal: 750 million in cash and 150 million in shares.",
+   "Its valuation nearly doubled in four months.",
+   "260 employees, founded five years ago."
+  ],
+  "pl": "Tel Aviv",
+  "src": "F5 покупает тель-авивскую Zenity за 900 млн долларов"
+ },
+ "il-40": {
+  "t": "Israel now has 41 billionaires, and their wealth is up by a quarter",
+  "p": [
+   "Israel has 41 dollar billionaires in 2026, up from 36 a year ago, according to UBS's annual report cited by NEWSru.co.il. Their combined wealth grew by 25.3%, from 108.1 to 135.4 billion dollars.",
+   "Eight new Israelis joined the list and three dropped off it. 73% of Israeli billionaires made their fortunes themselves rather than inheriting them.",
+   "In the Middle East and Africa region, Israel ranks second by total billionaire wealth after the UAE, which now has 24 billionaires whose wealth rose by 47% to 248 billion dollars. Saudi Arabia has 16 billionaires, and their wealth fell by 6.9%.",
+   "Worldwide, there are more than three thousand billionaires for the first time: 3,302 people with a combined fortune of about 19.7 trillion dollars."
+  ],
+  "b": [
+   "41 billionaires, up from 36 a year ago.",
+   "73% made their fortunes themselves.",
+   "Israel is second in the region after the UAE."
+  ],
+  "src": "Миллиардеров в Израиле стало 41, их состояние выросло на четверть"
+ },
+ "il-39": {
+  "t": "Victory drops its bid for Carrefour Israel",
+  "p": [
+   "The Victory supermarket chain told the Tel Aviv Stock Exchange on December 3 that it is no longer considering buying shares in Carrefour Israel, Globes reports. The company said the decision was made for \"purely business reasons\".",
+   "The day before, the Competition Authority suspended its review of possible mergers with Carrefour Israel until it sees a signed agreement that the chain itself has consented to.",
+   "In November, Victory owner Eyal Ravid wanted to buy about 30% of the company that runs Carrefour in Israel, then merge the chains and turn the Carrefour stores into Victory stores. Together they would have had 210 outlets and about 5.8 billion shekels in annual sales.",
+   "The Sapir group (the Super Sapir and Neto Discount chains) has also shown interest in taking control of Carrefour Israel. During its share offering, the company was valued at roughly 800 million shekels."
+  ],
+  "b": [
+   "Victory pulled out of the deal on December 3.",
+   "The combined chain would have had 210 stores.",
+   "The Sapir group remains in talks."
+  ],
+  "src": "Victory отказалась от борьбы за Carrefour Israel"
  }
 }
