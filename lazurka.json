@@ -25,13 +25,19 @@
    "digest": false,
    "london": false,
    "urgent": false,
-   "img": null,
+   "img": "img/mc/mc-146.jpg",
    "pic": "Circuit de Monaco Sainte-Dévote",
    "geo": [
     43.7376,
     7.4283
    ],
-   "place": "Поворот Сент-Девот"
+   "place": "Поворот Сент-Девот",
+   "credit": {
+    "by": "crash71100",
+    "lic": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Circuit_de_Monaco_-_Virage_de_Sainte-D%C3%A9vote_(54763471498).jpg",
+    "file": "File:Circuit de Monaco - Virage de Sainte-Dévote (54763471498).jpg"
+   }
   },
   {
    "id": "mc-145",
@@ -58,13 +64,19 @@
    "digest": false,
    "london": false,
    "urgent": false,
-   "img": null,
+   "img": "img/mc/mc-145.jpg",
    "pic": "Saint-Jean-Cap-Ferrat",
    "geo": [
     43.6905,
     7.3285
    ],
-   "place": "Сен-Жан-Кап-Ферра"
+   "place": "Сен-Жан-Кап-Ферра",
+   "credit": {
+    "by": "Matti Blume",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Marina,_Saint-Jean-Cap-Ferrat_(20260619-IMG_3741-Pano).jpg",
+    "file": "File:Marina, Saint-Jean-Cap-Ferrat (20260619-IMG 3741-Pano).jpg"
+   }
   },
   {
    "id": "mc-144",
@@ -91,13 +103,19 @@
    "digest": false,
    "london": false,
    "urgent": false,
-   "img": null,
+   "img": "img/mc/mc-144.jpg",
    "pic": "Port Hercule Monaco",
    "geo": [
     43.7347,
     7.4235
    ],
-   "place": "Порт Эркюль"
+   "place": "Порт Эркюль",
+   "credit": {
+    "by": "Renek78",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Yachts_in_Port_Hercule,_Monaco_(July_2020)_01.jpg",
+    "file": "File:Yachts in Port Hercule, Monaco (July 2020) 01.jpg"
+   }
   },
   {
    "id": "mc-143",
@@ -119,13 +137,19 @@
    "digest": false,
    "london": false,
    "urgent": false,
-   "img": null,
+   "img": "img/mc/mc-143.jpg",
    "pic": "Prince's Palace of Monaco",
    "geo": [
     43.7314,
     7.4199
    ],
-   "place": "Княжеский дворец"
+   "place": "Княжеский дворец",
+   "credit": {
+    "by": "Pufacz",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:PrincePalace_of_Monaco.jpg",
+    "file": "File:PrincePalace of Monaco.jpg"
+   }
   },
   {
    "id": "mc-142",
