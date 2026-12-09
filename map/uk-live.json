@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:24:05.780Z",
+ "updated": "2026-12-09T14:14:06.265Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 3,
   "items": [
    {
     "id": "piccadilly",
@@ -32,25 +32,26 @@
     "status": "Сильные задержки",
     "cause": "сбой сигнализации",
     "text": "Сильные задержки, сбой сигнализации",
-    "reason": "Central Line: Severe delays due to an earlier signal failure at Queensway. Tickets are being accepted on London Buses, Elizabeth Line, Chiltern Railways and Greater Anglia services via any reasonable route."
+    "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park. MINOR DELAYS on the rest of the line due to an earlier signal failure at Queensway. Tickets are being accepted on London Buses, Elizabeth Line, Chiltern Railways and Greater Anglia services via any reasonable route."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "проблема с путями",
+    "text": "Сильные задержки, проблема с путями",
+    "reason": "Mildmay Line: Severe delays while we fix a points failure at Stratford."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 12,
+  "total": 10,
   "items": [
-   {
-    "badge": "A406",
-    "title": "North Circular Road (Barnet)",
-    "text": "Авария, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.177305,
-     51.598962
-    ]
-   },
    {
     "badge": "!",
     "title": "Cannon Street (City of London)",
@@ -85,17 +86,6 @@
     ]
    },
    {
-    "badge": "!",
-    "title": "the Mall (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.138844,
-     51.502582
-    ]
-   },
-   {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -104,6 +94,28 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "A2",
+    "title": "New Cross Road (Lewisham)",
+    "text": "Asset issues",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.033,
+     51.475891
+    ]
+   },
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.15332,
+     51.504823
     ]
    }
   ]
