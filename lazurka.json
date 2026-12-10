@@ -17,7 +17,7 @@
     "Решение DNCG — 8 декабря",
     "Зимнее трансферное окно — в январе"
    ],
-   "img": null,
+   "img": "img/mc/mc-151.jpg",
    "src": {
     "name": "news.mc",
     "url": "https://news.mc/2026/12/09/as-monaco-freed-from-wage-restrictions-ahead-of-transfer-window/"
@@ -32,7 +32,13 @@
     7.4155
    ],
    "place": "Стадион Луи II",
-   "pic": "Stade Louis II Monaco"
+   "pic": "Stade Louis II Monaco",
+   "credit": {
+    "by": "Валерий Дед",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monaco_Stade_Louis-II_2.jpg",
+    "file": "File:Monaco Stade Louis-II 2.jpg"
+   }
   },
   {
    "id": "mc-150",
@@ -51,7 +57,7 @@
     "Доклад — в первой половине 2027 года",
     "Что именно поменяют, пока не сказано"
    ],
-   "img": null,
+   "img": "img/mc/mc-150.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/prince-albert-ii-calls-for-reform-review-of-monacos-supreme-court/"
@@ -66,7 +72,13 @@
     7.4228
    ],
    "place": "Дворец правосудия, Монако-Вилль",
-   "pic": "Palais de Justice Monaco"
+   "pic": "Palais de Justice Monaco",
+   "credit": {
+    "by": "Alexandre Prevot from Nancy, France",
+    "lic": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Palais_de_Justice_de_Monaco_(49714985133).jpg",
+    "file": "File:Palais de Justice de Monaco (49714985133).jpg"
+   }
   },
   {
    "id": "mc-149",
@@ -85,7 +97,7 @@
     "Один пострадавший, лёгкое отравление дымом",
     "Подозреваемый задержан"
    ],
-   "img": null,
+   "img": "img/mc/mc-149.jpg",
    "src": {
     "name": "Riviera Radio",
     "url": "https://www.rivieraradio.mc/article/top-floor-fire-in-central-nice-leaves-one-man-in-hospital-5HjdpCs_2/"
@@ -100,7 +112,13 @@
     7.2727
    ],
    "place": "Авеню Маршал-Фош, Ницца",
-   "pic": "Avenue Maréchal Foch Nice"
+   "pic": "Avenue Maréchal Foch Nice",
+   "credit": {
+    "by": "kajikawa",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Avenue_du_Mar%C3%A9chal_Foch_-_Nice_-_panoramio.jpg",
+    "file": "File:Avenue du Maréchal Foch - Nice - panoramio.jpg"
+   }
   },
   {
    "id": "mc-148",
@@ -120,7 +138,7 @@
     "10 км — регистрация с 15 декабря",
     "Сайт: nicesemimarathon.com"
    ],
-   "img": null,
+   "img": "img/mc/mc-148.jpg",
    "src": {
     "name": "Riviera Radio",
     "url": "https://www.rivieraradio.mc/article/registration-opens-for-the-35th-nice-international-half-marathon-5HjdpFd_2/"
@@ -135,7 +153,13 @@
     7.265
    ],
    "place": "Променад-дез-Англе, Ницца",
-   "pic": "Promenade des Anglais Nice"
+   "pic": "Promenade des Anglais Nice",
+   "credit": {
+    "by": "Uhooep",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_(Nice),_France.jpg",
+    "file": "File:Promenade des Anglais (Nice), France.jpg"
+   }
   },
   {
    "id": "mc-147",
