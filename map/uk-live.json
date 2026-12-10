@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:02:28.987Z",
+ "updated": "2026-12-10T10:02:51.240Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -20,7 +20,7 @@
     "status": "Не ходит на части линии",
     "cause": "сбой сигнализации",
     "text": "Не ходит на части линии, сбой сигнализации",
-    "reason": "District Line: No service between Wimbledon and Wimbledon Park, and SEVERE DELAYS between Earl's Court and Wimbledon Park while we fix a signal failure at Wimbledon. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, South Western Railway and Mildmay Line."
+    "reason": "District Line: No service between Wimbledon and Wimbledon Park, and SEVERE DELAYS on the rest of the line while we fix a signal failure at Wimbledon. Tickets are being accepted on London Buses, South Western Railway and Mildmay Line."
    },
    {
     "id": "piccadilly",
@@ -35,16 +35,16 @@
     "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "elizabeth",
-    "name": "Elizabeth",
-    "bg": "#6950A1",
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
     "fg": "#fff",
-    "mode": "elizabeth-line",
+    "mode": "tube",
     "severity": 6,
     "status": "Сильные задержки",
-    "cause": "плановые работы",
-    "text": "Сильные задержки, плановые работы",
-    "reason": "Severe delays between Whitechapel and Shenfield following a late finish of engineering works in the Ilford area. GOOD SERVICE on the rest of the line."
+    "cause": "происшествие с пассажиром",
+    "text": "Сильные задержки, происшествие с пассажиром",
+    "reason": "Central Line: Severe delays due to an earlier customer incident and train cancellations. Tickets are being accepted on London Buses."
    },
    {
     "id": "bakerloo",
@@ -59,16 +59,16 @@
     "reason": "Bakerloo Line: Minor delays due to train cancellations."
    },
    {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
+    "id": "elizabeth",
+    "name": "Elizabeth",
+    "bg": "#6950A1",
     "fg": "#fff",
-    "mode": "tube",
+    "mode": "elizabeth-line",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Central Line: Minor delays due to train cancellations."
+    "cause": "происшествие с пассажиром",
+    "text": "Небольшие задержки, происшествие с пассажиром",
+    "reason": "Minor delays between Paddington and Heathrow Terminals / Reading due to a person taken ill on a train earlier at West Ealing. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "victoria",
@@ -86,28 +86,39 @@
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 10,
   "items": [
    {
-    "badge": "A406",
-    "title": "Southend Road (Waltham Forest)",
-    "text": "Авария",
-    "severity": "Serious",
-    "rank": 5,
+    "badge": "A13",
+    "title": "Ripple Road (Barking & Dagenham)",
+    "text": "Сломанная машина",
+    "severity": "Severe",
+    "rank": 7,
     "ll": [
-     -0.033168,
-     51.61233
+     0.1259,
+     51.531591
     ]
    },
    {
-    "badge": "!",
-    "title": "Cannon Street (City of London)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
+    "badge": "A240",
+    "title": "Kingston Road (Kingston upon Thames,UNK)",
+    "text": "Дорожные работы",
+    "severity": "Severe",
+    "rank": 7,
     "ll": [
-     -0.095174,
-     51.512662
+     -0.277156,
+     51.375679
+    ]
+   },
+   {
+    "badge": "A40",
+    "title": "Westway (Westminster)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.174278,
+     51.520091
     ]
    },
    {
@@ -122,36 +133,25 @@
     ]
    },
    {
-    "badge": "A240",
-    "title": "Kingston Road (Kingston upon Thames,UNK)",
-    "text": "Дорожные работы",
+    "badge": "!",
+    "title": "Cannon Street (City of London)",
+    "text": "Дорожные работы, дорога частично перекрыта",
     "severity": "Moderate",
-    "rank": 3,
+    "rank": 4,
     "ll": [
-     -0.277156,
-     51.375679
+     -0.095174,
+     51.512662
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     0.058788,
-     51.554479
-    ]
-   },
-   {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
+     -0.15332,
+     51.504823
     ]
    }
   ]
