@@ -95,7 +95,7 @@ export function fromMessage(m, channel) {
   if (!title) return null;   // picture without any text: nothing to show as news
   const all = [title, ...paras].join(' ');
   if (/вход за репост|розыгрыш|^друзья[,!]|небольшой анонс/i.test(all)) return null;   // channel announcements: not news, not ads
-  const ad = AD_RE.test(all);   // paid posts are kept, flagged ad:true: the site shows them in the ad slot, never in the news feed
+  const ad = AD_RE.test(all + ' ' + raw.join(' '));   // whole text, signature included: «Ne Alpy ⛰️ | на правах рекламы» is the last line, cut above as a signature   // paid posts are kept, flagged ad:true: the site shows them in the ad slot, never in the news feed
   const pad = parseFloat((m.padStyle || '').match(/padding-top:\s*([\d.]+)%/)?.[1] || 0);
   return {
     num: m.num, date: m.datetime || new Date().toISOString(), views: views(m.viewsText),
@@ -107,7 +107,7 @@ export function fromMessage(m, channel) {
 }
 
 /** Paid-post markers. Keep in sync with AD_RE in index.html. */
-export const AD_RE = /#?реклама|erid|партн[её]рск(ий|ая) материал|промокод|резервация стол|билеты уже ждут|переходи(те)? и забира|забирай(те)? сво[йи]|купить билеты|билеты по ссылке|karabas\.|ticketmaster\.|eventbrite\./i;
+export const AD_RE = /на\s+правах\s+рекламы|#?реклама|erid|партн[её]рск(ий|ая) материал|промокод|резервация стол|билеты уже ждут|переходи(те)? и забира|забирай(те)? сво[йи]|купить билеты|билеты по ссылке|karabas\.|ticketmaster\.|eventbrite\./i;
 
 /** Turn a parsed post into the shape stored in posts.json. `img` = saved path (bot) or the Telegram CDN url (browser). */
 export function toPost(p, key, channel, img) {

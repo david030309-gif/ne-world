@@ -112,12 +112,18 @@ function tidyPost(p){if(p.src||p.ad)return p;const q=Object.assign({},p,{paras:t
 
 /* ---------- ads: Telegram ad posts never go into the news feed; the newest one (≤ 14 days) is shown once, marked «Реклама».
    Same markers as scripts/tg-core.mjs (AD_RE): the bot flags ads with ad:true, the regex also catches older posts. */
-const AD_RE=/#?реклама|erid|партн[её]рск(ий|ая) материал|промокод|резервация стол|билеты уже ждут|переходи(те)? и забира|забирай(те)? сво[йи]|купить билеты|билеты по ссылке|karabas\.|ticketmaster\.|eventbrite\./i;
+const AD_RE=/на\s+правах\s+рекламы|#?реклама|erid|партн[её]рск(ий|ая) материал|промокод|резервация стол|билеты уже ждут|переходи(те)? и забира|забирай(те)? сво[йи]|купить билеты|билеты по ссылке|karabas\.|ticketmaster\.|eventbrite\./i;
 const isAd=p=>!!p&&!p.src&&(p.ad||AD_RE.test(p.title+' '+(p.paras||[]).join(' ')));   // our own site posts (Lazurka, Israel, with src) are never ads
-/* «Здесь могла быть ваша реклама» (David, 01.12.2026): channel ads are no longer shown; every country feed and article
-   has this slot instead. AMG_TG = Alpine Media Group's Telegram for buying ads; empty = the button opens ads.html. */
+/* ad slot (David, 10.12.2026): until the app launches, the slot shows the newest paid post of this country's channels
+   (marked «на правах рекламы» in Telegram, ≤ 30 days old); only without one it says «Здесь могла быть ваша реклама».
+   Paid posts never appear as news. AMG_TG = Alpine Media Group's Telegram for buying ads; empty = the button opens ads.html. */
 const AMG_TG='';
-function adSlot(){const u=AMG_TG?'https://t.me/'+AMG_TG.replace(/^@/,''):'ads.html',ext=AMG_TG?' target="_blank" rel="noopener"':'';
+function curAd(skip){const ks=(R[region]&&R[region].files||[]).map(f=>f[1]);let best=null;
+ for(const k of ks)for(const p of DATA[k]||[])if(p!==skip&&isAd(p)&&p.cat!=='Служебное'&&Date.now()-new Date(p.date)<30*864e5&&(!best||new Date(p.date)>new Date(best.date)))best=p;return best}
+function adSlot(skip){const ad=curAd(skip);
+ if(ad){const lead=firstSentence((ad.paras||[]).map(x=>String(x).replace(/<[^>]+>/g,' ')).join(' '))||'';
+  return `<aside class="adslot adpost" aria-label="Реклама"><span class="kick kad">Реклама</span><a class="adlink" href="#${ad.id}">${ad.img?`<img class="adimg" src="${esc(sized(ad.img,'t'))}" data-f="${esc(ad.img)}" onerror="if(this.dataset.f){this.src=this.dataset.f;this.dataset.f=''}" alt="" loading="lazy" decoding="async" width="480" height="320">`:''}<span class="adh">${T(ad.title)}</span>${lead?`<span class="adx">${esc(lead)}</span>`:''}</a><span class="adm">На правах рекламы</span></aside>`}
+ const u=AMG_TG?'https://t.me/'+AMG_TG.replace(/^@/,''):'ads.html',ext=AMG_TG?' target="_blank" rel="noopener"':'';
  return `<aside class="adslot" aria-label="Реклама"><span class="kick kad">Реклама</span><p class="adh">Здесь могла быть ваша реклама</p><p class="adx">Русскоязычные читатели в Швейцарии, Британии, Монако, Ницце и Израиле. Пост, баннер или спецпроект — в одной стране или во всех.</p><a class="btn" href="${u}"${ext}>Купить рекламу${AMG_TG?' ↗':''}</a><span class="adm">Alpine Media Group${AMG_TG?' · @'+esc(AMG_TG.replace(/^@/,'')):''}</span></aside>`}
 const firstSentence=t=>{const m=String(t).match(/^[^.!?…]{10,220}[.!?]/);return m?m[0]:''};
 /* search: «е» finds «ё», and Latin/German place names find the Russian ones */
@@ -140,7 +146,7 @@ function filtered(){
 function score(p){const h=(Date.now()-new Date(p.date))/36e5;return (p.img?1:.35)*((p.views||0)+40)/Math.pow(h+6,0.9)}
 /* whole sentences only: a bullet the bot had to cut («…») is left out */
 const fullBullets=p=>(p.bullets||[]).filter(b=>b&&b.trim().length>=15&&!/…$|\.\.\.$/.test(b.trim()));
-const kick=(p,tz)=>{const ru=p._ru?' · на русском':'';return p.urgent&&Date.now()-new Date(p.date)<864e5?`<span class="kick urg">Срочно${isToday(p.date,tz)?' · обновлено в '+hm(p.date,tz):''}${ru}</span>`:`<span class="kick">${esc(p.cat||'Движ')}${ru}</span>`};
+const kick=(p,tz)=>{if(isAd(p))return '<span class="kick kad">Реклама</span>';const ru=p._ru?' · на русском':'';return p.urgent&&Date.now()-new Date(p.date)<864e5?`<span class="kick urg">Срочно${isToday(p.date,tz)?' · обновлено в '+hm(p.date,tz):''}${ru}</span>`:`<span class="kick">${esc(p.cat||'Движ')}${ru}</span>`};
 /* a list item shows the post's photo; a post without a photo is text only (no placeholder box) */
 /* the bots keep two smaller copies of every saved photo (scripts/thumbs.py): img/t (480 px) for thumbnails,
    img/m (1000 px) for the lead and the article. Photos still on Telegram's CDN (live posts) have none: the original is used. */
@@ -313,7 +319,7 @@ function renderPost(p,k){
    <a class="lnk" href="https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(txt)}" target="_blank" rel="noopener">Telegram</a>
    <a class="lnk" href="https://wa.me/?text=${encodeURIComponent(txt+' '+url)}" target="_blank" rel="noopener">WhatsApp</a>
    <button type="button" class="lnk" data-copy="${esc(url)}">Скопировать ссылку</button></div>
-  ${k==='eho'?'':adSlot()}
+  ${k==='eho'||isAd(p)?'':adSlot(p)}
   ${rel.length?`<section class="grp"><h2 class="sec">Ещё по теме</h2>${rel.map(row).join('')}</section>`:''}
   ${next?`<section class="grp"><h2 class="sec">Следующая новость</h2>${row(next)}</section>`:''}`;
  setMeta(`${plain(p.title)} — ${k==='eho'?'ehoschweiz':r.name}`,plain(fullBullets(p)[0]||p.paras[0]||'').slice(0,180),url,p.img?BASE+p.img:null);

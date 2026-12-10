@@ -639,3 +639,10 @@ html.vt-back::view-transition-new(root){animation-name:vtInL}
 /* tap sizes (audit 10.12.2026): giveaway steps and short rubric chips («Все»/«All») get a 32 px+ target */
 .tsteps a{display:inline-block;padding:6px 0}
 #chips a{min-width:32px;text-align:center}
+/* the ad slot with a real paid post (10.12.2026) */
+.adpost{border-style:solid}
+.adlink{display:block;color:inherit;text-decoration:none}
+.adlink:hover .adh{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.adimg{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:4px;margin:0 0 14px}
+.adpost .adh{display:block}.adpost .adx{display:block;margin:0}
+.adpost .adm{display:block;margin-top:12px}
