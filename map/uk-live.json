@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:00:23.517Z",
+ "updated": "2026-12-10T23:16:21.516Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 6,
   "items": [
    {
     "id": "piccadilly",
@@ -20,7 +20,19 @@
     "status": "Не ходит на части линии",
     "cause": "нехватка персонала",
     "text": "Не ходит на части линии, нехватка персонала",
-    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. MINOR DELAYS between Rayners Lane And Acton Town eastbound only due to unavailability of Depot staff GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 5,
+    "status": "Частично закрыта",
+    "cause": "погода",
+    "text": "Частично закрыта, погода",
+    "reason": "MILDMAY LINE: Wednesday 9 and Thursday 10 December, after 2300, no eastbound service from Willesden Junction to Stratford. Customers should use the last eastbound services detailed below or London Overground services to Euston. Last through trains: Clapham Junction to Stratford 2218; Richmond to Stratford 2232; Willesden Junction to Stratford 2252. The 2249 train from Richmond to Stratford will not run. The 2302 train from Richmond to Stratford will terminate at Willesden Junction. The 2318 train from Richmond to Willesden Junction will not run"
    },
    {
     "id": "central",
@@ -35,16 +47,28 @@
     "reason": "Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Liberty line, Elizabeth line, Great Western Railway and Greater Anglia services via any reasonable route."
    },
    {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
+    "id": "suffragette",
+    "name": "Suffragette",
+    "bg": "#18A95D",
     "fg": "#fff",
     "mode": "overground",
     "severity": 7,
     "status": "Сокращённое движение",
     "cause": "",
     "text": "Сокращённое движение",
-    "reason": "MILDMAY LINE: Wednesday 9 and Thursday 10 December, the 2129 and 2159 trains from Stratford to Richmond, and 2135 train from Stratford to Clapham Junction, terminate at Camden Road, the 2147 Clapham Junction to Stratford train will not run, the 2148 train from Richmond to Stratford and the 2203 and 2234 trains from Clapham Junction to Stratford will terminate at Willesden Junction."
+    "reason": "SUFFRAGETTE LINE: Monday 7, Tuesday 8, Wednesday 9, Thursday 10 and Friday 11 December, the 2303 train from Barking Riverside to Gospel Oak will terminate at Upper Holloway at 2338"
+   },
+   {
+    "id": "circle",
+    "name": "Circle",
+    "bg": "#FFD300",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "происшествие с пассажиром",
+    "text": "Небольшие задержки, происшествие с пассажиром",
+    "reason": "Circle Line: Minor delays due to an earlier customer incident."
    },
    {
     "id": "northern",
@@ -56,13 +80,13 @@
     "status": "Небольшие задержки",
     "cause": "проблема с путями",
     "text": "Небольшие задержки, проблема с путями",
-    "reason": "Northern Line: Minor delays between Kennington and Modern southbound only while we fix a points failure at Morden. GOOD SERVICE on the rest of the line."
+    "reason": "Northern Line: Minor delays between Camden Town and Modern while we fix a points failure at Morden. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 9,
   "items": [
    {
     "badge": "A40",
@@ -73,6 +97,17 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "A205",
+    "title": "John Wilson Street (Greenwich)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     0.060789,
+     51.492425
     ]
    },
    {
@@ -117,17 +152,6 @@
     "ll": [
      -0.15332,
      51.504823
-    ]
-   },
-   {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
     ]
    }
   ]
