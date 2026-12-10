@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:13:35.202Z",
+ "updated": "2026-12-10T14:59:54.490Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "items": [
    {
     "id": "piccadilly",
@@ -33,18 +33,6 @@
     "cause": "погода",
     "text": "Сильные задержки, погода",
     "reason": "Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Liberty line, Elizabeth line, Great Western Railway and Greater Anglia services via any reasonable route."
-   },
-   {
-    "id": "elizabeth",
-    "name": "Elizabeth",
-    "bg": "#6950A1",
-    "fg": "#fff",
-    "mode": "elizabeth-line",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "происшествие с пассажиром",
-    "text": "Сильные задержки, происшествие с пассажиром",
-    "reason": "Severe delays between Hayes & Harlington and Reading and MINOR DELAYS between Paddington and Heathrow Terminals due to an earlier person ill on a train. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -108,24 +96,24 @@
     ]
    },
    {
-    "badge": "!",
-    "title": "College Road (Harrow)",
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.336607,
-     51.580077
+     -0.214323,
+     51.465613
     ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 1,
+  "total": 4,
   "severe": 0,
   "warnings": 0,
-  "alerts": 1,
+  "alerts": 4,
   "items": [
    {
     "level": 3,
@@ -136,6 +124,39 @@
     "ll": [
      0.48414,
      52.92924
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "The tidal River Waveney from Ellingham to Breydon Water",
+    "county": "Norfolk, Suffolk",
+    "river": "Waveney",
+    "ll": [
+     1.61928,
+     52.49058
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "The tidal River Yare from Thorpe St Andrew to Breydon Water",
+    "county": "Norfolk",
+    "river": "River Yare",
+    "ll": [
+     1.566,
+     52.58313
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "The tidal Rivers Bure, Ant and Thurne",
+    "county": "Norfolk",
+    "river": "Bure, Ant, Thurne",
+    "ll": [
+     1.56221,
+     52.70167
     ]
    }
   ]
