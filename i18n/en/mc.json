@@ -730,22 +730,6 @@
   "pl": "Nice town hall",
   "src": "Мэр Ниццы Эрик Чотти против Nice-Matin: иск о клевете и урезанная реклама"
  },
- "mc-99": {
-  "t": "Search under way in Nice for American tourist missing since 13 November",
-  "p": [
-   "According to France 3, 43-year-old American Jacob Kent came to Nice on holiday. He was last in contact on 13 November, when he posted a photo from a bar on the Quai des États-Unis in the city centre.",
-   "He was due to fly home to Georgia on 21 November but did not board his flight. His brother launched an appeal on Instagram on 29 November; relatives raised money and travelled to Nice. The US authorities, the embassy in Paris and the consulate in Marseille have been informed, but the family has not yet received a reply.",
-   "Prosecutors have opened an investigation, which has been handed to the judicial police. According to Laurent Alcaz, a representative of the UNSA police union, investigators intend to analyse phone records and check bank accounts."
-  ],
-  "b": [
-   "The last trace is from 13 November: a photo from a bar on the Quai des États-Unis.",
-   "On 21 November he did not board his flight home to Georgia.",
-   "The family has come to Nice, but the search has so far been unsuccessful.",
-   "Police will check phone data and bank accounts."
-  ],
-  "pl": "Quai des États-Unis, Nice",
-  "src": "В Ницце ищут американского туриста, пропавшего после 13 ноября"
- },
  "mc-93": {
   "t": "Monaco introduces a 15% minimum tax for large multinational groups",
   "p": [
@@ -790,53 +774,6 @@
   "w": "23–31 December",
   "pl": "Salle Garnier",
   "src": "«Парижская жизнь» без цензуры: Кристиан Лакруа ставит Оффенбаха в Опере Монте-Карло"
- },
- "mc-92": {
-  "t": "Nice's Nicexpo association closes down, ending the Foire de Nice",
-  "p": [
-   "The Nicexpo association, which had organised the Foire de Nice since 1925, is closing for good. It announced this in a statement on its website on 1 December, France 3 reports.",
-   "The statement cited changes in the industry, consumer habits, weakened business models and heavy investment needs. According to the organisers, all this made it impossible to keep operating.",
-   "The 80th fair opened on 7 March 2026 at the Palais des Expositions, with 350 exhibitors and about 80,000 visitors. Of the association's three main shows, only ID Weekend has found a successor: the Nice-Matin group will take it over.",
-   "The statement does not say whether the fair will get a new organiser."
-  ],
-  "b": [
-   "Nicexpo announced its closure on its website on 1 December.",
-   "The fair had been held since 1925, and 80,000 visitors came in March 2026.",
-   "Of Nicexpo's three shows, only ID Weekend will continue, taken over by the Nice-Matin group."
-  ],
-  "pl": "Nice",
-  "src": "В Ницце закрылась ассоциация Nicexpo, ярмарка Foire de Nice больше не пройдёт"
- },
- "mc-91": {
-  "t": "US giant Corient eyes Monaco Asset Management, with $8 billion under management",
-  "p": [
-   "Miami-based Corient, which manages the wealth of very rich families, has held talks about buying Monaco's Monaco Asset Management. Financial News reported this on 3 December, citing people familiar with the matter, and news.mc then relayed the story.",
-   "Monaco Asset Management was founded in 2001 with $30 million of client money. Today it manages about $8 billion and has 54 employees in Monaco, Luxembourg and Switzerland; along the way it bought the Swiss firm Chenton.",
-   "It would not be Corient's first move into the principality: it previously bought Geneva-based Bedrock Group, which has offices in Monaco, London and Lisbon and had $10.7 billion under management.",
-   "No deal has been announced yet, no price has been named, and Corient declined to comment."
-  ],
-  "b": [
-   "Monaco Asset Management has about $8 billion and 54 employees.",
-   "The company is 25 years old and started with $30 million of client money.",
-   "The deal has not been announced and the price is unknown."
-  ],
-  "pl": "Monte Carlo",
-  "src": "Американский гигант Corient присматривается к Monaco Asset Management с $8 млрд под управлением"
- },
- "mc-90": {
-  "t": "Monaco's GDP is €10.6 billion, and the next goal is to get off the EU \"blacklist\"",
-  "p": [
-   "On 2 December the Club Eco Monaco awards were presented at the Grimaldi Forum for the fifteenth time; they are organised by the Monaco Chamber of Commerce and the Nice-Matin group. Speaking there, Minister of State Christophe Mirmand gave the latest figures: the principality's GDP for 2025 was €10.6 billion, and the country has 6,444 employers.",
-   "Now that Monaco has left the FATF \"grey list\", Mirmand said the government's next task is removal from the EU list of countries with a high risk of money laundering. As long as the country is on it, EU banks must check clients and money from Monaco more strictly.",
-   "Louis Starck, general manager of the Hôtel de Paris, was named manager of the year. The jury's special prize was presented by Prince Albert II to restaurateur Riccardo Giraudi. Further awards went to Sea Further, the start-up Altores, the brand Sabrina Monte-Carlo and Distillerie de Monaco."
-  ],
-  "b": [
-   "Monaco's GDP for 2025 is €10.6 billion.",
-   "There are 6,444 employers in the principality.",
-   "Manager of the year is Hôtel de Paris director Louis Starck."
-  ],
-  "pl": "Grimaldi Forum",
-  "src": "ВВП Монако — 10,6 млрд €, а следующая цель — уйти из «чёрного» списка ЕС"
  },
  "mc-88": {
   "t": "Coupe de France: Monaco to play a club from Villefranche and Beaulieu four divisions below",
@@ -900,5 +837,64 @@
    "Three of those arrested were found not to be involved and were released"
   ],
   "pl": "Avenue Jean-Médecin, Nice"
+ },
+ "mc-155": {
+  "src": "В горах над Ниццей — жёлтый уровень лавинной опасности, с пятницы снег, гололёд и сильный ветер",
+  "t": "Yellow avalanche risk in the mountains above Nice; snow, ice and strong winds from Friday",
+  "p": [
+   "Météo-France has issued a yellow avalanche warning for the Alpes-Maritimes for Thursday and Friday, 10 and 11 December. The same level applies in five other Alpine departments, from Alpes-de-Haute-Provence to Haute-Savoie.",
+   "Separate yellow warnings for strong wind, snow and ice are in force from 3 pm on Friday until late at night. Drivers in the mountains are advised not to travel unless necessary: some passes and stretches of road may be closed temporarily.",
+   "Skiers and snowshoers should stick to marked runs, with no off-piste or steep slopes, keep their distance within groups and check the latest avalanche bulletins."
+  ],
+  "b": [
+   "Avalanches: 10–11 December",
+   "Snow, wind and ice from 3 pm on Friday"
+  ],
+  "pl": "Isola 2000"
+ },
+ "mc-152": {
+  "src": "Ницца построит регбийный стадион за 40 млн € — на 8–10 тысяч мест, почти половина из них VIP",
+  "t": "Nice to build a €40m rugby stadium with 8,000–10,000 seats, almost half of them VIP",
+  "p": [
+   "Nice mayor Éric Ciotti announced at a press conference at the town hall on 10 December, alongside club president Jean-Baptiste Aldigé, that Nissa Rugby will get a new stadium. The 8,000–10,000-seat arena will be built on the site of the current Arboras complex, with the city investing around €40m and a 2030 completion date.",
+   "The club currently plays at the Stade Marcel-Volot, which holds about 3,000 people. In the new arena up to 4,000 seats will go to hospitality boxes and partners, a bet on corporate money. The matter goes before the city council on 17 December.",
+   "It is not the first stadium promise the club has heard: in February Christian Estrosi announced a temporary 1,400-seat stand costing €7m, but it was never built. And in the summer the team had to give the federation financial guarantees to keep its place in Pro D2."
+  ],
+  "b": [
+   "City investment: around €40m",
+   "8,000–10,000 seats, up to 4,000 VIP",
+   "Council vote on 17 December",
+   "Target date: 2030"
+  ],
+  "pl": "Arboras, Nice"
+ },
+ "mc-153": {
+  "src": "Рождественские рейсы под угрозой: забастовки в Орли, Шарль-де-Голле, Air France и Transavia",
+  "t": "Christmas flights at risk: strikes at Orly, Charles de Gaulle, Air France and Transavia",
+  "p": [
+   "The CGT and FO unions at the ADP group, which runs Paris Charles de Gaulle and Orly, have filed strike notices for 17–20 December, right on the first weekend of the Christmas holidays. They are demanding higher commuting allowances, urgent filling of vacancies and a commission for staff whose airport passes are being withdrawn.",
+   "Separately, four Air France and Transavia France pilot and cabin crew unions — SNPL, SPAF, UNAC and UNSA PNC/SNPNC FO — are calling for ten days of strikes, from 17 to 26 December. The trigger is France's 2027 budget, which could scrap tax breaks on retirement payments.",
+   "How serious the disruption will be is not yet clear. Anyone flying from Nice to Paris or connecting through Paris should check their flight status with the airline before departure."
+  ],
+  "b": [
+   "Paris airports: 17–20 December",
+   "Air France and Transavia: 17–26 December",
+   "Check your flight before you set off"
+  ],
+  "pl": "Nice Airport"
+ },
+ "mc-154": {
+  "src": "Князь и Шарлен начали рождественский объезд Красного Креста: ясли, детский дом и завтрак для 106 пенсионеров",
+  "t": "Prince Albert and Princess Charlene begin Red Cross Christmas rounds: a nursery, a children's home and breakfast for 106 pensioners",
+  "p": [
+   "Albert II and Princess Charlene, president and vice-president of the Monaco Red Cross, began their traditional pre-Christmas rounds on 9 December. The morning started at the Rosine Sanmori nursery in Fontvieille, where the children put on a show about Vikings and ancient Egypt and gave the couple handmade dolls.",
+   "Next came the Princess Charlene Home, where children and teenagers live, and the Castel Roc restaurant on the Rock, where 106 elderly people supported by the Red Cross had breakfast with the princely couple to Christmas songs from the International School of Monaco choir.",
+   "The Monaco Red Cross will also hand over 115 festive food hampers to the Red Cross of neighbouring Beausoleil and the Society of Saint Vincent de Paul."
+  ],
+  "b": [
+   "106 pensioners at breakfast at Castel Roc",
+   "115 hampers for Beausoleil and people in need"
+  ],
+  "pl": "Castel Roc, the Rock"
  }
 }
