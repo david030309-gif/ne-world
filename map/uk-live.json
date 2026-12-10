@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:51:57.465Z",
+ "updated": "2026-12-10T22:00:23.517Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 4,
   "items": [
    {
     "id": "piccadilly",
@@ -33,12 +33,36 @@
     "cause": "погода",
     "text": "Сильные задержки, погода",
     "reason": "Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Liberty line, Elizabeth line, Great Western Railway and Greater Anglia services via any reasonable route."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 7,
+    "status": "Сокращённое движение",
+    "cause": "",
+    "text": "Сокращённое движение",
+    "reason": "MILDMAY LINE: Wednesday 9 and Thursday 10 December, the 2129 and 2159 trains from Stratford to Richmond, and 2135 train from Stratford to Clapham Junction, terminate at Camden Road, the 2147 Clapham Junction to Stratford train will not run, the 2148 train from Richmond to Stratford and the 2203 and 2234 trains from Clapham Junction to Stratford will terminate at Willesden Junction."
+   },
+   {
+    "id": "northern",
+    "name": "Northern",
+    "bg": "#000000",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Northern Line: Minor delays between Kennington and Modern southbound only while we fix a points failure at Morden. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 11,
+  "total": 10,
   "items": [
    {
     "badge": "A40",
@@ -52,17 +76,6 @@
     ]
    },
    {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.098252,
-     51.593518
-    ]
-   },
-   {
     "badge": "!",
     "title": "Cannon Street (City of London)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -71,6 +84,17 @@
     "ll": [
      -0.095174,
      51.512662
+    ]
+   },
+   {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.098252,
+     51.593518
     ]
    },
    {
@@ -96,14 +120,14 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     0.058788,
+     51.554479
     ]
    }
   ]
