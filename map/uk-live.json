@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:42:49.797Z",
+ "updated": "2026-12-10T13:13:35.202Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 3,
   "items": [
    {
     "id": "piccadilly",
@@ -30,21 +30,9 @@
     "mode": "tube",
     "severity": 6,
     "status": "Сильные задержки",
-    "cause": "",
-    "text": "Сильные задержки",
-    "reason": "Central Line: Severe delays between North Acton and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park and MINOR DELAYS on the rest of the line due to train cancellations."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "сбой сигнализации",
-    "text": "Сильные задержки, сбой сигнализации",
-    "reason": "District Line: Severe delays between Earl's Court and Wimbledon due to an earlier signal failure at Wimbledon. Tickets are being accepted on London Buses, South Western Railway and Mildmay Line. GOOD SERVICE on the rest of the line."
+    "cause": "погода",
+    "text": "Сильные задержки, погода",
+    "reason": "Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Liberty line, Elizabeth line, Great Western Railway and Greater Anglia services via any reasonable route."
    },
    {
     "id": "elizabeth",
@@ -56,13 +44,13 @@
     "status": "Сильные задержки",
     "cause": "происшествие с пассажиром",
     "text": "Сильные задержки, происшествие с пассажиром",
-    "reason": "Severe delays between Paddington and Heathrow Terminals / Reading due to an earlier person ill on a train. GOOD SERVICE on the rest of the line. London Underground are accepting tickets via any reasonable route."
+    "reason": "Severe delays between Hayes & Harlington and Reading and MINOR DELAYS between Paddington and Heathrow Terminals due to an earlier person ill on a train. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 9,
+  "total": 10,
   "items": [
    {
     "badge": "!",
@@ -120,25 +108,37 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
+    "badge": "!",
+    "title": "College Road (Harrow)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     0.058788,
-     51.554479
+     -0.336607,
+     51.580077
     ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 0,
+  "total": 1,
   "severe": 0,
   "warnings": 0,
-  "alerts": 0,
-  "items": []
+  "alerts": 1,
+  "items": [
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Hunstanton coast in Norfolk",
+    "county": "Norfolk",
+    "river": "North Sea",
+    "ll": [
+     0.48414,
+     52.92924
+    ]
+   }
+  ]
  },
  "weather": {
   "ok": true,
