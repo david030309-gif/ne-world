@@ -136,25 +136,26 @@
   "src": "От подписчика"
  },
  "eho-426": {
-  "t": "Cameroon's 93-year-old president, who lives in Switzerland, plans a visit to Cameroon",
+  "src": "93-летний президент Республики Камерун, который живёт в Швейцарии, объявил, что на следующей неделе прилетит с визитом в Камерун",
+  "t": "Cameroon's 93-year-old president, who lives in Switzerland, says he will fly to Cameroon for a visit next week",
   "p": [
    "Paul Biya has ruled the country since 1982 and is considered the oldest head of state in the world.",
-   "He spends most of his time in Geneva and now plans to visit his own country.",
-   "In 2024 he was not seen in public for 49 days, and it later emerged that he had been living in a Geneva hotel for several weeks."
+   "He spends most of his time in Geneva, and now he is planning to visit his own country.",
+   "In 2024 he was not seen in public for 49 days, and it later turned out he had been staying in a Geneva hotel for several weeks."
   ],
-  "b": [],
-  "src": "93-летний президент Камеруна, который живёт в Швейцарии, собрался с визитом в Камерун"
+  "b": []
  },
  "eho-425": {
-  "t": "\"Würd mi\" is Swiss teenagers' word of the year",
+  "src": "«Würd mi» — слово года среди подростков в Швейцарии.",
+  "t": "\"Würd mi\" is the word of the year among teenagers in Switzerland.",
   "p": [
-   "It is Swiss German for \"Das würde mich nerven\", meaning \"that would annoy me\". The word was chosen by a jury of ten teenagers aged 14–19. They liked that it sounds Swiss and fits almost any everyday situation.",
-   "🥈 In second place, \"nöd so deep\" (\"not that serious\").",
-   "🥉 In third, \"peak\" (\"great\").",
-   "The competition was organised by ZHAW university."
+   "Translated from Swiss German, it means \"that would annoy me\".",
+   "It is the Swiss German for \"Das würde mich nerven\", that is, \"that would annoy me\".<br>The word was chosen by a jury of ten teenagers aged 14–19. They liked that it sounds<br>Swiss and fits almost any everyday situation.",
+   "In second place is \"nöd so deep\" (\"not that serious\"),",
+   "In third, \"peak\" (\"awesome\").",
+   "The contest was organised by the ZHAW university."
   ],
-  "b": [],
-  "src": "«Würd mi» — слово года среди подростков в Швейцарии"
+  "b": []
  },
  "eho-422": {
   "t": "Two young Swiss caught in a drug mules' trap in Thailand",
@@ -169,14 +170,14 @@
   "src": "Двое молодых швейцарцев попали в ловушку наркокурьеров в Таиланде"
  },
  "eho-413": {
-  "t": "17-year-old stabbed outside Denner in Effretikon",
+  "src": "В Эффретиконе (кантон Цюрих) 17-летнего украинца ранили ножом возле входа в Denner",
+  "t": "17-year-old Ukrainian stabbed outside the entrance of a Denner in Effretikon (canton of Zurich)",
   "p": [
-   "On Tuesday evening a fight broke out between a group of schoolchildren outside a Denner shop in Effretikon (canton of Zurich). One of the teenagers suffered a stab wound.",
+   "On Tuesday evening a fight broke out between a group of schoolchildren outside a Denner shop. During the conflict one of the teenagers suffered a stab wound.",
    "According to the Zurich cantonal police, the incident happened at around 17:00.",
    "The circumstances of the conflict and the reasons for the attack are being investigated."
   ],
-  "b": [],
-  "src": "В Эффретиконе 17-летнего подростка ранили ножом возле Denner"
+  "b": []
  },
  "eho-452": {
   "t": "A video of a fight at Zurich main station (HB) is circulating on social media.",
@@ -186,5 +187,139 @@
   ],
   "b": [],
   "src": "В соцсетях распространяется видео драки на главном вокзале Цюриха (HB)."
+ },
+ "eho-418": {
+  "src": "Номер выставлен на аукцион",
+  "t": "Number plate put up for auction",
+  "p": [
+   "Starting price: 10’000 CHF<br>Bid increment: 250 CHF<br>Auction ends: 4 October 2026, 18:00",
+   "Who's taking it?"
+  ],
+  "b": []
+ },
+ "eho-417": {
+  "src": "Какой-то чел бросился под поезд в центре Цюриха, между Zürich Stadelhofen и Stettbach.",
+  "t": "Some guy threw himself under a train in central Zurich, between Zürich Stadelhofen and Stettbach.",
+  "p": [
+   "After the incident, train services between Zürich Stadelhofen and Zürich Stettbach were temporarily suspended. As many as 9 S-Bahn lines are affected — S3, S5, S9, S11, S12, S15, S20,…"
+  ],
+  "b": []
+ },
+ "eho-416": {
+  "src": "Какой-то чел бросился под поезд",
+  "t": "Some guy threw himself under a train",
+  "p": [
+   "in central Zurich, between Zürich Stadelhofen and Stettbach.",
+   "After the incident, train services between Zürich Stadelhofen and Zürich Stettbach were temporarily suspended.",
+   "As many as 9 S-Bahn lines are affected — S3, S5, S9, S11, S12, S15, S20, S21 and S23.<br>Delays, cancellations and diversions are expected.",
+   "SBB expects disruption until around 19:00."
+  ],
+  "b": []
+ },
+ "eho-415": {
+  "src": "В кантоне Швиц зафиксировали первый летальный исход из-за «Choking Challenge»",
+  "t": "Canton of Schwyz records first death from the \"Choking Challenge\"",
+  "p": [
+   "a dangerous trend in which teenagers deliberately cut off each other's air supply.",
+   "According to the cantonal police, several similar incidents are already being investigated in criminal proceedings.",
+   "Law enforcement stresses the serious danger of such behaviour and its possible consequences for health and life."
+  ],
+  "b": []
+ },
+ "eho-411": {
+  "src": "В Беллинцоне пара занялась сексом прямо на вокзале.",
+  "t": "In Bellinzona, a couple had sex right at the train station.",
+  "p": [],
+  "b": []
+ },
+ "eho-410": {
+  "src": "От подписчика",
+  "t": "From a subscriber",
+  "p": [],
+  "b": []
+ },
+ "eho-406": {
+  "src": "В нашу предложку поступила следующая информация.",
+  "t": "We received the following information through our suggestion box.",
+  "p": [
+   "Please take note and share this information — it may help find witnesses or people who can tell us something.",
+   "On the evening of 9 September at Hauptstrasse 6, near Laimbach station, unknown people broke into a building and carried off a safe with its contents.",
+   "A reward of 5,000 francs has been offered for information that helps identify and arrest the two suspects.",
+   "Perhaps someone will recognise these people or saw something near the station.",
+   "Any information could help."
+  ],
+  "b": []
+ },
+ "eho-404": {
+  "src": "Лозанна: во время погони водитель едва не сбил полицейского",
+  "t": "Lausanne: driver almost hits a police officer during a chase",
+  "p": [],
+  "b": []
+ },
+ "eho-402": {
+  "src": "Бл*ть Аарау, полный пизд*ц",
+  "t": "F*cking hell Aarau, total sh*tshow",
+  "p": [
+   "Maybe someone was at the rave on Saturday night — if you were invited but didn't go, today is your second birthday. Some bastard opened fire and started shooting at people, a 22-year-old girl died and apparently at least…"
+  ],
+  "b": []
+ },
+ "eho-401": {
+  "src": "Бл*ть Аарау, полный пизд*ц",
+  "t": "F*cking hell Aarau, total sh*tshow",
+  "p": [
+   "Maybe someone was at the rave on Saturday night — if you were invited but didn't go, today is your second birthday.<br>Some bastard opened fire and started shooting at people, a 22-year-old girl died and apparently at least 6 people were injured.",
+   "It's still unknown who did this and why, but I'm totally f*cking shocked, because literally yesterday, while I was out with friends, I was invited to that rave, but we never went.",
+   "Take care of yourselves"
+  ],
+  "b": []
+ },
+ "eho-399": {
+  "src": "В ресторане McDonald’s в центре Лозанны нашли мёртвой 21-летнюю женщину",
+  "t": "21-year-old woman found dead in a McDonald's in central Lausanne",
+  "p": [
+   "On Wednesday evening police cordoned off the restaurant on Saint-Laurent — at least ten vehicles, with all the windows covered by thermal blankets.",
+   "Passers-by reported a large-scale operation right in the city centre.",
+   "According to the police, the call came in at around 18:00. So far no signs of a violent death have been found.",
+   "The restaurant has been closed, and the Vaud cantonal prosecutor's office is investigating."
+  ],
+  "b": []
+ },
+ "eho-398": {
+  "src": "Приветик, хочу поделиться своей историей про одного тиктокера с одной из самых больших аудиторий в Швейцарии.",
+  "t": "Hi, I want to share my story about a TikToker with one of the biggest audiences in Switzerland.",
+  "p": [
+   "I won't name names, neither mine nor his. I think those in the know will understand anyway.<br>It all happened quite a while ago. We met through mutual friends and often hung out together in Lucerne. Sometimes after parties we'd stay over at a friend's place.<br>There were feelings between us, at least from my point of view.<br>I liked him more and more, but I couldn't even imagine how it would all end.",
+   "One day we got together as a group again, had some drinks… and at some point it happened between us. I won't go into detail, but for me it was far from just a random thing.<br>But the next day everything changed.",
+   "It was as if he just erased me from his life. He stopped texting, stopped coming up to me, and sometimes even walked past without saying hello, as if nothing had ever happened between us.<br>The worst part? While for him it was maybe just one night, I had genuinely fallen in love with him.<br>A lot of time has passed, and I still sometimes think about him. And the funny (or sad) thing is that he can still pop up in my recommendations, and everything inside me turns upside down.<br>I never tried to find out why he disappeared so suddenly. Maybe he got scared, maybe he just didn't care, or maybe it really meant nothing to him.",
+   "But now the main question. Should I finally let this story go, or should I message him just once and ask him straight out what happened back then?"
+  ],
+  "b": []
+ },
+ "eho-393": {
+  "src": "Обстановка в наркопарке, мужик весь в крови.",
+  "t": "The scene in the drug park, a guy covered in blood.",
+  "p": [],
+  "b": []
+ },
+ "eho-392": {
+  "src": "Лозанна",
+  "t": "Lausanne",
+  "p": [
+   "Girls, be careful",
+   "I don't know how much of this has already reached you, but I decided to write because I'm a bit shocked myself.",
+   "Lately in the Sous-Gare area there have been unpleasant incidents involving some man. Women say he may follow them near their homes and behave very strangely. There have already been cases where he tried to get into homes or appeared near windows.",
+   "As far as I understand, several women have already gone to the police. They also know about the situation, but it's not yet clear whether the man is linked to all the cases.",
+   "I live nearby myself, and since I heard about this I double-check my windows and doors. So I decided to warn others too.",
+   "If anyone lives near Chemin des Épinettes, just be more careful and keep an eye on what's going on around you.",
+   "Always stay alert"
+  ],
+  "b": []
+ },
+ "eho-390": {
+  "src": "Чувак выгулял своего питона в одном из магазинов Lidl.",
+  "t": "A guy took his python for a walk in a Lidl.",
+  "p": [],
+  "b": []
  }
 }
