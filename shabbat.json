@@ -17,7 +17,7 @@
     "Возвращается прежний состав комиссии с представителями адвокатуры",
     "«Яадут ха-Тора» и Беннет в голосовании не участвовали"
    ],
-   "img": null,
+   "img": "img/il/il-108.jpg",
    "src": {
     "name": "The Times of Israel",
     "url": "https://www.timesofisrael.com/in-first-major-win-eisenkots-bloc-repeals-law-that-overhauled-judicial-appointments/"
@@ -33,7 +33,13 @@
     31.7767,
     35.2054
    ],
-   "place": "Кнессет"
+   "place": "Кнессет",
+   "credit": {
+    "by": "Suicasmo",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Knesset_building_20180705.jpg",
+    "file": "File:Knesset building 20180705.jpg"
+   }
   },
   {
    "id": "il-109",
@@ -81,7 +87,7 @@
     "До 13 800 новых квартир в Лев ха-Ире и окрестностях",
     "Большая часть района входит в «Белый город» ЮНЕСКО"
    ],
-   "img": null,
+   "img": "img/il/il-110.jpg",
    "src": {
     "name": "ynetnews",
     "url": "https://www.ynetnews.com/real-estate/article/h1yrrj4exx"
@@ -97,7 +103,13 @@
     32.0663,
     34.7735
    ],
-   "place": "Тель-Авив, Лев ха-Ир"
+   "place": "Тель-Авив, Лев ха-Ир",
+   "credit": {
+    "by": "andynash",
+    "lic": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:White_City_(Bauhaus)_Tel_Aviv_Yafo_-_07.jpg",
+    "file": "File:White City (Bauhaus) Tel Aviv Yafo - 07.jpg"
+   }
   },
   {
    "id": "il-111",
