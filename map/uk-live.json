@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:37:54.711Z",
+ "updated": "2026-12-10T18:09:56.416Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 4,
   "items": [
    {
     "id": "piccadilly",
@@ -33,12 +33,36 @@
     "cause": "погода",
     "text": "Сильные задержки, погода",
     "reason": "Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Liberty line, Elizabeth line, Great Western Railway and Greater Anglia services via any reasonable route."
+   },
+   {
+    "id": "bakerloo",
+    "name": "Bakerloo",
+    "bg": "#B36305",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Hammersmith and City Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 14,
   "items": [
    {
     "badge": "!",
@@ -74,6 +98,17 @@
     ]
    },
    {
+    "badge": "A406",
+    "title": "North Circular Road (Redbridge)",
+    "text": "Сломанная машина",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     0.040197,
+     51.586067
+    ]
+   },
+   {
     "badge": "A4202",
     "title": "Park Lane (Westminster)",
     "text": "Мероприятие",
@@ -94,27 +129,27 @@
      -0.098252,
      51.593518
     ]
-   },
-   {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
-    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "severe": 0,
   "warnings": 0,
-  "alerts": 4,
+  "alerts": 5,
   "items": [
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Tidal Thames riverside from Putney Bridge to Teddington Weir",
+    "county": "Greater London, Hammersmith and Fulham, Hounslow, Richmond upon Thames, Wandsworth",
+    "river": "River Thames",
+    "ll": [
+     -0.28707,
+     51.46896
+    ]
+   },
    {
     "level": 3,
     "label": "Может подняться вода",
