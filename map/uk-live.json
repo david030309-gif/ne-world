@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:09:56.416Z",
+ "updated": "2026-12-10T19:34:56.647Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "items": [
    {
     "id": "piccadilly",
@@ -35,16 +35,16 @@
     "reason": "Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Liberty line, Elizabeth line, Great Western Railway and Greater Anglia services via any reasonable route."
    },
    {
-    "id": "bakerloo",
-    "name": "Bakerloo",
-    "bg": "#B36305",
+    "id": "elizabeth",
+    "name": "Elizabeth",
+    "bg": "#6950A1",
     "fg": "#fff",
-    "mode": "tube",
+    "mode": "elizabeth-line",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to train cancellations. GOOD SERVICE on the rest of the line."
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Minor delays between Whitechapel and Shenfield due to a trespasser on the track. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "hammersmith-city",
@@ -57,12 +57,24 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Hammersmith and City Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Metropolitan Line: Minor delays between Baker Street and Aldgate due to an earlier faulty train at Finchley Road. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 14,
+  "total": 12,
   "items": [
    {
     "badge": "!",
@@ -98,17 +110,6 @@
     ]
    },
    {
-    "badge": "A406",
-    "title": "North Circular Road (Redbridge)",
-    "text": "Сломанная машина",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     0.040197,
-     51.586067
-    ]
-   },
-   {
     "badge": "A4202",
     "title": "Park Lane (Westminster)",
     "text": "Мероприятие",
@@ -128,6 +129,17 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    }
   ]
