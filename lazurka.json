@@ -16,7 +16,7 @@
     "Лавины: 10–11 декабря",
     "Снег, ветер, гололёд — с 15:00 пятницы"
    ],
-   "img": null,
+   "img": "img/mc/mc-155.jpg",
    "src": {
     "name": "Riviera Radio",
     "url": "https://www.rivieraradio.mc/article/alpes-maritimes-placed-under-yellow-avalanche-warning-as-snow-and-strong-winds-a-5HjdpHF_2/"
@@ -31,7 +31,13 @@
     7.1575
    ],
    "place": "Изола 2000",
-   "pic": "Isola 2000"
+   "pic": "Isola 2000",
+   "credit": {
+    "by": "Patrick Rouzet",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Isola_2000.jpg",
+    "file": "File:Isola 2000.jpg"
+   }
   },
   {
    "id": "mc-152",
@@ -85,7 +91,7 @@
     "Air France и Transavia: 17–26 декабря",
     "Проверяйте рейс перед выездом"
    ],
-   "img": null,
+   "img": "img/mc/mc-153.jpg",
    "src": {
     "name": "Riviera Radio",
     "url": "https://www.rivieraradio.mc/article/christmas-flights-could-face-disruption-as-paris-airport-and-air-france-unions-c-5HjdpG2_2/"
@@ -100,7 +106,13 @@
     7.2159
    ],
    "place": "Аэропорт Ниццы",
-   "pic": "Nice Côte d'Azur Airport"
+   "pic": "Nice Côte d'Azur Airport",
+   "credit": {
+    "by": "kallerna",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nice_C%C3%B4te_d%27Azur_Airport_2.jpg",
+    "file": "File:Nice Côte d'Azur Airport 2.jpg"
+   }
   },
   {
    "id": "mc-154",
@@ -118,7 +130,7 @@
     "106 пенсионеров на завтраке в Castel Roc",
     "115 корзин — для Босолея и бедных"
    ],
-   "img": null,
+   "img": "img/mc/mc-154.jpg",
    "src": {
     "name": "Riviera Radio",
     "url": "https://www.rivieraradio.mc/article/prince-albert-ii-and-princess-charlene-launch-the-monegasque-red-crosss-traditio-5HjdpG8_2/"
@@ -133,7 +145,13 @@
     7.4205
    ],
    "place": "Castel Roc, Скала",
-   "pic": "Place du Palais Monaco"
+   "pic": "Place du Palais Monaco",
+   "credit": {
+    "by": "Mister No",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Place_du_Palais_-_panoramio_(2).jpg",
+    "file": "File:Place du Palais - panoramio (2).jpg"
+   }
   },
   {
    "id": "mc-151",
