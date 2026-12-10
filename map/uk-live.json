@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:22:02.817Z",
+ "updated": "2026-12-10T06:08:03.039Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,57 @@
  },
  "lines": {
   "ok": true,
-  "total": 0,
-  "items": []
+  "total": 4,
+  "items": [
+   {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "нехватка персонала",
+    "text": "Не ходит на части линии, нехватка персонала",
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "погода",
+    "text": "Сильные задержки, погода",
+    "reason": "District Line: Severe delays between Earl's Court and Ealing Broadway / Richmond / Wimbledon due to train cancellations. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, and Mildmay Line."
+   },
+   {
+    "id": "elizabeth",
+    "name": "Elizabeth",
+    "bg": "#6950A1",
+    "fg": "#fff",
+    "mode": "elizabeth-line",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "плановые работы",
+    "text": "Небольшие задержки, плановые работы",
+    "reason": "Minor delays between Whitechapel and Shenfield due to a late finish of engineering works in the Ilford area. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "weaver",
+    "name": "Weaver",
+    "bg": "#9B0058",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "плановые работы",
+    "text": "Небольшие задержки, плановые работы",
+    "reason": "Weaver Line: Minor delays between Enfield Town and Edmonton Green due to a late finish of engineering works in the Ilford area. GOOD SERVCE on the rest of the line."
+   }
+  ]
  },
  "roads": {
   "ok": true,
