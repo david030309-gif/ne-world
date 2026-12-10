@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:46:48.401Z",
+ "updated": "2026-12-10T00:51:47.235Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -62,19 +62,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 7,
   "items": [
-   {
-    "badge": "!",
-    "title": "Cannon Street (City of London)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.095174,
-     51.512662
-    ]
-   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -87,14 +76,14 @@
     ]
    },
    {
-    "badge": "A2",
-    "title": "New Cross Road (Lewisham)",
-    "text": "Asset issues",
+    "badge": "!",
+    "title": "Cannon Street (City of London)",
+    "text": "Дорожные работы, дорога частично перекрыта",
     "severity": "Moderate",
-    "rank": 3,
+    "rank": 4,
     "ll": [
-     -0.033,
-     51.475891
+     -0.095174,
+     51.512662
     ]
    },
    {
@@ -128,6 +117,17 @@
     "ll": [
      0.058788,
      51.554479
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    }
   ]
