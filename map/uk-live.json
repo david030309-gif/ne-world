@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:08:03.039Z",
+ "updated": "2026-12-10T08:02:28.987Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,20 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 6,
   "items": [
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "сбой сигнализации",
+    "text": "Не ходит на части линии, сбой сигнализации",
+    "reason": "District Line: No service between Wimbledon and Wimbledon Park, and SEVERE DELAYS between Earl's Court and Wimbledon Park while we fix a signal failure at Wimbledon. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, South Western Railway and Mildmay Line."
+   },
    {
     "id": "piccadilly",
     "name": "Piccadilly",
@@ -23,56 +35,68 @@
     "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "погода",
-    "text": "Сильные задержки, погода",
-    "reason": "District Line: Severe delays between Earl's Court and Ealing Broadway / Richmond / Wimbledon due to train cancellations. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, and Mildmay Line."
-   },
-   {
     "id": "elizabeth",
     "name": "Elizabeth",
     "bg": "#6950A1",
     "fg": "#fff",
     "mode": "elizabeth-line",
-    "severity": 9,
-    "status": "Небольшие задержки",
+    "severity": 6,
+    "status": "Сильные задержки",
     "cause": "плановые работы",
-    "text": "Небольшие задержки, плановые работы",
-    "reason": "Minor delays between Whitechapel and Shenfield due to a late finish of engineering works in the Ilford area. GOOD SERVICE on the rest of the line."
+    "text": "Сильные задержки, плановые работы",
+    "reason": "Severe delays between Whitechapel and Shenfield following a late finish of engineering works in the Ilford area. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "weaver",
-    "name": "Weaver",
-    "bg": "#9B0058",
+    "id": "bakerloo",
+    "name": "Bakerloo",
+    "bg": "#B36305",
     "fg": "#fff",
-    "mode": "overground",
+    "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "плановые работы",
-    "text": "Небольшие задержки, плановые работы",
-    "reason": "Weaver Line: Minor delays between Enfield Town and Edmonton Green due to a late finish of engineering works in the Ilford area. GOOD SERVCE on the rest of the line."
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Bakerloo Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Central Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "victoria",
+    "name": "Victoria",
+    "bg": "#0098D4",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Victoria Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 5,
+  "total": 8,
   "items": [
    {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
+    "badge": "A406",
+    "title": "Southend Road (Waltham Forest)",
+    "text": "Авария",
+    "severity": "Serious",
+    "rank": 5,
     "ll": [
-     -0.098252,
-     51.593518
+     -0.033168,
+     51.61233
     ]
    },
    {
@@ -84,6 +108,17 @@
     "ll": [
      -0.095174,
      51.512662
+    ]
+   },
+   {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.098252,
+     51.593518
     ]
    },
    {
