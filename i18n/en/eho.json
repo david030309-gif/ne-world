@@ -542,5 +542,26 @@
   ],
   "b": [],
   "src": "ЦЮРИХ, ВАША ОЧЕРЕДЬ."
+ },
+ "eho-384": {
+  "src": "Ребят, мы решили снова открыть предложку!",
+  "t": "Guys, we've decided to reopen our suggestion box!",
+  "p": [
+   "Send us your stories, conflicts, situations and topics that worry you or seem interesting<br>We'll discuss everything together, without judgement or needless hate, COMPLETELY ANONYMOUSLY.",
+   "Want to share a story but don't know who to tell?<br>Send it to us and we'll figure it out together."
+  ],
+  "b": []
+ },
+ "eho-378": {
+  "src": "С кем нам стоит записать следующее интервью?",
+  "t": "Who should we interview next?",
+  "p": [],
+  "b": []
+ },
+ "eho-376": {
+  "src": "Кто по вашему мнению самая популярная личность в Цюрихе?",
+  "t": "Who do you think is the most popular person in Zurich?",
+  "p": [],
+  "b": []
  }
 }
