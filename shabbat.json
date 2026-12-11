@@ -86,7 +86,7 @@
     "Тель-Авив уже получил половину годовой нормы дождя",
     "Новые дожди ожидаются на следующей неделе"
    ],
-   "img": null,
+   "img": "img/il/il-123.jpg",
    "src": {
     "name": "Globes",
     "url": "https://en.globes.co.il/en/article-exceptional-rainfall-barely-impacts-kinneret-1001567028"
@@ -101,7 +101,13 @@
     35.59
    ],
    "place": "Кинерет",
-   "pic": "Sea of Galilee"
+   "pic": "Sea of Galilee",
+   "credit": {
+    "by": "Berthold Werner",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sea_of_Galilee_BW_2.jpg",
+    "file": "File:Sea of Galilee BW 2.jpg"
+   }
   },
   {
    "id": "il-122",
