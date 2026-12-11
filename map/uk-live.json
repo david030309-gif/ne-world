@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:40:00.513Z",
+ "updated": "2026-12-11T18:06:37.318Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "items": [
    {
     "id": "mildmay",
@@ -33,24 +33,12 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "elizabeth",
-    "name": "Elizabeth",
-    "bg": "#6950A1",
-    "fg": "#fff",
-    "mode": "elizabeth-line",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "Minor delays between Whitechapel and Abbey Wood due to an earlier trespasser on the track at Southall. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 11,
   "items": [
    {
     "badge": "A240",
@@ -86,6 +74,17 @@
     ]
    },
    {
+    "badge": "A404",
+    "title": "High Road (Brent)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.295859,
+     51.552904
+    ]
+   },
+   {
     "badge": "!",
     "title": "Cannon Street (City of London)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -106,26 +105,15 @@
      -0.098252,
      51.593518
     ]
-   },
-   {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.15332,
-     51.504823
-    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 9,
+  "total": 5,
   "severe": 0,
   "warnings": 0,
-  "alerts": 9,
+  "alerts": 5,
   "items": [
    {
     "level": 3,
@@ -136,17 +124,6 @@
     "ll": [
      -1.34014,
      54.87693
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Tidal Thames riverside from Putney Bridge to Teddington Weir",
-    "county": "Greater London, Hammersmith and Fulham, Hounslow, Richmond upon Thames, Wandsworth",
-    "river": "River Thames",
-    "ll": [
-     -0.28707,
-     51.46896
     ]
    },
    {
@@ -180,39 +157,6 @@
     "ll": [
      1.566,
      52.58313
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "The tidal Deben estuary",
-    "county": "Suffolk",
-    "river": "River Deben, North Sea",
-    "ll": [
-     1.36909,
-     52.03963
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "The Suffolk and Essex coast from Felixstowe to Clacton including Orwell and Stour estuaries",
-    "county": "Essex, Suffolk",
-    "river": "North Sea, River Orwell, River Deben",
-    "ll": [
-     1.20021,
-     52.00877
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "The Essex coast from Clacton to and including, St Peters Flat and the Colne and Blackwater estuaries",
-    "county": "Essex",
-    "river": "North Sea",
-    "ll": [
-     0.83896,
-     51.7719
     ]
    },
    {
