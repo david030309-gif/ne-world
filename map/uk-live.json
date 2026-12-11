@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:10:26.556Z",
+ "updated": "2026-12-11T16:40:00.513Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,20 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 3,
   "items": [
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "",
+    "text": "Сильные задержки",
+    "reason": "Mildmay Line: Severe delays due to train cancellations. London Underground are accepting tickets via any reasonable route."
+   },
    {
     "id": "central",
     "name": "Central",
@@ -23,22 +35,22 @@
     "reason": "Central Line: Minor delays due to train cancellations."
    },
    {
-    "id": "circle",
-    "name": "Circle",
-    "bg": "#FFD300",
-    "fg": "#111",
-    "mode": "tube",
+    "id": "elizabeth",
+    "name": "Elizabeth",
+    "bg": "#6950A1",
+    "fg": "#fff",
+    "mode": "elizabeth-line",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Circle Line: Minor delays anticlockwise only due to train cancellations. GOOD SERVICE clockwise."
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Minor delays between Whitechapel and Abbey Wood due to an earlier trespasser on the track at Southall. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 12,
+  "total": 10,
   "items": [
    {
     "badge": "A240",
