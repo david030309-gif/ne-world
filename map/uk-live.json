@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:16:21.516Z",
+ "updated": "2026-12-11T00:20:41.846Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 6,
+  "total": 7,
   "items": [
    {
     "id": "piccadilly",
@@ -20,7 +20,7 @@
     "status": "Не ходит на части линии",
     "cause": "нехватка персонала",
     "text": "Не ходит на части линии, нехватка персонала",
-    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. MINOR DELAYS between Rayners Lane And Acton Town eastbound only due to unavailability of Depot staff GOOD SERVICE on the rest of the line."
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. MINOR DELAYS between Rayners Lane And Acton Town due to unavailability of Depot staff GOOD SERVICE on the rest of the line."
    },
    {
     "id": "mildmay",
@@ -32,7 +32,19 @@
     "status": "Частично закрыта",
     "cause": "погода",
     "text": "Частично закрыта, погода",
-    "reason": "MILDMAY LINE: Wednesday 9 and Thursday 10 December, after 2300, no eastbound service from Willesden Junction to Stratford. Customers should use the last eastbound services detailed below or London Overground services to Euston. Last through trains: Clapham Junction to Stratford 2218; Richmond to Stratford 2232; Willesden Junction to Stratford 2252. The 2249 train from Richmond to Stratford will not run. The 2302 train from Richmond to Stratford will terminate at Willesden Junction. The 2318 train from Richmond to Willesden Junction will not run"
+    "reason": "MILDMAY LINE: Tuesday 8, Wednesday 9 and Thursday 10 December, after 2345 each evening, no westbound service from Stratford to Camden Road. The 2359 and 0015 services from Stratford will start from Camden Road at 0018 and 0035. Customers should use the last westbound service from Stratford at 2344, or local bus routes 30, 274, 388, 393 or 488."
+   },
+   {
+    "id": "windrush",
+    "name": "Windrush",
+    "bg": "#DC241F",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 5,
+    "status": "Частично закрыта",
+    "cause": "погода",
+    "text": "Частично закрыта, погода",
+    "reason": "WINDRUSH LINE: Monday 7, Tuesday 8, Wednesday 9 and Thursday 10 November, after 2330 each evening, no service between New Cross Gate and West Croydon / Crystal Palace. Rail replacement buses will run as follows: The bus for Crystal Palace will depart London Bridge at 2358 calling at New Cross Gate, Brockley, Honor Oak Park, Forest Hill, Sydenham, Crystal Palace, Gipsy Hill, West Norwood, Tulse Hill and Streatham Hill. The bus for East Croydon will depart London Bridge at 0035 calling at New Cross Gate, Brockley, Honor Oak Park, Forest Hill, Sydenham, Norwood Junction and East Croydon (Arr 01:27). One return bus from Crystal Palace departs at 2359, calling at all stations to London Bridge via New Cross Gate. Alternatively, use local buses or trams via any reasonable route. The 2232 and 2247 trains from Highbury & Islington to West Croydon will both divert to Crystal Palace. The 2338 train from Dalston Junction to New Cross Gate will not run"
    },
    {
     "id": "central",
@@ -45,18 +57,6 @@
     "cause": "погода",
     "text": "Сильные задержки, погода",
     "reason": "Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Liberty line, Elizabeth line, Great Western Railway and Greater Anglia services via any reasonable route."
-   },
-   {
-    "id": "suffragette",
-    "name": "Suffragette",
-    "bg": "#18A95D",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 7,
-    "status": "Сокращённое движение",
-    "cause": "",
-    "text": "Сокращённое движение",
-    "reason": "SUFFRAGETTE LINE: Monday 7, Tuesday 8, Wednesday 9, Thursday 10 and Friday 11 December, the 2303 train from Barking Riverside to Gospel Oak will terminate at Upper Holloway at 2338"
    },
    {
     "id": "circle",
@@ -80,7 +80,19 @@
     "status": "Небольшие задержки",
     "cause": "проблема с путями",
     "text": "Небольшие задержки, проблема с путями",
-    "reason": "Northern Line: Minor delays between Camden Town and Modern while we fix a points failure at Morden. GOOD SERVICE on the rest of the line."
+    "reason": "Northern Line: Minor delays between Camden Town and Modern due to a points failure at Morden. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "victoria",
+    "name": "Victoria",
+    "bg": "#0098D4",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Victoria Line: Minor delays due to train cancellations."
    }
   ]
  },
@@ -111,17 +123,6 @@
     ]
    },
    {
-    "badge": "!",
-    "title": "Cannon Street (City of London)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.095174,
-     51.512662
-    ]
-   },
-   {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -130,6 +131,17 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "!",
+    "title": "Cannon Street (City of London)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.095174,
+     51.512662
     ]
    },
    {
@@ -144,14 +156,14 @@
     ]
    },
    {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.15332,
-     51.504823
+     -0.214323,
+     51.465613
     ]
    }
   ]
