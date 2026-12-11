@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:45:29.365Z",
+ "updated": "2026-12-11T22:44:38.325Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,55 +8,19 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 4,
   "items": [
-   {
-    "id": "circle",
-    "name": "Circle",
-    "bg": "#FFD300",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Circle Line: Severe delays due to an earlier trespasser on the track at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route."
-   },
-   {
-    "id": "hammersmith-city",
-    "name": "Hammersmith & City",
-    "bg": "#F3A9BB",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Hammersmith and City Line: Severe delays due to an earlier trespasser on the track at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Metropolitan Line: Severe delays between Baker Street and Aldgate due to an earlier trespasser on the track Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line."
-   },
    {
     "id": "mildmay",
     "name": "Mildmay",
     "bg": "#006FE6",
     "fg": "#fff",
     "mode": "overground",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "",
-    "text": "Сильные задержки",
-    "reason": "Mildmay Line: Severe delays due to train cancellations. London Underground are accepting tickets via any reasonable route."
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "погода",
+    "text": "Не ходит на части линии, погода",
+    "reason": "Mildmay Line: No service between Richmond and Stratford, and SEVERE DELAYS on the rest of the line due to train cancellations. London Underground and London Buses are accepting tickets via any reasonable route."
    },
    {
     "id": "central",
@@ -69,12 +33,36 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Hammersmith and City Line: Minor delays due to an earlier trespasser on the track at Shepherd's Bush Market."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Metropolitan Line: Minor delays between Baker Street and Aldgate due to an earlier trespasser on the track Shepherd's Bush Market. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 12,
   "items": [
    {
     "badge": "A40",
@@ -85,6 +73,17 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.15332,
+     51.504823
     ]
    },
    {
@@ -130,26 +129,15 @@
      -0.098252,
      51.593518
     ]
-   },
-   {
-    "badge": "A240",
-    "title": "Kingston Road (Kingston upon Thames,UNK)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.277156,
-     51.375679
-    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 5,
+  "total": 4,
   "severe": 0,
   "warnings": 0,
-  "alerts": 5,
+  "alerts": 4,
   "items": [
    {
     "level": 3,
@@ -160,17 +148,6 @@
     "ll": [
      -1.34014,
      54.87693
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Hunstanton coast in Norfolk",
-    "county": "Norfolk",
-    "river": "North Sea",
-    "ll": [
-     0.48414,
-     52.92924
     ]
    },
    {
