@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:29:32.319Z",
+ "updated": "2026-12-11T15:10:26.556Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 2,
   "items": [
    {
     "id": "central",
@@ -16,23 +16,11 @@
     "bg": "#E32017",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "препятствие на путях",
-    "text": "Сильные задержки, препятствие на путях",
-    "reason": "Central Line: Severe delays between White City and West Ruislip while we deal with a trespasser at South Ruislip. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses via any reasonable route."
-   },
-   {
-    "id": "lioness",
-    "name": "Lioness",
-    "bg": "#FAA61A",
-    "fg": "#111",
-    "mode": "overground",
-    "severity": 6,
-    "status": "Сильные задержки",
+    "severity": 9,
+    "status": "Небольшие задержки",
     "cause": "",
-    "text": "Сильные задержки",
-    "reason": "Lioness Line: Severe delays due to a vehicle hitting a bridge at Bushey. London Underground are accepting tickets via any reasonable route."
+    "text": "Небольшие задержки",
+    "reason": "Central Line: Minor delays due to train cancellations."
    },
    {
     "id": "circle",
@@ -45,24 +33,12 @@
     "cause": "погода",
     "text": "Небольшие задержки, погода",
     "reason": "Circle Line: Minor delays anticlockwise only due to train cancellations. GOOD SERVICE clockwise."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 14,
+  "total": 12,
   "items": [
    {
     "badge": "A240",
@@ -87,6 +63,17 @@
     ]
    },
    {
+    "badge": "A121",
+    "title": "Monarchs Way (UNK)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.032284,
+     51.683544
+    ]
+   },
+   {
     "badge": "!",
     "title": "Cannon Street (City of London)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -106,17 +93,6 @@
     "ll": [
      -0.098252,
      51.593518
-    ]
-   },
-   {
-    "badge": "A501",
-    "title": "City Road (Hackney,Islington)",
-    "text": "Emergency service incidents",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.099665,
-     51.530297
     ]
    },
    {
