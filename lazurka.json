@@ -17,7 +17,7 @@
     "2 500 м², 5 уровней, 21 спальня",
     "≈ 188 000 € за м²"
    ],
-   "img": null,
+   "img": "img/mc/mc-162.jpg",
    "src": {
     "name": "Le Tribunal du Net",
     "url": "https://www.letribunaldunet.fr/actualites/appartement-471-millions-euros-monaco-record-immobilier.html"
@@ -32,7 +32,13 @@
     7.433
    ],
    "place": "Мартерра",
-   "pic": "Mareterra Monaco"
+   "pic": "Mareterra Monaco",
+   "credit": {
+    "by": "Indigo&amp;fushia",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:20220621_100755_Monaco.jpg",
+    "file": "File:20220621 100755 Monaco.jpg"
+   }
   },
   {
    "id": "mc-163",
@@ -51,7 +57,7 @@
     "Габриэлла старше на 2 минуты",
     "Жак — первый наследник трона"
    ],
-   "img": null,
+   "img": "img/mc/mc-163.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/prince-jacques-and-princess-gabriella-celebrate-their-12th-birthday-with-new-official-portraits/"
@@ -66,7 +72,13 @@
     7.4199
    ],
    "place": "Княжеский дворец",
-   "pic": "Prince's Palace of Monaco"
+   "pic": "Prince's Palace of Monaco",
+   "credit": {
+    "by": "Niels Mickers",
+    "lic": "CC BY 3.0 nl",
+    "url": "https://commons.wikimedia.org/wiki/File:Princely_Palace_of_Monaco.JPG",
+    "file": "File:Princely Palace of Monaco.JPG"
+   }
   },
   {
    "id": "mc-164",
@@ -85,7 +97,7 @@
     "Приговор: 4 месяца условно",
     "12 декабря, 20:45: «Ницца» — «Ланс»"
    ],
-   "img": null,
+   "img": "img/mc/mc-164.jpg",
    "src": {
     "name": "Nice Premium",
     "url": "https://www.nicepremium.fr/actualites/nice/propos-racistes-lors-dom-ogc-nice-les-deux-hommes-condamnes-alexy-bosetti-sort-du-silence/"
@@ -100,7 +112,13 @@
     7.1926
    ],
    "place": "Альянц Ривьера",
-   "pic": "Allianz Riviera Nice"
+   "pic": "Allianz Riviera Nice",
+   "credit": {
+    "by": "Mirasol",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Allianzcoupdenvoi.jpg",
+    "file": "File:Allianzcoupdenvoi.jpg"
+   }
   },
   {
    "id": "mc-165",
@@ -119,7 +137,7 @@
     "Музей доисторической антропологии, 56 bis бул. Экзотического сада",
     "Детские мастер-классы бесплатно"
    ],
-   "img": null,
+   "img": "img/mc/mc-165.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/prehistoric-finds-from-spains-painted-caves-arrive-in-monaco/"
@@ -134,7 +152,13 @@
     7.4115
    ],
    "place": "Экзотический сад",
-   "pic": "Jardin Exotique Monaco"
+   "pic": "Jardin Exotique Monaco",
+   "credit": {
+    "by": "Zairon",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monaco_Boulevard_du_Jardin_Exotique_06_2021.jpg",
+    "file": "File:Monaco Boulevard du Jardin Exotique 06 2021.jpg"
+   }
   },
   {
    "id": "mc-156",
