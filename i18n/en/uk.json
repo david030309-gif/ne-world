@@ -1,4 +1,19 @@
 {
+ "uk-239": {
+  "src": "Умер Дон Маклин, автор песни American Pie",
+  "t": "Don McLean, who wrote American Pie, has died",
+  "p": [
+   "The American singer-songwriter was 81. He died on Thursday, 10 December, in hospital in Palm Springs after a cardiac arrest caused by complications of heart disease, his manager Kirt Webster said, according to the Press Association.",
+   "American Pie, released in 1971, reached number two in the UK chart, and Madonna's cover went to number one in 2000. His Van Gogh song Vincent and his cover of Crying were also hits in Britain.",
+   "This year McLean announced a farewell tour that included eight concerts in Britain and Ireland in 2027. His partner Paris Dylan said she was devastated.",
+   "The musician performed for more than 50 years, and practically everyone knows the song."
+  ],
+  "b": [
+   "The American singer-songwriter was 81.",
+   "American Pie, released in 1971, reached number two in the UK chart, and Madonna's cover went to number one in 2000.",
+   "His Van Gogh song Vincent and his cover of Crying were also hits in Britain."
+  ]
+ },
  "uk-238": {
   "src": "В выходные над Британией пройдёт один из лучших звездопадов года",
   "t": "One of the year's best meteor showers will light up British skies this weekend",
@@ -858,36 +873,6 @@
   ],
   "b": [
    "In central London, right in front of Big Ben, an old Zhiguli (Lada) with Ivano-Frankivsk region number plates was filmed."
-  ]
- },
- "uk-172": {
-  "src": "Британцем, погибшим при стрельбе в Кракове, оказался 32-летний диджей из Шотландии",
-  "t": "Briton killed in Kraków shooting named as 32-year-old DJ from Scotland",
-  "p": [
-   "Among the six people killed on 7 November in Kraków's Main Square was James Thomas Campbell from Prestwick in South Ayrshire, the BBC and Sky News report. He worked as a DJ in Ayrshire.",
-   "Police Scotland confirmed the Scot's death, but formal identification has not yet taken place. Counter-terrorism officers are supporting the family. Police want to complete the identification as soon as possible so the body can be brought home. The family have asked for privacy.",
-   "The gunman, 24, fired at random people, and the bodies of his parents and sister were later found at his home. He died in hospital on 9 November. Another Briton was among the 16 injured.",
-   "Foreign Secretary Ed Miliband said the government mourns the British man and the other victims."
-  ],
-  "b": [
-   "The BBC and Sky News report this.",
-   "He worked as a DJ in Ayrshire.",
-   "Police Scotland confirmed the Scot's death, but formal identification has not yet taken place."
-  ]
- },
- "uk-170": {
-  "src": "Суд в США разрешил Трампу судиться с BBC на 10 миллиардов долларов",
-  "t": "US court allows Trump to sue the BBC for $10 billion",
-  "p": [
-   "Federal judge Jeffrey Kuntz in Florida has refused to dismiss Donald Trump's lawsuit against the BBC. The ruling was issued on Tuesday, 10 November, the Guardian reports.",
-   "The case concerns the Panorama film \"Trump. A Second Chance\". It spliced together two phrases Trump said before the storming of the Capitol on 6 January, although almost 55 minutes passed between them. The BBC has already apologised for the edit. The judge wrote that this was not trimming at the edges but creating something different.",
-   "The court did dismiss part of the claims. Trump will still have to prove actual damage, since the film was not shown in Florida, and he must give a deposition to the BBC's lawyers by 11 December. The corporation said it was surprised by the ruling but confident in its position.",
-   "Trump called the ruling a \"huge victory\". The case now moves to the next stage."
-  ],
-  "b": [
-   "Federal judge Jeffrey Kuntz in Florida has refused to dismiss Donald Trump's lawsuit against the BBC.",
-   "The ruling was issued on Tuesday, 10 November, the Guardian reports.",
-   "The case concerns the Panorama film \"Trump."
   ]
  }
 }
