@@ -646,3 +646,9 @@ html.vt-back::view-transition-new(root){animation-name:vtInL}
 .adimg{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:4px;margin:0 0 14px}
 .adpost .adh{display:block}.adpost .adx{display:block;margin:0}
 .adpost .adm{display:block;margin-top:12px}
+
+/* Glob logo (12.12.2026): the wordmark on the welcome screen and in the globe page header */
+#intro .iname .iwm{display:block;height:clamp(52px,14vw,72px);width:auto;margin:4px auto 0}
+#intro .iname .iwm-lt,:root.lt #intro .iname .iwm:not(.iwm-lt){display:none}
+:root.lt #intro .iname .iwm-lt{display:block}
+.bmark .bwm{display:block;height:24px;width:auto}

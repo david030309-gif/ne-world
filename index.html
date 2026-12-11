@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ne Globus — русскоязычные новости там, где вы живёте</title>
+<title>Glob — русскоязычные новости там, где вы живёте</title>
 <meta name="description" content="Новости на русском для тех, кто живёт в Швейцарии, Британии, Монако и Израиле. Выберите страну на глобусе.">
 <link rel="canonical" href="https://david030309-gif.github.io/ne-world/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Ne Globus">
-<meta property="og:title" content="Ne Globus — русскоязычные новости там, где вы живёте">
+<meta property="og:site_name" content="Glob">
+<meta property="og:title" content="Glob — русскоязычные новости там, где вы живёте">
 <meta property="og:description" content="Новости на русском для тех, кто живёт в Швейцарии, Британии, Монако и Израиле.">
 <meta property="og:image" content="https://david030309-gif.github.io/ne-world/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -22,28 +22,28 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="apple-mobile-web-app-title" content="Ne Globus">
+<meta name="apple-mobile-web-app-title" content="Glob">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,700&family=Onest:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=30">
+<link rel="stylesheet" href="app.css?v=31">
 <script>/* theme before first paint, so a light-mode phone never flashes dark */try{const t=localStorage.getItem('nwTheme');if(t?t==='light':matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.classList.add('lt')}catch(e){}</script>
 <script>/* start downloading the open country's news right away, before the app code arrives */try{const h=location.hash.slice(1),k=(h.match(/^(ch|uk|mc|il|ae|eho)/)||[])[1]||(h===''?localStorage.getItem('region'):null),F={ch:['data/ch.json','data/eho.json'],eho:['data/ch.json','data/eho.json'],uk:['data/uk.json'],mc:['lazurka.json'],il:['shabbat.json']};
  if(k&&F[k])window.__pre=Object.fromEntries(F[k].map(u=>[u,fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]))}catch(e){}</script>
-<script defer src="i18n.js?v=19"></script>
+<script defer src="i18n.js?v=20"></script>
 <script>/* globe libraries: loaded on demand (window.__lib), and right away only when the page opens on the globe */
 window.__lib=function(s){var L=window.__libs||(window.__libs={});return L[s]||(L[s]=new Promise(function(ok,no){var e=document.createElement('script');e.src=s;e.onload=ok;e.onerror=function(){delete L[s];no()};document.head.appendChild(e)}))};
 try{var gh=location.hash.slice(1);if(gh===''&&!localStorage.getItem('region')||gh==='globe'){__lib('d3.min.js');__lib('topojson-client.min.js')}}catch(e){}</script>
-<script defer src="app.js?v=41"></script>
+<script defer src="app.js?v=42"></script>
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
 <!-- welcome screen: once per visit, on the home page (and again after 10+ minutes away); tap to skip -->
 <div id="intro" hidden aria-hidden="true"><div class="ibg"></div>
- <div class="ibox"><span class="iorb"><span class="iring"></span><img src="brand/ne-globus-mark.png" alt="" width="200" height="200" loading="lazy"></span>
-  <p class="iname">Ne <b>Globus</b></p><p class="itag">Русскоязычные новости</p></div>
+ <div class="ibox"><span class="iorb"><span class="iring"></span><img src="brand/glob-mark-disc.png" alt="" width="200" height="200" loading="lazy"></span>
+  <p class="iname"><img class="iwm" src="brand/glob-logo.webp" alt="Glob" width="304" height="112"><img class="iwm iwm-lt" src="brand/glob-logo-lt.webp" alt="" width="304" height="112"></p><p class="itag">Русскоязычные новости</p></div>
  <p class="iamg">ALPINE MEDIA GROUP</p>
 </div>
 <script>try{const h=location.hash.slice(1);if((h===''||h==='globe')&&!sessionStorage.getItem('nwIntro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){sessionStorage.setItem('nwIntro','1');document.getElementById('intro').hidden=false;window.__introT0=performance.now()}}catch(e){}</script>
@@ -55,12 +55,12 @@ try{var gh=location.hash.slice(1);if(gh===''&&!localStorage.getItem('region')||g
       <div class="zbtns"><button type="button" data-gz="1" aria-label="Приблизить глобус">+</button><button type="button" data-gz="-1" aria-label="Отдалить глобус">−</button></div>
     </div>
     <div class="pside">
-      <div class="brand"><span class="bmark"><img src="brand/ne-globus-mark.webp" data-lg="brand/ne-globus-mark.webp" alt="" width="32" height="32">Ne Globus</span><nav class="langs" id="langs" aria-label="Язык"></nav></div>
+      <div class="brand"><span class="bmark"><img class="bwm" src="brand/glob-logo.webp" data-lg="brand/glob-logo.webp" alt="Glob" width="76" height="28"></span><nav class="langs" id="langs" aria-label="Язык"></nav></div>
       <h1 class="ph1" tabindex="-1">Где вы находитесь?</h1>
       <p class="plead">Русскоязычные новости там, где вы живёте. Выберите страну на глобусе или в списке — лента подстроится под неё.</p>
       <button type="button" class="phint" id="phint">Выберите страну на глобусе или в списке ниже<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
       <ul class="clist" id="choices"></ul>
-      <nav class="pfoot" aria-label="О сайте"><a href="about.html">О проекте</a><a href="contacts.html">Контакты</a><a href="ads.html">Реклама в Ne Globus</a><a href="privacy.html">Конфиденциальность</a><a href="impressum.html">Импрессум</a></nav>
+      <nav class="pfoot" aria-label="О сайте"><a href="about.html">О проекте</a><a href="contacts.html">Контакты</a><a href="ads.html">Реклама в Glob</a><a href="privacy.html">Конфиденциальность</a><a href="impressum.html">Импрессум</a></nav>
     </div>
   </main>
   <div id="tip" aria-hidden="true"></div>
@@ -93,11 +93,11 @@ try{var gh=location.hash.slice(1);if(gh===''&&!localStorage.getItem('region')||g
     <div id="feed"></div>
     <article id="post" hidden></article>
   </main>
-  <button type="button" id="toGlobe" class="toglobe" aria-label="Все страны на глобусе" tabindex="-1"><span class="tgm"><img src="brand/ne-globus-mark.webp" data-lg="brand/ne-globus-mark.webp" alt="" width="40" height="40" decoding="async"><svg class="tga" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></span><span class="tgt" id="tgt">Все страны</span></button>
+  <button type="button" id="toGlobe" class="toglobe" aria-label="Все страны на глобусе" tabindex="-1"><span class="tgm"><img src="brand/glob-mark.webp" data-lg="brand/glob-mark.webp" alt="" width="40" height="40" decoding="async"><svg class="tga" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></span><span class="tgt" id="tgt">Все страны</span></button>
   <footer class="foot">
     <div class="fin"><span id="foot"></span>
-      <nav aria-label="О сайте"><a href="about.html">О проекте</a><a href="contacts.html">Контакты</a><a href="ads.html">Реклама в Ne Globus</a><a href="privacy.html">Конфиденциальность</a><a href="impressum.html">Импрессум</a></nav>
-      <span>Ne Globus · Alpine Media Group</span></div>
+      <nav aria-label="О сайте"><a href="about.html">О проекте</a><a href="contacts.html">Контакты</a><a href="ads.html">Реклама в Glob</a><a href="privacy.html">Конфиденциальность</a><a href="impressum.html">Импрессум</a></nav>
+      <span>Glob · Alpine Media Group</span></div>
   </footer>
 </section>
 </body>

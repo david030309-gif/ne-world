@@ -1004,7 +1004,7 @@ function navStep(h){const top=NAV[NAV.length-1];
  if(top)Object.assign(top,{y:scrollY,chip,query,dzf,shown});
  if(NAV.length>1&&NAV[NAV.length-2].h===h){NAV.pop();return NAV[NAV.length-1]}
  NAV.push({h});return 'new'}
-const HOME_META=['Ne Globus — русскоязычные новости там, где вы живёте','Новости на русском для тех, кто живёт в Швейцарии, Британии, Монако и Израиле. Выберите страну на глобусе.'];
+const HOME_META=['Glob — русскоязычные новости там, где вы живёте','Новости на русском для тех, кто живёт в Швейцарии, Британии, Монако и Израиле. Выберите страну на глобусе.'];
 function parseHash(h){const m=h.match(/^(ch|uk|mc|il|ae|eho)(?:-(\d+|dvizh|map))?$/);if(!m)return null;
  const k=m[1],reg=k==='eho'?'ch':k,post=/^\d+$/.test(m[2]||'');
  return {k,reg,post,dz:m[2]==='dvizh'||(k==='eho'&&!post),map:m[2]==='map'}}

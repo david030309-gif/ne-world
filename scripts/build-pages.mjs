@@ -21,7 +21,7 @@ const safe = h => String(h).replace(/<\/?([a-z0-9]+)([^>]*)>/gi, (t, n, a) => { 
 const plain = s => String(s ?? '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 const date = (iso, tz) => new Date(iso).toLocaleString('ru-RU', { timeZone: tz, day: 'numeric', month: 'long', year: 'numeric' });   // date only, no time (David, 30.11.2026)
 const hm = (iso, tz) => new Date(iso).toLocaleTimeString('ru-RU', { timeZone: tz, hour: '2-digit', minute: '2-digit' });
-const FOOT = `<footer class="foot"><nav aria-label="О сайте"><a href="../../about.html">О проекте</a><a href="../../contacts.html">Контакты</a><a href="../../ads.html">Реклама в Ne Globus</a><a href="../../privacy.html">Конфиденциальность</a><a href="../../impressum.html">Импрессум</a></nav><span>Ne Globus · Alpine Media Group</span></footer>`;
+const FOOT = `<footer class="foot"><nav aria-label="О сайте"><a href="../../about.html">О проекте</a><a href="../../contacts.html">Контакты</a><a href="../../ads.html">Реклама в Glob</a><a href="../../privacy.html">Конфиденциальность</a><a href="../../impressum.html">Импрессум</a></nav><span>Glob · Alpine Media Group</span></footer>`;
 const THEME = `<script>try{const t=localStorage.getItem('nwTheme');if(t?t==='light':matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.classList.add('lt')}catch(e){}</script>`;
 
 function page(key, p, m) {
@@ -39,7 +39,7 @@ function page(key, p, m) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Ne Globus">
+<meta property="og:site_name" content="Glob">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:image" content="${esc(img)}">
@@ -63,7 +63,7 @@ ${THEME}
 ${p.img && !String(p.img).startsWith('data:') ? `<figure class="afig"><img src="${/^https?:/.test(p.img) ? esc(p.img) : '../../' + esc(p.img)}" alt="" width="1200" height="800">${p.credit ? `<figcaption class="cred">Фото: <a href="${esc(p.credit.url)}">${esc(p.credit.by)}</a>, ${esc(p.credit.lic)} · Wikimedia Commons</figcaption>` : ''}</figure>` : ''}
 <div class="body">${(p.src || p.ad ? (p.paras || []) : tidyParas(p.paras)).map(x => `<p>${safe(x)}</p>`).join('\n')}</div>
 <p class="asrc">${src}</p>
-<p><a class="btn" href="../../#${id}">Открыть в Ne Globus</a></p>
+<p><a class="btn" href="../../#${id}">Открыть в Glob</a></p>
 </main>
 ${FOOT}
 </body>

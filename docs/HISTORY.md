@@ -280,3 +280,6 @@
 - Trust pages (about, contacts, ads, privacy, impressum) to be rewritten together with David: now too thin and unprofessional.
 - David: a long press on «Все страны» opened the app a second time (iOS link preview). Fixed, plus a full audit: duplicate reposts shown once, channel signature lines removed from texts, 52 service posts (subscribe/boost/greetings/party and service ads) hidden as «Служебное», «3 июль» → «3 июл» on the Lazurka map, empty posts link to Telegram, small tap targets enlarged, missing English map labels.
 - David: posts marked «на правах рекламы» are ads (e.g. «Разбираешь гардероб перед праздниками?», the Flâneur walks). The bot missed them because the marker sits in the last line, which it cut as the channel signature before checking. Now ads are never shown as news and the newest one fills the «Здесь могла быть ваша реклама» slot until launch.
+
+## 12.12.2026
+- David: the app is renamed **Glob** (from Ne Globus: too long for an app). Logo: monochrome striped G (a sphere of 7 bands narrowing to the poles, on the G of Outfit ExtraBold), chosen over the thin G-globe, the Revolut-style cut G and the photo G with NASA night lights. Replaced everywhere: welcome screen, header, icons, manifest, titles, trust pages, static article pages, og.jpg. Channel names (Ne Alpy, Ne Mayfair…) stay.

@@ -1,4 +1,4 @@
-/* Ne Globus — interface languages: ru (original), en, de, fr.
+/* Glob — interface languages: ru (original), en, de, fr.
    The news texts come translated from i18n/<lang>/<country>.json (written by a scheduled task);
    everything the app itself writes is translated here: exact phrases (D), and patterns for dates, counts and «A · B» lines.
    Russian stays the source: the app is written in Russian and this layer swaps the words in the page as it is drawn. */
@@ -91,7 +91,7 @@ const W=`Главная|Top stories|Top|À la une
 Нажмите на значок, чтобы увидеть событие.|Tap a marker to see the event.|Tippen Sie auf ein Symbol, um das Ereignis zu sehen.|Touchez un marqueur pour voir l’événement.
 Все новости|All news|Alle Nachrichten|Toutes les actualités
 Читать брифинг|Read the briefing|Briefing lesen|Lire le briefing
-Реклама в Ne Globus|Advertise with Ne Globus|Werben auf Ne Globus|Publicité sur Ne Globus
+Реклама в Glob|Advertise with Glob|Werben auf Glob|Publicité sur Glob
 Здесь могла быть ваша реклама|Your ad could be here|Hier könnte Ihre Werbung stehen|Votre publicité ici
 На правах рекламы|Sponsored|Anzeige|Contenu sponsorisé
 Русскоязычные читатели в Швейцарии, Британии, Монако, Ницце и Израиле. Пост, баннер или спецпроект — в одной стране или во всех.|Russian-speaking readers in Switzerland, Britain, Monaco, Nice and Israel. A post, a banner or a special project, in one country or in all of them.|Russischsprachige Leser in der Schweiz, in Grossbritannien, Monaco, Nizza und Israel. Beitrag, Banner oder Sonderprojekt, in einem Land oder in allen.|Des lecteurs russophones en Suisse, au Royaume-Uni, à Monaco, à Nice et en Israël. Publication, bannière ou opération spéciale, dans un pays ou dans tous.
@@ -331,7 +331,7 @@ Ne Provence — новости Франции на русском|Ne Provence �
 Новости Монако и Ниццы на русском|News from Monaco and Nice|News aus Monaco und Nizza|L'actualité de Monaco et Nice
 Новости Израиля на русском|News from Israel|News aus Israel|L'actualité d'Israël
 Главные события страны, важные изменения и повседневная жизнь — в одном русскоязычном приложении.|The country's main stories, important changes and everyday life, all in one app.|Die wichtigsten Ereignisse, Änderungen und der Alltag des Landes in einer App.|Les grands événements du pays, les changements importants et la vie quotidienne, dans une seule application.
-Ne Globus — русскоязычные новости там, где вы живёте|Ne Globus — news where you live|Ne Globus — News dort, wo Sie leben|Ne Globus — l'actualité là où vous vivez
+Glob — русскоязычные новости там, где вы живёте|Glob — news where you live|Glob — News dort, wo Sie leben|Glob — l'actualité là où vous vivez
 Движ — ehoschweiz · Ne Alpy|Dvizh — ehoschweiz · Ne Alpy|Dvizh — ehoschweiz · Ne Alpy|Dvizh — ehoschweiz · Ne Alpy
 пишем своими словами, со ссылкой на источник|written in our own words, with a link to the source|in eigenen Worten, mit Link zur Quelle|rédigé avec nos mots, avec un lien vers la source
 Перевод скоро|Translation coming soon|Übersetzung folgt|Traduction bientôt
