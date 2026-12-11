@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:58:04.041Z",
+ "updated": "2026-12-11T13:29:32.319Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,31 +8,31 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 4,
   "items": [
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "погода",
-    "text": "Сильные задержки, погода",
-    "reason": "Metropolitan Line: Severe delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line."
-   },
    {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "препятствие на путях",
+    "text": "Сильные задержки, препятствие на путях",
+    "reason": "Central Line: Severe delays between White City and West Ruislip while we deal with a trespasser at South Ruislip. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses via any reasonable route."
+   },
+   {
+    "id": "lioness",
+    "name": "Lioness",
+    "bg": "#FAA61A",
+    "fg": "#111",
+    "mode": "overground",
+    "severity": 6,
+    "status": "Сильные задержки",
     "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Central Line: Minor delays due to train cancellations."
+    "text": "Сильные задержки",
+    "reason": "Lioness Line: Severe delays due to a vehicle hitting a bridge at Bushey. London Underground are accepting tickets via any reasonable route."
    },
    {
     "id": "circle",
@@ -44,25 +44,26 @@
     "status": "Небольшие задержки",
     "cause": "погода",
     "text": "Небольшие задержки, погода",
-    "reason": "Circle Line: Minor delays clockwise only due to train cancellations. GOOD SERVICE anticlockwise."
+    "reason": "Circle Line: Minor delays anticlockwise only due to train cancellations. GOOD SERVICE clockwise."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 15,
+  "total": 14,
   "items": [
-   {
-    "badge": "A10",
-    "title": "Great Cambridge Road (Enfield)",
-    "text": "Asset issues",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.060208,
-     51.649332
-    ]
-   },
    {
     "badge": "A240",
     "title": "Kingston Road (Kingston upon Thames,UNK)",
@@ -86,14 +87,14 @@
     ]
    },
    {
-    "badge": "A121",
-    "title": "Monarchs Way (UNK)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
+    "badge": "!",
+    "title": "Cannon Street (City of London)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
     "ll": [
-     -0.032284,
-     51.683544
+     -0.095174,
+     51.512662
     ]
    },
    {
@@ -108,25 +109,47 @@
     ]
    },
    {
-    "badge": "!",
-    "title": "Cannon Street (City of London)",
-    "text": "Дорожные работы, дорога частично перекрыта",
+    "badge": "A501",
+    "title": "City Road (Hackney,Islington)",
+    "text": "Emergency service incidents",
     "severity": "Moderate",
-    "rank": 4,
+    "rank": 3,
     "ll": [
-     -0.095174,
-     51.512662
+     -0.099665,
+     51.530297
+    ]
+   },
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.15332,
+     51.504823
     ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 8,
+  "total": 9,
   "severe": 0,
   "warnings": 0,
-  "alerts": 8,
+  "alerts": 9,
   "items": [
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Tyne and Wear coast",
+    "county": "County Durham, Hartlepool, North Tyneside, South Tyneside, Sunderland",
+    "river": "North Sea",
+    "ll": [
+     -1.34014,
+     54.87693
+    ]
+   },
    {
     "level": 3,
     "label": "Может подняться вода",
