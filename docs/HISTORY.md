@@ -283,3 +283,4 @@
 
 ## 12.12.2026
 - David: the app is renamed **Glob** (from Ne Globus: too long for an app). Logo: monochrome striped G (a sphere of 7 bands narrowing to the poles, on the G of Outfit ExtraBold), chosen over the thin G-globe, the Revolut-style cut G and the photo G with NASA night lights. Replaced everywhere: welcome screen, header, icons, manifest, titles, trust pages, static article pages, og.jpg. Channel names (Ne Alpy, Ne Mayfair…) stay.
+- David: the site-only countries publish straight away, no approval in Telegram (Ne Lazurka, Ne Shabbat) — «будем смотреть, как работает». Ne Habibi (UAE) gets the same twice-daily auto-publishing task with sources in `docs/PUBLISH.md`. The task prompts were given to David to paste into his scheduled tasks (they run on his computers, not in this repository).
