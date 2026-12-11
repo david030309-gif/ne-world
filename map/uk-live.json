@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:23:07.115Z",
+ "updated": "2026-12-11T20:41:57.516Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,32 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 5,
   "items": [
+   {
+    "id": "circle",
+    "name": "Circle",
+    "bg": "#FFD300",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "происшествие с пассажиром",
+    "text": "Не ходит на части линии, происшествие с пассажиром",
+    "reason": "Circle Line: No service between Edgware Road and Hammersmith while we deal with a customer incident at Shepherd's Bush Market. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "происшествие с пассажиром",
+    "text": "Не ходит на части линии, происшествие с пассажиром",
+    "reason": "Hammersmith and City Line: No service between Edgware Road and Hammersmith while we deal with a customer incident at Shepherd's Bush Market. GOOD SERVICE on the rest of the line."
+   },
    {
     "id": "mildmay",
     "name": "Mildmay",
@@ -33,6 +57,18 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "victoria",
+    "name": "Victoria",
+    "bg": "#0098D4",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Victoria Line: Minor delays due to train cancellations."
    }
   ]
  },
@@ -60,17 +96,6 @@
     "ll": [
      -0.174278,
      51.520091
-    ]
-   },
-   {
-    "badge": "A121",
-    "title": "Monarchs Way (UNK)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.032284,
-     51.683544
     ]
    },
    {
@@ -104,6 +129,17 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.15332,
+     51.504823
     ]
    }
   ]
