@@ -18,7 +18,7 @@
     "Оборона — Либерман, МИД — Лапид, нацбезопасность — Голан",
     "«Раам» поддерживает правительство извне"
    ],
-   "img": null,
+   "img": "img/il/il-118.jpg",
    "src": {
     "name": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
@@ -33,7 +33,13 @@
     35.2054
    ],
    "place": "Кнессет, Иерусалим",
-   "pic": "Knesset building"
+   "pic": "Knesset building",
+   "credit": {
+    "by": "Joshua Paquin, Ottawa, Canada, Joshuapaquin on the English W",
+    "lic": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Knesset_building_(edited).jpg",
+    "file": "File:Knesset building (edited).jpg"
+   }
   },
   {
    "id": "il-119",
