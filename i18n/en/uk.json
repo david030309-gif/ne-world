@@ -849,21 +849,6 @@
    "Under the terms of the deal, more than 70% of each British-built boat will be made by British suppliers."
   ]
  },
- "uk-174": {
-  "src": "Ипотека в Британии дорожает с 1 декабря у Barclays, Lloyds, Halifax и Nationwide",
-  "t": "Mortgages in Britain get dearer from 1 December at Barclays, Lloyds, Halifax and Nationwide",
-  "p": [
-   "Banks are passing on to mortgages the Bank of England's decision of 5 November, when the rate rose from 3.75% to 4%. Almost all of them are raising their rates by the same 0.25 points. By MoneySavingExpert's calculation, that is about £15 a month for every £100,000 borrowed.",
-   "Trackers and SVRs, the rate after a fix ends, are going up. Barclays' SVR will rise from 5.74% to 5.99%, Lloyds' from 5.75% to 6%, Halifax's from 7.24% to 7.49% and Nationwide's from 6.49% to 6.74%. Santander will raise rates on 3 December, Clydesdale on 16 November.",
-   "Those on a fixed rate are not affected until their fix ends. NatWest and RBS have not yet announced a decision.",
-   "According to MSE, SVRs are now usually between 6 and 7%, the best fixes are around 5%, and new fixes may even get cheaper."
-  ],
-  "b": [
-   "Banks are passing on to mortgages the Bank of England's decision of 5 November, when the rate rose from 3.75% to 4%.",
-   "Almost all of them are raising their rates by the same 0.25 points.",
-   "By MoneySavingExpert's calculation, that is about £15 a month for every £100,000 borrowed."
-  ]
- },
  "uk-240": {
   "src": "JPMorgan хочет построить в Лондоне стеклянную пирамиду высотой 265 метров",
   "t": "JPMorgan wants to build a 265-metre glass pyramid in London",
@@ -877,6 +862,22 @@
    "The American bank has unveiled plans for a new UK headquarters in Canary Wharf.",
    "The building was designed by Foster + Partners, the studio behind London's Gherkin.",
    "It is a huge glass pyramid on the bank of the Thames."
+  ]
+ },
+ "uk-243": {
+  "src": "Фьюри и Джошуа сегодня выйдут на ринг",
+  "t": "Fury and Joshua step into the ring tonight",
+  "p": [
+   "Tonight at the Principality Stadium in Cardiff two British heavyweights, Tyson Fury and Anthony Joshua, will meet. The fight has been under negotiation for more than ten years, and now it is finally happening.",
+   "At stake is the vacant WBA world title with “super champion” status. Many are calling it one of the biggest fights in the history of British boxing.",
+   "The show starts at 23:00 London time, with the main event ring walks expected at around 1 am. On the undercard, former world champion Deontay Wilder takes on Martin Bakole.",
+   "The fight will be shown on Netflix at no extra cost to subscribers.",
+   "Who are you backing?<br>Fury<br>Joshua"
+  ],
+  "b": [
+   "The fight has been under negotiation for more than ten years, and now it is finally happening.",
+   "At stake is the vacant WBA world title with “super champion” status.",
+   "Many are calling it one of the biggest fights in the history of British boxing."
   ]
  }
 }

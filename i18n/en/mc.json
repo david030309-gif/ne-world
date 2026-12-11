@@ -732,50 +732,6 @@
   "pl": "Grimaldi Forum",
   "src": "Twiga в Монте-Карло закрывают на 15 дней: несовершеннолетние, алкоголь и музыка после закрытия"
  },
- "mc-101": {
-  "t": "A €210 million dispute: Monaco court freezes the Caroli case pending a corruption verdict",
-  "p": [
-   "Monaco's Supreme Court has suspended the review of two earlier rulings, from 2018 and 2020, on the Fishermen's Esplanade project below the Rock. The decision is dated 18 November and was published on 4 December. In 2020 the court ordered the state to pay the company Caroli Immo almost €137 million plus interest (the company had asked for more than €423 million).",
-   "In 2024 the state demanded that these rulings be overturned because they are the subject of a criminal case. Charges have been brought against former Supreme Court president Didier Linotte and Thierry Lacoste, former lawyer to Prince Albert II. Both are presumed innocent and reject the suspicions. The state and the Prince personally have joined the proceedings as civil parties.",
-   "Caroli says that with interest the debt has grown to €210 million and that every month of delay costs the treasury about €1.5 million. The company warns that the criminal trial could last 5–10 years and has already applied to the European Court of Human Rights."
-  ],
-  "b": [
-   "With interest, the debt is about €210 million.",
-   "Every month of delay costs about €1.5 million.",
-   "The case is waiting for a criminal verdict."
-  ],
-  "pl": "Fishermen's Esplanade",
-  "src": "Спор на 210 млн €: суд Монако заморозил дело Caroli до приговора по коррупции"
- },
- "mc-103": {
-  "t": "Nice mayor Éric Ciotti against Nice-Matin: a defamation suit and cut advertising",
-  "p": [
-   "On 26 November Nice-Matin published an investigation into the relationship between mayor Éric Ciotti and Hugues Moutouh, prefect of the Alpes-Maritimes from 2023 to 2025. The newspaper writes about Telegram messages and videos of arrests that allegedly reached Ciotti before he posted them online.",
-   "On 1 December Ciotti announced that he is filing a defamation suit and called the articles nonsense. According to La Lettre, the town hall and the Metropolis have begun pulling advertising from Nice-Matin: of three campaigns, one was cancelled — on the reopening of the MAMAC museum. The newspaper is losing several tens of thousands of euros.",
-   "The town hall replies that the advertising budget had already been halved in 2026, and that since 2020 the city and its bodies have paid Nice-Matin more than €3.5 million. \"Public money does not belong to the press,\" the mayor says. The newsroom complains that the town hall has not answered journalists for several days."
-  ],
-  "b": [
-   "Ciotti is filing a defamation suit.",
-   "Since 2020 the city has paid the newspaper more than €3.5 million."
-  ],
-  "pl": "Nice town hall",
-  "src": "Мэр Ниццы Эрик Чотти против Nice-Matin: иск о клевете и урезанная реклама"
- },
- "mc-93": {
-  "t": "Monaco introduces a 15% minimum tax for large multinational groups",
-  "p": [
-   "On 3 December Monaco's National Council voted for a law on a 15% minimum tax for large multinational groups. It applies to companies with consolidated revenue of at least €750 million in at least two of the last four years. According to the authorities, there are fewer than thirty such groups in the Principality.",
-   "The mechanism is called QDMTT: if a group actually pays less than 15% in Monaco, it will pay the difference here rather than in another country. It is a response to the OECD's global reform, under which other states would otherwise collect the unpaid tax. The ordinary corporate tax, ISB, does not change.",
-   "The law covers financial years beginning on or after 31 December 2026; the first returns and payments are expected from 2029. Neither the government nor parliament has said how much money it will bring into the budget or which companies it will affect. The mechanism still has to be recognised by the OECD."
-  ],
-  "b": [
-   "A 15% rate for groups with revenue of €750 million or more.",
-   "Fewer than 30 companies will fall under the law.",
-   "First payments from 2029; the ISB tax is unchanged."
-  ],
-  "pl": "National Council",
-  "src": "Монако ввело минимальный налог 15% для крупных международных групп"
- },
  "mc-97": {
   "t": "An uncensored \"La Vie parisienne\": Christian Lacroix stages Offenbach at the Monte-Carlo Opera",
   "p": [
@@ -881,5 +837,65 @@
    "115 hampers for Beausoleil and people in need"
   ],
   "pl": "Castel Roc, the Rock"
+ },
+ "mc-162": {
+  "src": "Самая дорогая квартира в мире — в Монако: Ринат Ахметов заплатил за пентхаус в Le Renzo около 471 млн €",
+  "t": "The world's most expensive flat is in Monaco: Rinat Akhmetov paid around €471m for a penthouse in Le Renzo",
+  "p": [
+   "The record Bloomberg reported in the spring still stands: Ukrainian billionaire Rinat Akhmetov, owner of the SCM group, bought a flat in the Le Renzo building in Mareterra, the new district built on reclaimed land, for about €471m. That is more than has ever been paid for any home in the world.",
+   "The money buys around 2,500 m² over five levels, 21 bedrooms, a private pool and eight parking spaces. That works out at roughly €188,000 per square metre, almost twice the average for Le Renzo itself.",
+   "SCM confirmed the purchase but would not name the price: according to the company, the investment in Le Renzo was made during construction, in 2021, and the deal was finalised in 2024, according to press reports. Mareterra, six hectares won from the sea, cost about €2bn and became Monaco's tenth district."
+  ],
+  "b": [
+   "Price: about €471m",
+   "2,500 m², 5 levels, 21 bedrooms",
+   "≈ €188,000 per m²"
+  ],
+  "pl": "Mareterra"
+ },
+ "mc-163": {
+  "src": "Жаку и Габриэлле 12: дворец показал три новых портрета близнецов",
+  "t": "Jacques and Gabriella turn 12: the palace releases three new portraits of the twins",
+  "p": [
+   "Hereditary Prince Jacques and Princess Gabriella turned 12 on 10 December, and for their birthday the palace published three new official portraits. They were taken by court photographer Mikael Alesi in the garden; the children are dressed in different shades of blue.",
+   "In the main photo Jacques sits on stone steps behind his sister with his arms around her; the other two shots are individual portraits. The twins were born on 10 December 2014 at the Princess Grace Hospital. Gabriella arrived two minutes before her brother, but Jacques is first in line to the throne.",
+   "Over the past year the children have appeared in public more and more often: on National Day, at sports tournaments and at the princely family's charity events."
+  ],
+  "b": [
+   "Born on 10 December 2014",
+   "Gabriella is 2 minutes older",
+   "Jacques is first in line to the throne"
+  ],
+  "pl": "Prince's Palace"
+ },
+ "mc-164": {
+  "src": "Расистские выкрики на «Велодроме»: «Ницца» выгнала двух своих людей, суд дал им по 4 месяца условно",
+  "t": "Racist chants at the Vélodrome: OGC Nice sacks two of its people, court gives them suspended four-month sentences",
+  "p": [
+   "The scandal after the Marseille–Nice derby on 6 December (1–0 to the hosts) ended quickly and harshly. Two supporters from Nice's entourage were filmed insulting the Marseille crowd; one worked with the club's fans, the other ran the security firm that accompanied the team to away games.",
+   "They were arrested the same evening. On 8 December the club announced that neither works for it any longer, and a court then gave them four-month suspended prison sentences with probation. The chants were condemned both by Marseille and by the mayor of Nice, Éric Ciotti.",
+   "According to L'Équipe, the club also sent a letter to the parents of children at its academy. And on Saturday, 12 December, Nice, eighth in the table with 20 points, host Lens at the Allianz Riviera, kick-off 20:45."
+  ],
+  "b": [
+   "Derby on 6 December: 1–0 to Marseille",
+   "Sentence: four months suspended",
+   "12 December, 20:45: Nice vs Lens"
+  ],
+  "pl": "Allianz Riviera"
+ },
+ "mc-165": {
+  "src": "В Монако впервые привезли находки из расписных пещер Кантабрии — к 150-летию дружбы с Испанией",
+  "t": "Finds from Cantabria's painted caves come to Monaco for the first time, marking 150 years of friendship with Spain",
+  "p": [
+   "The Museum of Prehistoric Anthropology on Boulevard du Jardin Exotique has opened the exhibition “From Monaco to Cantabria: when caves reveal their secrets”. It was opened by Prince Albert II and has been open to the public since 8 December.",
+   "Original objects from the caves of northern Spain are being shown in the principality for the first time. They were lent by the MUPAC museum in Cantabria, the National Museum of Altamira and France's Musée de l'Aurignacien. A separate section is devoted to El Castillo cave, where people lived for more than 135,000 years and left over 2,900 drawings.",
+   "For children there are three free Christmas workshops: 13 December (ages 8+), 16 December (ages 3–4) and 19 December (ages 5–7). Book in advance: +377 98 98 80 06 or map@gouv.mc."
+  ],
+  "b": [
+   "Open since 8 December",
+   "Museum of Prehistoric Anthropology, 56 bis Boulevard du Jardin Exotique",
+   "Free children's workshops"
+  ],
+  "pl": "Jardin Exotique"
  }
 }

@@ -801,12 +801,6 @@
    "An exception will be made for Ukrainians with S status."
   ]
  },
- "ch-1065": {
-  "src": "Обычный четверг в Швейцарии",
-  "t": "Just another Thursday in Switzerland",
-  "p": [],
-  "b": []
- },
  "ch-1140": {
   "src": "Разбираешь гардероб перед праздниками?",
   "t": "Clearing out your wardrobe before the holidays?",
@@ -822,6 +816,21 @@
    "It works the other way, too: someone no longer needs an item, and you've been looking for exactly that one for ages.",
    "It may well be waiting for you in the catalogue already!",
    "For example, LV, Prada and Hermès bags at very attractive prices."
+  ]
+ },
+ "ch-1142": {
+  "src": "За автомобильный номер «VD 7» предлагают 462 800 франков",
+  "t": "Bids for the “VD 7” number plate reach CHF 462,800",
+  "p": [
+   "The canton of Vaud is selling it at auction, and that was the bid on Friday afternoon. Bidding runs until Sunday at 22:00, so the price could still climb.",
+   "The current Swiss record is CHF 390,000, paid this year for the “SO 1” plate from Solothurn.",
+   "All the money goes to the cantonal treasury. The plate remains state property, however, so the winner will not be able to resell it.",
+   "The record may not last long. Zurich is currently auctioning “ZH 7”: on Friday the bid stood at CHF 160,000, and bidding is open until 16 December."
+  ],
+  "b": [
+   "The canton of Vaud is selling it at auction, and that was the bid on Friday afternoon.",
+   "Bidding runs until Sunday at 22:00, so the price could still climb.",
+   "The current Swiss record is CHF 390,000, paid this year for the “SO 1” plate from Solothurn."
   ]
  }
 }
