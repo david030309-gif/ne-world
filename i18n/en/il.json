@@ -550,70 +550,6 @@
   ],
   "src": "Израильский стартап Ora за несколько месяцев привлёк 75 млн долларов"
  },
- "il-62": {
-  "t": "Nutrilon baby formula to cost 9% more from January",
-  "p": [
-   "Teva, which supplies Nutrilon formula to the Israeli market, has announced that prices for the brand's baby food will rise by 9% from the start of 2027.",
-   "Teva attributes the increase to higher purchase prices and says only part of the additional costs is being passed on to customers.",
-   "The increase will not apply to special formulas: Nutrilon AR for babies who often spit up, and Nutrilon Pepti for children with cow's milk protein allergy.",
-   "Other things in Israel are also getting more expensive from 1 January: electricity (by 2.17%), bus fares and vehicle inspections."
-  ],
-  "b": [
-   "Prices rise by 9% from January 2027.",
-   "According to Teva, the reason is higher purchase prices.",
-   "Nutrilon AR and Pepti will not get more expensive."
-  ],
-  "pl": "Israel",
-  "src": "Детская смесь Nutrilon с января подорожает на 9%"
- },
- "il-63": {
-  "t": "Spain's MatHolding buys Netafim: the inventor of drip irrigation valued at $1.2 billion",
-  "p": [
-   "The Spanish family company MatHolding has signed a binding agreement with Mexico's Orbia to buy a controlling stake in Netafim. The deal values the Israeli company at $1.2 billion, Globes reports.",
-   "MatHolding will receive 70% of the shares, while Kibbutz Hatzerim, where Netafim was founded in 1965, will increase its stake from 20% to 30%. The deal is expected to close by mid-2027, after regulatory approval.",
-   "Orbia bought 80% of Netafim in 2018 at a valuation of around $1.9 billion, so the current price is roughly a third lower. The business is doing well, however: in 2025 revenue grew by 5.5% to $1.1 billion, and by a further 7.3% in the first nine months of 2026.",
-   "Netafim operates in more than 100 countries and has 21 factories and about 4,500 employees. Barcelona-based MatHolding already owns the Israeli valve makers Dorot and A.R.I."
-  ],
-  "b": [
-   "MatHolding takes 70% and Kibbutz Hatzerim 30%.",
-   "The valuation is a third lower than when Orbia bought in 2018.",
-   "The deal is due to close by mid-2027."
-  ],
-  "pl": "Kibbutz Hatzerim",
-  "src": "Испанская MatHolding покупает Netafim: изобретателя капельного орошения оценили в 1,2 млрд долларов"
- },
- "il-64": {
-  "t": "Talbiyeh apartment sells for NIS 17.35 million to a buyer living abroad",
-  "p": [
-   "A 198 sq m apartment on the fifth floor of the new Talbiya Residences project on Mordechai Zvi Mane Street in Jerusalem's Talbiyeh neighbourhood has been sold for NIS 17.35 million, Globes reports. The buyer is a foreign resident.",
-   "Excluding two balconies (24 sq m), that is about NIS 88,000 per square metre. A few weeks ago, a second-floor apartment of about 210 sq m in the same building sold for NIS 16.8 million, and a 512 sq m penthouse with a view of the Old City is on the market for NIS 50 million.",
-   "Talbiyeh is one of the city's most expensive neighbourhoods: buildings there are no taller than 3–4 storeys, and a third of the deals near this building exceeded NIS 10 million. Older apartments cost NIS 50,000–60,000 per square metre, and those in new projects from NIS 90,000.",
-   "According to the developer, most buyers in the project are religious Jews from the US. Appraisers say a view of the Old City adds 20–25% to the price."
-  ],
-  "b": [
-   "198 sq m for NIS 17.35 million.",
-   "About NIS 88,000 per square metre excluding balconies.",
-   "A penthouse in the same building is listed for NIS 50 million."
-  ],
-  "pl": "Talbiyeh, Jerusalem",
-  "src": "Квартира в Тальбие ушла за 17,35 млн шекелей: покупатель живёт за границей"
- },
- "il-65": {
-  "t": "Two thirds of new cars in November were Chinese, while Japanese brands saw their biggest fall in a decade",
-  "p": [
-   "In November, Chinese cars made up about 67% of all new vehicles delivered to buyers in Israel, the fourth month in a row above 60%. From January to November around 142,000 were sold, 45.9% more than a year earlier and more than in 2020–2024 combined, Globes reports.",
-   "Sales of Japanese cars fell by 21% over the same period, the steepest drop in a decade. Toyota and Lexus sold 33,593 cars (−8.1%), and the Hyundai group 49,348 (−10.1%).",
-   "Chery became the country's largest car group with 66,133 vehicles and a share of about 22%, led by its Jaecoo and Omoda brands. Chinese brands account for 73% of electric cars, but Tesla is the top seller.",
-   "Advanced urban self-driving systems may arrive in Israel in 2027: Tesla is already testing FSD on the roads with Transport Ministry permission, and XPeng promises to start selling its system in the first quarter."
-  ],
-  "b": [
-   "Chinese cars took 67% of sales in November.",
-   "Japanese brands are down 21% over 11 months.",
-   "Chery is the largest car group, with about 22% of the market."
-  ],
-  "pl": "Israel",
-  "src": "Две трети новых машин в ноябре — китайские, японские марки упали сильнее всего за десять лет"
- },
  "il-49": {
   "t": "Israel Museum opens exhibition on Leviathan, a group of 1970s immigrant artists",
   "p": [
@@ -915,6 +851,69 @@
    "At least 10% of about 2,000 employees are leaving.",
    "It is the third round of layoffs this year.",
    "Revenue in 2025 was more than $2.1 billion."
+  ],
+  "pl": "Tel Aviv"
+ },
+ "il-125": {
+  "src": "В субботу вечером в Тель-Авиве пройдут два митинга: против нового правительства и в его поддержку",
+  "t": "Two rallies in Tel Aviv on Saturday night: one against the new government, one in support of it",
+  "p": [
+   "On Saturday, 12 December, after Shabbat ends, two separate events will take place in central Tel Aviv. Supporters of former prime minister Benjamin Netanyahu will gather on Kaplan Street, starting at 20:00, according to Channel 14. The Im Tirtzu movement is named as one of the organisers.",
+   "Netanyahu, who now leads the opposition and Likud, has himself called on supporters to attend. The protesters oppose the government of Gadi Eisenkot, which won the Knesset's confidence on 10 December with outside support from the Arab party Ra'am. The previous such rally took place on 9 December outside the Knesset in Jerusalem; Netanyahu addressed the crowd by video, citing security concerns.",
+   "The same evening, supporters of the new government will gather at Hostages Square in Tel Aviv. According to Ynet, their rally will be held under the slogan \"Yes to change, no to hatred\".",
+   "The police have not yet announced any road closures. Anyone driving through the city centre on Saturday evening should allow extra time for traffic around Kaplan Street."
+  ],
+  "b": [
+   "Kaplan Street, Saturday, from about 20:00",
+   "Government supporters will gather at Hostages Square",
+   "Traffic jams are possible in central Tel Aviv"
+  ],
+  "pl": "Kaplan Street, Tel Aviv"
+ },
+ "il-124": {
+  "src": "Техосмотр с января подорожает примерно на 4%: обычная машина — 131 шекель",
+  "t": "Vehicle inspection to cost about 4% more from January: 131 shekels for a regular car",
+  "p": [
+   "From the start of January 2027, the annual vehicle test at inspection stations will cost more. For a regular passenger car the price will rise from 126.19 to 131.38 shekels, and for an electric car from 106.32 to 110.69 shekels.",
+   "A re-test after faults have been fixed will go up from 29.86 to 31.09 shekels for a regular car and from 26.83 to 27.94 shekels for an electric car. Printing a vehicle licence at the station will cost 5.38 shekels instead of 5.16, and approval of a tyre size change 46.29 instead of 44.46. All prices have risen by about 4.1%.",
+   "The reason is that the inspection stations won the right to link their fees to the consumer price index; there was no such rule before. The reform promised by the Transport Ministry, which is meant to exempt some drivers from the annual test, has still not taken effect.",
+   "Electricity in Israel also gets more expensive from January, by 2.17%, or almost 10 shekels a month for an average household."
+  ],
+  "b": [
+   "Passenger car: ₪131.38 instead of ₪126.19",
+   "Electric car: ₪110.69 instead of ₪106.32",
+   "Fees are now linked to the price index"
+  ],
+  "pl": "Israel"
+ },
+ "il-123": {
+  "src": "Рекордные дожди почти не подняли Кинерет: за неделю плюс 6 сантиметров",
+  "t": "Record rain barely raised the Sea of Galilee: up just 6 centimetres in a week",
+  "p": [
+   "In some parts of Israel, December's rain was the heaviest for this time of year since 1991. But the Sea of Galilee hardly felt it: over the past week the lake's level rose by only 6 cm, the Kinneret Authority reports.",
+   "The main reason is geography: the heaviest downpours fell in the centre and south of the country, not in the north, where water drains into the lake. On top of that, after last year's dry winter the riverbeds dried out, and much of the water soaks into the ground before it reaches the Kinneret. Snow fell on Mount Hermon and the Golan Heights.",
+   "According to the Meteorological Service, since the start of the season Tel Aviv has had 253 mm (half its annual average), Jerusalem 246 mm (47%), Haifa 144 mm (25%), Safed 182 mm (26%) and Beersheba 68 mm (35%).",
+   "Experts stress that there is no threat to the water supply: Israel now gets most of its drinking water from six desalination plants on the coast, and the \"reverse carrier\" project will make it possible to pump desalinated water into the Kinneret in dry years. Forecasters expect rain across the country again next week."
+  ],
+  "b": [
+   "The Sea of Galilee rose by only 6 cm in a week",
+   "Tel Aviv has already had half its annual rainfall",
+   "More rain is expected next week"
+  ],
+  "pl": "Sea of Galilee"
+ },
+ "il-122": {
+  "src": "Phoenix Financial покупает семейный офис для самых богатых за 400 млн шекелей",
+  "t": "Phoenix Financial is buying a family office for the very rich for 400 million shekels",
+  "p": [
+   "Insurance and financial group Phoenix Financial is in talks to buy Attar Management and Investments, one of Israel's large family offices, Globes reported on 9 December. The deal values the company at 400 million shekels; according to the paper, Phoenix itself will pay about 200 million from its own funds.",
+   "The family office is headed by Ran Attar, who will continue to run it. The company manages about 10 billion shekels and works with clients from the richest 0.1% of the population, families with wealth of 50 million dollars or more: investments, taxes, prenuptial agreements and passing wealth on to the next generation.",
+   "This is Phoenix's second such purchase: in the summer its brokerage arm Phoenix Brokers acquired 60% of the Goren family office in a similar deal. The deal has not yet been announced as final."
+  ],
+  "b": [
+   "Attar is valued at ₪400 million; Phoenix pays about 200 million",
+   "About ₪10 billion under management",
+   "Clients are families worth $50 million or more"
   ],
   "pl": "Tel Aviv"
  }
