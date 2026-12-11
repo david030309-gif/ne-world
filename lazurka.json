@@ -51,7 +51,7 @@
     "17 этажей, 62 квартиры",
     "Сдача — конец 2031 года"
    ],
-   "img": null,
+   "img": "img/mc/mc-157.jpg",
    "src": {
     "name": "Monaco Hebdo",
     "url": "https://monaco-hebdo.com/economie/rue-grimaldi-un-nouvel-immeuble-de-17-etages-sortira-de-terre-dici-2031/"
@@ -66,7 +66,13 @@
     7.4196
    ],
    "place": "Улица Гримальди",
-   "pic": "Rue Grimaldi Monaco"
+   "pic": "Rue Grimaldi Monaco",
+   "credit": {
+    "by": "Tiia Monto",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monaco_-_Rue_Grimaldi.jpg",
+    "file": "File:Monaco - Rue Grimaldi.jpg"
+   }
   },
   {
    "id": "mc-158",
@@ -85,7 +91,7 @@
     "НДС: +50 млн €",
     "Деньги уйдут на покупку недвижимости"
    ],
-   "img": null,
+   "img": "img/mc/mc-158.jpg",
    "src": {
     "name": "Monaco Hebdo",
     "url": "https://monaco-hebdo.com/politique/budget-2026-70-millions-deuros-de-recettes-supplementaires-pour-letat-monegasque/"
@@ -100,7 +106,13 @@
     7.4226
    ],
    "place": "Национальный совет",
-   "pic": "Conseil National Monaco"
+   "pic": "Conseil National Monaco",
+   "credit": {
+    "by": "Cbaisan",
+    "lic": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:National_Council_of_Women_1895_meeting.jpg",
+    "file": "File:National Council of Women 1895 meeting.jpg"
+   }
   },
   {
    "id": "mc-159",
@@ -119,7 +131,7 @@
     "Почти 800 магазинов-партнёров",
     "Тратят в среднем на 20% больше ваучера"
    ],
-   "img": null,
+   "img": "img/mc/mc-159.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/monaco-shops-honoured-at-carlo-awards-as-festive-vouchers-return/"
@@ -134,7 +146,13 @@
     7.4277
    ],
    "place": "Бульвар де Мулен",
-   "pic": "Boulevard des Moulins Monaco"
+   "pic": "Boulevard des Moulins Monaco",
+   "credit": {
+    "by": "kajikawa",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Avenue_Princesse_Grace_-_monaco_-_panoramio.jpg",
+    "file": "File:Avenue Princesse Grace - monaco - panoramio.jpg"
+   }
   },
   {
    "id": "mc-160",
@@ -153,7 +171,7 @@
     "Первая половина 2026: почти 190 млн €",
     "Впереди только Италия"
    ],
-   "img": null,
+   "img": "img/mc/mc-160.jpg",
    "src": {
     "name": "Monaco Hebdo",
     "url": "https://monaco-hebdo.com/dossier/taiwan-deuxieme-fournisseur-de-monaco-apres-litalie-une-relation-commerciale-sans-reconnaissance-diplomatique/"
@@ -168,7 +186,13 @@
     7.4165
    ],
    "place": "Фонвьей",
-   "pic": "Fontvieille Monaco"
+   "pic": "Fontvieille Monaco",
+   "credit": {
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Fontvieille_Monaco_IMG_1179.jpg",
+    "file": "File:Fontvieille Monaco IMG 1179.jpg"
+   }
   },
   {
    "id": "mc-161",
@@ -187,7 +211,7 @@
     "Стадион Дидье Дешама, Кап-д'Ай",
     "Победитель — в 1/16 финала"
    ],
-   "img": null,
+   "img": "img/mc/mc-161.jpg",
    "src": {
     "name": "Monaco Life",
     "url": "https://monacolife.net/monaco-united-eye-french-cup-upset-against-ogc-nice/"
@@ -205,7 +229,13 @@
    "pic": "Cap-d'Ail",
    "when": "13 декабря",
    "start": "2026-12-13T13:00:00+01:00",
-   "end": "2026-12-13T15:00:00+01:00"
+   "end": "2026-12-13T15:00:00+01:00",
+   "credit": {
+    "by": "acebal",
+    "lic": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cap_d%27Ail_(3849704044).jpg",
+    "file": "File:Cap d'Ail (3849704044).jpg"
+   }
   },
   {
    "id": "mc-155",
