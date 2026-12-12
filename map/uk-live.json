@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:44:00.941Z",
+ "updated": "2026-12-12T00:39:50.515Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 3,
   "items": [
    {
     "id": "mildmay",
@@ -23,22 +23,34 @@
     "reason": "Mildmay Line: No service between Richmond and Stratford, and SEVERE DELAYS on the rest of the line due to train cancellations. London Underground and London Buses are accepting tickets via any reasonable route."
    },
    {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
     "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "District Line: Minor delays between Earl's Court and Wimbledon due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
     "cause": "",
     "text": "Небольшие задержки",
-    "reason": "Central Line: Minor delays due to train cancellations."
+    "reason": "Jubilee Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 13,
+  "total": 14,
   "items": [
    {
     "badge": "A40",
@@ -60,6 +72,17 @@
     "ll": [
      0.060789,
      51.492425
+    ]
+   },
+   {
+    "badge": "A102",
+    "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.004133,
+     51.506783
     ]
    },
    {
@@ -93,17 +116,6 @@
     "ll": [
      -0.277156,
      51.375679
-    ]
-   },
-   {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.15332,
-     51.504823
     ]
    }
   ]
@@ -143,10 +155,7 @@
     "area": "The tidal River Yare from Thorpe St Andrew to Breydon Water",
     "county": "Norfolk",
     "river": "River Yare",
-    "ll": [
-     1.566,
-     52.58313
-    ]
+    "ll": null
    },
    {
     "level": 3,
