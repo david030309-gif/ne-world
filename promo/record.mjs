@@ -45,6 +45,13 @@ async function open(name, hash, opts = {}, settle = 5000) {
   const now = await p.evaluate(() => Date.now()); try { await p.clock.pauseAt(now + 200); } catch (e) { await p.clock.pauseAt(now + 5000); }
   const s = new Shot(p, name); await s.init(); return s;
 }
+// same as open(), but the clock is frozen before loading and pushed forward by hand while the page settles
+async function openPaused(name, hash, opts = {}, settle = 7000) {
+  const p = await newPage(opts); await p.clock.pauseAt(Date.now() + 1000);
+  p.goto(BASE + hash).catch(() => {});
+  for (let t = 0; t < settle; t += 100) { await sleep(100); await p.clock.runFor(100).catch(() => {}); }
+  const s = new Shot(p, name); await s.init(); return s;
+}
 const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
 const box = async (p, sel) => { const el = p.locator(sel).first(); await el.scrollIntoViewIfNeeded({ timeout: 3000 }).catch(() => {}); const b = await el.boundingBox(); return { x: b.x + b.width / 2, y: b.y + b.height / 2 }; };
 async function scroll(s, dy, sec) { const y0 = await s.page.evaluate(() => scrollY); await s.frames(Math.round(sec * 30), (i, n) => s.page.evaluate(y => scrollTo(0, y), y0 + dy * ease((i + 1) / n))); }
@@ -58,25 +65,25 @@ async function tap(s, sel) { const c = await box(s.page, sel); await s.page.mous
 
 const S = {
   async intro() { const p = await newPage({ intro: true }); await p.clock.pauseAt(Date.now() + 1000); p.goto(BASE + '#globe').catch(() => {}); await sleep(1200); const s = new Shot(p, 'intro'); await s.init(); await s.wait(4.6); await drag(s, 250, 290, 110, 300, 1.0); await s.wait(0.6); await s.done(); },
-  async globe() { const s = await open('globe', '#globe', {}, 7000); await drag(s, 290, 300, 70, 280, 1.1); await s.wait(0.3); await tap(s, '[data-gz="1"]'); await s.wait(0.4); await tap(s, '[data-gz="1"]'); await s.wait(0.6); await drag(s, 120, 300, 240, 320, 0.9); await s.wait(0.6); await s.done(); },
+  async globe() { const s = await openPaused('globe', '#globe', {}, 8000); await drag(s, 290, 300, 70, 280, 1.1); await s.wait(0.3); await tap(s, '[data-gz="1"]'); await s.wait(0.4); await tap(s, '[data-gz="1"]'); await s.wait(0.6); await drag(s, 120, 300, 240, 320, 0.9); await s.wait(0.6); await s.done(); },
   async pick() { const s = await open('pick', '#globe', {}, 7000); await scroll(s, 520, 0.8); await s.wait(0.3); await tap(s, 'a.crow[data-r="ch"]'); await s.wait(2.6); await s.done(); },
   async chfeed() { const s = await open('chfeed', '#ch'); await s.wait(0.2); await scroll(s, 3000, 2.8); await s.wait(0.4); await s.done(); },
   async article() { const p0 = await open('article', '#ch'); const s = p0; await scroll(s, 640, 0.5); await s.wait(0.3); await tap(s, '#feed a[href^="#ch-1"]'); await s.wait(1.3); await scroll(s, 800, 1.3); await s.wait(0.3); await s.done(); },
   async search() { const s = await open('search', '#uk'); await s.wait(0.3); await tap(s, '#searchBtn'); await s.wait(0.4); const w = 'Лондон'; let k = 0; await s.frames(w.length * 4, i => i % 4 === 0 ? s.page.keyboard.type(w[k++]) : null); await s.wait(1.0); await scroll(s, 420, 0.9); await s.done(); },
-  async chmap() { const s = await open('chmap', '#ch-map', {}, 9000); await scroll(s, 60, 0.3); await s.wait(0.2); await city(s, 'Цюрих'); await s.wait(2.4); await s.done(); },
+  async chmap() { const s = await open('chmap', '#ch-map', {}, 9000); await scroll(s, 60, 0.3); await s.wait(0.2); await tap(s, '[data-chj="zh"]'); await s.wait(2.4); await s.done(); },
   async ukfeed() { const s = await open('ukfeed', '#uk'); await scroll(s, 2600, 2.4); await s.wait(0.3); await s.done(); },
-  async ukmap() { const s = await open('ukmap', '#uk-map', {}, 9000); await scroll(s, 150, 0.4); await s.wait(0.2); await city(s, 'Лондон'); await s.wait(2.6); await s.done(); },
+  async ukmap() { const s = await open('ukmap', '#uk-map', {}, 9000); await scroll(s, 150, 0.4); await s.wait(0.2); await tap(s, '[data-ukj]:nth-child(2)'); await s.wait(2.6); await s.done(); },
   async ilfeed() { const s = await open('ilfeed', '#il', {}, 6000); await scroll(s, 1800, 2.2); await s.wait(0.3); await s.done(); },
-  async ilmap() { const s = await open('ilmap', '#il-map', {}, 10000); await s.wait(0.3); await city(s, 'Тель-Авив'); await s.wait(2.4); await s.done(); },
+  async ilmap() { const s = await open('ilmap', '#il-map', {}, 10000); await s.wait(0.3); await tap(s, '[data-ilj="ta"]'); await s.wait(2.4); await s.done(); },
   async mcfeed() { const s = await open('mcfeed', '#mc', {}, 6000); await scroll(s, 2000, 2.3); await s.wait(0.3); await s.done(); },
-  async mcmap() { const s = await open('mcmap', '#mc-map', {}, 9000); await s.wait(0.3); await city(s, 'Монако'); await s.wait(2.4); await s.done(); },
+  async mcmap() { const s = await open('mcmap', '#mc-map', {}, 9000); await s.wait(0.3); await tap(s, '[data-mcj="nice"]'); await s.wait(2.4); await s.done(); },
   async aefeed() { const s = await open('aefeed', '#ae', {}, 6000); await scroll(s, 1800, 2.2); await s.wait(0.3); await s.done(); },
   async dvizh() { const s = await open('dvizh', '#ch-dvizh'); await scroll(s, 1600, 2.0); await s.wait(0.3); await s.done(); },
   async switcher() { const s = await open('switcher', '#uk'); await s.wait(0.3); await tap(s, '#regionBtn'); await s.wait(0.9); await tap(s, '#cmenu a[href="#ae"]').catch(() => {}); await s.wait(2.2); await s.done(); },
   async theme() { const s = await open('theme', '#ch'); await s.wait(0.4); await tap(s, '#themeBtn'); await s.wait(1.2); await scroll(s, 900, 1.0); await s.wait(0.3); await s.done(); },
   async langmenu() { const s = await open('langmenu', '#uk'); await s.wait(0.3); await tap(s, '#langBtn'); await s.wait(1.4); await s.done(); },
   async enfeed() { const s = await open('enfeed', '#uk', { lang: 'en' }); await s.wait(0.2); await scroll(s, 1600, 2.0); await s.wait(0.3); await s.done(); },
-  async globelight() { const s = await open('globelight', '#globe', { theme: 'light' }, 7000); await drag(s, 290, 300, 90, 300, 1.2); await s.wait(0.8); await s.done(); },
+  async globelight() { const s = await openPaused('globelight', '#globe', { theme: 'light' }, 8000); await drag(s, 290, 300, 90, 300, 1.2); await s.wait(0.8); await s.done(); },
 };
 const keys = Object.keys(S).filter((k, i) => (only.length ? only.includes(k) : true) && i % shards === shard);
 for (const k of keys) { try { await S[k](); } catch (e) { console.log(k, 'FAILED', e.message.split('\n')[0]); } }
