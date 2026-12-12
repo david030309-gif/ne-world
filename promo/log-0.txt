@@ -1,0 +1,5 @@
+intro: 186 frames (6.2 s)
+article: 111 frames (3.7 s)
+ukmap: 87 frames (2.9 s)
+mcmap: 84 frames (2.8 s)
+theme: 87 frames (2.9 s)
