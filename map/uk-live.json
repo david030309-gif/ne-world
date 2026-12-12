@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-12T20:38:15.733Z",
+ "updated": "2026-12-12T21:44:48.778Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
-  "floods": "ok",
+  "floods": "error: HTTP 503",
   "weather": "ok"
  },
  "lines": {
   "ok": true,
-  "total": 7,
+  "total": 9,
   "items": [
    {
     "id": "suffragette",
@@ -21,6 +21,18 @@
     "cause": "сбой сигнализации",
     "text": "Не ходит, сбой сигнализации",
     "reason": "Suffragette Line: No service due to a signal system failure."
+   },
+   {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Piccadilly Line: No service between Heathrow Terminals 2 & 3 and Terminal 5 and MINOR DELAYS between Acton Town and Heathrow Terminal 4 while we fix a points failure at Heathrow Terminal 5. Tickets are being accepted on London Buses and Elizabeth line. GOOD SERVICE on the rest of the line"
    },
    {
     "id": "waterloo-city",
@@ -47,18 +59,6 @@
     "reason": "Central Line: Severe delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line."
    },
    {
-    "id": "circle",
-    "name": "Circle",
-    "bg": "#FFD300",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "происшествие с пассажиром",
-    "text": "Сильные задержки, происшествие с пассажиром",
-    "reason": "Circle Line: Severe delays due to an earlier person ill on a train at Stepney Green."
-   },
-   {
     "id": "district",
     "name": "District",
     "bg": "#00782A",
@@ -71,16 +71,16 @@
     "reason": "District Line: Severe delays due to an earlier trespasser on track at Whitechapel."
    },
    {
-    "id": "hammersmith-city",
-    "name": "Hammersmith & City",
-    "bg": "#F3A9BB",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "происшествие с пассажиром",
-    "text": "Сильные задержки, происшествие с пассажиром",
-    "reason": "Hammersmith and City Line: Severe delays due to an earlier person ill on a train at Stepney Green."
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 7,
+    "status": "Сокращённое движение",
+    "cause": "",
+    "text": "Сокращённое движение",
+    "reason": "MILDMAY LINE: Saturday 12 December, the 2104 and 2234 Clapham Junction to Stratford trains terminate at Willesden Junction. The 2319 Clapham Junction to Willesden Junction train will not run."
    },
    {
     "id": "bakerloo",
@@ -93,12 +93,36 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Bakerloo Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "circle",
+    "name": "Circle",
+    "bg": "#FFD300",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Circle Line: Minor delays due to an earlier trespasser on track at Whitechapel."
+   },
+   {
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Hammersmith and City Line: Minor delays due to an earlier trespasser on track at Whitechapel."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 15,
+  "total": 13,
   "items": [
    {
     "badge": "A40",
@@ -169,35 +193,7 @@
   ]
  },
  "floods": {
-  "ok": true,
-  "total": 2,
-  "severe": 0,
-  "warnings": 0,
-  "alerts": 2,
-  "items": [
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Tyne and Wear coast",
-    "county": "County Durham, Hartlepool, North Tyneside, South Tyneside, Sunderland",
-    "river": "North Sea",
-    "ll": [
-     -1.34014,
-     54.87693
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Hunstanton coast in Norfolk",
-    "county": "Norfolk",
-    "river": "North Sea",
-    "ll": [
-     0.48414,
-     52.92924
-    ]
-   }
-  ]
+  "ok": false
  },
  "weather": {
   "ok": true,
