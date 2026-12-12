@@ -2,7 +2,7 @@
  "mc": [
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-170.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -32,11 +32,17 @@
     7.4215
    ],
    "place": "Монако, по всему княжеству",
-   "tg": "https://news.mc/2026/12/12/drivers-face-festive-drink-and-drug-checks-across-monaco-from-monday/"
+   "tg": "https://news.mc/2026/12/12/drivers-face-festive-drink-and-drug-checks-across-monaco-from-monday/",
+   "credit": {
+    "by": "kajikawa",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Boulevard_Albert_1er_-_monaco_-_panoramio.jpg",
+    "file": "File:Boulevard Albert 1er - monaco - panoramio.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-171.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -66,11 +72,17 @@
     7.4196
    ],
    "place": "Вокзал Монако (Сент-Девот)",
-   "tg": "https://news.mc/2026/11/17/e5-8-billion-metro-proposal-between-nice-and-monaco-gains-new-momentum/"
+   "tg": "https://news.mc/2026/11/17/e5-8-billion-metro-proposal-between-nice-and-monaco-gains-new-momentum/",
+   "credit": {
+    "by": "Tiia Monto",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gare_de_Monaco_-_Monte-Carlo.jpg",
+    "file": "File:Gare de Monaco - Monte-Carlo.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-172.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -100,7 +112,13 @@
     7.4335
    ],
    "place": "NMNM, Вилла Зауэр",
-   "tg": "https://news.mc/2026/12/11/moroccan-filmmaker-wins-e30000-grant-to-explore-monacos-forgotten-industrial-history/"
+   "tg": "https://news.mc/2026/12/11/moroccan-filmmaker-wins-e30000-grant-to-explore-monacos-forgotten-industrial-history/",
+   "credit": {
+    "by": "Mister No",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Villa_Sauber_-_panoramio.jpg",
+    "file": "File:Villa Sauber - panoramio.jpg"
+   }
   },
   {
    "id": "mc-166",
