@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:04:23.614Z",
+ "updated": "2026-12-12T16:04:55.839Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -47,18 +47,6 @@
     "reason": "Circle Line: Severe delays due to train cancellations. Tickets accepted on London Buses via any reasonable route."
    },
    {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "сбой сигнализации",
-    "text": "Сильные задержки, сбой сигнализации",
-    "reason": "District Line: Severe delays between Earl's Court and Ealing Broadway / Richmond due to an earlier signal system failure. GOOD SERVICE on the rest of the line."
-   },
-   {
     "id": "hammersmith-city",
     "name": "Hammersmith & City",
     "bg": "#F3A9BB",
@@ -69,6 +57,18 @@
     "cause": "",
     "text": "Сильные задержки",
     "reason": "Hammersmith and City Line: Severe delays due to train cancellations. Tickets being accepted on London Buses."
+   },
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "сбой сигнализации",
+    "text": "Небольшие задержки, сбой сигнализации",
+    "reason": "District Line: Minor delays between Earl's Court and Ealing Broadway / Richmond due to an earlier signal system failure. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "metropolitan",
@@ -98,7 +98,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 20,
+  "total": 18,
   "items": [
    {
     "badge": "A12",
@@ -134,17 +134,6 @@
     ]
    },
    {
-    "badge": "A240",
-    "title": "Kingston Road (Kingston upon Thames,UNK)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.277156,
-     51.375679
-    ]
-   },
-   {
     "badge": "A3205",
     "title": "Battersea Park Road (Wandsworth)",
     "text": "Дорожные работы",
@@ -153,6 +142,17 @@
     "ll": [
      -0.144663,
      51.478433
+    ]
+   },
+   {
+    "badge": "A240",
+    "title": "Kingston Road (Kingston upon Thames,UNK)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.277156,
+     51.375679
     ]
    },
    {
