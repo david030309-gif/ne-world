@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:20:13.263Z",
+ "updated": "2026-12-12T06:47:58.067Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 1,
+  "total": 4,
   "items": [
    {
     "id": "waterloo-city",
@@ -21,6 +21,42 @@
     "cause": "погода",
     "text": "Закрыта (плановые работы), погода",
     "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+   },
+   {
+    "id": "circle",
+    "name": "Circle",
+    "bg": "#FFD300",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Circle Line: Minor delays clockwise only due to an earlier faulty train at Bromley-by-Bow."
+   },
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "District Line: Minor delays between Turnham Green and Richmond. MINOR DELAYS between Tower hill and Upminster eastbound only, and between Tower Hill and Earl's Court westbound only due to an earlier faulty train at Bromley-by- Bow. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Hammersmith and City Line: Minor delays due to an earlier faulty train at Bromley-By-Bow."
    }
   ]
  },
@@ -51,17 +87,6 @@
     ]
    },
    {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.098252,
-     51.593518
-    ]
-   },
-   {
     "badge": "!",
     "title": "Cannon Street (City of London)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -70,6 +95,17 @@
     "ll": [
      -0.095174,
      51.512662
+    ]
+   },
+   {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.098252,
+     51.593518
     ]
    },
    {
@@ -84,14 +120,14 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
+    "badge": "A404",
+    "title": "High Road (Brent)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     0.058788,
-     51.554479
+     -0.295859,
+     51.552904
     ]
    }
   ]
