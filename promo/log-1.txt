@@ -1,5 +1,0 @@
-globe FAILED clock.pauseAt: Error: Cannot fast-forward to the past
-search: 102 frames (3.4 s)
-ilfeed: 75 frames (2.5 s)
-aefeed: 75 frames (2.5 s)
-langmenu: 51 frames (1.7 s)
