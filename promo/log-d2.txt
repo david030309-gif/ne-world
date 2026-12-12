@@ -1,0 +1,3 @@
+dchmap: 168 frames (5.6 s)
+dswitch: 154 frames (5.1 s)
+dil: 89 frames (3.0 s)
