@@ -2,7 +2,7 @@ name: promo-desktop
 on:
   push:
     branches: [promo-video]
-    paths: [promo/record-desktop.mjs, .github/workflows/promo-desktop.yml]
+    paths: [promo/record-desktop.mjs, .github/workflows/promo-desktop.yml, promo/dscenes.txt]
 permissions:
   contents: write
 concurrency: promo-d
@@ -19,7 +19,7 @@ jobs:
         with: { node-version: 20 }
       - run: npm i --no-save playwright@1.49 && npx playwright install --with-deps chromium
       - run: sudo apt-get install -y ffmpeg fonts-noto-color-emoji >/dev/null
-      - run: SHARD=${{ matrix.shard }} SHARDS=4 node promo/record-desktop.mjs 2>&1 | tee promo/log-d${{ matrix.shard }}.txt
+      - run: SHARD=${{ matrix.shard }} SHARDS=4 SCENES="$(cat promo/dscenes.txt 2>/dev/null)" node promo/record-desktop.mjs 2>&1 | tee promo/log-d${{ matrix.shard }}.txt
       - run: |
           git config user.name ne-world-bot; git config user.email bot@users.noreply.github.com
           git add promo/out promo/log-*.txt; git commit -m "Promo clips ${{ matrix.shard }} [skip ci]" || exit 0
