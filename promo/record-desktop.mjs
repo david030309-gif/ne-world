@@ -46,9 +46,25 @@ async function open(name, hash, opts = {}, settle = 5000) {
   const now = await p.evaluate(() => Date.now()); try { await p.clock.pauseAt(now + 200); } catch (e) { await p.clock.pauseAt(now + 5000); }
   const s = new Shot(p, name); await s.init(); return s;
 }
+
+// extra beacons for the promo only: countries with large Russian-speaking communities (the live site is not changed)
+const XB = [[10.4,51.1],[2.4,46.8],[-3.7,40.4],[12.5,42.5],[5.3,52.2],[4.5,50.8],[14.5,47.6],[15.5,49.8],[19.4,52.1],[24.6,56.9],[25.0,58.6],[23.9,55.2],
+ [25.7,61.9],[33.2,35.0],[22.9,39.0],[-8.2,39.6],[19.3,42.7],[20.9,44.0],[43.4,42.3],[44.5,40.2],[35.2,39.0],[66.9,48.0],[64.6,41.4],[74.6,41.2],
+ [-74.0,40.7],[-79.4,43.7],[98.3,7.9],[115.2,-8.4],[18.6,60.1],[10.7,59.9],[9.5,56.0],[-8.2,53.4],[25.5,42.7],[19.5,47.2],[28.4,47.0],[-118.2,34.0],[-80.2,25.8]];
+const XBCODE = `;(()=>{const X=${JSON.stringify(XB)},P=['#e5484d','#3b82f6','#22c55e','#eab308','#a855f7','#06b6d4','#f97316','#ec4899'],now=performance.now();
+ X.forEach((c,i)=>{if(!vis(c))return;const [x,y]=proj(c),a=P[i%P.length];
+  const g=ctx.createRadialGradient(x,y,0,x,y,14);g.addColorStop(0,a);g.addColorStop(.35,a+'99');g.addColorStop(1,a+'00');
+  ctx.fillStyle=g;ctx.globalAlpha=labelA*.65;ctx.beginPath();ctx.arc(x,y,14,0,7);ctx.fill();
+  const ph=((now/2400)+(i%9)/9)%1;ctx.globalAlpha=labelA*(1-ph)*.75;ctx.strokeStyle=a;ctx.lineWidth=1.4;ctx.beginPath();ctx.arc(x,y,4.5+ph*17,0,7);ctx.stroke();
+  ctx.globalAlpha=labelA;ctx.beginPath();ctx.arc(x,y,3.3,0,7);ctx.fillStyle='#fff';ctx.fill();ctx.lineWidth=1.6;ctx.strokeStyle=a;ctx.stroke()})})();`;
+async function moreBeacons(page) {
+  await page.route(/\/app\.js/, async route => { const r = await route.fetch(); let b = await r.text();
+    const at = 'ctx.globalAlpha=labelA;\n    const lab='; if (!b.includes(at)) console.log('beacon hook missing');
+    b = b.replace(at, XBCODE + at); await route.fulfill({ response: r, body: b }); });
+}
 // same as open(), but the clock is frozen before loading and pushed forward by hand while the page settles
 async function openPaused(name, hash, opts = {}, settle = 7000) {
-  const p = await newPage(opts); await p.clock.pauseAt(Date.now() + 1000);
+  const p = await newPage(opts); if (opts.beacons) await moreBeacons(p); await p.clock.pauseAt(Date.now() + 1000);
   p.goto(BASE + hash).catch(() => {});
   for (let t = 0; t < settle; t += 100) { await sleep(100); await p.clock.runFor(100).catch(() => {}); }
   const s = new Shot(p, name); await s.init(); return s;
@@ -78,7 +94,7 @@ async function glide(s, target, frames = 11, click = true) {
 async function start(s) { const v = s.page.viewportSize(); CX = v.width * 0.62; CY = v.height * 0.8; await s.page.mouse.move(CX, CY); }
 async function wheel(s, dy, sec) { await scroll(s, dy, sec); }
 const S = {
-  async dglobe() { const s = await openPaused('dglobe', '#globe', {}, 8000); await start(s);
+  async dglobe() { const s = await openPaused('dglobe', '#globe', { beacons: true }, 8000); await start(s);
     for (const k of ['ch', 'uk', 'il', 'mc', 'ae']) { await glide(s, `a.crow[data-r="${k}"]`, 9, false); await s.wait(0.35); }
     await glide(s, { x: 470, y: 400 }, 9, false); await drag(s, 470, 400, 300, 380, 0.8); CX = 300; CY = 380;
     await glide(s, '[data-gz="1"]', 8); await s.wait(0.25); await glide(s, '[data-gz="1"]', 4); await s.wait(0.5);
