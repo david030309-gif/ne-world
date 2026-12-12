@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:59:50.210Z",
+ "updated": "2026-12-12T05:20:13.263Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,21 @@
  },
  "lines": {
   "ok": true,
-  "total": 0,
-  "items": []
+  "total": 1,
+  "items": [
+   {
+    "id": "waterloo-city",
+    "name": "Waterloo & City",
+    "bg": "#95CDBA",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 4,
+    "status": "Закрыта (плановые работы)",
+    "cause": "погода",
+    "text": "Закрыта (плановые работы), погода",
+    "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+   }
+  ]
  },
  "roads": {
   "ok": true,
