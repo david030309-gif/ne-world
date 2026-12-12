@@ -1,69 +1,82 @@
-// Records short phone clips of the live Glob app for the promo video.
+// Records phone clips of the live Glob app frame by frame (virtual clock), so motion is smooth on a slow server.
 import { chromium } from 'playwright';
 import fs from 'fs'; import { execFileSync } from 'child_process';
 const BASE = 'https://david030309-gif.github.io/ne-world/';
 const OUT = 'promo/out'; fs.mkdirSync(OUT, { recursive: true });
 const only = (process.env.SCENES || '').split(',').filter(Boolean);
-const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--enable-webgl'] });
+const shard = +(process.env.SHARD || 0), shards = +(process.env.SHARDS || 1);
+const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-const TOUCH = `(()=>{if(window.__td)return;window.__td=1;const st=document.createElement('style');st.textContent='.__t{position:fixed;z-index:2147483647;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:rgba(255,255,255,.55);border:2px solid rgba(255,255,255,.9);pointer-events:none;animation:__t .5s ease-out forwards}@keyframes __t{from{transform:scale(.4);opacity:1}to{transform:scale(1.5);opacity:0}}';document.documentElement.appendChild(st);addEventListener('pointerdown',e=>{const d=document.createElement('div');d.className='__t';d.style.left=e.clientX+'px';d.style.top=e.clientY+'px';document.documentElement.appendChild(d);setTimeout(()=>d.remove(),600)},true)})()`;
-async function newPage(opts = {}) {
+const FT = 1000 / 30;
+const TOUCH = `(()=>{if(window.__td)return;window.__td=1;const st=document.createElement('style');st.textContent='.__t{position:fixed;z-index:2147483647;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:rgba(255,255,255,.5);border:2px solid rgba(255,255,255,.95);box-shadow:0 0 0 1px rgba(0,0,0,.25);pointer-events:none;animation:__t .45s ease-out forwards}@keyframes __t{from{transform:scale(.5);opacity:1}to{transform:scale(1.4);opacity:0}}';(document.head||document.documentElement).appendChild(st);addEventListener('pointerdown',e=>{const d=document.createElement('div');d.className='__t';d.style.left=e.clientX+'px';d.style.top=e.clientY+'px';document.documentElement.appendChild(d);setTimeout(()=>d.remove(),500)},true)})()`;
+
+class Shot {
+  constructor(page, name) { this.page = page; this.name = name; this.n = 0; this.dir = `/tmp/fr/${name}`; fs.mkdirSync(this.dir, { recursive: true }); this.rate = 0.12; this.t = Date.now(); }
+  async init() { this.cdp = await this.page.context().newCDPSession(this.page); await this.cdp.send('Animation.enable'); await this.cdp.send('Animation.setPlaybackRate', { playbackRate: this.rate }); }
+  // advance the page clock one frame and save a screenshot; cb(i) runs before each frame
+  async frames(count, cb) {
+    for (let i = 0; i < count; i++) {
+      if (cb) await cb(i, count);
+      await this.page.clock.runFor(FT);
+      const buf = await this.page.screenshot({ type: 'jpeg', quality: 92 });
+      fs.writeFileSync(`${this.dir}/${String(this.n++).padStart(5, '0')}.jpg`, buf);
+      if (this.n % 8 === 0) { const per = (Date.now() - this.t) / 8; this.t = Date.now(); this.rate = Math.max(0.02, Math.min(1, FT / per)); await this.cdp.send('Animation.setPlaybackRate', { playbackRate: this.rate }).catch(() => {}); }
+    }
+  }
+  async wait(sec) { await this.frames(Math.round(sec * 30)); }
+  async done() {
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', '30', '-i', `${this.dir}/%05d.jpg`, '-vf', 'scale=1080:1920,format=yuv420p', '-c:v', 'libx264', '-crf', '15', '-preset', 'veryfast', `${OUT}/${this.name}.mp4`]);
+    console.log(`${this.name}: ${this.n} frames (${(this.n / 30).toFixed(1)} s)`);
+    await this.page.context().close();
+  }
+}
+async function newPage({ intro = false, lang = 'ru', theme = '' } = {}) {
   const ctx = await browser.newContext({ viewport: { width: 360, height: 640 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true, locale: 'ru-RU', timezoneId: 'Europe/Zurich', colorScheme: 'dark' });
-  await ctx.addInitScript(({ intro, lang, theme }) => {
-    try { if (!intro) sessionStorage.setItem('nwIntro', '1'); localStorage.setItem('nwLang', lang || 'ru'); if (theme) localStorage.setItem('nwTheme', theme); } catch (e) {}
-  }, opts);
+  await ctx.addInitScript(({ intro, lang, theme }) => { try { if (!intro) sessionStorage.setItem('nwIntro', '1'); localStorage.setItem('nwLang', lang); if (theme) localStorage.setItem('nwTheme', theme); } catch (e) {} }, { intro, lang, theme });
   await ctx.addInitScript(TOUCH);
-  return await ctx.newPage();
+  const page = await ctx.newPage();
+  await page.clock.install();
+  return page;
 }
-async function record(page, name, fn) {
-  const cdp = await page.context().newCDPSession(page);
-  const dir = `/tmp/fr/${name}`; fs.mkdirSync(dir, { recursive: true });
-  const frames = [];
-  cdp.on('Page.screencastFrame', async f => { const i = frames.length; fs.writeFileSync(`${dir}/${String(i).padStart(5, '0')}.jpg`, Buffer.from(f.data, 'base64')); frames.push(f.metadata.timestamp); try { await cdp.send('Page.screencastFrameAck', { sessionId: f.sessionId }); } catch (e) {} });
-  await cdp.send('Page.startScreencast', { format: 'jpeg', quality: 92, maxWidth: 1080, maxHeight: 1920, everyNthFrame: 1 });
-  const t0 = Date.now(); await fn(); const t1 = Date.now();
-  await cdp.send('Page.stopScreencast'); await sleep(300);
-  if (!frames.length) { console.log(name, 'no frames'); return; }
-  // concat list with real durations -> CFR 30
-  let list = '';
-  for (let i = 0; i < frames.length; i++) { const d = i + 1 < frames.length ? frames[i + 1] - frames[i] : 1 / 30; list += `file '${dir}/${String(i).padStart(5, '0')}.jpg'\nduration ${Math.max(d, 0.001).toFixed(4)}\n`; }
-  list += `file '${dir}/${String(frames.length - 1).padStart(5, '0')}.jpg'\n`;
-  fs.writeFileSync(`${dir}/list.txt`, list);
-  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', `${dir}/list.txt`, '-vf', 'scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,fps=30,format=yuv420p', '-c:v', 'libx264', '-crf', '14', '-preset', 'veryfast', `${OUT}/${name}.mp4`]);
-  const span = frames[frames.length - 1] - frames[0];
-  console.log(`${name}: ${frames.length} frames, ${(frames.length / Math.max(span, .01)).toFixed(1)} fps, ${((t1 - t0) / 1000).toFixed(1)} s`);
+// load the page with time running normally, then freeze the clock and start filming
+async function open(name, hash, opts = {}, settle = 5000) {
+  const p = await newPage(opts);
+  await p.goto(BASE + hash, { waitUntil: 'load' }); await sleep(settle);
+  await p.clock.pauseAt(await p.evaluate(() => Date.now()) + 50);
+  const s = new Shot(p, name); await s.init(); return s;
 }
-async function smoothScroll(page, dy, ms) {
-  await page.evaluate(([dy, ms]) => new Promise(res => { const y0 = scrollY, t0 = performance.now(); const e = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; (function f(now) { const t = Math.min(1, (now - t0) / ms); scrollTo(0, y0 + dy * e(t)); t < 1 ? requestAnimationFrame(f) : res(); })(t0); }), [dy, ms]);
+const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const box = async (p, sel) => { const el = p.locator(sel).first(); await el.scrollIntoViewIfNeeded({ timeout: 3000 }).catch(() => {}); const b = await el.boundingBox(); return { x: b.x + b.width / 2, y: b.y + b.height / 2 }; };
+async function scroll(s, dy, sec) { const y0 = await s.page.evaluate(() => scrollY); await s.frames(Math.round(sec * 30), (i, n) => s.page.evaluate(y => scrollTo(0, y), y0 + dy * ease((i + 1) / n))); }
+async function drag(s, x0, y0, x1, y1, sec) {
+  await s.page.mouse.move(x0, y0); await s.page.mouse.down();
+  await s.frames(Math.round(sec * 30), (i, n) => { const e = 1 - Math.pow(1 - (i + 1) / n, 2); return s.page.mouse.move(x0 + (x1 - x0) * e, y0 + (y1 - y0) * e); });
+  await s.page.mouse.up();
 }
-async function drag(page, x0, y0, x1, y1, ms) {
-  await page.mouse.move(x0, y0); await page.mouse.down(); const n = Math.round(ms / 16);
-  for (let i = 1; i <= n; i++) { const t = i / n, e = 1 - Math.pow(1 - t, 2); await page.mouse.move(x0 + (x1 - x0) * e, y0 + (y1 - y0) * e); await sleep(16); }
-  await page.mouse.up();
-}
-const tap = async (page, sel) => { const el = page.locator(sel).first(); await el.scrollIntoViewIfNeeded().catch(() => {}); const b = await el.boundingBox(); await page.mouse.click(b.x + b.width / 2, b.y + b.height / 2); };
-const go = async (page, hash, wait = 3500) => { await page.goto(BASE + hash, { waitUntil: 'load' }); await sleep(wait); };
+async function tap(s, sel) { const c = await box(s.page, sel); await s.page.mouse.click(c.x, c.y); }
 
 const S = {
-  async intro() { const p = await newPage({ intro: true }); await record(p, 'intro', async () => { await p.goto(BASE + '#globe'); await sleep(5200); await drag(p, 250, 300, 90, 320, 900); await sleep(800); }); },
-  async globe() { const p = await newPage(); await go(p, '#globe', 5000); await record(p, 'globe', async () => { await drag(p, 280, 300, 80, 280, 1100); await sleep(400); await tap(p, '[data-gz="1"]'); await sleep(500); await tap(p, '[data-gz="1"]'); await sleep(700); await drag(p, 120, 300, 260, 330, 900); await sleep(900); }); },
-  async pick() { const p = await newPage(); await go(p, '#globe', 5000); await tap(p, '#phint'); await sleep(1200); await record(p, 'pick', async () => { await sleep(400); await tap(p, 'a.crow[data-r="ch"]'); await sleep(3600); }); },
-  async chfeed() { const p = await newPage(); await go(p, '#ch', 5000); await record(p, 'chfeed', async () => { await sleep(300); await smoothScroll(p, 3200, 3000); await sleep(400); }); },
-  async article() { const p = await newPage(); await go(p, '#ch', 5000); await smoothScroll(p, 700, 400); await sleep(800); await record(p, 'article', async () => { await sleep(300); await tap(p, '#feed a[href^="#ch-1"]'); await sleep(1800); await smoothScroll(p, 900, 1400); await sleep(500); }); },
-  async search() { const p = await newPage(); await go(p, '#uk', 5000); await record(p, 'search', async () => { await tap(p, '#searchBtn'); await sleep(500); await p.keyboard.type('Лондон', { delay: 110 }); await sleep(1600); await smoothScroll(p, 500, 900); await sleep(300); }); },
-  async chmap() { const p = await newPage(); await go(p, '#ch-map', 7000); await record(p, 'chmap', async () => { await sleep(500); await drag(p, 200, 380, 140, 300, 900); await sleep(1600); }); },
-  async ukfeed() { const p = await newPage(); await go(p, '#uk', 5000); await record(p, 'ukfeed', async () => { await sleep(300); await smoothScroll(p, 2600, 2600); await sleep(300); }); },
-  async ukmap() { const p = await newPage(); await go(p, '#uk-map', 8000); await record(p, 'ukmap', async () => { await sleep(400); await p.getByText('Лондон', { exact: true }).first().click().catch(() => {}); await sleep(2600); }); },
-  async ilfeed() { const p = await newPage(); await go(p, '#il', 6000); await record(p, 'ilfeed', async () => { await sleep(500); await smoothScroll(p, 1800, 2200); await sleep(300); }); },
-  async ilmap() { const p = await newPage(); await go(p, '#il-map', 9000); await record(p, 'ilmap', async () => { await sleep(500); await drag(p, 180, 400, 200, 260, 900); await sleep(1800); }); },
-  async mcfeed() { const p = await newPage(); await go(p, '#mc', 6000); await record(p, 'mcfeed', async () => { await sleep(500); await smoothScroll(p, 2000, 2400); await sleep(300); }); },
-  async mcmap() { const p = await newPage(); await go(p, '#mc-map', 8000); await record(p, 'mcmap', async () => { await sleep(500); await drag(p, 220, 380, 150, 330, 900); await sleep(1800); }); },
-  async aefeed() { const p = await newPage(); await go(p, '#ae', 6000); await record(p, 'aefeed', async () => { await sleep(500); await smoothScroll(p, 1800, 2200); await sleep(300); }); },
-  async dvizh() { const p = await newPage(); await go(p, '#ch-dvizh', 5000); await record(p, 'dvizh', async () => { await sleep(300); await smoothScroll(p, 1600, 2000); await sleep(300); }); },
-  async switcher() { const p = await newPage(); await go(p, '#uk', 5000); await record(p, 'switcher', async () => { await sleep(300); await tap(p, '#regionBtn'); await sleep(1200); await tap(p, '#cmenu a[href="#il"]').catch(() => {}); await sleep(2600); }); },
-  async theme() { const p = await newPage(); await go(p, '#ch', 5000); await record(p, 'theme', async () => { await sleep(500); await tap(p, '#themeBtn'); await sleep(1300); await tap(p, '#themeBtn'); await sleep(900); }); },
-  async lang() { const p = await newPage(); await go(p, '#uk', 5000); await record(p, 'lang', async () => { await sleep(300); await tap(p, '#langBtn'); await sleep(800); await p.locator('#lmenu button, #lmenu a').filter({ hasText: /EN|English/ }).first().click().catch(e => console.log('lang', e.message)); await sleep(3500); }); },
-  async globelight() { const p = await newPage({ theme: 'light' }); await go(p, '#globe', 5000); await record(p, 'globelight', async () => { await drag(p, 280, 300, 100, 300, 1100); await sleep(1200); }); },
+  async intro() { const p = await newPage({ intro: true }); await p.clock.pauseAt(Date.now() + 1000); p.goto(BASE + '#globe').catch(() => {}); await sleep(1200); const s = new Shot(p, 'intro'); await s.init(); await s.wait(4.6); await drag(s, 250, 290, 110, 300, 1.0); await s.wait(0.6); await s.done(); },
+  async globe() { const s = await open('globe', '#globe', {}, 7000); await drag(s, 290, 300, 70, 280, 1.1); await s.wait(0.3); await tap(s, '[data-gz="1"]'); await s.wait(0.4); await tap(s, '[data-gz="1"]'); await s.wait(0.6); await drag(s, 120, 300, 240, 320, 0.9); await s.wait(0.6); await s.done(); },
+  async pick() { const s = await open('pick', '#globe', {}, 7000); await scroll(s, 520, 0.8); await s.wait(0.3); await tap(s, 'a.crow[data-r="ch"]'); await s.wait(2.6); await s.done(); },
+  async chfeed() { const s = await open('chfeed', '#ch'); await s.wait(0.2); await scroll(s, 3000, 2.8); await s.wait(0.4); await s.done(); },
+  async article() { const p0 = await open('article', '#ch'); const s = p0; await scroll(s, 640, 0.5); await s.wait(0.3); await tap(s, '#feed a[href^="#ch-1"]'); await s.wait(1.3); await scroll(s, 800, 1.3); await s.wait(0.3); await s.done(); },
+  async search() { const s = await open('search', '#uk'); await s.wait(0.3); await tap(s, '#searchBtn'); await s.wait(0.4); const w = 'Лондон'; let k = 0; await s.frames(w.length * 4, i => i % 4 === 0 ? s.page.keyboard.type(w[k++]) : null); await s.wait(1.0); await scroll(s, 420, 0.9); await s.done(); },
+  async chmap() { const s = await open('chmap', '#ch-map', {}, 9000); await scroll(s, 60, 0.3); await drag(s, 220, 380, 150, 320, 1.0); await s.wait(1.4); await s.done(); },
+  async ukfeed() { const s = await open('ukfeed', '#uk'); await scroll(s, 2600, 2.4); await s.wait(0.3); await s.done(); },
+  async ukmap() { const s = await open('ukmap', '#uk-map', {}, 9000); await s.wait(0.3); const c = await box(s.page, 'text=Лондон >> visible=true').catch(() => null); if (c) await s.page.mouse.click(c.x, c.y); await s.wait(2.6); await s.done(); },
+  async ilfeed() { const s = await open('ilfeed', '#il', {}, 6000); await scroll(s, 1800, 2.2); await s.wait(0.3); await s.done(); },
+  async ilmap() { const s = await open('ilmap', '#il-map', {}, 10000); await s.wait(0.3); await drag(s, 180, 420, 200, 300, 1.0); await s.wait(1.5); await s.done(); },
+  async mcfeed() { const s = await open('mcfeed', '#mc', {}, 6000); await scroll(s, 2000, 2.3); await s.wait(0.3); await s.done(); },
+  async mcmap() { const s = await open('mcmap', '#mc-map', {}, 9000); await s.wait(0.3); await drag(s, 230, 400, 160, 340, 1.0); await s.wait(1.5); await s.done(); },
+  async aefeed() { const s = await open('aefeed', '#ae', {}, 6000); await scroll(s, 1800, 2.2); await s.wait(0.3); await s.done(); },
+  async dvizh() { const s = await open('dvizh', '#ch-dvizh'); await scroll(s, 1600, 2.0); await s.wait(0.3); await s.done(); },
+  async switcher() { const s = await open('switcher', '#uk'); await s.wait(0.3); await tap(s, '#regionBtn'); await s.wait(0.9); await tap(s, '#cmenu a[href="#ae"]').catch(() => {}); await s.wait(2.2); await s.done(); },
+  async theme() { const s = await open('theme', '#ch'); await s.wait(0.4); await tap(s, '#themeBtn'); await s.wait(1.2); await scroll(s, 900, 1.0); await s.wait(0.3); await s.done(); },
+  async langmenu() { const s = await open('langmenu', '#uk'); await s.wait(0.3); await tap(s, '#langBtn'); await s.wait(1.4); await s.done(); },
+  async enfeed() { const s = await open('enfeed', '#uk', { lang: 'en' }); await s.wait(0.2); await scroll(s, 1600, 2.0); await s.wait(0.3); await s.done(); },
+  async globelight() { const s = await open('globelight', '#globe', { theme: 'light' }, 7000); await drag(s, 290, 300, 90, 300, 1.2); await s.wait(0.8); await s.done(); },
 };
-for (const [k, f] of Object.entries(S)) { if (only.length && !only.includes(k)) continue; try { await f(); } catch (e) { console.log(k, 'FAILED', e.message); } }
+const keys = Object.keys(S).filter((k, i) => (only.length ? only.includes(k) : true) && i % shards === shard);
+for (const k of keys) { try { await S[k](); } catch (e) { console.log(k, 'FAILED', e.message.split('\n')[0]); } }
 await browser.close();
