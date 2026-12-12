@@ -1,2 +1,0 @@
-chmap: 87 frames (2.9 s)
-ilmap: 81 frames (2.7 s)
