@@ -1,0 +1,1 @@
+globe: 117 frames (3.9 s)
