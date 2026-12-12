@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:08:40.731Z",
+ "updated": "2026-12-12T18:09:00.002Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,19 +8,19 @@
  },
  "lines": {
   "ok": true,
-  "total": 7,
+  "total": 8,
   "items": [
    {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
+    "id": "suffragette",
+    "name": "Suffragette",
+    "bg": "#18A95D",
     "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "проблема с путями",
-    "text": "Не ходит на части линии, проблема с путями",
-    "reason": "Piccadilly Line: No service between Uxbridge and South Harrow while we fix a points failure at Rayners Lane. Minor delays on the rest of the line."
+    "mode": "overground",
+    "severity": 2,
+    "status": "Не ходит",
+    "cause": "сбой сигнализации",
+    "text": "Не ходит, сбой сигнализации",
+    "reason": "Suffragette Line: No service due to a signal system failure."
    },
    {
     "id": "waterloo-city",
@@ -57,6 +57,18 @@
     "cause": "проблема с путями",
     "text": "Сильные задержки, проблема с путями",
     "reason": "Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge and MINOR DELAYS between Aldgate and Harrow-on-the-Hill due to an earlier points failure at Rayners Lane. MINOR DELAYS between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses."
+   },
+   {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "проблема с путями",
+    "text": "Сильные задержки, проблема с путями",
+    "reason": "Piccadilly Line: Severe delays between Uxbridge and Rayners Lane due to an earlier points failure at Rayners Lane. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "bakerloo",
@@ -98,7 +110,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 19,
+  "total": 18,
   "items": [
    {
     "badge": "A12",
@@ -134,17 +146,6 @@
     ]
    },
    {
-    "badge": "A240",
-    "title": "Kingston Road (Kingston upon Thames,UNK)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.277156,
-     51.375679
-    ]
-   },
-   {
     "badge": "A3205",
     "title": "Battersea Park Road (Wandsworth)",
     "text": "Дорожные работы",
@@ -164,6 +165,17 @@
     "ll": [
      -0.316455,
      51.344424
+    ]
+   },
+   {
+    "badge": "A240",
+    "title": "Kingston Road (Kingston upon Thames,UNK)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.277156,
+     51.375679
     ]
    }
   ]
