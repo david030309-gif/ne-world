@@ -65,7 +65,7 @@ const S = {
   async search() { const s = await open('search', '#uk'); await s.wait(0.3); await tap(s, '#searchBtn'); await s.wait(0.4); const w = 'Лондон'; let k = 0; await s.frames(w.length * 4, i => i % 4 === 0 ? s.page.keyboard.type(w[k++]) : null); await s.wait(1.0); await scroll(s, 420, 0.9); await s.done(); },
   async chmap() { const s = await open('chmap', '#ch-map', {}, 9000); await scroll(s, 60, 0.3); await s.wait(0.2); await city(s, 'Цюрих'); await s.wait(2.4); await s.done(); },
   async ukfeed() { const s = await open('ukfeed', '#uk'); await scroll(s, 2600, 2.4); await s.wait(0.3); await s.done(); },
-  async ukmap() { const s = await open('ukmap', '#uk-map', {}, 9000); await s.wait(0.3); const c = await box(s.page, 'text=Лондон >> visible=true').catch(() => null); if (c) await s.page.mouse.click(c.x, c.y); await s.wait(2.6); await s.done(); },
+  async ukmap() { const s = await open('ukmap', '#uk-map', {}, 9000); await scroll(s, 150, 0.4); await s.wait(0.2); await city(s, 'Лондон'); await s.wait(2.6); await s.done(); },
   async ilfeed() { const s = await open('ilfeed', '#il', {}, 6000); await scroll(s, 1800, 2.2); await s.wait(0.3); await s.done(); },
   async ilmap() { const s = await open('ilmap', '#il-map', {}, 10000); await s.wait(0.3); await city(s, 'Тель-Авив'); await s.wait(2.4); await s.done(); },
   async mcfeed() { const s = await open('mcfeed', '#mc', {}, 6000); await scroll(s, 2000, 2.3); await s.wait(0.3); await s.done(); },

@@ -1,1 +1,1 @@
-globe,chmap,ilmap,mcmap
+ukmap
