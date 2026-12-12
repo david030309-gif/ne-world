@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:29:33.465Z",
+ "updated": "2026-12-12T03:59:50.210Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -13,7 +13,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 9,
   "items": [
    {
     "badge": "A40",
@@ -24,17 +24,6 @@
     "ll": [
      -0.174278,
      51.520091
-    ]
-   },
-   {
-    "badge": "A205",
-    "title": "John Wilson Street (Greenwich)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     0.060789,
-     51.492425
     ]
    },
    {
@@ -79,6 +68,17 @@
     "ll": [
      -0.277156,
      51.375679
+    ]
+   },
+   {
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.058788,
+     51.554479
     ]
    }
   ]
