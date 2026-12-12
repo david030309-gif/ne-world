@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:34:52.543Z",
+ "updated": "2026-12-12T09:55:27.527Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,32 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "items": [
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Metropolitan Line: No service between Harrow-on-the-Hill and Uxbridge while we remove a tree from the track. Tickets are being accepted on London Buses. MINOR DELAYS between Watford and Moor Park, Between Chesham and Chalfont & Latimer and between Aldgate and Baker street due to train cancellations. The next southbound train from Chesham will be at 10:26. GOOD SERVICE on the rest of line."
+   },
+   {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge while we remove a tree from the track. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line."
+   },
    {
     "id": "waterloo-city",
     "name": "Waterloo & City",
@@ -23,16 +47,16 @@
     "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
    },
    {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
+    "id": "elizabeth",
+    "name": "Elizabeth",
+    "bg": "#6950A1",
     "fg": "#fff",
-    "mode": "tube",
+    "mode": "elizabeth-line",
     "severity": 6,
     "status": "Сильные задержки",
-    "cause": "погода",
-    "text": "Сильные задержки, погода",
-    "reason": "Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge and SEVERE DELAYS between Watford and Moor Park due to train cancellations. Tickets are being accepted on London Buses, London Overground and London Northwestern Railway. GOOD SERVICE on the rest of line."
+    "cause": "сбой сигнализации",
+    "text": "Сильные задержки, сбой сигнализации",
+    "reason": "Severe delays between Paddington and Heathrow Airport / Reading while we fix a signal system failure. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "central",
@@ -45,25 +69,24 @@
     "cause": "погода",
     "text": "Небольшие задержки, погода",
     "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "circle",
-    "name": "Circle",
-    "bg": "#FFD300",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "происшествие с пассажиром",
-    "text": "Небольшие задержки, происшествие с пассажиром",
-    "reason": "Circle Line: Minor delays clockwise only while we deal with a customer incident at Hammersmith. GOOD SERVICE anticlockwise."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 11,
+  "total": 13,
   "items": [
+   {
+    "badge": "A12",
+    "title": "A12 (Waltham Forest)",
+    "text": "Авария, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     -0.002612,
+     51.55875
+    ]
+   },
    {
     "badge": "A40",
     "title": "Westway (Westminster)",
@@ -117,17 +140,6 @@
     "ll": [
      -0.277156,
      51.375679
-    ]
-   },
-   {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
     ]
    }
   ]
