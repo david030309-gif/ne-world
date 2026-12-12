@@ -1,2 +1,0 @@
-dfeed: 209 frames (7.0 s)
-den: 115 frames (3.8 s)
