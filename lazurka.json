@@ -17,7 +17,7 @@
     "9 вызовов полиции с января 2025",
     "Работа после 01:00 без разрешения"
    ],
-   "img": null,
+   "img": "img/mc/mc-166.jpg",
    "src": {
     "name": "news.mc",
     "url": "https://news.mc/2026/12/11/sass-cafe-ordered-to-close-for-30-days-following-repeated-disturbances-in-monaco/"
@@ -32,7 +32,13 @@
     7.4318
    ],
    "place": "Sass Café, авеню Принцессы Грейс",
-   "pic": "Avenue Princesse Grace Monaco"
+   "pic": "Avenue Princesse Grace Monaco",
+   "credit": {
+    "by": "kajikawa",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Avenue_Princesse_Grace_-_monaco_-_panoramio_-_kajikawa.jpg",
+    "file": "File:Avenue Princesse Grace - monaco - panoramio - kajikawa.jpg"
+   }
   },
   {
    "id": "mc-167",
@@ -51,7 +57,7 @@
     "Перерыв в заседании — 5 минут",
     "Ле Клерк — теперь независимый депутат"
    ],
-   "img": null,
+   "img": "img/mc/mc-167.jpg",
    "src": {
     "name": "news.mc",
     "url": "https://news.mc/2026/12/11/budget-debate-erupts-into-row-as-majority-councillor-quits/"
@@ -66,7 +72,13 @@
     7.4216
    ],
    "place": "Национальный совет, Монако-Вилль",
-   "pic": "Conseil National Monaco"
+   "pic": "Conseil National Monaco",
+   "credit": {
+    "by": "Nxr-at",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2017_National_Council_of_the_Slovak_Republic.JPG",
+    "file": "File:2017 National Council of the Slovak Republic.JPG"
+   }
   },
   {
    "id": "mc-168",
@@ -85,7 +97,7 @@
     "12,5% оборота экономики",
     "≈ 142 захода круизных судов в 2027"
    ],
-   "img": null,
+   "img": "img/mc/mc-168.jpg",
    "src": {
     "name": "news.mc",
     "url": "https://news.mc/2026/12/10/retail-strategy-set-to-reshape-monacos-shops-and-restaurants/"
@@ -100,7 +112,13 @@
     7.4278
    ],
    "place": "Монте-Карло",
-   "pic": "Boulevard des Moulins Monaco"
+   "pic": "Boulevard des Moulins Monaco",
+   "credit": {
+    "by": "kajikawa",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Avenue_Princesse_Grace_-_monaco_-_panoramio_-_kajikawa_(2).jpg",
+    "file": "File:Avenue Princesse Grace - monaco - panoramio - kajikawa (2).jpg"
+   }
   },
   {
    "id": "mc-169",
@@ -118,7 +136,7 @@
     "Выполнено: 10 из 24 рекомендаций",
     "Отчёт принят 20 ноября в Страсбурге"
    ],
-   "img": null,
+   "img": "img/mc/mc-169.jpg",
    "src": {
     "name": "news.mc",
     "url": "https://news.mc/2026/12/11/anti-corruption-committee-reviews-remaining-greco-recommendations-in-monaco/"
@@ -133,7 +151,13 @@
     7.4224
    ],
    "place": "Министерство государства",
-   "pic": "Ministère d'État Monaco"
+   "pic": "Ministère d'État Monaco",
+   "credit": {
+    "by": "Mister No",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ministere_d%27Etat_-_panoramio.jpg",
+    "file": "File:Ministere d'Etat - panoramio.jpg"
+   }
   },
   {
    "id": "mc-162",
