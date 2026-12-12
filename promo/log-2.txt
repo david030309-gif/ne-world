@@ -1,5 +1,2 @@
-pick: 111 frames (3.7 s)
-chmap: 81 frames (2.7 s)
-ilmap: 84 frames (2.8 s)
-dvizh: 69 frames (2.3 s)
-enfeed: 75 frames (2.5 s)
+chmap: 87 frames (2.9 s)
+ilmap: 81 frames (2.7 s)
