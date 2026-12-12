@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:39:50.515Z",
+ "updated": "2026-12-12T02:29:33.465Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,49 +8,12 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
-  "items": [
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "погода",
-    "text": "Не ходит на части линии, погода",
-    "reason": "Mildmay Line: No service between Richmond and Stratford, and SEVERE DELAYS on the rest of the line due to train cancellations. London Underground and London Buses are accepting tickets via any reasonable route."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "District Line: Minor delays between Earl's Court and Wimbledon due to train cancellations. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Jubilee Line: Minor delays due to train cancellations."
-   }
-  ]
+  "total": 0,
+  "items": []
  },
  "roads": {
   "ok": true,
-  "total": 14,
+  "total": 10,
   "items": [
    {
     "badge": "A40",
@@ -86,17 +49,6 @@
     ]
    },
    {
-    "badge": "!",
-    "title": "Cannon Street (City of London)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.095174,
-     51.512662
-    ]
-   },
-   {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -105,6 +57,17 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "!",
+    "title": "Cannon Street (City of London)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.095174,
+     51.512662
     ]
    },
    {
@@ -155,7 +118,10 @@
     "area": "The tidal River Yare from Thorpe St Andrew to Breydon Water",
     "county": "Norfolk",
     "river": "River Yare",
-    "ll": null
+    "ll": [
+     1.566,
+     52.58313
+    ]
    },
    {
     "level": 3,
