@@ -1,4 +1,18 @@
 {
+ "ch-1145": {
+  "src": "Мечети Швейцарии получили письма с угрозой взрыва",
+  "t": "Mosques across Switzerland receive bomb threat letters",
+  "p": [
+   "On Friday, within 15 minutes, the Federation of Islamic Organisations in Switzerland (FIDS) received 11 identical letters threatening suicide attacks. According to FIDS, they reached almost every mosque and Muslim organisation in the country.",
+   "The letters are signed by a “representative of a Russian terrorist group”. Whether such a group actually exists has not been confirmed. The same texts were received on Wednesday by mosques in 16 US states, sent from a single email account.",
+   "The Federal Police are not commenting on the specific case and point out that protecting religious sites is the responsibility of the cantons. FIDS says the aim of the letters is to cause panic and urges people not to give in to it."
+  ],
+  "b": [
+   "According to FIDS, they reached almost every mosque and Muslim organisation in the country.",
+   "The letters are signed by a “representative of a Russian terrorist group”.",
+   "Whether such a group actually exists has not been confirmed."
+  ]
+ },
  "ch-1141": {
   "src": "У швейцарского депутата нашли долги почти на 1,5 миллиона франков, партия требует его ухода",
   "t": "Swiss MP found to owe almost 1.5 million francs; his party wants him out",
@@ -762,20 +776,6 @@
    "According to the NZZ am Sonntag, 110,000 Ruag Ammotec cartridges reached Russia after February 2022.",
    "Today the Thun-based firm is called SwissP Defence.",
    "The export from Switzerland to Slovenia was itself legal."
-  ]
- },
- "ch-1068": {
-  "src": "Aldi отзывает мини-филе из курицы из-за листерий",
-  "t": "Aldi recalls mini chicken fillets over listeria",
-  "p": [
-   "Listeria has been found in Aldi's mini chicken breast fillets. The products affected are the Mini-Classic, Mini-Curry and Mini-Paprika varieties in 150-gram packs, sold in all Aldi Suisse branches.",
-   "The Federal Food Safety and Veterinary Office (FSVO/BLV) advises against eating these products. Aldi has already taken them off the shelves and announced a recall. Packs with use-by dates of 14.11, 17.11, 20.11, 24.11 and 30.11.2026 are affected.",
-   "In most people listeriosis is mild or has no symptoms at all. It is dangerous for pregnant women, infants, the elderly and people with weakened immune systems. Anyone who has already eaten these fillets and is worried is advised by the BLV to see a doctor."
-  ],
-  "b": [
-   "Listeria has been found in Aldi's mini chicken breast fillets.",
-   "The Federal Food Safety and Veterinary Office (FSVO/BLV) advises against eating these products.",
-   "Aldi has already taken them off the shelves and announced a recall."
   ]
  },
  "ch-1140": {

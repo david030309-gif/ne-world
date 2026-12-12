@@ -1,4 +1,49 @@
 {
+ "mc-170": {
+  "src": "Праздничные проверки на дорогах: с 14 декабря полиция Монако будет ловить пьяных водителей по всему княжеству",
+  "t": "Holiday checks on the roads: from 14 December Monaco police will be hunting drink-drivers across the principality",
+  "p": [
+   "Minister Christophe Mirmand signed the decision on 4 December, and the Journal de Monaco published it on the 11th. From Monday 14 December until Sunday 3 January, police will carry out preventive alcohol and drug checks, with no need for any reason and anywhere in the principality.",
+   "Evening shifts run from 8 pm to 11 pm, Monday to Thursday, on 14–17 and 21–24 December, Christmas Eve included. Night checks run from 1 am to 6 am on the weekend of 19 and 20 December, and from 26 December to 3 January they will take place every night, New Year’s Eve included.",
+   "The minister gained this power under the road safety law passed in November 2025. The authorities cite festive dinners, the stream of visitors arriving by car and parties for young people. The limit is 0.8 g of alcohol per litre of blood; for drugs there is no tolerated level."
+  ],
+  "b": [
+   "14 December – 3 January",
+   "Evenings: 20:00–23:00, nights: 01:00–06:00",
+   "Limit: 0.8 g/l"
+  ],
+  "pl": "Monaco, across the principality"
+ },
+ "mc-171": {
+  "src": "Метро от аэропорта Ниццы до Монако за 23 минуты: бизнес княжества считает проект на 5,8 млрд €",
+  "t": "A metro from Nice airport to Monaco in 23 minutes: the principality’s businesses cost the project at €5.8bn",
+  "p": [
+   "The idea is being championed by Philippe Ortelli, president of FEDEM, Monaco’s employers’ federation. The preliminary study for the federation was carried out by engineers at Lombardi, and the cost was estimated using Eiffage and Vinci rates: €5.6–5.8bn. The project gained new details in mid-November; it was first presented in September 2025.",
+   "The 14-station line starts at Nice airport, runs past the Allianz Riviera and the Saint-Isidore business district, then under the northern and eastern districts of Nice to Èze and Monaco. There are five stops in the principality: the hospital, Sainte-Dévote station, the area by the tourist office, Place du Moulin and Larvotto. Beyond that: Carnolès, Menton and possibly Ventimiglia. Driverless trains every five minutes, around the clock; about 23 minutes from the airport to Monaco.",
+   "For now the money exists only on paper: about €1bn of private investment, €1bn from the EU, €2.3bn in borrowing and €1.5bn from state budgets. France’s transport minister Philippe Tabarot called the idea unrealistic back in 2025, Monaco’s government has doubts about the price, and the mayor of Nice, Éric Ciotti, promised to look into it. Even by optimistic estimates, studies and construction would take 15–20 years."
+  ],
+  "b": [
+   "14 stations, 5 of them in Monaco",
+   "Nice airport – Monaco: ~23 minutes",
+   "Cost: €5.6–5.8bn"
+  ],
+  "pl": "Monaco station (Sainte-Dévote)"
+ },
+ "mc-172": {
+  "src": "Забытый анчоусный завод Монако: марокканская режиссёр снимет фильм о женщинах, которые там работали",
+  "t": "Monaco’s forgotten anchovy factory: a Moroccan director will make a film about the women who worked there",
+  "p": [
+   "On 10 December at the palace, Prince Albert II presented Moroccan artist and director Randa Maroufi with a €30,000 grant, the Prince of Monaco and Villa Medici creative prize. She was chosen from six residents of the Rome academy for the 2025–2026 season; the previous winner was Nicolas Daubanes.",
+   "The project is called “Femmes toutes mains” and tells the story of the women who worked at La Monégasque, an anchovy factory founded in the principality in 1942. In the 1970s production began moving to Mehdia in Morocco, and by 1990 the move was complete, so this part of Monaco’s industrial history has almost faded from memory.",
+   "Maroufi is looking for former workers and their families: interviews will take place from 16 December to 3 January at the Nouveau Musée National de Monaco (sign up at public@nmnm.mc). Filming will begin in 2027."
+  ],
+  "b": [
+   "Grant: €30,000",
+   "La Monégasque factory: since 1942",
+   "Interviews at the NMNM: 16 December – 3 January"
+  ],
+  "pl": "NMNM, Villa Sauber"
+ },
  "mc-156": {
   "src": "Студия в Монако — уже 5 000 € в месяц: аренда за год подорожала на 15–30%",
   "t": "A studio in Monaco now costs €5,000 a month: rents up 15–30% in a year",
@@ -579,36 +624,6 @@
   ],
   "src": "Тоннель Тенде открыли с 6 до 21 часа, на подъезде вместо четырёх серпантинов два"
  },
- "mc-113": {
-  "t": "Monaco employees will be able to save up leave and overtime: National Council passes “time savings account” law",
-  "pl": "National Council, Monaco-Ville",
-  "p": [
-   "On 3 December Monaco's National Council passed a law allowing private-sector employees to set time aside in a special account. They can deposit holiday days beyond 24 working days, unused days off, overtime hours and part of their bonuses, including the 13th-month salary.",
-   "The saved time can later be taken as extended leave, paid out in cash, or used to gradually shorten the working day before retirement. Nothing kicks in automatically: a collective agreement or an in-company agreement is required, and participation is voluntary for employees.",
-   "Christophe Robino, Minister of Social Affairs and Health, called the law the result of dialogue between employers and employees. France already has such a mechanism, and the government hopes it will help Monaco firms retain staff."
-  ],
-  "b": [
-   "Employees can save leave beyond 24 days, days off, overtime and bonuses.",
-   "It can be used as extended leave, cash or a shorter week before retirement.",
-   "An industry or company agreement is required, and participation is voluntary."
-  ],
-  "src": "В Монако можно будет копить отпуск и сверхурочные: Национальный совет принял закон о «сберегательном счёте времени»"
- },
- "mc-110": {
-  "t": "Abline scores twice, the second in the 89th minute: Monaco come from behind against Angers and climb to third",
-  "p": [
-   "On Saturday, 5 December, at the Stade Louis II, Monaco were already behind in the 6th minute: Angers' Amine El Ouazzani headed in from a corner. Matthis Abline equalised in the 25th minute, also with a header.",
-   "The hosts kept up the pressure, but Folarin Balogun's goal in the 76th minute was ruled out for offside after a VAR check. Abline won it again: in the 89th minute he volleyed home a pass from Stanis Idumbo.",
-   "It is Monaco's second league win in a row after the trip to Lyon. The team has 23 points and sits third, while leaders PSG have pulled clear (32 points). Aleksandr Golovin missed the match with a calf injury. The next game is on 13 December in Rennes."
-  ],
-  "b": [
-   "Monaco beat Angers 2-1, with both goals from Matthis Abline (25th and 89th minutes).",
-   "Balogun's goal was disallowed after VAR.",
-   "Monaco are third with 23 points, and Golovin is injured."
-  ],
-  "pl": "Stade Louis II",
-  "src": "Аблин забил дважды, второй раз на 89-й: «Монако» отыгрался против «Анже» и поднялся на третье место"
- },
  "mc-109": {
   "t": "OGC Nice is still for sale: Ineos has not found a buyer, and the club must save up to €60m",
   "p": [
@@ -655,21 +670,6 @@
   ],
   "pl": "Nice-Ville station",
   "src": "С 13 декабря из Ниццы уйдут три TGV, включая последний поезд из Парижа"
- },
- "mc-100": {
-  "t": "Twiga in Monte-Carlo to close for 15 days: minors, alcohol and music after hours",
-  "p": [
-   "On 1 December Minister of State Christophe Mirman signed an order closing the Twiga Monte-Carlo club for 15 days; the Journal de Monaco published it on 4 December. The government took the decision on 25 November.",
-   "The last straw was the night of 18 October: police found unaccompanied teenagers in the club, and a minor who had been drinking inside became heavily intoxicated and fell at the foot of the Grimaldi Forum. At around 4 a.m. police, firefighters and a doctor were called out to him. Before that the club had drawn three noise complaints: in May and September music was played without the required permit, and on that October night the venue stayed open longer than allowed.",
-   "Twiga was originally founded by Flavio Briatore; since February 2025 the club has belonged to Leonardo Maria Del Vecchio's LMDV Hospitality group. The 15 days run from the official notification, so the exact reopening date is not yet known, nor is it clear whether the closure also affects the Vesta restaurant."
-  ],
-  "b": [
-   "The club is closed for 15 days by government order.",
-   "A teenager drank in the club and fell near the Grimaldi Forum.",
-   "The owner is Del Vecchio's LMDV Hospitality."
-  ],
-  "pl": "Grimaldi Forum",
-  "src": "Twiga в Монте-Карло закрывают на 15 дней: несовершеннолетние, алкоголь и музыка после закрытия"
  },
  "mc-97": {
   "t": "An uncensored \"La Vie parisienne\": Christian Lacroix stages Offenbach at the Monte-Carlo Opera",
