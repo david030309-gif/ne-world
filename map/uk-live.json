@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:55:27.527Z",
+ "updated": "2026-12-12T10:50:25.217Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 6,
   "items": [
    {
     "id": "metropolitan",
@@ -20,7 +20,7 @@
     "status": "Не ходит на части линии",
     "cause": "проблема с путями",
     "text": "Не ходит на части линии, проблема с путями",
-    "reason": "Metropolitan Line: No service between Harrow-on-the-Hill and Uxbridge while we remove a tree from the track. Tickets are being accepted on London Buses. MINOR DELAYS between Watford and Moor Park, Between Chesham and Chalfont & Latimer and between Aldgate and Baker street due to train cancellations. The next southbound train from Chesham will be at 10:26. GOOD SERVICE on the rest of line."
+    "reason": "Metropolitan Line: No service between Harrow-on-the-Hill and Uxbridge while we remove a tree from the track. SEVERE DELAYS between Aldgate and Baker Street due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS between Watford and Moor Park and Between Chesham and Chalfont & Latimer due to train cancellations. The next southbound train from Chesham will be at 10:26. GOOD SERVICE on the rest of line."
    },
    {
     "id": "piccadilly",
@@ -47,6 +47,18 @@
     "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
    },
    {
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "погода",
+    "text": "Сильные задержки, погода",
+    "reason": "Central Line: Severe delays between Leytonstone and Hainault via Newbury Park Minor delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
     "id": "elizabeth",
     "name": "Elizabeth",
     "bg": "#6950A1",
@@ -59,22 +71,22 @@
     "reason": "Severe delays between Paddington and Heathrow Airport / Reading while we fix a signal system failure. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
     "fg": "#fff",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "District Line: Minor delays between Barking and Upminster while we conduct a track inspection at Barking. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 13,
+  "total": 15,
   "items": [
    {
     "badge": "A12",
@@ -85,6 +97,28 @@
     "ll": [
      -0.002612,
      51.55875
+    ]
+   },
+   {
+    "badge": "A243",
+    "title": "Leatherhead Road (Kingston upon Thames)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.316455,
+     51.344424
+    ]
+   },
+   {
+    "badge": "A240",
+    "title": "Kingston Road (Kingston upon Thames,UNK)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.277156,
+     51.375679
     ]
    },
    {
@@ -118,28 +152,6 @@
     "ll": [
      -0.095174,
      51.512662
-    ]
-   },
-   {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.098252,
-     51.593518
-    ]
-   },
-   {
-    "badge": "A240",
-    "title": "Kingston Road (Kingston upon Thames,UNK)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.277156,
-     51.375679
     ]
    }
   ]
@@ -199,24 +211,8 @@
  },
  "weather": {
   "ok": true,
-  "total": 3,
-  "items": [
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: гололёд",
-    "title": "Yellow warning of ice affecting Grampian"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: гололёд",
-    "title": "Yellow warning of ice affecting Highlands &amp; Eilean Siar"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: гололёд",
-    "title": "Yellow warning of ice affecting Central, Tayside &amp; Fife"
-   }
-  ]
+  "total": 0,
+  "items": []
  },
  "motorways": {
   "ok": false,
