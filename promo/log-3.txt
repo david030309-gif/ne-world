@@ -1,5 +1,0 @@
-chfeed: 102 frames (3.4 s)
-ukfeed: 81 frames (2.7 s)
-mcfeed: 78 frames (2.6 s)
-switcher: 102 frames (3.4 s)
-globelight: 60 frames (2.0 s)
