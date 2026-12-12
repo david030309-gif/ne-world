@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:45:00.177Z",
+ "updated": "2026-12-12T14:04:45.029Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -56,7 +56,19 @@
     "status": "Сильные задержки",
     "cause": "сбой сигнализации",
     "text": "Сильные задержки, сбой сигнализации",
-    "reason": "Severe delays between Paddington and Heathrow Airport / Reading while we fix a signal system failure. GOOD SERVICE on the rest of the line."
+    "reason": "Severe delays between Paddington and Heathrow Airport / Reading due to an earlier signal system failure. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "",
+    "text": "Сильные задержки",
+    "reason": "Hammersmith and City Line: Severe delays due to train cancellations. Tickets being accepted on London Buses."
    },
    {
     "id": "metropolitan",
@@ -68,19 +80,7 @@
     "status": "Сильные задержки",
     "cause": "погода",
     "text": "Сильные задержки, погода",
-    "reason": "Metropolitan Line: Severe delays between Aldgate and Uxbridge / Moor Park. MINOR DELAYS between Moor Park and Watford / Amersham due to train cancellations. Tickets are being accepted on London Buses, Lioness Line, Chiltern Railways and Thameslink. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "hammersmith-city",
-    "name": "Hammersmith & City",
-    "bg": "#F3A9BB",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Hammersmith and City Line: Minor delays due to train cancellations."
+    "reason": "Metropolitan Line: Severe delays between Aldgate and Uxbridge / Moor Park. MINOR DELAYS between Moor Park and Watford due to train cancellations. Tickets are being accepted on London Buses, Lioness Line, Chiltern Railways and Thameslink. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -100,6 +100,28 @@
     ]
    },
    {
+    "badge": "A12",
+    "title": "Eastern Avenue (Redbridge)",
+    "text": "Авария, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     0.034316,
+     51.577075
+    ]
+   },
+   {
+    "badge": "A40",
+    "title": "Westway (Westminster)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.174278,
+     51.520091
+    ]
+   },
+   {
     "badge": "A21",
     "title": "Bromley Road (Lewisham)",
     "text": "Дорожные работы",
@@ -108,28 +130,6 @@
     "ll": [
      -0.018946,
      51.438144
-    ]
-   },
-   {
-    "badge": "A240",
-    "title": "Kingston Road (Kingston upon Thames,UNK)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.277156,
-     51.375679
-    ]
-   },
-   {
-    "badge": "A3205",
-    "title": "Battersea Park Road (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.144663,
-     51.478433
     ]
    },
    {
@@ -144,14 +144,14 @@
     ]
    },
    {
-    "badge": "A40",
-    "title": "Westway (Westminster)",
-    "text": "Дорожные работы, сужение полос",
+    "badge": "A3205",
+    "title": "Battersea Park Road (Wandsworth)",
+    "text": "Дорожные работы",
     "severity": "Serious",
     "rank": 5,
     "ll": [
-     -0.174278,
-     51.520091
+     -0.144663,
+     51.478433
     ]
    }
   ]
