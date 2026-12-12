@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:04:45.029Z",
+ "updated": "2026-12-12T15:04:23.614Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 6,
+  "total": 7,
   "items": [
    {
     "id": "waterloo-city",
@@ -47,16 +47,16 @@
     "reason": "Circle Line: Severe delays due to train cancellations. Tickets accepted on London Buses via any reasonable route."
    },
    {
-    "id": "elizabeth",
-    "name": "Elizabeth",
-    "bg": "#6950A1",
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
     "fg": "#fff",
-    "mode": "elizabeth-line",
+    "mode": "tube",
     "severity": 6,
     "status": "Сильные задержки",
     "cause": "сбой сигнализации",
     "text": "Сильные задержки, сбой сигнализации",
-    "reason": "Severe delays between Paddington and Heathrow Airport / Reading due to an earlier signal system failure. GOOD SERVICE on the rest of the line."
+    "reason": "District Line: Severe delays between Earl's Court and Ealing Broadway / Richmond due to an earlier signal system failure. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "hammersmith-city",
@@ -76,18 +76,41 @@
     "bg": "#9B0056",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
+    "severity": 9,
+    "status": "Небольшие задержки",
     "cause": "погода",
-    "text": "Сильные задержки, погода",
-    "reason": "Metropolitan Line: Severe delays between Aldgate and Uxbridge / Moor Park. MINOR DELAYS between Moor Park and Watford due to train cancellations. Tickets are being accepted on London Buses, Lioness Line, Chiltern Railways and Thameslink. GOOD SERVICE on the rest of the line."
+    "text": "Небольшие задержки, погода",
+    "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "сбой сигнализации",
+    "text": "Небольшие задержки, сбой сигнализации",
+    "reason": "Piccadilly Line: Minor delays while we fix a signal system failure."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 18,
+  "total": 20,
   "items": [
+   {
+    "badge": "A12",
+    "title": "Eastern Avenue (Redbridge)",
+    "text": "Авария, сужение полос",
+    "severity": "Severe",
+    "rank": 7,
+    "ll": [
+     0.034316,
+     51.577075
+    ]
+   },
    {
     "badge": "A12",
     "title": "A12 (Waltham Forest)",
@@ -97,28 +120,6 @@
     "ll": [
      -0.002612,
      51.55875
-    ]
-   },
-   {
-    "badge": "A12",
-    "title": "Eastern Avenue (Redbridge)",
-    "text": "Авария, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     0.034316,
-     51.577075
-    ]
-   },
-   {
-    "badge": "A40",
-    "title": "Westway (Westminster)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.174278,
-     51.520091
     ]
    },
    {
@@ -133,14 +134,14 @@
     ]
    },
    {
-    "badge": "A243",
-    "title": "Leatherhead Road (Kingston upon Thames)",
+    "badge": "A240",
+    "title": "Kingston Road (Kingston upon Thames,UNK)",
     "text": "Дорожные работы",
     "severity": "Serious",
     "rank": 5,
     "ll": [
-     -0.316455,
-     51.344424
+     -0.277156,
+     51.375679
     ]
    },
    {
@@ -152,6 +153,17 @@
     "ll": [
      -0.144663,
      51.478433
+    ]
+   },
+   {
+    "badge": "A243",
+    "title": "Leatherhead Road (Kingston upon Thames)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.316455,
+     51.344424
     ]
    }
   ]
