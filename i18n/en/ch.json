@@ -818,5 +818,18 @@
    "Bidding runs until Sunday at 22:00, so the price could still climb.",
    "The current Swiss record is CHF 390,000, paid this year for the “SO 1” plate from Solothurn."
   ]
+ },
+ "ch-1144": {
+  "src": "С 13 декабря в Швейцарии дорожают GA и Halbtax",
+  "t": "GA and Halbtax prices go up in Switzerland from 13 December",
+  "p": [
+   "The new public transport timetable takes effect tomorrow. SBB is raising the prices of its travel passes. A second-class GA goes up by 100 francs to 4095 CHF, a first-class one by 250 francs to 6770 CHF. The Halbtax now costs 195 CHF, 5 francs more.",
+   "How often do you travel with a GA or Halbtax?<br>Every day<br>Rarely"
+  ],
+  "b": [
+   "The new public transport timetable takes effect tomorrow.",
+   "SBB is raising the prices of its travel passes.",
+   "A second-class GA goes up by 100 francs to 4095 CHF, a first-class one by 250 francs to 6770 CHF."
+  ]
  }
 }
