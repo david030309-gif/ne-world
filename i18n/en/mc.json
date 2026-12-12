@@ -135,22 +135,6 @@
   ],
   "pl": "Avenue Maréchal-Foch, Nice"
  },
- "mc-148": {
-  "src": "Полумарафон Ниццы 4 апреля: 9 000 мест на 21 км, первые 2 000 — со скидкой",
-  "t": "Nice Half Marathon on 4 April: 9,000 places over 21 km, the first 2,000 at a discount",
-  "p": [
-   "Registration has opened for the 35th Nice International Half Marathon, which takes place on Sunday, 4 April 2027. Around 20,000 participants are expected across four distances.",
-   "The main race is 21.1 km along the Promenade des Anglais: a flat, fast course, one of the five biggest in the country and a qualifier for the French championships. There are 9,000 places, and the first 2,000 runners get the early-bird rate. Five pacemakers will help runners keep their target time.",
-   "Registration for the 10 km opens on 15 December, and for the 5 km and the family relay in 2027. €1 from every entry goes to the département's food bank, and every finisher will receive a 2027 medal."
-  ],
-  "b": [
-   "Date: 4 April 2027",
-   "21.1 km: 9,000 places, registration already open",
-   "10 km: registration from 15 December",
-   "Website: nicesemimarathon.com"
-  ],
-  "pl": "Promenade des Anglais, Nice"
- },
  "mc-146": {
   "src": "Леклер закончил сезон-2026 шестым, а чемпионом стал 20-летний Антонелли",
   "t": "Leclerc ends the 2026 season sixth as 20-year-old Antonelli takes the title",
@@ -397,21 +381,6 @@
   ],
   "pl": "Gaston-Médecin hall"
  },
- "mc-128": {
-  "t": "Christmas and New Year fall on Fridays: Monaco gets two long weekends in a row",
-  "p": [
-   "Monaco's Labour Department has reminded employers that Christmas (Friday, 25 December) and New Year's Day (Friday, 1 January 2027) are paid public holidays for all employees. That means two three-day weekends back to back at the end of the year. The circular was published in the Journal de Monaco on 4 December.",
-   "There is a condition: holiday pay is due only if the employee works the day before and the day after. The exception is a valid reason, such as sick leave. A holiday that falls during annual leave does not use up a day of leave, and employers who need staff on those days will have to ask the Labour Inspectorate for permission.",
-   "Two more dates for the calendar: 8 December, the Feast of the Immaculate Conception, is a day off in Monaco (but not in France), and 27 January is Saint Devota's Day."
-  ],
-  "b": [
-   "25 December and 1 January are both Fridays, and both days are paid.",
-   "The condition is to work the day before and the day after.",
-   "8 December is also a day off in Monaco, but not in France."
-  ],
-  "pl": "Monte Carlo",
-  "src": "Рождество и Новый год выпали на пятницу: в Монако два длинных уикенда подряд"
- },
  "mc-127": {
   "t": "Monaco will pay half the price of an e-bike, up to €3,000",
   "p": [
@@ -610,21 +579,6 @@
   ],
   "src": "Тоннель Тенде открыли с 6 до 21 часа, на подъезде вместо четырёх серпантинов два"
  },
- "mc-114": {
-  "t": "Ferrari from charity Telethon collides with van in the Fairmont tunnel",
-  "pl": "Fairmont tunnel",
-  "p": [
-   "On Sunday, 6 December, a Ferrari crashed into a van in the tunnel beneath the Fairmont hotel in Monaco. The car had been lent by one of the sponsors for the Telethon: it was used to give children rides to raise money for the fight against rare diseases.",
-   "Police, firefighters and an ambulance arrived at the scene. According to initial reports from News.mc, a passenger in the back seat of the Ferrari may have lost consciousness after the impact, but his condition has not been officially confirmed. It is not yet known whether there were children in the car, nor what caused the crash.",
-   "The outlet notes that there have been accidents before on this stretch of the tunnel, known from the Grand Prix circuit."
-  ],
-  "b": [
-   "The crash happened on 6 December in the Fairmont tunnel.",
-   "A sponsor provided the Ferrari to give children rides at the Telethon.",
-   "The cause of the collision and the passenger's condition are not yet known."
-  ],
-  "src": "Ferrari с благотворительного Телетона столкнулась с фургоном в туннеле Fairmont"
- },
  "mc-113": {
   "t": "Monaco employees will be able to save up leave and overtime: National Council passes “time savings account” law",
   "pl": "National Council, Monaco-Ville",
@@ -684,21 +638,6 @@
   ],
   "pl": "Mont Boron, Nice",
   "src": "Вилла Шона Коннери на Мон-Борон снова продаётся — за 18,5 млн € вместо 35"
- },
- "mc-107": {
-  "t": "Stars of Monaco at the port to open an 80-seat mezzanine with a new country every month",
-  "p": [
-   "Stars of Monaco, the restaurant at Port Hercule and successor to the legendary Stars'N'Bars, open since 1993, will unveil its redesigned 80-seat mezzanine on 15 December, news.mc reports.",
-   "The main concept is called Stars Worldwide: every month the upper floor turns into a different country, with its cuisine and décor. Entry is by reservation only. The interior was designed by local studio Reshape MC Design.",
-   "Next to it is a family area opposite a kids' club with a nanny: it is open every day from 18:00 to 21:00, and on Wednesdays and weekends also from 12:00 to 15:00. In December children make Christmas tree decorations; carnival masks and mini Formula 1 helmets are planned next."
-  ],
-  "b": [
-   "The opening is on 15 December.",
-   "The mezzanine has 80 seats and a new country every month, by reservation only.",
-   "A kids' club with a nanny is open every evening from 18:00 to 21:00."
-  ],
-  "pl": "Stars of Monaco, Quai Antoine Ier",
-  "src": "Stars of Monaco в порту откроет антресоль на 80 мест, где каждый месяц будет новая страна"
  },
  "mc-104": {
   "t": "From 13 December, Nice loses three TGVs, including the last train from Paris",
@@ -897,5 +836,64 @@
    "Free children's workshops"
   ],
   "pl": "Jardin Exotique"
+ },
+ "mc-166": {
+  "src": "Sass Café закрывают на 30 дней: полиция приезжала туда девять раз",
+  "t": "Sass Café ordered to close for 30 days after police were called there nine times",
+  "p": [
+   "The Monaco government has closed Sass Café at 11 Avenue Princesse Grace, in the Columbia Palace building, for a month. The order by Minister Christophe Mirmand was signed on 9 December and published in the Journal de Monaco on 11 December; it takes effect from the moment it is served.",
+   "The order lists everything that has built up since January 2025: nine police call-outs, a fight involving about ten guests in November 2025, an assault on a member of staff in March 2026 and three cases where customers needed paramedics because of alcohol. On top of that, according to the authorities, the venue stayed open after 1 a.m. without permission.",
+   "This is not Sass Café's first problem: in May 2025 the Court of Appeal fined the venue €18,000 in a procuring case. In early December the beach club Twiga received a similar penalty — 15 days' closure."
+  ],
+  "b": [
+   "Closure: 30 days",
+   "9 police call-outs since January 2025",
+   "Open after 01:00 without permission"
+  ],
+  "pl": "Sass Café, Avenue Princesse Grace"
+ },
+ "mc-167": {
+  "src": "Скандал на обсуждении бюджета: заседание прервали, депутат Матильда Ле Клерк ушла из большинства",
+  "t": "Row at the budget debate: sitting suspended, councillor Mathilde Le Clerc quits the majority",
+  "p": [
+   "Monaco's debate on the 2027 budget, which began on 10 December, went off script straight away. Régis Bergonzi, leader of the opposition group En Avant Monaco, accused the majority of sabotaging the minority's proposals. The President of the National Council, Thomas Brezzo, called his words disgraceful, and the sitting had to be suspended for five minutes.",
+   "After the break, councillor Mathilde Le Clerc announced that she was leaving the majority group to sit as an independent. She is not joining the opposition, however, and remains on the Education, Youth and Sport Committee.",
+   "The government tabled the draft budget itself on 4 December. The big question is how to close the gap in VAT revenue, which is currently being plugged with taxes on property transactions."
+  ],
+  "b": [
+   "2027 budget tabled on 4 December",
+   "Sitting suspended for 5 minutes",
+   "Le Clerc is now an independent councillor"
+  ],
+  "pl": "National Council, Monaco-Ville"
+ },
+ "mc-168": {
+  "src": "Почти тысяча магазинов и ресторанов на 2 км²: Монако пишет новую стратегию торговли",
+  "t": "Nearly a thousand shops and restaurants in 2 km²: Monaco drafts a new retail strategy",
+  "p": [
+   "The Monaco government commissioned a major study of local retail — it was prepared by JLL Conseils and the agency Bérénice and presented on 3 December at a meeting of the Retail Observatory chaired by Minister Christophe Mirmand.",
+   "The figures: the principality has almost 1,000 shops and restaurants, around 26 per thousand residents, and retail accounted for 12.5% of total economic turnover in 2025. Finance Minister Frédéric Cottalorda promised that the study will lead to a strategy for different groups of visitors — from residents to cruise passengers.",
+   "Monaco expects around 142 cruise ship calls in 2027, plus new direct flights into Nice — which should bring in more shoppers."
+  ],
+  "b": [
+   "≈ 1,000 shops and restaurants",
+   "12.5% of economic turnover",
+   "≈ 142 cruise ship calls in 2027"
+  ],
+  "pl": "Monte Carlo"
+ },
+ "mc-169": {
+  "src": "Антикоррупционный экзамен: Монако выполнило 10 из 24 рекомендаций GRECO",
+  "t": "Anti-corruption test: Monaco has implemented 10 of 24 GRECO recommendations",
+  "p": [
+   "The Council of Europe's Group of States against Corruption (GRECO) adopted Monaco's first report in Strasbourg on 20 November on how the principality is implementing its fifth-round evaluation recommendations. The outcome: of 24 recommendations, 10 have been implemented or dealt with satisfactorily.",
+   "On 7 December a government committee led by Christophe Mirmand reviewed the remaining 14. The evaluation itself took place in June 2024; the committee was set up in February 2025.",
+   "For Monaco this is part of the same work that took the principality off the FATF \"grey\" list: Europe is watching the transparency of government and finance closely."
+  ],
+  "b": [
+   "Implemented: 10 of 24 recommendations",
+   "Report adopted on 20 November in Strasbourg"
+  ],
+  "pl": "Ministry of State"
  }
 }
