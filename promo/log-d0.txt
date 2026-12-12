@@ -1,1 +1,1 @@
-dsearch: 85 frames (2.8 s)
+dglobe: 235 frames (7.8 s)
