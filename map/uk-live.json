@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:19:03.752Z",
+ "updated": "2026-12-12T20:38:15.733Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 9,
+  "total": 7,
   "items": [
    {
     "id": "suffragette",
@@ -66,9 +66,9 @@
     "mode": "tube",
     "severity": 6,
     "status": "Сильные задержки",
-    "cause": "происшествие с пассажиром",
-    "text": "Сильные задержки, происшествие с пассажиром",
-    "reason": "District Line: Severe delays between Whitechapel and Upminster due to an earlier person ill on a train at Stepney Green. GOOD SERVICE on the rest of the line."
+    "cause": "проблема с путями",
+    "text": "Сильные задержки, проблема с путями",
+    "reason": "District Line: Severe delays due to an earlier trespasser on track at Whitechapel."
    },
    {
     "id": "hammersmith-city",
@@ -83,18 +83,6 @@
     "reason": "Hammersmith and City Line: Severe delays due to an earlier person ill on a train at Stepney Green."
    },
    {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Piccadilly Line: Severe delays between Uxbridge and Rayners Lane due to an earlier points failure at Rayners Lane. GOOD SERVICE on the rest of the line."
-   },
-   {
     "id": "bakerloo",
     "name": "Bakerloo",
     "bg": "#B36305",
@@ -105,58 +93,13 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Bakerloo Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 18,
+  "total": 15,
   "items": [
-   {
-    "badge": "A12",
-    "title": "A12 (Waltham Forest)",
-    "text": "Авария",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.002612,
-     51.55875
-    ]
-   },
-   {
-    "badge": "A243",
-    "title": "Leatherhead Road (Kingston upon Thames)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.316455,
-     51.344424
-    ]
-   },
-   {
-    "badge": "A3205",
-    "title": "Battersea Park Road (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.144663,
-     51.478433
-    ]
-   },
    {
     "badge": "A40",
     "title": "Westway (Westminster)",
@@ -169,17 +112,6 @@
     ]
    },
    {
-    "badge": "A406",
-    "title": "North Circular Road (Redbridge)",
-    "text": "Сломанная машина",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     0.040178,
-     51.585031
-    ]
-   },
-   {
     "badge": "A4202",
     "title": "Park Lane (Westminster)",
     "text": "Мероприятие",
@@ -188,6 +120,50 @@
     "ll": [
      -0.15332,
      51.504823
+    ]
+   },
+   {
+    "badge": "A102",
+    "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.004133,
+     51.506783
+    ]
+   },
+   {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.098252,
+     51.593518
+    ]
+   },
+   {
+    "badge": "A2",
+    "title": "Old Kent Road (Southwark)",
+    "text": "Повреждение покрытия",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.072251,
+     51.486209
+    ]
+   },
+   {
+    "badge": "A21",
+    "title": "Bromley Road (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.018946,
+     51.438144
     ]
    }
   ]
