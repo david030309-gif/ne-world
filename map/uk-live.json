@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:04:55.839Z",
+ "updated": "2026-12-12T17:08:40.731Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -10,6 +10,18 @@
   "ok": true,
   "total": 7,
   "items": [
+   {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Piccadilly Line: No service between Uxbridge and South Harrow while we fix a points failure at Rayners Lane. Minor delays on the rest of the line."
+   },
    {
     "id": "waterloo-city",
     "name": "Waterloo & City",
@@ -35,16 +47,40 @@
     "reason": "Central Line: Severe delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line."
    },
    {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "проблема с путями",
+    "text": "Сильные задержки, проблема с путями",
+    "reason": "Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge and MINOR DELAYS between Aldgate and Harrow-on-the-Hill due to an earlier points failure at Rayners Lane. MINOR DELAYS between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses."
+   },
+   {
+    "id": "bakerloo",
+    "name": "Bakerloo",
+    "bg": "#B36305",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Bakerloo Line: Minor delays due to train cancellations."
+   },
+   {
     "id": "circle",
     "name": "Circle",
     "bg": "#FFD300",
     "fg": "#111",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
+    "severity": 9,
+    "status": "Небольшие задержки",
     "cause": "",
-    "text": "Сильные задержки",
-    "reason": "Circle Line: Severe delays due to train cancellations. Tickets accepted on London Buses via any reasonable route."
+    "text": "Небольшие задержки",
+    "reason": "Circle Line: Minor delays due to train cancellations."
    },
    {
     "id": "hammersmith-city",
@@ -52,65 +88,18 @@
     "bg": "#F3A9BB",
     "fg": "#111",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
+    "severity": 9,
+    "status": "Небольшие задержки",
     "cause": "",
-    "text": "Сильные задержки",
-    "reason": "Hammersmith and City Line: Severe delays due to train cancellations. Tickets being accepted on London Buses."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "сбой сигнализации",
-    "text": "Небольшие задержки, сбой сигнализации",
-    "reason": "District Line: Minor delays between Earl's Court and Ealing Broadway / Richmond due to an earlier signal system failure. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "сбой сигнализации",
-    "text": "Небольшие задержки, сбой сигнализации",
-    "reason": "Piccadilly Line: Minor delays while we fix a signal system failure."
+    "text": "Небольшие задержки",
+    "reason": "Hammersmith and City Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 18,
+  "total": 19,
   "items": [
-   {
-    "badge": "A12",
-    "title": "Eastern Avenue (Redbridge)",
-    "text": "Авария, сужение полос",
-    "severity": "Severe",
-    "rank": 7,
-    "ll": [
-     0.034316,
-     51.577075
-    ]
-   },
    {
     "badge": "A12",
     "title": "A12 (Waltham Forest)",
@@ -120,6 +109,17 @@
     "ll": [
      -0.002612,
      51.55875
+    ]
+   },
+   {
+    "badge": "A12",
+    "title": "Eastern Avenue (Redbridge)",
+    "text": "Авария",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     0.034316,
+     51.577075
     ]
    },
    {
@@ -134,17 +134,6 @@
     ]
    },
    {
-    "badge": "A3205",
-    "title": "Battersea Park Road (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.144663,
-     51.478433
-    ]
-   },
-   {
     "badge": "A240",
     "title": "Kingston Road (Kingston upon Thames,UNK)",
     "text": "Дорожные работы",
@@ -153,6 +142,17 @@
     "ll": [
      -0.277156,
      51.375679
+    ]
+   },
+   {
+    "badge": "A3205",
+    "title": "Battersea Park Road (Wandsworth)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.144663,
+     51.478433
     ]
    },
    {
