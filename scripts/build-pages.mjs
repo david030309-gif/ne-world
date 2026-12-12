@@ -21,7 +21,7 @@ const safe = h => String(h).replace(/<\/?([a-z0-9]+)([^>]*)>/gi, (t, n, a) => { 
 const plain = s => String(s ?? '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 const date = (iso, tz) => new Date(iso).toLocaleString('ru-RU', { timeZone: tz, day: 'numeric', month: 'long', year: 'numeric' });   // date only, no time (David, 30.11.2026)
 const hm = (iso, tz) => new Date(iso).toLocaleTimeString('ru-RU', { timeZone: tz, hour: '2-digit', minute: '2-digit' });
-const FOOT = `<footer class="foot"><nav aria-label="О сайте"><a href="../../about.html">О проекте</a><a href="../../contacts.html">Контакты</a><a href="../../ads.html">Реклама в Glob</a><a href="../../privacy.html">Конфиденциальность</a><a href="../../impressum.html">Импрессум</a></nav><span>Glob · Alpine Media Group</span></footer>`;
+const FOOT = `<footer class="foot"><nav aria-label="О сайте"><a href="../../about.html">О проекте</a><a href="../../ads.html">Реклама в Glob</a><a href="../../privacy.html">Конфиденциальность</a><a href="../../impressum.html">Импрессум</a></nav><span>Glob · Alpine Media Group</span></footer>`;
 const THEME = `<script>try{const t=localStorage.getItem('nwTheme');if(t?t==='light':matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.classList.add('lt')}catch(e){}</script>`;
 
 function page(key, p, m) {
@@ -71,7 +71,7 @@ ${FOOT}
 `;
 }
 
-const urls = [BASE, ...['about', 'contacts', 'ads', 'privacy', 'impressum'].map(n => `${BASE}${n}.html`)];
+const urls = [BASE, ...['about', 'ads', 'privacy', 'impressum'].map(n => `${BASE}${n}.html`)];
 let n = 0;
 for (const [key, file, wrap, m] of SRC) {
   let list;
