@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:51:53.714Z",
+ "updated": "2026-12-12T12:45:00.177Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -68,25 +68,25 @@
     "status": "Сильные задержки",
     "cause": "погода",
     "text": "Сильные задержки, погода",
-    "reason": "Metropolitan Line: Severe delays between Aldgate and Uxbridge / Moor Park. MINOR DELAYS between Moor Park and Watford due to train cancellations. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line."
+    "reason": "Metropolitan Line: Severe delays between Aldgate and Uxbridge / Moor Park. MINOR DELAYS between Moor Park and Watford / Amersham due to train cancellations. Tickets are being accepted on London Buses, Lioness Line, Chiltern Railways and Thameslink. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
-    "fg": "#fff",
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Piccadilly Line: Severe delays between Rayners Lane and Uxbridge due to an earlier obstruction on the track at Eastcote. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line."
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Hammersmith and City Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 17,
+  "total": 18,
   "items": [
    {
     "badge": "A12",
@@ -100,14 +100,14 @@
     ]
    },
    {
-    "badge": "A3205",
-    "title": "Battersea Park Road (Wandsworth)",
+    "badge": "A21",
+    "title": "Bromley Road (Lewisham)",
     "text": "Дорожные работы",
     "severity": "Serious",
     "rank": 5,
     "ll": [
-     -0.144663,
-     51.478433
+     -0.018946,
+     51.438144
     ]
    },
    {
@@ -119,6 +119,17 @@
     "ll": [
      -0.277156,
      51.375679
+    ]
+   },
+   {
+    "badge": "A3205",
+    "title": "Battersea Park Road (Wandsworth)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.144663,
+     51.478433
     ]
    },
    {
@@ -142,26 +153,15 @@
      -0.174278,
      51.520091
     ]
-   },
-   {
-    "badge": "A404",
-    "title": "High Road (Brent)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.295859,
-     51.552904
-    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 4,
+  "total": 2,
   "severe": 0,
   "warnings": 0,
-  "alerts": 4,
+  "alerts": 2,
   "items": [
    {
     "level": 3,
@@ -177,34 +177,12 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "The tidal River Waveney from Ellingham to Breydon Water",
-    "county": "Norfolk, Suffolk",
-    "river": "Waveney",
-    "ll": [
-     1.61928,
-     52.49058
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "The tidal River Yare from Thorpe St Andrew to Breydon Water",
+    "area": "Hunstanton coast in Norfolk",
     "county": "Norfolk",
-    "river": "River Yare",
+    "river": "North Sea",
     "ll": [
-     1.566,
-     52.58313
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "The tidal Rivers Bure, Ant and Thurne",
-    "county": "Norfolk",
-    "river": "Bure, Ant, Thurne",
-    "ll": [
-     1.56221,
-     52.70167
+     0.48414,
+     52.92924
     ]
    }
   ]
