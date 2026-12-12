@@ -42,7 +42,7 @@ async function newPage({ intro = false, lang = 'ru', theme = '' } = {}) {
 async function open(name, hash, opts = {}, settle = 5000) {
   const p = await newPage(opts);
   await p.goto(BASE + hash, { waitUntil: 'load' }); await sleep(settle);
-  await p.clock.pauseAt(await p.evaluate(() => Date.now()) + 50);
+  const now = await p.evaluate(() => Date.now()); try { await p.clock.pauseAt(now + 200); } catch (e) { await p.clock.pauseAt(now + 5000); }
   const s = new Shot(p, name); await s.init(); return s;
 }
 const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
@@ -53,6 +53,7 @@ async function drag(s, x0, y0, x1, y1, sec) {
   await s.frames(Math.round(sec * 30), (i, n) => { const e = 1 - Math.pow(1 - (i + 1) / n, 2); return s.page.mouse.move(x0 + (x1 - x0) * e, y0 + (y1 - y0) * e); });
   await s.page.mouse.up();
 }
+async function city(s, name) { const c = await box(s.page, `text=${name} >> visible=true`).catch(() => null); if (c) await s.page.mouse.click(c.x, c.y); else console.log('no button', name); }
 async function tap(s, sel) { const c = await box(s.page, sel); await s.page.mouse.click(c.x, c.y); }
 
 const S = {
@@ -62,13 +63,13 @@ const S = {
   async chfeed() { const s = await open('chfeed', '#ch'); await s.wait(0.2); await scroll(s, 3000, 2.8); await s.wait(0.4); await s.done(); },
   async article() { const p0 = await open('article', '#ch'); const s = p0; await scroll(s, 640, 0.5); await s.wait(0.3); await tap(s, '#feed a[href^="#ch-1"]'); await s.wait(1.3); await scroll(s, 800, 1.3); await s.wait(0.3); await s.done(); },
   async search() { const s = await open('search', '#uk'); await s.wait(0.3); await tap(s, '#searchBtn'); await s.wait(0.4); const w = 'Лондон'; let k = 0; await s.frames(w.length * 4, i => i % 4 === 0 ? s.page.keyboard.type(w[k++]) : null); await s.wait(1.0); await scroll(s, 420, 0.9); await s.done(); },
-  async chmap() { const s = await open('chmap', '#ch-map', {}, 9000); await scroll(s, 60, 0.3); await drag(s, 220, 380, 150, 320, 1.0); await s.wait(1.4); await s.done(); },
+  async chmap() { const s = await open('chmap', '#ch-map', {}, 9000); await scroll(s, 60, 0.3); await s.wait(0.2); await city(s, 'Цюрих'); await s.wait(2.4); await s.done(); },
   async ukfeed() { const s = await open('ukfeed', '#uk'); await scroll(s, 2600, 2.4); await s.wait(0.3); await s.done(); },
   async ukmap() { const s = await open('ukmap', '#uk-map', {}, 9000); await s.wait(0.3); const c = await box(s.page, 'text=Лондон >> visible=true').catch(() => null); if (c) await s.page.mouse.click(c.x, c.y); await s.wait(2.6); await s.done(); },
   async ilfeed() { const s = await open('ilfeed', '#il', {}, 6000); await scroll(s, 1800, 2.2); await s.wait(0.3); await s.done(); },
-  async ilmap() { const s = await open('ilmap', '#il-map', {}, 10000); await s.wait(0.3); await drag(s, 180, 420, 200, 300, 1.0); await s.wait(1.5); await s.done(); },
+  async ilmap() { const s = await open('ilmap', '#il-map', {}, 10000); await s.wait(0.3); await city(s, 'Тель-Авив'); await s.wait(2.4); await s.done(); },
   async mcfeed() { const s = await open('mcfeed', '#mc', {}, 6000); await scroll(s, 2000, 2.3); await s.wait(0.3); await s.done(); },
-  async mcmap() { const s = await open('mcmap', '#mc-map', {}, 9000); await s.wait(0.3); await drag(s, 230, 400, 160, 340, 1.0); await s.wait(1.5); await s.done(); },
+  async mcmap() { const s = await open('mcmap', '#mc-map', {}, 9000); await s.wait(0.3); await city(s, 'Монако'); await s.wait(2.4); await s.done(); },
   async aefeed() { const s = await open('aefeed', '#ae', {}, 6000); await scroll(s, 1800, 2.2); await s.wait(0.3); await s.done(); },
   async dvizh() { const s = await open('dvizh', '#ch-dvizh'); await scroll(s, 1600, 2.0); await s.wait(0.3); await s.done(); },
   async switcher() { const s = await open('switcher', '#uk'); await s.wait(0.3); await tap(s, '#regionBtn'); await s.wait(0.9); await tap(s, '#cmenu a[href="#ae"]').catch(() => {}); await s.wait(2.2); await s.done(); },
