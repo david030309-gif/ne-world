@@ -18,7 +18,7 @@
     "По субботам Вади-Ниснас закрыт для машин с 08:00",
     "Парковка — в Нижнем городе, у ха-Намаль и Пальмер"
    ],
-   "img": null,
+   "img": "img/il/il-131.jpg",
    "src": {
     "name": "HaifaRu",
     "url": "https://haifaru.co.il/v-hajfe-prohodjat-masshtabnye-perekrytija-ulic-policija-opublikovala-grafik/"
@@ -33,7 +33,13 @@
     32.8193,
     34.9894
    ],
-   "place": "Немецкая колония, Хайфа"
+   "place": "Немецкая колония, Хайфа",
+   "credit": {
+    "by": "ליזי שאנן",
+    "lic": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:150421_haifa_-_ben_gurion_boulevard_PikiWiki_Israel.jpg",
+    "file": "File:150421 haifa - ben gurion boulevard PikiWiki Israel.jpg"
+   }
   },
   {
    "id": "il-130",
@@ -53,7 +59,7 @@
     "Маршрут L4 идёт до ха-Турим у автостанции",
     "Следующий этап — гора Скопус"
    ],
-   "img": null,
+   "img": "img/il/il-130.jpg",
    "src": {
     "name": "Railway Gazette",
     "url": "https://www.railwaygazette.com/israel/2026/12/09/jerusalems-green-line-tramway-reaches-gilo-west/"
@@ -68,7 +74,13 @@
     31.7462,
     35.1858
    ],
-   "place": "Гило, Иерусалим"
+   "place": "Гило, Иерусалим",
+   "credit": {
+    "by": "MassDOT",
+    "lic": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Brush_clearing_for_Green_Line_Extension_(2),_May_2018.jpg",
+    "file": "File:Brush clearing for Green Line Extension (2), May 2018.jpg"
+   }
   },
   {
    "id": "il-129",
@@ -88,7 +100,7 @@
     "Полная инвалидность: примерно до 4880–4900 ₪",
     "Точные суммы — во второй половине декабря"
    ],
-   "img": null,
+   "img": "img/il/il-129.jpg",
    "src": {
     "name": "9tv",
     "url": "https://www.9tv.co.il/item/309089"
@@ -103,7 +115,13 @@
     31.7857,
     35.2007
    ],
-   "place": "Израиль"
+   "place": "Израиль",
+   "credit": {
+    "by": "IPPA photographer",
+    "lic": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Israel_Arad,_deputy_general_manager_of_the_National_Insurance_Institute_(FL63539196).jpg",
+    "file": "File:Israel Arad, deputy general manager of the National Insurance Institute (FL63539196).jpg"
+   }
   },
   {
    "id": "il-128",
