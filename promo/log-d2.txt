@@ -1,2 +1,0 @@
-dswitch: 154 frames (5.1 s)
-dil: 89 frames (3.0 s)
