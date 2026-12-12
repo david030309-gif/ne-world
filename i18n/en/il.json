@@ -432,20 +432,6 @@
   "pl": "Tel Aviv",
   "src": "«Тнува» ищет инвесторов перед IPO: компанию оценивают в 11–13 млрд шекелей"
  },
- "il-73": {
-  "t": "More than half of Israeli start-ups survive ten years, but only a handful grow big",
-  "p": [
-   "The study was prepared by the Finance Ministry’s chief economist department using Tax Authority data, Calcalist reports.",
-   "Companies with more than four employees survived noticeably more often than one-person firms, by a margin of about 20 percentage points.",
-   "62% of the companies raised investment at least once. According to the same data, the number of new high-tech firms has been gradually declining since 2014."
-  ],
-  "b": [
-   "Fewer than 3% of the companies, just 261, reached annual revenue of ₪100 million",
-   "About 52 companies, or 0.6%, grew to 250 or more employees",
-   "In its 14th year, the median company has 12 employees and revenue of about ₪2.5 million"
-  ],
-  "src": "Больше половины израильских стартапов живут 10 лет, но крупными становятся единицы"
- },
  "il-68": {
   "t": "\"Holiday of Holidays\" in Haifa: concerts, tours and a scout parade from 10 to 20 December",
   "w": "10–20 December",
@@ -539,21 +525,6 @@
    "The Finance Ministry believes competition will bring prices down."
   ],
   "pl": "Finance Ministry"
- },
- "il-103": {
-  "src": "Лампу времён Первого Храма покажут на Хануку под площадью Стены Плача",
-  "t": "First Temple-era lamp to go on show for Hanukkah beneath the Western Wall Plaza",
-  "p": [
-   "The lamp will be displayed during the holiday at the New Discoveries of the Western Wall archaeological site. It is open to the public for a limited time, with entry by advance registration.",
-   "The foundation links the find to Hanukkah: the holiday commemorates the Maccabean revolt of 167–160 BCE and the rekindling of the Temple menorah.",
-   "It is not the season's only \"Hanukkah\" find: a week earlier, a bronze coin bearing a war elephant and the name of Antiochus IV Epiphanes was announced."
-  ],
-  "b": [
-   "The lamp was found beneath the Western Wall Plaza.",
-   "It will be on show during Hanukkah, by registration.",
-   "This year Hanukkah ends on 12 December."
-  ],
-  "pl": "Western Wall"
  },
  "il-104": {
   "src": "200 тысяч чипов Nvidia: дата-центры могут забрать до 20% электричества Израиля",
@@ -924,5 +895,38 @@
    "Approval is to be sought in the second quarter of 2027."
   ],
   "pl": "Ness Ziona"
+ },
+ "il-132": {
+  "src": "Либерман вернул административные аресты для крайне правых экстремистов в Иудее и Самарии",
+  "t": "Lieberman brings back administrative detention for far-right extremists in Judea and Samaria",
+  "p": [
+   "New Defence Minister Avigdor Lieberman (Yisrael Beytenu) announced on 11 December that administrative detention will once again be used against far-right extremists in Judea and Samaria. The measure allows a person to be held in custody without charge on the order of the defence minister.",
+   "Lieberman described those targeted by the measure as a small group of “anarchists” who, in his words, are harming the settlement movement and support for Israel in the US and around the world.",
+   "On the same day, the army and police issued a joint statement on their actions over the past week in the Binyamin and Gush Etzion areas. Security forces demolished illegally built structures and shelters at illegal outposts, detained suspects for violating closed military zone orders and confiscated building materials.",
+   "Lieberman joined the government of Gadi Eisenkot, which the Knesset approved on 10 December. On the same day, the Defence Ministry's director general, Amir Baram, announced his resignation."
+  ],
+  "b": [
+   "Administrative detention means arrest without charge.",
+   "It applies to far-right extremists in Judea and Samaria.",
+   "Structures at illegal outposts have been demolished."
+  ],
+  "pl": "Judea and Samaria"
+ },
+ "il-133": {
+  "src": "Звездопад Геминиды: пик в ночь с воскресенья на понедельник, луна почти не помешает",
+  "t": "Geminid meteor shower peaks on Sunday night, and the moon will barely get in the way",
+  "p": [
+   "The Geminid meteor shower, the richest of the year, reaches its peak on the night of 13 to 14 December. According to NASA, around 50 meteors an hour can be seen under a dark, clear sky, and in the darkest places at the peak almost one a minute.",
+   "Conditions are favourable this year: the thin waxing crescent moon sets around 21:00 on Sunday, after which the sky will stay dark. The best time is around 3 a.m. local time, but you can go out before midnight too. Your eyes need about 30 minutes to adjust to the dark; no telescope or binoculars are needed, and it is best to take in as much of the sky as possible.",
+   "The meteors appear to fly out of the constellation Gemini, but you don't have to look only there. The source of the shower is the asteroid 3200 Phaethon, more than five kilometres wide, and the shower itself is active from 4 to 17 December.",
+   "In cities, with their lights, only the brightest flashes are visible. In Israel the darkest skies are in the Negev and the Arava: in the central Arava, around Ein Yahav and Tzofar, local guides held evening telescope sessions for groups this week, the Jerusalem Post reports."
+  ],
+  "b": [
+   "The peak is the night of 13 to 14 December.",
+   "Up to 50 meteors an hour can be seen under a dark sky.",
+   "The best time is around 3:00, away from cities."
+  ],
+  "w": "night of 13 to 14 December",
+  "pl": "Central Arava"
  }
 }
