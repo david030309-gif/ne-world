@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:39:18.491Z",
+ "updated": "2026-12-13T00:48:48.319Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 7,
+  "total": 6,
   "items": [
    {
     "id": "suffragette",
@@ -59,16 +59,16 @@
     "reason": "District Line: Severe delays due to an earlier trespasser on track at Whitechapel."
    },
    {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 7,
-    "status": "Сокращённое движение",
-    "cause": "",
-    "text": "Сокращённое движение",
-    "reason": "MILDMAY LINE: Saturday 12 December, the 2104 and 2234 Clapham Junction to Stratford trains terminate at Willesden Junction. The 2319 Clapham Junction to Willesden Junction train will not run."
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "происшествие с пассажиром",
+    "text": "Сильные задержки, происшествие с пассажиром",
+    "reason": "Jubilee Line: Severe delays between Green Park and Stratford due to an earlier customer incident at Canada Water. MINOR DLEAYS on the rest of the line due to train cancellations."
    },
    {
     "id": "bakerloo",
@@ -81,24 +81,12 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Bakerloo Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "Piccadilly Line: Minor delays between Acton Town and Heathrow Terminals due to an earlier points failure at Heathrow Terminal 5. GOOD SERVICE on the rest of the line"
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 12,
+  "total": 11,
   "items": [
    {
     "badge": "A40",
@@ -109,17 +97,6 @@
     "ll": [
      -0.174278,
      51.520091
-    ]
-   },
-   {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.15332,
-     51.504823
     ]
    },
    {
@@ -156,14 +133,25 @@
     ]
    },
    {
-    "badge": "A243",
-    "title": "Leatherhead Road (Kingston upon Thames)",
+    "badge": "A3205",
+    "title": "Battersea Park Road (Wandsworth)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.316455,
-     51.344424
+     -0.144663,
+     51.478433
+    ]
+   },
+   {
+    "badge": "A240",
+    "title": "Kingston Road (Kingston upon Thames,UNK)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.277156,
+     51.375679
     ]
    }
   ]
@@ -192,7 +180,10 @@
     "area": "Hunstanton coast in Norfolk",
     "county": "Norfolk",
     "river": "North Sea",
-    "ll": null
+    "ll": [
+     0.48414,
+     52.92924
+    ]
    }
   ]
  },
