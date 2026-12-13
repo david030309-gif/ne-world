@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:49:27.686Z",
+ "updated": "2026-12-13T17:47:58.464Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -86,7 +86,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 16,
+  "total": 17,
   "items": [
    {
     "badge": "A240",
@@ -111,17 +111,6 @@
     ]
    },
    {
-    "badge": "A3205",
-    "title": "Battersea Park Road (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.144663,
-     51.478433
-    ]
-   },
-   {
     "badge": "A312",
     "title": "Church Road (Ealing)",
     "text": "Авария",
@@ -141,6 +130,17 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "A404",
+    "title": "High Road (Brent)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.295859,
+     51.552904
     ]
    },
    {
