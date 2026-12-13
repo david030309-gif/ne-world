@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:27:16.509Z",
+ "updated": "2026-12-13T10:00:14.142Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,32 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 6,
+  "total": 8,
   "items": [
-   {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "проблема с путями",
-    "text": "Не ходит на части линии, проблема с путями",
-    "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "проблема с путями",
-    "text": "Не ходит на части линии, проблема с путями",
-    "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line."
-   },
    {
     "id": "piccadilly",
     "name": "Piccadilly",
@@ -71,6 +47,18 @@
     "reason": "CENTRAL LINE: Sunday 13 December, from 0530, no service between White City and Ealing Broadway / Northolt. Replacement buses operate."
    },
    {
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "проблема с путями",
+    "text": "Сильные задержки, проблема с путями",
+    "reason": "Jubilee Line: Severe delays due to an earlier points failure at Neasden."
+   },
+   {
     "id": "elizabeth",
     "name": "Elizabeth",
     "bg": "#6950A1",
@@ -81,13 +69,60 @@
     "cause": "погода",
     "text": "Сокращённое движение, погода",
     "reason": "ELIZABETH LINE: Sunday 13 December, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4, West Drayton, Langley, Slough, Burnham and Maidenhead. Four trains an hour serve Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway, Southall and Hayes & Harlington. Acton Main Line, Hanwell and West Ealing stations are CLOSED."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 7,
+    "status": "Сокращённое движение",
+    "cause": "",
+    "text": "Сокращённое движение",
+    "reason": "MILDMAY LINE: Sunday 13 December, the 0834 train from Willesden Junction to Clapham Junction and 0916 train from Stratford to Clapham Junction will start from Shepherds Bush."
+   },
+   {
+    "id": "bakerloo",
+    "name": "Bakerloo",
+    "bg": "#B36305",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Metropolitan Line: Minor delays due to an earlier points failure at Neasden."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 12,
+  "total": 14,
   "items": [
+   {
+    "badge": "A240",
+    "title": "Kingston Road (Kingston upon Thames,UNK)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.277156,
+     51.375679
+    ]
+   },
    {
     "badge": "A40",
     "title": "Westway (Westminster)",
@@ -97,6 +132,17 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "A12",
+    "title": "Colchester Road (Havering)",
+    "text": "Emergency service incidents, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     0.257032,
+     51.606568
     ]
    },
    {
@@ -130,28 +176,6 @@
     "ll": [
      -0.018946,
      51.438144
-    ]
-   },
-   {
-    "badge": "A240",
-    "title": "Kingston Road (Kingston upon Thames,UNK)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.277156,
-     51.375679
-    ]
-   },
-   {
-    "badge": "A243",
-    "title": "Leatherhead Road (Kingston upon Thames)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.316455,
-     51.344424
     ]
    }
   ]
