@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:47:58.464Z",
+ "updated": "2026-12-13T18:46:13.948Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -10,18 +10,6 @@
   "ok": true,
   "total": 6,
   "items": [
-   {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "сбой сигнализации",
-    "text": "Не ходит на части линии, сбой сигнализации",
-    "reason": "Jubilee Line: No service between Finchley Road and Waterloo while we fix a signal fault at Bond Street. SEVERE DELAYS rest of the line. London Buses, London Overground, DLR, Elizabeth Line, C2C, Southeastern and Thameslink accepting tickets via any reasonable route."
-   },
    {
     "id": "piccadilly",
     "name": "Piccadilly",
@@ -66,9 +54,21 @@
     "mode": "tube",
     "severity": 6,
     "status": "Сильные задержки",
-    "cause": "",
-    "text": "Сильные задержки",
-    "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Lioness Line, London Northwestern Railway and Thameslink via any reasonable route."
+    "cause": "происшествие с пассажиром",
+    "text": "Сильные задержки, происшествие с пассажиром",
+    "reason": "Bakerloo Line: Severe delays due to an earlier person ill on a train at Marylebone and due to train cancellations. Tickets are being accepted on London Buses, Lioness Line, London Northwestern Railway and Thameslink via any reasonable route."
+   },
+   {
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "сбой сигнализации",
+    "text": "Сильные задержки, сбой сигнализации",
+    "reason": "Jubilee Line: Severe delays due to earlier signal failure at Bond Street. London Buses, London Overground, DLR, Elizabeth Line, C2C, Southeastern and Thameslink accepting tickets via any reasonable route."
    },
    {
     "id": "elizabeth",
@@ -86,19 +86,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 17,
+  "total": 15,
   "items": [
-   {
-    "badge": "A240",
-    "title": "Kingston Road (Kingston upon Thames,UNK)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.277156,
-     51.375679
-    ]
-   },
    {
     "badge": "A243",
     "title": "Leatherhead Road (Kingston upon Thames)",
@@ -108,17 +97,6 @@
     "ll": [
      -0.316455,
      51.344424
-    ]
-   },
-   {
-    "badge": "A312",
-    "title": "Church Road (Ealing)",
-    "text": "Авария",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.378581,
-     51.542599
     ]
    },
    {
@@ -144,14 +122,36 @@
     ]
    },
    {
-    "badge": "A121",
-    "title": "Monarchs Way (UNK)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
+    "badge": "A102",
+    "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
     "ll": [
-     -0.032284,
-     51.683544
+     -0.004133,
+     51.506783
+    ]
+   },
+   {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.098252,
+     51.593518
+    ]
+   },
+   {
+    "badge": "A21",
+    "title": "Bromley Road (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.018946,
+     51.438144
     ]
    }
   ]
