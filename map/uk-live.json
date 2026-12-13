@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:17:07.987Z",
+ "updated": "2026-12-13T06:19:16.478Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,32 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 5,
   "items": [
+   {
+    "id": "suffragette",
+    "name": "Suffragette",
+    "bg": "#18A95D",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 2,
+    "status": "Не ходит",
+    "cause": "сбой сигнализации",
+    "text": "Не ходит, сбой сигнализации",
+    "reason": "Suffragette Line: No service due to a signal system failure. London Underground are accepting valid tickets via any reasonable route."
+   },
+   {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "нехватка персонала",
+    "text": "Не ходит на части линии, нехватка персонала",
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
+   },
    {
     "id": "waterloo-city",
     "name": "Waterloo & City",
@@ -32,7 +56,19 @@
     "status": "Частично закрыта",
     "cause": "погода",
     "text": "Частично закрыта, погода",
-    "reason": "CENTRAL LINE: Sunday 13 December, between 0130 and 0530, no Saturday Night Tube service between Marble Arch and Ealing Broadway. Replacement bus service CL1 operates between Marble Arch and Ealing Broadway via Lancaster Gate, Queensway, Notting Hill Gate, Holland Park, Shepherds Bush, White City, East Acton, North Acton and West Acton."
+    "reason": "CENTRAL LINE: Sunday 13 December, from 0530, no service between White City and Ealing Broadway / Northolt. Replacement buses operate."
+   },
+   {
+    "id": "elizabeth",
+    "name": "Elizabeth",
+    "bg": "#6950A1",
+    "fg": "#fff",
+    "mode": "elizabeth-line",
+    "severity": 7,
+    "status": "Сокращённое движение",
+    "cause": "погода",
+    "text": "Сокращённое движение, погода",
+    "reason": "ELIZABETH LINE: Sunday 13 December, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4, West Drayton, Langley, Slough, Burnham and Maidenhead. Four trains an hour serve Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway, Southall and Hayes & Harlington. Acton Main Line, Hanwell and West Ealing stations are CLOSED."
    }
   ]
  },
@@ -85,6 +121,17 @@
     ]
    },
    {
+    "badge": "A3205",
+    "title": "Battersea Park Road (Wandsworth)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.144663,
+     51.478433
+    ]
+   },
+   {
     "badge": "A240",
     "title": "Kingston Road (Kingston upon Thames,UNK)",
     "text": "Дорожные работы",
@@ -93,17 +140,6 @@
     "ll": [
      -0.277156,
      51.375679
-    ]
-   },
-   {
-    "badge": "A243",
-    "title": "Leatherhead Road (Kingston upon Thames)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.316455,
-     51.344424
     ]
    }
   ]
