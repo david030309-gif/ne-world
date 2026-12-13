@@ -2,7 +2,7 @@
  "mc": [
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-173.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -32,11 +32,17 @@
     7.4305
    ],
    "place": "Монако, квартал Mareterra",
-   "tg": "https://monaco-hebdo.com/economie/larvotto-mareterra-les-sommets-du-marche-monegasque/"
+   "tg": "https://monaco-hebdo.com/economie/larvotto-mareterra-les-sommets-du-marche-monegasque/",
+   "credit": {
+    "by": "Mmferrero",
+    "lic": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mareterra_-_Le_Portier.jpg",
+    "file": "File:Mareterra - Le Portier.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-174.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -66,11 +72,17 @@
     7.4278
    ],
    "place": "Монте-Карло, Carré d'Or",
-   "tg": "https://monaco-hebdo.com/economie/carre-dor-monte-carlo-les-prix-tutoient-les-130-000-euros-le-metre-carre/"
+   "tg": "https://monaco-hebdo.com/economie/carre-dor-monte-carlo-les-prix-tutoient-les-130-000-euros-le-metre-carre/",
+   "credit": {
+    "by": "Santiago Puig Vilado…",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Casino_square_during_Grand_Prix_historique_-_panoramio.jpg",
+    "file": "File:Casino square during Grand Prix historique - panoramio.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-175.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -100,11 +112,17 @@
     7.4229
    ],
    "place": "Монако-Вилль, Национальный совет",
-   "tg": "https://monaco-hebdo.com/politique/monaco-instaure-un-impot-minimum-de-15-pour-les-grands-groupes-multinationaux/"
+   "tg": "https://monaco-hebdo.com/politique/monaco-instaure-un-impot-minimum-de-15-pour-les-grands-groupes-multinationaux/",
+   "credit": {
+    "by": "shi zhao",
+    "lic": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:National_Council_of_Provinces_of_South_Africa.jpg",
+    "file": "File:National Council of Provinces of South Africa.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-176.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -134,11 +152,17 @@
     7.4318
    ],
    "place": "Монако, Grimaldi Forum",
-   "tg": "https://monaco-hebdo.com/actualites/societe/le-gouvernement-ordonne-la-fermeture-temporaire-du-twiga/"
+   "tg": "https://monaco-hebdo.com/actualites/societe/le-gouvernement-ordonne-la-fermeture-temporaire-du-twiga/",
+   "credit": {
+    "by": "Grimaldi Forum Monaco",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Grimaldi_Forum_Monaco_-_photographe_Olivia_Marocco.jpg",
+    "file": "File:Grimaldi Forum Monaco - photographe Olivia Marocco.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-177.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -168,11 +192,17 @@
     7.417
    ],
    "place": "Монако, кладбище у Фонвьей",
-   "tg": "https://news.mc/2026/12/12/requiescant-in-pace-as-charles-iii-plans-are-redrawn/"
+   "tg": "https://news.mc/2026/12/12/requiescant-in-pace-as-charles-iii-plans-are-redrawn/",
+   "credit": {
+    "by": "Maixentais",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:S%C3%A9pulture_de_Joseph_de_Monaco_(Joseph-Marie-J%C3%A9r%C3%B4me-Honor%C3%A9_GRIMALDI)_-_Cimeti%C3%A8re_Montmartre.JPG",
+    "file": "File:Sépulture de Joseph de Monaco (Joseph-Marie-Jérôme-Honoré GRIMALDI) - Cimetière Montmartre.JPG"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-178.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -202,11 +232,17 @@
     7.2771
    ],
    "place": "Ницца, мэрия",
-   "tg": "https://monaco-hebdo.com/politique/guerre-ouverte-entre-eric-ciotti-et-nice-matin/"
+   "tg": "https://monaco-hebdo.com/politique/guerre-ouverte-entre-eric-ciotti-et-nice-matin/",
+   "credit": {
+    "by": "Alexandre Bucquet",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ville_De_Nice_(65783823).jpeg",
+    "file": "File:Ville De Nice (65783823).jpeg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-179.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -236,7 +272,13 @@
     7.4229
    ],
    "place": "Монако, Национальный совет",
-   "tg": "https://monaco-hebdo.com/politique/compte-epargne-temps-une-nouvelle-souplesse-pour-les-salaries-du-prive-a-monaco/"
+   "tg": "https://monaco-hebdo.com/politique/compte-epargne-temps-une-nouvelle-souplesse-pour-les-salaries-du-prive-a-monaco/",
+   "credit": {
+    "by": "Choinowski",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jet%C3%A9e_Lucciana_in_Monaco-Ville.jpg",
+    "file": "File:Jetée Lucciana in Monaco-Ville.jpg"
+   }
   },
   {
    "views": 0,
