@@ -1,4 +1,19 @@
 {
+ "ch-1146": {
+  "src": "В Самнауне лавина накрыла двух человек на размеченной трассе, один погиб",
+  "t": "Avalanche buries two people on a marked piste in Samnaun, one dies",
+  "p": [
+   "On Saturday at around 11:15, an avalanche came down in the Samnaun/Ischgl ski area and covered marked piste 64. Two skiers or snowboarders were buried under the snow.",
+   "One of them, a 28-year-old German national, was found dead. The second was located by a rescue avalanche dog; the man, who suffered moderate injuries, was flown by helicopter to hospital in Feldkirch.",
+   "Graubünden police and the public prosecutor's office have opened an investigation. Witnesses are asked to call the police in Scuol.",
+   "Avalanche danger in the Alps remains high, so check the SLF bulletin before heading out."
+  ],
+  "b": [
+   "On Saturday at around 11:15, an avalanche came down in the Samnaun/Ischgl ski area and covered marked piste 64.",
+   "Two skiers or snowboarders were buried under the snow.",
+   "One of them, a 28-year-old German national, was found dead."
+  ]
+ },
  "ch-1145": {
   "src": "Мечети Швейцарии получили письма с угрозой взрыва",
   "t": "Mosques across Switzerland receive bomb threat letters",
@@ -762,20 +777,6 @@
    "On Thursday evening an IC1 to Bern was standing at Zurich main station with no driver in the cab.",
    "The train left about 50 minutes late, Blick reports.",
    "A video of the conductor's announcements has had more than 300,000 views on Instagram."
-  ]
- },
- "ch-1069": {
-  "src": "Швейцарские патроны нашли в России и у бразильского наркокартеля",
-  "t": "Swiss ammunition found in Russia and with a Brazilian drug cartel",
-  "p": [
-   "According to the NZZ am Sonntag, 110,000 Ruag Ammotec cartridges reached Russia after February 2022. Today the Thun-based firm is called SwissP Defence. The paper cites data from the Russian Ministry of Economic Development; the suspected route ran through the Balkans to Central Asia. The export from Switzerland to Slovenia was itself legal.",
-   "The SonntagsZeitung reports another case. Brazilian police seized about 1,500 Swiss cartridges in 2018 and 2019. One batch, according to the paper, was intended for a drug cartel, and another 1,250 rounds were being shipped in a parcel disguised as a grill.",
-   "SwissP Defence says it has never supplied ammunition to countries under embargo. SECO is examining both cases. The reports came out shortly before the vote on the war materiel law."
-  ],
-  "b": [
-   "According to the NZZ am Sonntag, 110,000 Ruag Ammotec cartridges reached Russia after February 2022.",
-   "Today the Thun-based firm is called SwissP Defence.",
-   "The export from Switzerland to Slovenia was itself legal."
   ]
  },
  "ch-1140": {
