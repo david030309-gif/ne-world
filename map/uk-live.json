@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:49:53.125Z",
+ "updated": "2026-12-13T23:43:25.842Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -83,18 +83,6 @@
     "reason": "Bakerloo Line: Severe delays due to an earlier person ill on a train at Marylebone and due to train cancellations. Tickets are being accepted on London Buses, Lioness Line, London Northwestern Railway and Thameslink via any reasonable route."
    },
    {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "сбой сигнализации",
-    "text": "Сильные задержки, сбой сигнализации",
-    "reason": "Jubilee Line: Severe delays due to earlier signal failure at Bond Street. London Buses, London Overground, DLR, Elizabeth Line, C2C, Southeastern and Thameslink accepting tickets via any reasonable route."
-   },
-   {
     "id": "elizabeth",
     "name": "Elizabeth",
     "bg": "#6950A1",
@@ -105,6 +93,18 @@
     "cause": "погода",
     "text": "Сокращённое движение, погода",
     "reason": "ELIZABETH LINE: Sunday 13 December, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4, West Drayton, Langley, Slough, Burnham and Maidenhead. Four trains an hour serve Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway, Southall and Hayes & Harlington. Acton Main Line, Hanwell and West Ealing stations are CLOSED."
+   },
+   {
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "сбой сигнализации",
+    "text": "Небольшие задержки, сбой сигнализации",
+    "reason": "Jubilee Line: Minor delays due to earlier signal failure at Bond Street."
    }
   ]
  },
@@ -168,24 +168,24 @@
     ]
    },
    {
-    "badge": "A243",
-    "title": "Leatherhead Road (Kingston upon Thames)",
+    "badge": "A240",
+    "title": "Kingston Road (Kingston upon Thames,UNK)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.316455,
-     51.344424
+     -0.277156,
+     51.375679
     ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 4,
+  "total": 3,
   "severe": 0,
   "warnings": 0,
-  "alerts": 4,
+  "alerts": 3,
   "items": [
    {
     "level": 3,
@@ -196,17 +196,6 @@
     "ll": [
      -1.34014,
      54.87693
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Hunstanton coast in Norfolk",
-    "county": "Norfolk",
-    "river": "North Sea",
-    "ll": [
-     0.48414,
-     52.92924
     ]
    },
    {
