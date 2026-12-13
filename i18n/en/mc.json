@@ -119,22 +119,6 @@
   ],
   "pl": "Fontvieille"
  },
- "mc-161": {
-  "src": "Любительский Monaco United бросает вызов «Ницце» в Кубке Франции: 13 декабря в Кап-д'Ай",
-  "t": "Amateur side Monaco United take on Nice in the French Cup: 13 December in Cap-d'Ail",
-  "p": [
-   "Monaco United's women's team have reached the national stage of the French Cup for the first time and on Sunday, 13 December, at 13:00 they host Nice at the Stade Didier Deschamps in Cap-d'Ail.",
-   "The gap in level is wide: Monaco United play in a regional league, while Nice are in the Seconde Ligue, two tiers higher. But the hosts are in impressive form: 58 goals in eight league matches, a recent 11–0 away win at Carros, and in the cup a 4–2 win at Bastia in Corsica and 3–0 over Monaco's women.",
-   "The winner goes through to the round of 32, where top-flight clubs join the competition on 10 January."
-  ],
-  "b": [
-   "Sun, 13 December, 13:00",
-   "Stade Didier Deschamps, Cap-d'Ail",
-   "The winner goes into the round of 32"
-  ],
-  "w": "13 December",
-  "pl": "Stade Didier Deschamps"
- },
  "mc-151": {
   "src": "С «Монако» сняли ограничения на зарплаты: к январскому трансферному окну клуб подходит со свободными руками",
   "t": "Monaco freed from wage restrictions: the club heads into the January transfer window with a free hand",
@@ -531,36 +515,6 @@
   "pl": "Monte Carlo",
   "src": "178 агентств недвижимости на 2 км²: в Монако спорят, не пора ли остановиться"
  },
- "mc-119": {
-  "t": "A Bugatti bronze elephant for €87,000: Monaco's first sale of confiscated goods raises €330,000",
-  "p": [
-   "On 26 November, the Monaco Palace of Justice hosted the first auction held by the office that manages seized and confiscated assets. All 71 lots were sold for a total of €330,620, Monaco Hebdo reports.",
-   "All the items came from a single case: a collector convicted of money laundering in 2024. The top price went to Rembrandt Bugatti's bronze \"Walking Asian Elephant\": €87,000 against an estimate of 30,000–50,000. A painting by Pierre de Vaucleroy estimated at €100 sold for €25,000. After fees, more than €280,000 will go to the treasury.",
-   "This is only a small part: as of 25 November, the office handles 85 cases and 321 assets worth €434 million. They include 16 properties worth €166 million, 30 cars worth €40 million (one Ferrari is valued at €30 million) and 95 bank accounts worth €227 million. Further sales are not ruled out, but no date has been set yet."
-  ],
-  "b": [
-   "All 71 lots were sold, for a total of €330,620",
-   "Bidding took place in the courtroom, by phone and online via Drouot",
-   "The office manages assets worth €434 million, including a €30 million Ferrari"
-  ],
-  "pl": "Palace of Justice, Monaco-Ville",
-  "src": "Бронзовый слон Бугатти за 87 000 €: Монако впервые распродало конфискат и заработало 330 000 €"
- },
- "mc-118": {
-  "t": "Nice to Tel Aviv with Transavia, to Glasgow with British Airways: the airport announces new routes",
-  "p": [
-   "Nice airport is getting three new direct destinations, Nice Premium reports. The first starts before New Year: from 23 December to 24 March, Transavia will fly to Tel Aviv once a week, on Wednesdays. Until now only El Al served this route.",
-   "From 15 May 2027, BA CityFlyer, a British Airways subsidiary, will launch a Nice–Glasgow route running until early October. Departures from Nice are on Saturdays at 13:00, the flight takes about 2 hours 45 minutes, and fares have not yet been announced.",
-   "And from 2 June, Air Corsica will link Nice with Dole in the Jura: two flights a week on an ATR 72-600, about 1 hour 20 minutes instead of almost six hours by car, with one-way tickets from €99."
-  ],
-  "b": [
-   "Tel Aviv: Transavia on Wednesdays from 23 December to 24 March",
-   "Glasgow: British Airways on Saturdays from 15 May 2027",
-   "Dole: Air Corsica on Wednesdays and Sundays from 2 June, from €99"
-  ],
-  "pl": "Nice airport",
-  "src": "Из Ниццы в Тель-Авив на Transavia, в Глазго на British Airways: аэропорт объявил новые рейсы"
- },
  "mc-97": {
   "t": "An uncensored \"La Vie parisienne\": Christian Lacroix stages Offenbach at the Monte-Carlo Opera",
   "p": [
@@ -890,5 +844,50 @@
    "Savings must be insured"
   ],
   "pl": "Monaco, National Council"
+ },
+ "mc-180": {
+  "src": "Дом, ушедший в землю на 16 см, достроят: стройка Avant-Scène в Ницце ожила после четырёх лет простоя",
+  "t": "Building that sank 16 cm into the ground will be finished: Nice’s Avant-Scène site comes back to life after four years",
+  "p": [
+   "In early 2022 the ten-storey Avant-Scène complex near the Grand Arénas district sank 16 centimetres into the loose alluvial soil of the Var valley, and construction was halted. Since then around 550 people who paid for their homes have still not received their keys.",
+   "On 11 December the developer Quartus showed the site to Mayor Éric Ciotti: work is resuming. A court-appointed expert chose the solution: 181 micropiles up to 45 metres long, reaching all the way down to bedrock. A steel belt is being attached to the old foundations, and hydraulic jacks will take on a third of the weight of the building, which contains 40,000 tonnes of concrete.",
+   "The repairs will cost €20m. The original insurer is paying: it had doubts about the method, but the court ordered it to pay. Drilling will start in mid-January, the foundations will take a year, followed by the cracks, realigning the lift shafts and another 16–18 months of finishing work. The complex has 97 flats, a 145-place residence for older people, 220 student rooms and a 136-place tourist residence."
+  ],
+  "b": [
+   "The building sank 16 cm and work has stood still since 2022",
+   "181 piles up to 45 m deep, with repairs costing €20m",
+   "Handover is set for the third quarter of 2029"
+  ],
+  "pl": "Nice, Grand Arénas"
+ },
+ "mc-181": {
+  "src": "Уроженец Ниццы Уго Льорис завершает карьеру в 39 лет: начинал в «Ницце», закончил в Лос-Анджелесе",
+  "t": "Nice-born Hugo Lloris retires at 39: he started at OGC Nice and finished in Los Angeles",
+  "p": [
+   "On 11 December the American club LAFC announced that goalkeeper Hugo Lloris is ending his career along with his contract. He is 39 and turns 40 on 26 December. He was born in Nice, joined the OGC Nice academy at the age of ten and made his Ligue 1 debut for the club in March 2006, against Nancy.",
+   "Then came Lyon from 2008, eleven years at Tottenham with the captain’s armband and the 2019 Champions League final, and from late 2023 Los Angeles: 132 matches, 47 clean sheets and a club record of 572 minutes in MLS without conceding.",
+   "He played 145 matches for France, more than anyone in history, 121 of them as captain. Four World Cups, gold in 2018 and silver in 2022: he is the second French captain to lift the trophy, after Didier Deschamps."
+  ],
+  "b": [
+   "He came through the OGC Nice academy and made his Ligue 1 debut in 2006",
+   "His 145 caps are a France record",
+   "He was a world champion in 2018"
+  ],
+  "pl": "Nice, Allianz Riviera"
+ },
+ "mc-182": {
+  "src": "Вечернего TGV из Парижа в Ниццу больше нет: с 13 декабря последний ежедневный поезд уходит в 15:22",
+  "t": "No more evening TGV from Paris to Nice: from 13 December the last daily train leaves at 15:22",
+  "p": [
+   "From Sunday, 13 December, TGV Inoui 6181 leaving Paris (Gare de Lyon) at 17:22 and arriving in Nice at 23:04 no longer runs every day. SNCF is replacing it with a 15:22 departure, which reaches Nice at 21:06.",
+   "The 17:22 service will only run daily in summer and on Fridays and Saturdays in spring. For the rest of the year, night-time engineering works on the line along the Côte d’Azur keep the train from reaching Nice so late. SNCF insists this is a retiming, not a cancellation: trial daytime services this year carried 30% more passengers.",
+   "The company promises five pairs of trains a day between Paris and Nice all year round, and more during the holidays. Works on the line have been going on for several years: in 2025 they led to every second train being cancelled, in 2026 around 10%."
+  ],
+  "b": [
+   "It used to run 17:22 → 23:04, and now runs 15:22 → 21:06",
+   "The evening service now runs only in summer and at weekends in spring",
+   "There are five pairs of Paris–Nice trains a day"
+  ],
+  "pl": "Nice, Nice-Ville station"
  }
 }
