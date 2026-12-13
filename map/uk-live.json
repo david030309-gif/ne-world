@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:16:40.751Z",
+ "updated": "2026-12-13T12:17:17.171Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 7,
+  "total": 5,
   "items": [
    {
     "id": "piccadilly",
@@ -18,9 +18,9 @@
     "mode": "tube",
     "severity": 3,
     "status": "Не ходит на части линии",
-    "cause": "сбой сигнализации",
-    "text": "Не ходит на части линии, сбой сигнализации",
-    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Heathrow Terminals and Rayners Lane while we deal with a signalling problem. GOOD SERVICE on the rest of the line."
+    "cause": "нехватка персонала",
+    "text": "Не ходит на части линии, нехватка персонала",
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "waterloo-city",
@@ -47,18 +47,6 @@
     "reason": "CENTRAL LINE: Sunday 13 December, from 0530, no service between White City and Ealing Broadway / Northolt. Replacement buses operate."
    },
    {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Jubilee Line: Severe delays due to an earlier points failure at Neasden."
-   },
-   {
     "id": "elizabeth",
     "name": "Elizabeth",
     "bg": "#6950A1",
@@ -71,34 +59,22 @@
     "reason": "ELIZABETH LINE: Sunday 13 December, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4, West Drayton, Langley, Slough, Burnham and Maidenhead. Four trains an hour serve Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway, Southall and Hayes & Harlington. Acton Main Line, Hanwell and West Ealing stations are CLOSED."
    },
    {
-    "id": "bakerloo",
-    "name": "Bakerloo",
-    "bg": "#B36305",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Bakerloo Line: Minor delays between Queen's Park and Elephant & Castle due to train cancellations. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
     "cause": "проблема с путями",
     "text": "Небольшие задержки, проблема с путями",
-    "reason": "District Line: Minor delays between Barking and Upminster while we conduct a track inspection."
+    "reason": "Jubilee Line: Minor delays due to an earlier points failure at Neasden."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 14,
+  "total": 15,
   "items": [
    {
     "badge": "A243",
@@ -156,14 +132,14 @@
     ]
    },
    {
-    "badge": "A12",
-    "title": "Colchester Road (Havering)",
-    "text": "Emergency service incidents, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
     "ll": [
-     0.257032,
-     51.606568
+     -0.214323,
+     51.465613
     ]
    }
   ]
