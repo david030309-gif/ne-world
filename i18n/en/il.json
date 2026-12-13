@@ -1,4 +1,116 @@
 {
+ "il-140": {
+  "src": "Шторм с вечера воскресенья: дожди и грозы до четверга, на Хермоне снег",
+  "t": "Storm from Sunday evening: rain and thunderstorms until Thursday, snow on Mount Hermon",
+  "p": [
+   "On Sunday, December 13, temperatures in Israel are slightly below the seasonal norm. It will be mostly clear during the day, with only light rain possible in the north. By evening the south-westerly wind will pick up, and overnight the rain will return, with thunderstorms in places. Snow is expected on Mount Hermon.",
+   "Forecast for Sunday: Jerusalem 7 to 13 degrees, Tel Aviv 10 to 19, Haifa 13 to 17, Beersheba 6 to 17, Eilat 12 to 21.",
+   "The sea is rough: the water is 20 degrees, but waves are reaching 2.6 metres. Swimming is dangerous, especially in the evening.",
+   "From Monday to Thursday forecasters expect rain and colder weather. Friday will be slightly warmer but still rainy, and Saturday will be cloudy and cool."
+  ],
+  "b": [
+   "Rain and thunderstorms are expected on Sunday night.",
+   "Waves will reach 2.6 m, and swimming is dangerous.",
+   "Rain will continue until the end of the week."
+  ],
+  "pl": "Israel"
+ },
+ "il-139": {
+  "src": "С 14 декабря ИИ-агент Instinct перестаёт работать в WhatsApp в Израиле",
+  "t": "AI agent Instinct stops working on WhatsApp in Israel from December 14",
+  "p": [
+   "From Monday, December 14, the AI assistant Instinct will stop working on WhatsApp in most countries, including Israel and the US. The reason is Meta's decision to close the messenger to third-party AI agents.",
+   "In the countries of the European Economic Area, Brazil and Turkey, Instinct will keep working: local antitrust regulators stepped in there. The UK's Competition and Markets Authority opened an investigation into Meta on December 9.",
+   "The Israel Competition Authority is considering action against Meta, but any decision is expected only after the shutdown. This means Israeli users will lose access to the service, at least for a while.",
+   "Meanwhile, Meta is developing its own agent, Muse, which can make bookings, manage a calendar and shop. In the US, Instinct is now available through Google Messages, and the company promises to extend this to other countries."
+  ],
+  "b": [
+   "The service will be cut off on WhatsApp from December 14.",
+   "It will remain available in the EU, Brazil and Turkey.",
+   "The Israeli regulator is still looking into the matter."
+  ],
+  "pl": "Israel"
+ },
+ "il-138": {
+  "src": "Айзенкот и Либерман договорились об оборонном бюджете в 185 млрд шекелей",
+  "t": "Eisenkot and Liberman agree on a NIS 185 billion defence budget",
+  "p": [
+   "Prime Minister Gadi Eisenkot and Defence Minister Avigdor Liberman have agreed on a 2027 defence budget of NIS 185 billion. The agreement was reached even before the new head of the Finance Ministry took office.",
+   "Liran Avisar Ben-Horin officially takes office as finance minister on Sunday, December 13. According to Ynet, she has about two weeks to prepare the main parameters of the 2027 budget, taking into account coalition commitments and the army's demands.",
+   "In the coming days, Finance Ministry officials will present options for closing the budget gap: cutting spending, raising taxes or a combination of both. Midweek, the minister will be handed a tax reform: scrapping exemptions worth about NIS 30 billion a year, including the VAT exemption on fruit and vegetables, on purchases in Eilat and on personal imports.",
+   "The leading candidate for director-general of the Finance Ministry is Professor Udi Nisan, the ministry's former budget director."
+  ],
+  "b": [
+   "The defence budget is set at NIS 185 billion.",
+   "The parameters of the 2027 budget are due within two weeks.",
+   "Scrapping NIS 30 billion in exemptions is on the table."
+  ],
+  "pl": "Finance Ministry"
+ },
+ "il-137": {
+  "src": "Квартиры для туристов внесут в общий реестр: правила для Airbnb и Booking",
+  "t": "Tourist flats to go on a national register: new rules for Airbnb and Booking",
+  "p": [
+   "The inter-ministerial committee on short-term rentals, headed by Tourism Ministry director-general Michael Yitzhakov, has published its recommendations. The committee was set up in February 2026 and includes representatives of the Planning Administration, the Justice Ministry and the Tax Authority.",
+   "About 19,000 flats and houses in Israel are rented out to tourists, amounting to roughly 2.8 million overnight stays a year and a turnover of about NIS 1.75 billion. This kind of accommodation is chosen by about 15% of foreign tourists and 6% of Israelis travelling around the country.",
+   "Owners will have to enter their flat in a national register and display its number in the listing. As in the European Union, platforms will have to check the number before publishing. The number of days a property can be let without a change-of-use permit will be capped by law, with a simplified permit for anything above the quota. Small owners are being offered a preferential tax regime without registering a business.",
+   "Local authorities will be able to limit the number of permits and the areas where letting is allowed. The recommendations will form the basis of a bill to be presented to the new government; there is no timetable yet."
+  ],
+  "b": [
+   "About 19,000 flats are rented out to tourists.",
+   "A registration number will be mandatory in every listing.",
+   "The number of rental days without a permit will be capped."
+  ],
+  "pl": "Israel"
+ },
+ "il-136": {
+  "src": "Четыре дополнительных выходных для бюджетников: подписание сорвалось за час",
+  "t": "Four extra days off for public sector workers: signing collapses an hour before",
+  "p": [
+   "The Histadrut and the Finance Ministry's wages department were due to sign an agreement on four additional days of collective leave for public sector employees. The ceremony was cancelled an hour before it was due to start.",
+   "The new days off were proposed for Purim, the day before the eve of Passover, the end of August and the day before the eve of Sukkot. Together with the existing ones, this would make eight days a year that are not deducted from personal leave.",
+   "The sticking point was kindergarten teaching assistants: the extra days off would not apply to them, so that kindergartens stay open and parents do not have to find someone to look after their children. The Histadrut demanded that they be paid for those days, while the Finance Ministry refused to take on new commitments before the 2027 budget is approved.",
+   "In return, the Histadrut was prepared to cut personal leave for those whose sick days exceed a high threshold (except for serious illness, hospitalisation and a child's illness). The two sides will return to talks, and the Histadrut hopes to sign the agreement within a month."
+  ],
+  "b": [
+   "There would be 8 days off a year instead of 4.",
+   "Kindergartens would stay open on those days.",
+   "The signing is expected within a month."
+  ],
+  "pl": "Israel"
+ },
+ "il-135": {
+  "src": "Из-за холодов в Хадере запустили старые угольные блоки без фильтров",
+  "t": "Cold weather brings old unfiltered coal units back online in Hadera",
+  "p": [
+   "At the request of grid operator Noga, the Energy Ministry has allowed two old coal-fired units at the Orot Rabin power station in Hadera to be switched on. They have no filters and heavily pollute the air. The reasons are the cold weather, as well as breakdowns and maintenance at other stations.",
+   "The first unit was switched on on the night of December 8, and the second later. In recent days diesel generators have also been run briefly, and on December 9 large consumers were offered payment for reducing their load.",
+   "Peak consumption on Wednesday, December 9, was about 13.5 GW. By comparison, the average daily peak was 10.7 GW in December 2025 and 12 GW in January 2026.",
+   "Units 1–4 at Orot Rabin were never upgraded, and the station is the largest source of air pollution in Israel. The Energy Ministry promises they will run only for the minimum time needed, a few days, and will be shut down at the first opportunity."
+  ],
+  "b": [
+   "Two coal units without filters have been switched on.",
+   "Peak consumption reached about 13.5 GW.",
+   "They are promised to be shut down within a few days."
+  ],
+  "pl": "Hadera"
+ },
+ "il-134": {
+  "src": "Пентхаус в Тальбие ушёл за 17,35 млн шекелей",
+  "t": "Talbiyeh penthouse sells for NIS 17.35 million",
+  "p": [
+   "A 198 sq m penthouse on Mordechai Zvi Mane Street in Jerusalem's Talbiyeh neighbourhood has sold for NIS 17.35 million, Globes reports. The flat is on the fifth floor, with two balconies totalling 24 square metres. The buyer lives abroad.",
+   "Excluding the balconies, that is about NIS 88,000 per square metre. Appraisers estimate that with a view of the Old City walls the price would have exceeded 100,000 per metre.",
+   "The flat is part of the Talbiya Residences project by Israel Brothers: 85 apartments of three to six rooms and a private villa. Most buyers are religious Jews from the US. Earlier in the same project, a 210 sq m flat on the second floor sold for 16.8 million, and a 512 sq m penthouse with a view of the Old City is on the market for 50 million.",
+   "On average, a square metre in Talbiyeh costs about NIS 78,000: 50,000–60,000 in older buildings and from 90,000 in new projects. A third of deals on Mane Street exceed NIS 10 million."
+  ],
+  "b": [
+   "198 sq m sold for NIS 17.35 million.",
+   "That works out at about NIS 88,000 per square metre.",
+   "The average square metre in Talbiyeh costs NIS 78,000."
+  ],
+  "pl": "Talbiyeh"
+ },
  "il-121": {
   "src": "Кибуц Хацерим получит дешёвое электричество из батарей: сделка nGrid на 450 млн шекелей",
   "t": "Kibbutz Hatzerim to get cheap electricity from batteries in NIS 450 million nGrid deal",
@@ -324,113 +436,6 @@
   ],
   "pl": "Tel Aviv",
   "src": "Британская Ebury банка Santander открывает R&D-центр в Тель-Авиве"
- },
- "il-80": {
-  "t": "Israel’s foreign currency reserves fell by $3 billion in November",
-  "p": [
-   "According to the Bank of Israel, the country’s foreign currency reserves stood at $234.7 billion at the end of November. That is $3.06 billion less than a month earlier, Globes reports.",
-   "Almost all of the decline is due to asset revaluation, worth around $3.1 billion. The reserves equal 32.1% of GDP.",
-   "The record was set at the end of August 2026, at $241.6 billion. A year ago, at the end of November 2025, the reserves stood at $231.4 billion."
-  ],
-  "b": [
-   "$234.7 billion at the end of November",
-   "Down $3.06 billion in a month, mostly due to revaluation",
-   "Record of $241.6 billion in August"
-  ],
-  "pl": "Bank of Israel",
-  "src": "Валютные резервы Израиля за ноябрь уменьшились на 3 млрд долларов"
- },
- "il-79": {
-  "t": "ACE, Auto Depot, Beitili and Urban may close on Shabbat",
-  "p": [
-   "The proposal is still preliminary, and the merger needs regulatory approval. Kan was the first to report it, NEWSru.co.il writes.",
-   "Zol Stock has about 90 branches, and according to the chain its turnover has exceeded NIS 400 million a year since 2025. The combined group would have about 145 stores and a turnover of about NIS 1.7 billion.",
-   "The new schedule would be as follows: Multi Retail branches close for Shabbat and reopen after it ends, staying open until midnight. ACE stores will be open until 22:00 on Wednesdays and Thursdays.",
-   "The companies say the merger will make joint purchasing and logistics cheaper."
-  ],
-  "b": [
-   "The deal is preliminary and needs regulatory approval.",
-   "Together they would have about 145 stores and a turnover of about ₪1.7 billion.",
-   "On Saturdays, stores would open after Shabbat ends and stay open until midnight."
-  ],
-  "pl": "Israel",
-  "src": "ACE, Auto Depot, «Бейтили» и Urban могут закрываться на шаббат"
- },
- "il-78": {
-  "t": "Scammers write straight into GOV.IL conversations and demand payment of a fine",
-  "p": [
-   "The messages threaten further penalties if the fine is not paid at once and include a link for paying by card. NEWSru.co.il reports.",
-   "The National Cyber Directorate advises against opening the link and against sharing card details or verification codes with anyone. Any demand for payment is best checked by going to the government services portal yourself, and a suspicious link can be checked with the scanning service on the national cyber portal.",
-   "A similar wave of messages in the name of the police was spotted on 24 November, and in October ReasonLabs researchers uncovered a whole network of fake \"fine payment\" sites."
-  ],
-  "b": [
-   "Do not open the link or enter card details or codes.",
-   "If you have entered them, call your bank or credit card company immediately.",
-   "Report fraud on the 119 hotline."
-  ],
-  "pl": "Israel",
-  "src": "Мошенники пишут прямо в переписку на GOV.IL и требуют оплатить штраф"
- },
- "il-77": {
-  "t": "Jerusalem light rail Brown Line: plan opened to residents' objections",
-  "p": [
-   "The line will link the Atarot industrial zone, Beit Hanina and Shuafat with the eastern part of the city centre. Atarot will have the terminus and the depot. The project is being promoted by the Jerusalem municipality and the Transport Ministry, NEWSru.co.il writes.",
-   "The plan covers about 565 dunams and includes additional tracks along Levi Eshkol Boulevard, which will complement part of the northern section of the Green Line. The exact position of the tracks and stops may change during detailed design.",
-   "Once the committee's conditions are met, the plan will be published, and residents and business owners will usually have 60 days to object, which can be extended to three months. No cost or opening date has been given yet."
-  ],
-  "b": [
-   "About 8 km and 13 stops.",
-   "The route runs Atarot – Beit Hanina – Shuafat – eastern city centre.",
-   "Objections can usually be filed for 60 days after publication."
-  ],
-  "pl": "Jerusalem, Shuafat",
-  "src": "Коричневая линия иерусалимского трамвая: план вынесен на возражения жителей"
- },
- "il-76": {
-  "t": "Tax breaks on electric cars, butter and home purchases extended to 10 February",
-  "p": [
-   "The basis is Section 38 of the Basic Law: The Knesset; the Tax Authority published its guidance back at the end of October, NEWSru.co.il writes.",
-   "Electric cars keep the reduced purchase tax of 48% instead of 83% (a saving of no more than NIS 22,000), commercial vehicles 35% instead of 48%, and motorcycles and scooters up to 125 cc 25% instead of 40%.",
-   "There will be no duty on imported butter (normally 160%), and duty-free quotas on honey, potatoes, tomatoes, cucumbers, onions, eggs, raisins and a number of other products have been extended. For a second home and for non-resident buyers, the starting rate of purchase tax stays at 8%.",
-   "The period during which new immigrants and returning residents receive additional tax benefits has also been extended. After 10 February, each break will need a new decision."
-  ],
-  "b": [
-   "Electric cars: purchase tax of 48% instead of 83%.",
-   "Butter stays duty-free, and quotas on vegetables and eggs have been extended.",
-   "Second home: purchase tax from 8%."
-  ],
-  "pl": "Israel",
-  "src": "Льготы на электромобили, масло и покупку квартир продлены до 10 февраля"
- },
- "il-75": {
-  "t": "Stalled building project in Tel Aviv: Supreme Court orders financiers to pay buyers' rent",
-  "p": [
-   "The developer went bankrupt, handover of the flats was delayed by more than a year and a half, and in May 2026 the court appointed a receiver to finish the building in about a year. In August the district court allowed the buyers to call on their bank guarantees and pull out of the deal, NEWSru.co.il writes.",
-   "The financiers, the insurer Clal and the Michlol fund, appealed against that ruling, arguing that it undermines the system of guarantees on home sales. Until the appeal is heard, payment under the guarantees has been put on hold.",
-   "In return, they must pay the buyers the rent they are actually paying, backdated to May 2026. The eight months owed are due within 30 days, and after that payments are monthly, on the first of the month. About NIS 6 million is at stake."
-  ],
-  "b": [
-   "The guarantees are frozen until the appeal is decided.",
-   "The financiers pay rent from May 2026 until the flats are handed over.",
-   "The ruling could set an example for other stalled projects."
-  ],
-  "pl": "Tel Aviv, Shlonsky Street",
-  "src": "Застрявшая стройка в Тель-Авиве: Верховный суд обязал финансистов платить покупателям аренду"
- },
- "il-74": {
-  "t": "Tnuva seeks investors ahead of IPO, valued at NIS 11–13 billion",
-  "p": [
-   "China's Bright Food currently owns 76% of Tnuva and the kibbutz purchasing organisations own 24%. Before and during the listing, the shareholders may sell up to 20% of the company. Bank Leumi's investment arm has shown interest, and Clal may join.",
-   "Until recently the company was valued at NIS 9–10 billion. Its competitor Strauss is worth NIS 13.3 billion on the stock exchange. Bright Food bought control of Tnuva in 2014 for about NIS 8.6 billion.",
-   "In 2025 Tnuva's revenue was about NIS 8 billion and its net profit more than NIS 500 million. The company has no debt and pays out half of its profit in dividends. The IPO is aimed for mid-2027, but the board has not yet formally approved it."
-  ],
-  "b": [
-   "The valuation is ₪11–13 billion, up from the earlier ₪9–10 billion.",
-   "Up to 20% of the shares are up for sale.",
-   "The IPO is expected by mid-2027."
-  ],
-  "pl": "Tel Aviv",
-  "src": "«Тнува» ищет инвесторов перед IPO: компанию оценивают в 11–13 млрд шекелей"
  },
  "il-68": {
   "t": "\"Holiday of Holidays\" in Haifa: concerts, tours and a scout parade from 10 to 20 December",
