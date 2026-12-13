@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:46:13.948Z",
+ "updated": "2026-12-13T19:59:20.799Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 6,
+  "total": 7,
   "items": [
    {
     "id": "piccadilly",
@@ -59,6 +59,18 @@
     "reason": "Bakerloo Line: Severe delays due to an earlier person ill on a train at Marylebone and due to train cancellations. Tickets are being accepted on London Buses, Lioness Line, London Northwestern Railway and Thameslink via any reasonable route."
    },
    {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "погода",
+    "text": "Сильные задержки, погода",
+    "reason": "District Line: Severe delays between Earl's Court and Ealing Broadway due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
     "id": "jubilee",
     "name": "Jubilee",
     "bg": "#A0A5A9",
@@ -86,19 +98,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 15,
+  "total": 14,
   "items": [
-   {
-    "badge": "A243",
-    "title": "Leatherhead Road (Kingston upon Thames)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.316455,
-     51.344424
-    ]
-   },
    {
     "badge": "A40",
     "title": "Westway (Westminster)",
@@ -152,6 +153,17 @@
     "ll": [
      -0.018946,
      51.438144
+    ]
+   },
+   {
+    "badge": "A243",
+    "title": "Leatherhead Road (Kingston upon Thames)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.316455,
+     51.344424
     ]
    }
   ]
