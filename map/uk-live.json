@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:19:16.478Z",
+ "updated": "2026-12-13T08:27:16.509Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,19 +8,31 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 6,
   "items": [
    {
-    "id": "suffragette",
-    "name": "Suffragette",
-    "bg": "#18A95D",
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. MINOR DELAYS on the rest of the line."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
     "fg": "#fff",
-    "mode": "overground",
-    "severity": 2,
-    "status": "Не ходит",
-    "cause": "сбой сигнализации",
-    "text": "Не ходит, сбой сигнализации",
-    "reason": "Suffragette Line: No service due to a signal system failure. London Underground are accepting valid tickets via any reasonable route."
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line."
    },
    {
     "id": "piccadilly",
@@ -121,17 +133,6 @@
     ]
    },
    {
-    "badge": "A3205",
-    "title": "Battersea Park Road (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.144663,
-     51.478433
-    ]
-   },
-   {
     "badge": "A240",
     "title": "Kingston Road (Kingston upon Thames,UNK)",
     "text": "Дорожные работы",
@@ -140,6 +141,17 @@
     "ll": [
      -0.277156,
      51.375679
+    ]
+   },
+   {
+    "badge": "A243",
+    "title": "Leatherhead Road (Kingston upon Thames)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.316455,
+     51.344424
     ]
    }
   ]
