@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:54:55.445Z",
+ "updated": "2026-12-13T15:51:55.907Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 6,
+  "total": 5,
   "items": [
    {
     "id": "piccadilly",
@@ -69,36 +69,13 @@
     "cause": "погода",
     "text": "Сокращённое движение, погода",
     "reason": "ELIZABETH LINE: Sunday 13 December, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4, West Drayton, Langley, Slough, Burnham and Maidenhead. Four trains an hour serve Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway, Southall and Hayes & Harlington. Acton Main Line, Hanwell and West Ealing stations are CLOSED."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Metropolitan Line: Minor delays between Moor Park and Amersham due to train cancellations. After the 14:18 departure from Amersham, the next southbound train will be at 15:18. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 15,
+  "total": 16,
   "items": [
-   {
-    "badge": "A21",
-    "title": "Bromley Road (Lewisham)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.018946,
-     51.438144
-    ]
-   },
    {
     "badge": "A240",
     "title": "Kingston Road (Kingston upon Thames,UNK)",
@@ -108,17 +85,6 @@
     "ll": [
      -0.277156,
      51.375679
-    ]
-   },
-   {
-    "badge": "A243",
-    "title": "Leatherhead Road (Kingston upon Thames)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.316455,
-     51.344424
     ]
    },
    {
@@ -133,6 +99,28 @@
     ]
    },
    {
+    "badge": "A243",
+    "title": "Leatherhead Road (Kingston upon Thames)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.316455,
+     51.344424
+    ]
+   },
+   {
+    "badge": "A312",
+    "title": "Church Road (Ealing)",
+    "text": "Авария",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.378581,
+     51.542599
+    ]
+   },
+   {
     "badge": "A40",
     "title": "Westway (Westminster)",
     "text": "Дорожные работы, сужение полос",
@@ -144,14 +132,14 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
+    "badge": "A121",
+    "title": "Monarchs Way (UNK)",
     "text": "Дорожные работы",
     "severity": "Serious",
     "rank": 5,
     "ll": [
-     -0.214323,
-     51.465613
+     -0.032284,
+     51.683544
     ]
    }
   ]
