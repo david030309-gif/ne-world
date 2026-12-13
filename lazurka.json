@@ -36,7 +36,7 @@
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-181.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -66,11 +66,17 @@
     7.1926
    ],
    "place": "Ницца, Allianz Riviera",
-   "tg": "https://www.mediaterranee.com/1152026-hugo-lloris-champion-du-monde-2018-prend-sa-retraite-39-ans.html"
+   "tg": "https://www.mediaterranee.com/1152026-hugo-lloris-champion-du-monde-2018-prend-sa-retraite-39-ans.html",
+   "credit": {
+    "by": "Mirasol",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Allianz_inauguration.jpg",
+    "file": "File:Allianz inauguration.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-182.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -100,7 +106,13 @@
     7.2617
    ],
    "place": "Ницца, вокзал Nice-Ville",
-   "tg": "https://www.nicemag.fr/article/8346/nice-le-tgv-paris-nice-de-17h22-avance-a-15h22-a-partir-du-13-decembre"
+   "tg": "https://www.nicemag.fr/article/8346/nice-le-tgv-paris-nice-de-17h22-avance-a-15h22-a-partir-du-13-decembre",
+   "credit": {
+    "by": "H.R. Tsua",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nice-Ville_railway_station.jpg",
+    "file": "File:Nice-Ville railway station.jpg"
+   }
   },
   {
    "views": 0,
