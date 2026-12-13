@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:49:25.314Z",
+ "updated": "2026-12-13T22:49:53.125Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 7,
+  "total": 8,
   "items": [
    {
     "id": "piccadilly",
@@ -47,6 +47,30 @@
     "reason": "CENTRAL LINE: Sunday 13 December, from 0530, no service between White City and Ealing Broadway / Northolt. Replacement buses operate."
    },
    {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 5,
+    "status": "Частично закрыта",
+    "cause": "погода",
+    "text": "Частично закрыта, погода",
+    "reason": "MILDMAY LINE: Sunday 13 December, from 2215, no service between Camden Road and Stratford. WINDRUSH LINE services are also closed between Highbury & Islington and Dalston Junction. Replacement bus service S operates between Camden Road and Stratford via Holloway Road (for Piccadilly line), Highbury & Islington (for Caledonian Road & Barnsbury), Canonbury (St Pauls Road), Dalston Junction (for Dalston Kingsland), Hackney Central, Homerton and Hackney Wick. Some westbound journeys continue beyond Camden Road if required, serving all stations to Richmond, except Brondesbury Park, but call at Queens Park instead."
+   },
+   {
+    "id": "windrush",
+    "name": "Windrush",
+    "bg": "#DC241F",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 5,
+    "status": "Частично закрыта",
+    "cause": "погода",
+    "text": "Частично закрыта, погода",
+    "reason": "WINDRUSH LINE: Sunday 13 December, after 2215, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively, use local bus route 30 between Highbury & Islington, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)"
+   },
+   {
     "id": "bakerloo",
     "name": "Bakerloo",
     "bg": "#B36305",
@@ -81,18 +105,6 @@
     "cause": "погода",
     "text": "Сокращённое движение, погода",
     "reason": "ELIZABETH LINE: Sunday 13 December, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4, West Drayton, Langley, Slough, Burnham and Maidenhead. Four trains an hour serve Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway, Southall and Hayes & Harlington. Acton Main Line, Hanwell and West Ealing stations are CLOSED."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Metropolitan Line: Minor delays between Rickmansworth and Amersham due to train cancellations. The next southbound train from Amersham will be at 21:48. GOOD SERVICE on the rest of the line."
    }
   ]
  },
