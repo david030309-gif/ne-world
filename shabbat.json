@@ -53,7 +53,7 @@
     "Будет комиссия по конкуренции в пищевой отрасли",
     "Пошлины на молоко и яйца предлагают заменить грантами"
    ],
-   "img": null,
+   "img": "img/il/il-154.jpg",
    "src": {
     "name": "Globes",
     "url": "https://en.globes.co.il/en/article-new-govt-aims-for-lower-food-prices-1001567352"
@@ -67,7 +67,13 @@
     31.7683,
     35.2137
    ],
-   "place": "Израиль"
+   "place": "Израиль",
+   "credit": {
+    "by": "דוד שי",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Israeli_supermarket_in_days_of_Coronavirus.jpg",
+    "file": "File:Israeli supermarket in days of Coronavirus.jpg"
+   }
   },
   {
    "id": "il-153",
@@ -430,7 +436,7 @@
    "london": false,
    "urgent": false,
    "geo": [
-    33.0,
+    33,
     35.4
    ],
    "place": "Галилея"
