@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:17:42.497Z",
+ "updated": "2026-12-14T21:28:09.290Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -30,27 +30,27 @@
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Central Line: Minor delays due to train cancellations."
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "последствия более раннего сбоя",
-    "text": "Небольшие задержки, последствия более раннего сбоя",
-    "reason": "Jubilee Line: Minor delays due to earlier faulty platform edge doors at Westminster ."
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "District Line: Minor delays between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 13,
+  "total": 12,
   "items": [
    {
     "badge": "A102",
@@ -86,17 +86,6 @@
     ]
    },
    {
-    "badge": "A240",
-    "title": "Kingston Road (Kingston upon Thames,UNK)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.277156,
-     51.375679
-    ]
-   },
-   {
     "badge": "A243",
     "title": "Leatherhead Road (Kingston upon Thames)",
     "text": "Дорожные работы",
@@ -105,6 +94,17 @@
     "ll": [
      -0.316455,
      51.344424
+    ]
+   },
+   {
+    "badge": "A240",
+    "title": "Kingston Road (Kingston upon Thames,UNK)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.277156,
+     51.375679
     ]
    },
    {
