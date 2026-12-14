@@ -36,7 +36,7 @@
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-184.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -66,11 +66,17 @@
     7.4265
    ],
    "place": "Монако",
-   "tg": "https://news.mc/2026/12/13/electric-car-charging-rules-set-for-major-change-in-monaco-from-2027/"
+   "tg": "https://news.mc/2026/12/13/electric-car-charging-rules-set-for-major-change-in-monaco-from-2027/",
+   "credit": {
+    "by": "kajikawa",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Avenue_Princesse_Grace_-_monaco_-_panoramio_-_kajikawa_(4).jpg",
+    "file": "File:Avenue Princesse Grace - monaco - panoramio - kajikawa (4).jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-185.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -100,7 +106,13 @@
     7.4195
    ],
    "place": "Монако",
-   "tg": "https://news.mc/2026/12/13/monte-carlo-diary-could-lunch-lose-its-cashback/"
+   "tg": "https://news.mc/2026/12/13/monte-carlo-diary-could-lunch-lose-its-cashback/",
+   "credit": {
+    "by": "M.Strīķis",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Place_d%60Armes,_Monaco_-_panoramio.jpg",
+    "file": "File:Place d`Armes, Monaco - panoramio.jpg"
+   }
   },
   {
    "views": 0,
@@ -138,7 +150,7 @@
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-187.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -168,11 +180,17 @@
     7.4155
    ],
    "place": "Стадион Луи II",
-   "tg": "https://www.nicepremium.fr/sports/resultats-sportifs-dimanche-13-decembre-2026-cote-dazur/"
+   "tg": "https://www.nicepremium.fr/sports/resultats-sportifs-dimanche-13-decembre-2026-cote-dazur/",
+   "credit": {
+    "by": "Валерий Дед",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monaco_Stade_Louis-II_1.jpg",
+    "file": "File:Monaco Stade Louis-II 1.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-188.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -202,7 +220,13 @@
     7.4385
    ],
    "place": "Salle des Étoiles, Спортинг",
-   "tg": "https://news.mc/2026/12/13/george-liddard-stops-michel-soro-in-the-final-round-to-win-ibo-title-in-monte-carlo/"
+   "tg": "https://news.mc/2026/12/13/george-liddard-stops-michel-soro-in-the-final-round-to-win-ibo-title-in-monte-carlo/",
+   "credit": {
+    "by": "Resilentos",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monte_Carlo_Sporting_Club_in_2023.jpg",
+    "file": "File:Monte Carlo Sporting Club in 2023.jpg"
+   }
   },
   {
    "views": 0,
