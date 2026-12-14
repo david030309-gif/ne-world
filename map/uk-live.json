@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:00:50.063Z",
+ "updated": "2026-12-14T10:52:22.691Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,31 +8,19 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 3,
   "items": [
    {
-    "id": "lioness",
-    "name": "Lioness",
-    "bg": "#FAA61A",
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
     "fg": "#111",
-    "mode": "overground",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "происшествие с пассажиром",
-    "text": "Не ходит на части линии, происшествие с пассажиром",
-    "reason": "Lioness Line: No service between Kilburn High Road and Euston while we help a person ill on a train. SEVERE DELAYS on the rest of the line. Tickets are being accepted on London Underground via any reasonable route."
-   },
-   {
-    "id": "bakerloo",
-    "name": "Bakerloo",
-    "bg": "#B36305",
-    "fg": "#fff",
     "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Bakerloo Line: Minor delays due to train cancellations."
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "проблема с путями",
+    "text": "Сильные задержки, проблема с путями",
+    "reason": "Jubilee Line: Severe delays due to an earlier track fire at Canary Wharf. Tickets are being accepted on London Buses, London Overground, DLR, Elizabeth Line, C2C, Southeastern and Thameslink services via reasonable routes."
    },
    {
     "id": "central",
@@ -45,18 +33,6 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Piccadilly Line: Minor delays Acton Town and Heathrow terminals / Uxbridge due to an earlier faulty train at Green Park. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "victoria",
@@ -74,7 +50,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 15,
+  "total": 17,
   "items": [
    {
     "badge": "A102",
@@ -99,17 +75,6 @@
     ]
    },
    {
-    "badge": "A240",
-    "title": "Kingston Road (Kingston upon Thames,UNK)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.277156,
-     51.375679
-    ]
-   },
-   {
     "badge": "A3205",
     "title": "Battersea Park Road (Wandsworth)",
     "text": "Дорожные работы",
@@ -118,6 +83,17 @@
     "ll": [
      -0.144663,
      51.478433
+    ]
+   },
+   {
+    "badge": "A240",
+    "title": "Kingston Road (Kingston upon Thames,UNK)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.277156,
+     51.375679
     ]
    },
    {
@@ -146,10 +122,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "severe": 0,
   "warnings": 0,
-  "alerts": 3,
+  "alerts": 2,
   "items": [
    {
     "level": 3,
@@ -160,17 +136,6 @@
     "ll": [
      -1.34014,
      54.87693
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "The tidal River Waveney from Ellingham to Breydon Water",
-    "county": "Norfolk, Suffolk",
-    "river": "Waveney",
-    "ll": [
-     1.61928,
-     52.49058
     ]
    },
    {
