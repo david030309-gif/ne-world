@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:52:22.691Z",
+ "updated": "2026-12-14T12:24:27.784Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -11,16 +11,16 @@
   "total": 3,
   "items": [
    {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Jubilee Line: Severe delays due to an earlier track fire at Canary Wharf. Tickets are being accepted on London Buses, London Overground, DLR, Elizabeth Line, C2C, Southeastern and Thameslink services via reasonable routes."
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "неисправность поезда",
+    "text": "Не ходит на части линии, неисправность поезда",
+    "reason": "Metropolitan Line: No service between Wembley Park and Aldgate while we fix a faulty train at Neasden. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, Lioness Line, London Northwestern Railway, Chiltern Railway and Thameslink services via any reasonable route."
    },
    {
     "id": "central",
@@ -35,16 +35,16 @@
     "reason": "Central Line: Minor delays due to train cancellations."
    },
    {
-    "id": "victoria",
-    "name": "Victoria",
-    "bg": "#0098D4",
-    "fg": "#fff",
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Victoria Line: Minor delays due to train cancellations."
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Jubilee Line: Minor delays due to an earlier track fire at Canary Wharf."
    }
   ]
  },
@@ -64,6 +64,17 @@
     ]
    },
    {
+    "badge": "A240",
+    "title": "Kingston Road (Kingston upon Thames,UNK)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.277156,
+     51.375679
+    ]
+   },
+   {
     "badge": "A243",
     "title": "Leatherhead Road (Kingston upon Thames)",
     "text": "Дорожные работы",
@@ -75,25 +86,14 @@
     ]
    },
    {
-    "badge": "A3205",
-    "title": "Battersea Park Road (Wandsworth)",
+    "badge": "A121",
+    "title": "Monarchs Way (UNK)",
     "text": "Дорожные работы",
     "severity": "Serious",
     "rank": 5,
     "ll": [
-     -0.144663,
-     51.478433
-    ]
-   },
-   {
-    "badge": "A240",
-    "title": "Kingston Road (Kingston upon Thames,UNK)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.277156,
-     51.375679
+     -0.032284,
+     51.683544
     ]
    },
    {
@@ -108,14 +108,14 @@
     ]
    },
    {
-    "badge": "A121",
-    "title": "Monarchs Way (UNK)",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
     "severity": "Serious",
     "rank": 5,
     "ll": [
-     -0.032284,
-     51.683544
+     0.058788,
+     51.554479
     ]
    }
   ]
