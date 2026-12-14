@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:28:09.290Z",
+ "updated": "2026-12-14T22:47:58.420Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 4,
   "items": [
    {
     "id": "bakerloo",
@@ -23,6 +23,30 @@
     "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London buses, Lioness line, London Northwestern and Thameslink service via any reasonable route."
    },
    {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "погода",
+    "text": "Сильные задержки, погода",
+    "reason": "District Line: Severe delays between Earl's Court and Upminster due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 7,
+    "status": "Сокращённое движение",
+    "cause": "",
+    "text": "Сокращённое движение",
+    "reason": "MILDMAY LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only."
+   },
+   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
@@ -33,25 +57,35 @@
     "cause": "погода",
     "text": "Небольшие задержки, погода",
     "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "District Line: Minor delays between Turnham Green and Richmond due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 12,
+  "total": 13,
   "items": [
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.214323,
+     51.465613
+    ]
+   },
+   {
+    "badge": "A406",
+    "title": "Angel Road (Enfield)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.064144,
+     51.614623
+    ]
+   },
    {
     "badge": "A102",
     "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
@@ -94,28 +128,6 @@
     "ll": [
      -0.316455,
      51.344424
-    ]
-   },
-   {
-    "badge": "A240",
-    "title": "Kingston Road (Kingston upon Thames,UNK)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.277156,
-     51.375679
-    ]
-   },
-   {
-    "badge": "A40",
-    "title": "Westway (Westminster)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.174278,
-     51.520091
     ]
    }
   ]
