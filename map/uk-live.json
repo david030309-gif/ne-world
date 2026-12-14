@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:37:53.034Z",
+ "updated": "2026-12-14T04:25:44.372Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -13,19 +13,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 13,
+  "total": 12,
   "items": [
-   {
-    "badge": "A205",
-    "title": "John Wilson Street (Greenwich)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     0.060789,
-     51.492425
-    ]
-   },
    {
     "badge": "A102",
     "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
@@ -60,6 +49,17 @@
     ]
    },
    {
+    "badge": "A243",
+    "title": "Leatherhead Road (Kingston upon Thames)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.316455,
+     51.344424
+    ]
+   },
+   {
     "badge": "A240",
     "title": "Kingston Road (Kingston upon Thames,UNK)",
     "text": "Дорожные работы",
@@ -71,14 +71,14 @@
     ]
    },
    {
-    "badge": "A243",
-    "title": "Leatherhead Road (Kingston upon Thames)",
+    "badge": "A3205",
+    "title": "Battersea Park Road (Wandsworth)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.316455,
-     51.344424
+     -0.144663,
+     51.478433
     ]
    }
   ]
