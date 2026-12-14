@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:43:25.842Z",
+ "updated": "2026-12-14T00:44:10.222Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 8,
+  "total": 7,
   "items": [
    {
     "id": "piccadilly",
@@ -21,18 +21,6 @@
     "cause": "нехватка персонала",
     "text": "Не ходит на части линии, нехватка персонала",
     "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "waterloo-city",
-    "name": "Waterloo & City",
-    "bg": "#95CDBA",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 4,
-    "status": "Закрыта (плановые работы)",
-    "cause": "погода",
-    "text": "Закрыта (плановые работы), погода",
-    "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
    },
    {
     "id": "central",
@@ -95,22 +83,22 @@
     "reason": "ELIZABETH LINE: Sunday 13 December, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4, West Drayton, Langley, Slough, Burnham and Maidenhead. Four trains an hour serve Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway, Southall and Hayes & Harlington. Acton Main Line, Hanwell and West Ealing stations are CLOSED."
    },
    {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "сбой сигнализации",
-    "text": "Небольшие задержки, сбой сигнализации",
-    "reason": "Jubilee Line: Minor delays due to earlier signal failure at Bond Street."
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Metropolitan Line: Minor delays between Moor Park and Chesham due to train cancellations. The next southbound train will be at 00:17. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 14,
+  "total": 13,
   "items": [
    {
     "badge": "A40",
@@ -168,14 +156,14 @@
     ]
    },
    {
-    "badge": "A240",
-    "title": "Kingston Road (Kingston upon Thames,UNK)",
+    "badge": "A243",
+    "title": "Leatherhead Road (Kingston upon Thames)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.277156,
-     51.375679
+     -0.316455,
+     51.344424
     ]
    }
   ]
@@ -193,10 +181,7 @@
     "area": "Tyne and Wear coast",
     "county": "County Durham, Hartlepool, North Tyneside, South Tyneside, Sunderland",
     "river": "North Sea",
-    "ll": [
-     -1.34014,
-     54.87693
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -204,10 +189,7 @@
     "area": "The tidal River Waveney from Ellingham to Breydon Water",
     "county": "Norfolk, Suffolk",
     "river": "Waveney",
-    "ll": [
-     1.61928,
-     52.49058
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -215,10 +197,7 @@
     "area": "The tidal Rivers Bure, Ant and Thurne",
     "county": "Norfolk",
     "river": "Bure, Ant, Thurne",
-    "ll": [
-     1.56221,
-     52.70167
-    ]
+    "ll": null
    }
   ]
  },
