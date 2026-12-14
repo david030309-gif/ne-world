@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:22:56.820Z",
+ "updated": "2026-12-14T16:07:30.570Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,32 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "items": [
+   {
+    "id": "bakerloo",
+    "name": "Bakerloo",
+    "bg": "#B36305",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "погода",
+    "text": "Сильные задержки, погода",
+    "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London buses, Lioness line, London Northwestern and Thameslink service via any reasonable route."
+   },
+   {
+    "id": "circle",
+    "name": "Circle",
+    "bg": "#FFD300",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "проблема с путями",
+    "text": "Сильные задержки, проблема с путями",
+    "reason": "Circle Line: Severe delays due to an earlier trespasser on the track at Earl's Court. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, South Western Railway service via any reasonable route."
+   },
    {
     "id": "jubilee",
     "name": "Jubilee",
@@ -21,18 +45,6 @@
     "cause": "проблема с путями",
     "text": "Сильные задержки, проблема с путями",
     "reason": "Jubilee Line: Severe delays due to earlier faulty platform edge doors at Westminster and due to an earlier track fire at Canary Wharf. Tickets are being accepted on London Buses, Mildmay Line, DLR, Elizabeth Line, C2C, Southeastern and Thameslink services via reasonable routes."
-   },
-   {
-    "id": "bakerloo",
-    "name": "Bakerloo",
-    "bg": "#B36305",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Bakerloo Line: Minor delays due to train cancellations."
    },
    {
     "id": "central",
@@ -47,32 +59,32 @@
     "reason": "Central Line: Minor delays due to train cancellations."
    },
    {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
     "fg": "#fff",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Metropolitan Line: Minor delays between Baker Street and Aldgate due to an earlier faulty train at Neasden. GOOD SERVICE on the rest of the line."
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "District Line: Minor delays between Tower Hill and Wimbledon / Richmond / Ealing Broadway / Kensington (Olympia) due an earlier trespasser on the track at Earls Court."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 14,
+  "total": 13,
   "items": [
    {
-    "badge": "A240",
-    "title": "Kingston Road (Kingston upon Thames,UNK)",
-    "text": "Дорожные работы",
+    "badge": "A102",
+    "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
+    "text": "Дорожные работы, дорога частично перекрыта",
     "severity": "Serious",
-    "rank": 5,
+    "rank": 6,
     "ll": [
-     -0.277156,
-     51.375679
+     -0.004133,
+     51.506783
     ]
    },
    {
@@ -87,6 +99,17 @@
     ]
    },
    {
+    "badge": "A240",
+    "title": "Kingston Road (Kingston upon Thames,UNK)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.277156,
+     51.375679
+    ]
+   },
+   {
     "badge": "A121",
     "title": "Monarchs Way (UNK)",
     "text": "Дорожные работы",
@@ -98,14 +121,14 @@
     ]
    },
    {
-    "badge": "A102",
-    "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
     "ll": [
-     -0.004133,
-     51.506783
+     0.058788,
+     51.554479
     ]
    },
    {
@@ -117,17 +140,6 @@
     "ll": [
      -0.098252,
      51.593518
-    ]
-   },
-   {
-    "badge": "A21",
-    "title": "Bromley Road (Lewisham)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.018946,
-     51.438144
     ]
    }
   ]
