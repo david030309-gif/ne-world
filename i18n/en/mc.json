@@ -380,50 +380,6 @@
   ],
   "pl": "Monte Carlo"
  },
- "mc-132": {
-  "src": "Женская баскетбольная команда Монако проиграла впервые за сезон — на глазах у князя",
-  "t": "Monaco's women's basketball team loses for the first time this season — in front of the Prince",
-  "p": [
-   "The women's club Monaco Basket Association, leaders of France's second division (LF2), lost for the first time this season on Saturday, 5 December — at home in the Gaston-Médecin hall to Voiron, 82–90. Monaco came back from 12 points down and even led in the fourth quarter, but the visitors scored the last seven points. Monaco lost first place.",
-   "More than 800 spectators came to watch, among them Minister of State Christophe Mirmand; Prince Albert II watched the first half. Turnovers decided the game: the visitors scored 28 points off Monaco's mistakes. Voiron's best player was Nabala Fofana, with 30 points and 10 rebounds. Next games: 9 December away at Montbrison and 12 December at home against Roche Vendée."
-  ],
-  "b": [
-   "82–90 — the first defeat after 9 wins",
-   "Voiron scored 28 points off Monaco's turnovers",
-   "12 December — home game against Roche Vendée"
-  ],
-  "pl": "Gaston-Médecin hall"
- },
- "mc-126": {
-  "t": "Monaco's state wants first refusal on almost any flat. Estate agents are against it",
-  "p": [
-   "Bill No. 1126 on planning Monaco 20 years ahead is before the National Council. Its most controversial part is an extended right of pre-emption: the state would be able to step into almost any sale of a building or flat, except new builds less than four years old. The rule would also cover the sale of a controlling stake in an SCI and gifts to people other than close relatives.",
-   "The state would have two months to decide and could offer its own price based on data from the IMSEE statistics institute. The owner would then have a month to accept, call off the sale or take the price dispute to the Court of First Instance. The law would also allow building work to be frozen in \"sectors under study\" for up to six years.",
-   "The Real Estate Chamber (Alain Vivalda) says such a right \"kills investment\", and notary Nathalie Aureglia-Caruso calls some of the measures disproportionate. The bill was tabled on 1 June, and no vote date has been set yet."
-  ],
-  "b": [
-   "The state could buy homes first, except new builds under 4 years old.",
-   "It would offer a price based on IMSEE data, with disputes going to court.",
-   "Estate agents and notaries are against it, and no vote has been scheduled."
-  ],
-  "pl": "National Council, Monaco-Ville",
-  "src": "Государство Монако хочет право первой покупки почти любой квартиры. Риелторы против"
- },
- "mc-125": {
-  "t": "A personalised number plate in Monaco: €10,000 per letter plus €2,500 a year",
-  "p": [
-   "Since 18 November, drivers in Monaco can order a number plate of their choice. The plates keep their familiar look of four blue characters, but they can now contain several letters, with or without digits. Each letter costs €10,000, plus an annual fee of €2,500: a \"JUJU\" plate would cost €40,000 just to start.",
-   "The service is for cars only; motorbikes and quad bikes are excluded. The plate remains state property and cannot be resold, but after selling the car it can be moved to a new one within two years. The administration may refuse some combinations.",
-   "The usual system stays the same: a free plate with four digits, or one letter and three digits."
-  ],
-  "b": [
-   "Each letter costs €10,000, plus €2,500 a year.",
-   "Only passenger cars are eligible.",
-   "The plate cannot be resold, but it can be moved to another car."
-  ],
-  "pl": "Place du Casino",
-  "src": "Свой номер на машину в Монако: 10 000 € за букву плюс 2 500 € в год"
- },
  "mc-97": {
   "t": "An uncensored \"La Vie parisienne\": Christian Lacroix stages Offenbach at the Monte-Carlo Opera",
   "p": [
@@ -888,5 +844,50 @@
    "The organisers were Matchroom and SBM."
   ],
   "pl": "Salle des Étoiles, Sporting"
+ },
+ "mc-189": {
+  "src": "Семейная фондация за 150 000 €: Монако хочет дать резидентам новый способ сохранить капитал",
+  "t": "A family foundation for €150,000: Monaco wants to give residents a new way to preserve their wealth",
+  "p": [
+   "On 10 December the Monaco government sent MPs bill No. 1.144. It introduces a new tool for wealthy families: a private \"family foundation\" (fondation patrimoniale monégasque) into which assets can be placed and passed on to the next generations as a single whole.",
+   "The entry threshold turned out to be far lower than previously discussed: €150,000 in cash will be enough to set one up. In June 2025, MPs had backed a version with a minimum of €10 million. A typical scenario: a parent sets up the foundation and then transfers shares in the family business into it, so that the stake is not split up among the heirs.",
+   "The conditions: the founder must live in Monaco, and a local bank account and a notarial deed are required. The heirs' reserved share cannot be bypassed, creditors will be able to challenge transfers of assets, and on the founder's death the usual inheritance tax rules apply. The decision now rests with the National Council."
+  ],
+  "b": [
+   "Bill No. 1.144 was tabled on 10 December.",
+   "The minimum contribution is €150,000 (€10 million had been discussed).",
+   "It is for residents only, through a notary."
+  ],
+  "pl": "National Council, Monaco-Ville"
+ },
+ "mc-190": {
+  "src": "Вассёр ушёл из Ferrari: Леклер остался без руководителя, с которым работал с 2018 года",
+  "t": "Vasseur leaves Ferrari: Leclerc loses the team boss he had worked with since 2018",
+  "p": [
+   "On Monday 14 December, Ferrari announced that Frédéric Vasseur is no longer running the team. The Frenchman cited personal reasons; he had led the Scuderia since January 2023, taking over from Mattia Binotto, and it was he who brought Lewis Hamilton to the team for the 2025 season.",
+   "For Monaco's Charles Leclerc it is the end of a whole chapter: Vasseur was in charge of Sauber when Leclerc made his debut there in 2018, and later guided him at Ferrari too. Ferrari finished the 2026 season second in the Constructors' Championship behind Mercedes, and Leclerc sixth in the drivers' standings.",
+   "For now the team will be led on an interim basis by Ferrari CEO Benedetto Vigna. A permanent team principal will be sought both inside and outside the company, with the aim of naming one before the start of the 2027 season."
+  ],
+  "b": [
+   "He resigned on 14 December, \"for personal reasons\".",
+   "Benedetto Vigna is leading the team in the interim.",
+   "A new name is expected before the 2027 season."
+  ],
+  "pl": "Circuit de Monaco"
+ },
+ "mc-191": {
+  "src": "Поезда из Ниццы в Италию через долину Ройи встали до конца мая 2027-го: скалу над Айроле будут взрывать",
+  "t": "Trains from Nice to Italy through the Roya valley halted until the end of May 2027: the rock face above Airole is to be blasted",
+  "p": [
+   "The Ventimiglia – Breil-sur-Roya section has been closed since 26 November: bad weather brought rocks down onto the slope near Airole station, between Bevera and Airole. The protective nets held back most of the debris but were badly damaged themselves. This is part of the very line people take from Nice to Breil and on to Cuneo in Italy.",
+   "The Italian rail infrastructure company RFI said that its inspection found many unstable boulders on the slope. Around 8,000 m² will have to be cleared: the rocks removed, about 80 m³ of rock partly blasted, a new rockfall barrier put up, and only then can the tracks be repaired. According to the schedule, services are suspended until the end of May 2027, barring setbacks.",
+   "Trains from the French side currently run as far as Breil, and since 6 December services from Breil have been extended to Cuneo. RFI has said nothing about buses on the closed section."
+  ],
+  "b": [
+   "The line has been closed since 26 November.",
+   "It will reopen no earlier than the end of May 2027.",
+   "Breil – Cuneo trains have been running since 6 December."
+  ],
+  "pl": "Airole station"
  }
 }
