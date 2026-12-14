@@ -2,7 +2,7 @@
  "mc": [
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-189.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -32,11 +32,17 @@
     7.4222
    ],
    "place": "Национальный совет, Монако-Вилль",
-   "tg": "https://news.mc/2026/12/14/breaking-new-monaco-bill-would-let-residents-protect-their-family-legacy-by-setting-up-private-foundations/"
+   "tg": "https://news.mc/2026/12/14/breaking-new-monaco-bill-would-let-residents-protect-their-family-legacy-by-setting-up-private-foundations/",
+   "credit": {
+    "by": "Frettie",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:National_Council_of_the_Slovak_Republic,_view_from_Bratislava_castle_in_Bratislava,_Bratislava_I_District.jpg",
+    "file": "File:National Council of the Slovak Republic, view from Bratislava castle in Bratislava, Bratislava I District.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-190.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -66,7 +72,13 @@
     7.4206
    ],
    "place": "Трасса Монако",
-   "tg": "https://news.mc/2026/12/14/ferrari-chief-frederic-vasseur-resigns-ending-key-chapter-in-charles-leclercs-career/"
+   "tg": "https://news.mc/2026/12/14/ferrari-chief-frederic-vasseur-resigns-ending-key-chapter-in-charles-leclercs-career/",
+   "credit": {
+    "by": "Planet Labs, Inc.",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Circuit_de_Monaco,_April_1,_2018_SkySat_(cropped).jpg",
+    "file": "File:Circuit de Monaco, April 1, 2018 SkySat (cropped).jpg"
+   }
   },
   {
    "views": 0,
