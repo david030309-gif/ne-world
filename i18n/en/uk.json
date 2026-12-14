@@ -819,21 +819,6 @@
    "The NHS email outage may delay prescriptions, the National Pharmacy Association warned."
   ]
  },
- "uk-176": {
-  "src": "Ваучеры Tesco Clubcard на 15 миллионов фунтов сгорят 30 ноября",
-  "t": "£15 million of Tesco Clubcard vouchers to expire on 30 November",
-  "p": [
-   "Tesco has told MoneySavingExpert that £15 million of Clubcard vouchers (Tesco's loyalty card) will expire at 23:59 on Monday 30 November. Vouchers are valid for two years from the date they are issued.",
-   "You can check yours in the Tesco app under Clubcard and then Vouchers, or in your account on the Clubcard website. Paper vouchers have the date printed on them.",
-   "You can spend them in store, while with Reward Partners a voucher is worth twice as much, and three times as much at restaurants such as Pizza Express and Zizzi. Another option is to extend them. To do this, make a small purchase on the Clubcard Rewards page; the balance comes back as points and turns into new vouchers valid for another two years.",
-   "MSE warns about scammers. Ignore emails saying \"your vouchers expire tomorrow\" with links, and log in to your Tesco account directly."
-  ],
-  "b": [
-   "Vouchers are valid for two years from the date they are issued.",
-   "You can check yours in the Tesco app under Clubcard and then Vouchers, or in your account on the Clubcard website.",
-   "Paper vouchers have the date printed on them."
-  ]
- },
  "uk-240": {
   "src": "JPMorgan хочет построить в Лондоне стеклянную пирамиду высотой 265 метров",
   "t": "JPMorgan wants to build a 265-metre glass pyramid in London",
@@ -878,6 +863,20 @@
    "Prime Minister Andy Burnham told The Guardian that the plan will be published next week.",
    "Burnham promises the first tangible results, above all on the cost of living, as early as 2027.",
    "Downing Street also intends to showcase “everyday fixes” every week."
+  ]
+ },
+ "uk-245": {
+  "src": "С 1 января в Британии проще отменять подписки. Появится 14 дней на передумать",
+  "t": "From 1 January, subscriptions in Britain get easier to cancel, with 14 days to change your mind",
+  "p": [
+   "New rules for paid subscriptions take effect on 1 January 2027, the government says. Companies must set out the terms clearly in advance and send reminders before a free trial ends or before a contract of a year or longer renews.",
+   "After a free trial, or an automatic renewal for 12 months or more, customers will have 14 days to cancel without a penalty. If you signed up online, you can also cancel online.",
+   "The rules apply only to contracts made from 1 January. They do not change existing subscriptions."
+  ],
+  "b": [
+   "New rules for paid subscriptions take effect on 1 January 2027, the government says.",
+   "If you signed up online, you can also cancel online.",
+   "The rules apply only to contracts made from 1 January."
   ]
  }
 }
