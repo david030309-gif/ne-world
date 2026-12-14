@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:24:27.784Z",
+ "updated": "2026-12-14T14:22:56.820Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,19 +8,31 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 4,
   "items": [
    {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "проблема с путями",
+    "text": "Сильные задержки, проблема с путями",
+    "reason": "Jubilee Line: Severe delays due to earlier faulty platform edge doors at Westminster and due to an earlier track fire at Canary Wharf. Tickets are being accepted on London Buses, Mildmay Line, DLR, Elizabeth Line, C2C, Southeastern and Thameslink services via reasonable routes."
+   },
+   {
+    "id": "bakerloo",
+    "name": "Bakerloo",
+    "bg": "#B36305",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "неисправность поезда",
-    "text": "Не ходит на части линии, неисправность поезда",
-    "reason": "Metropolitan Line: No service between Wembley Park and Aldgate while we fix a faulty train at Neasden. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, Lioness Line, London Northwestern Railway, Chiltern Railway and Thameslink services via any reasonable route."
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Bakerloo Line: Minor delays due to train cancellations."
    },
    {
     "id": "central",
@@ -35,34 +47,23 @@
     "reason": "Central Line: Minor delays due to train cancellations."
    },
    {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "Jubilee Line: Minor delays due to an earlier track fire at Canary Wharf."
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Metropolitan Line: Minor delays between Baker Street and Aldgate due to an earlier faulty train at Neasden. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 17,
+  "total": 14,
   "items": [
-   {
-    "badge": "A102",
-    "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.004133,
-     51.506783
-    ]
-   },
    {
     "badge": "A240",
     "title": "Kingston Road (Kingston upon Thames,UNK)",
@@ -97,25 +98,36 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
+    "badge": "A102",
+    "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
     "ll": [
-     -0.214323,
-     51.465613
+     -0.004133,
+     51.506783
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
     "ll": [
-     0.058788,
-     51.554479
+     -0.098252,
+     51.593518
+    ]
+   },
+   {
+    "badge": "A21",
+    "title": "Bromley Road (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.018946,
+     51.438144
     ]
    }
   ]
