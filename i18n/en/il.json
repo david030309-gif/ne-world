@@ -1,4 +1,68 @@
 {
+ "il-155": {
+  "src": "Правительство единогласно утвердило госкомиссию по расследованию 7 октября",
+  "t": "Cabinet unanimously approves state commission of inquiry into October 7",
+  "p": [
+   "On Monday, 14 December, Gadi Eisenkot's government unanimously decided to set up a state commission of inquiry into the events of 7 October 2023. The decision came 1,164 days after the Hamas attack.",
+   "The commission will have five members. Under the Commissions of Inquiry Law, the government sets the scope of its work, while the chair and members are appointed by Supreme Court President Yitzhak Amit. The government recommended that he consult his deputy Noam Sohlberg and President Isaac Herzog. The inquiry will cover the period from the end of Operation Protective Edge in August 2014 to the return of Ran Gvili's body in January 2026: military doctrine and readiness, the work of intelligence, the authorities' conduct during the war, the evacuation of residents and the decisions on bringing back the hostages.",
+   "An interim report is expected within a year and final conclusions within two years. During the meeting the scope was narrowed: Transport Minister Keren Terner's proposal to examine Qatar's role was not included in the mandate.",
+   "Supporters of the decision, among them Yair Lapid and the October Council, which brings together bereaved families and former hostages, say the inquiry is long overdue. Opponents, including Itamar Ben-Gvir, some Likud MKs and the Gvura forum of bereaved families, see the commission as political and do not trust the Supreme Court."
+  ],
+  "b": [
+   "The decision was unanimous.",
+   "An interim report is due in a year, the final one in two.",
+   "The members will be appointed by the Supreme Court president."
+  ],
+  "pl": "Jerusalem, Prime Minister's Office"
+ },
+ "il-154": {
+  "src": "Новое правительство обещает снизить цены на продукты: что предлагают министры",
+  "t": "New government promises lower food prices: what the ministers propose",
+  "p": [
+   "The cost of living remains Israelis' biggest worry: according to the Knesset Research and Information Center, 65% name it among their top three problems. Food prices rose by 26% over the past decade, while the overall price level rose by 21.5%.",
+   "Under the coalition agreement, an inter-ministerial committee on competition and concentration in the food industry will be set up, headed by the director-general of the Economy Ministry, along with a joint food and agriculture team.",
+   "The partners' proposals differ. The party of Finance Minister Liran Avisar Ben-Horin wants to revive a bill barring large manufacturers from promoting more than one dominant product. Economy Minister Shaul Meridor proposes requiring large distributors to give small suppliers access to their warehouses and cold storage. Both parties want to replace tariffs on dairy products and eggs with grants to farmers — farmers have already opposed similar moves.",
+   "The public-interest group Lobby 99 says this is not enough and is calling for the remaining barriers to imports to be removed."
+  ],
+  "b": [
+   "Food has become 26% more expensive in 10 years.",
+   "A committee on competition in the food industry will be created.",
+   "Tariffs on milk and eggs could be replaced with grants."
+  ],
+  "pl": "Israel"
+ },
+ "il-153": {
+  "src": "Из Израиля уезжает больше людей, чем приезжает: минус 21 тысяча за 2025 год",
+  "t": "More people are leaving Israel than arriving: minus 21,000 in 2025",
+  "p": [
+   "The Central Bureau of Statistics has published its migration data. In 2025 the negative balance grew to 21,100 people, compared with 18,600 a year earlier, even though fewer people actually left.",
+   "The statistics count as emigrants those who have spent at least nine months abroad. There were about 69,500 of them — 16% below the peak of 82,800. Around 36,000 of them were born in Israel. The number of Russian-born emigrants rose noticeably: roughly 18,800, up from 11,500 a year earlier. 18,800 Israelis came back — fewer than ever in this data series.",
+   "Fewer than 21,000 new immigrants arrived in 2025, the third year of decline. About 8,500 came from Russia, compared with 19,100 in 2024, about 3,100 from the US, about 2,900 from France and about 900 from Ukraine.",
+   "Of those who left aged 25–64, 57% have a university degree. New immigrants from the former Soviet Union who were surveyed name the war, security and the high cost of living as their reasons for leaving."
+  ],
+  "b": [
+   "The migration balance is minus 21,100 people.",
+   "About 8,500 new immigrants came from Russia.",
+   "Those leaving are more likely to have a degree."
+  ],
+  "pl": "Israel"
+ },
+ "il-152": {
+  "src": "Израильтяне устали от новостей, но массово перешли на ИИ: итоги года от yes и Pelephone",
+  "t": "Israelis are tired of the news but have flocked to AI: yes and Pelephone's year in review",
+  "p": [
+   "yes and Pelephone have summed up 2026 based on a survey of 617 Israeli adults. The average household watches TV for 8.7 hours a day, slightly less than a year earlier. During the war with Iran in March, viewing jumped to 12.2 hours.",
+   "70% of respondents admitted deliberately avoiding the news over the past six months, and 40% do not talk about politics at family gatherings. 31% now check the news every hour or two, down from 43% a year earlier. Most get their news from social networks and messaging apps, above all Facebook and WhatsApp.",
+   "The most popular TV event of the year was the Eurovision final. On Pelephone's network ChatGPT traffic grew by 233%, while Telegram traffic fell for the first time since October 2023 — by 7%.",
+   "95% of respondents used AI tools, and about a quarter took out a paid subscription. But just as many, 95%, worry about the consequences of AI, and only 5% trust advertising made by AI."
+  ],
+  "b": [
+   "70% avoided the news.",
+   "ChatGPT traffic grew by 233%.",
+   "About a quarter pay for AI."
+  ],
+  "pl": "Israel"
+ },
  "il-151": {
   "src": "«Аркиа» закрывает рейсы в Лондон",
   "t": "Arkia scraps its London flights",
@@ -342,22 +406,6 @@
   ],
   "pl": "Knesset, Jerusalem"
  },
- "il-94": {
-  "src": "Правительство Айзенкота хотят привести к присяге в четверг",
-  "t": "Eisenkot government expected to be sworn in on Thursday",
-  "p": [
-   "Talks between Gadi Eisenkot's Yashar party and United Torah Judaism went on through Tuesday night at a hotel in Herzliya. The sticking points are army deferments for yeshiva students, the independence of the ultra-Orthodox school system and the share-out of ministries.",
-   "Coalition agreements must be submitted to the Knesset at least 24 hours before the vote, so they have to be finished on Wednesday. Yashar says the details of the deals published in the media are incomplete and inaccurate.",
-   "The four parties of the future coalition hold 47 seats between them, or 54 with United Torah Judaism. It would be a minority government: approval needs more votes for than against, not 61. Ra'am (8 seats) is ready to back the approval without joining the coalition. The parties of Netanyahu's bloc, with 46 MKs, plan to vote against.",
-   "According to media reports, Liran Avisar Ben-Horin may become finance minister, Avigdor Liberman defence minister and Yair Lapid foreign minister. United Torah Judaism is discussing the Interior Ministry, the Construction Ministry and the Jerusalem Affairs Ministry. Shas does not intend to join the coalition."
-  ],
-  "b": [
-   "The swearing-in is planned for Thursday, 10 December (according to the latest reports, at 17:30).",
-   "The deadline to present the government to the Knesset is Monday, 14 December.",
-   "Yashar MK Hili Tropper has resigned, and Eliyasaf Peretz has not yet decided how to vote."
-  ],
-  "pl": "Knesset"
- },
  "il-95": {
   "src": "El Al не полетит в Дубай до конца января",
   "t": "El Al will not fly to Dubai until the end of January",
@@ -421,38 +469,6 @@
   ],
   "pl": "Israel"
  },
- "il-88": {
-  "src": "Банк международных расчётов: Израиль среди восьми стран с самым сильным падением цен на жильё",
-  "t": "Bank for International Settlements: Israel among eight countries with the steepest fall in house prices",
-  "p": [
-   "A study by the Bank for International Settlements (BIS) puts Israel among the eight countries where housing is getting cheaper fastest after inflation. Real prices of new apartments fell by almost 4% between the second quarter of 2025 and the second quarter of 2026, dropping to their lowest level since summer 2022. Third-quarter data has not yet been published.",
-   "For comparison, prices fell by about 7% in China and Canada, about 6% in the Philippines and 2.6% in the US. In Britain prices were unchanged, in the eurozone they rose by 1%, and in Portugal they climbed 13%.",
-   "Financial adviser Israel Atia estimates that the average apartment in Israel costs about 2.3 million shekels and has become roughly 80,000 shekels cheaper, taking prices back to where they were in summer 2024. Rents, meanwhile, are rising: according to the Central Bureau of Statistics, the average rent went up by about 7% over the year, and by 9.2% in the Central District.",
-   "Phoenix chief economist Matan Shitrit believes developers are sitting on about 86,000 unsold apartments and expects a sharper fall in prices in 2027. Some companies are already offering discounts: Geshem is offering 550 apartments at 12–27% off."
-  ],
-  "b": [
-   "New apartments became almost 4% cheaper over the year.",
-   "Rents rose by about 7% over the same period.",
-   "Developers have about 86,000 unsold apartments."
-  ],
-  "pl": "Israel"
- },
- "il-87": {
-  "src": "Израильские кибер-стартапы привлекли за год 5,1 млрд долларов, сделок стало меньше",
-  "t": "Israeli cyber startups raised $5.1 billion this year, though deals were fewer",
-  "p": [
-   "Israeli cybersecurity companies have raised $5.1 billion in 96 rounds since the start of 2026. That matches the total for all of 2025 and is the second-best result on record after the record year of 2021. The figures come from the annual report of the YL Ventures fund, Globes reports.",
-   "The number of deals, however, fell noticeably: 96 against 136 a year earlier. Money is increasingly concentrated among the leaders, with the five largest rounds accounting for about 40% of the total. Cyera raised the most, $1 billion across two rounds; Island and Upwind took $400 million each, and Dream $260 million.",
-   "Five unicorns, startups valued at $1 billion or more, emerged this year: Upwind, Torq, Glow, Guardio and Corma. A year ago there was just one. The average seed round grew to $10.8 million, and most new companies work on securing artificial intelligence.",
-   "Israeli cyber companies were acquired 29 times this year, against 23 in 2025. Buyers most often went for startups that protect accounts and access."
-  ],
-  "b": [
-   "$5.1 billion in 96 rounds.",
-   "Five new unicorns, against one a year ago.",
-   "29 company acquisitions this year."
-  ],
-  "pl": "Israel"
- },
  "il-68": {
   "t": "\"Holiday of Holidays\" in Haifa: concerts, tours and a scout parade from 10 to 20 December",
   "w": "10–20 December",
@@ -484,22 +500,6 @@
   "w": "until 30 June 2027",
   "pl": "Israel Museum",
   "src": "В Музее Израиля открылась выставка «Левиафана» — группы художников-репатриантов 70-х"
- },
- "il-99": {
-  "src": "Коалиционные соглашения в Кнессете: присяга правительства Айзенкота перенесена на 17:30 четверга",
-  "t": "Coalition agreements reach the Knesset: Eisenkot government's swearing-in moved to 17:30 on Thursday",
-  "p": [
-   "The documents divide up the ministries. Avigdor Liberman's Yisrael Beiteinu gets defence, justice, and aliyah and integration; the defence minister will also serve as acting prime minister. The Democrats get national security, labour and welfare, culture and sport, and communications. Yesh Atid and the MKs who left Beyachad get foreign affairs, finance (Liran Avisar Ben-Horin), transport (Keren Terner), health, environmental protection and tourism. Eisenkot himself keeps the Interior Ministry.",
-   "United Torah Judaism gets the Construction Ministry, the Jerusalem Affairs Ministry, the Ministry for the Development of the Negev, Galilee and the Periphery, and a minister's post in the Prime Minister's Office; Yaakov Asher will become deputy interior minister with the rank of minister.",
-   "The main budget commitments concern ultra-Orthodox education: an extra 1.4 billion shekels a year for yeshivas in 2027 and 2028, at least 440 million for the Ofek Hadash programme in kindergartens, and funds for girls' schools, culture and youth organisations.",
-   "The government undertakes to pass a military service law within 90 days and the 2027–2028 budgets within 145 days. If the deadlines are missed, economic reforms will be frozen and United Torah Judaism may refuse to vote for the budget. Within ten days of the swearing-in the parties must sign a supplementary agreement; otherwise United Torah Judaism is entitled to leave the coalition without notice."
-  ],
-  "b": [
-   "The swearing-in is on Thursday, 10 December, at 17:30.",
-   "The draft law is due within 90 days, the budgets within 145 days.",
-   "Yeshivas get 1.4 billion shekels a year in 2027–2028."
-  ],
-  "pl": "Knesset"
  },
  "il-100": {
   "src": "Глава Управления общественного транспорта Идан Муалем уходит в отставку",
