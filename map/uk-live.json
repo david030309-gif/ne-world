@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:31:28.561Z",
+ "updated": "2026-12-15T18:44:56.552Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -32,7 +32,7 @@
     "status": "Сильные задержки",
     "cause": "последствия более раннего сбоя",
     "text": "Сильные задержки, последствия более раннего сбоя",
-    "reason": "Mildmay Line: Severe delays due to a earlier faulty freight train at Stratford."
+    "reason": "Mildmay Line: Severe delays due to an earlier faulty freight train at Stratford."
    },
    {
     "id": "central",
@@ -50,8 +50,19 @@
  },
  "roads": {
   "ok": true,
-  "total": 16,
+  "total": 19,
   "items": [
+   {
+    "badge": "A406",
+    "title": "North Circular Road (Redbridge)",
+    "text": "Повреждение покрытия",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     0.044275,
+     51.576153
+    ]
+   },
    {
     "badge": "A3205",
     "title": "Battersea Park Road (Wandsworth)",
@@ -75,6 +86,28 @@
     ]
    },
    {
+    "badge": "A4",
+    "title": "Bath Road (Hillingdon)",
+    "text": "Авария",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.447142,
+     51.481129
+    ]
+   },
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.15332,
+     51.504823
+    ]
+   },
+   {
     "badge": "A127",
     "title": "Southend Arterial Road (Havering)",
     "text": "Дорожные работы",
@@ -83,39 +116,6 @@
     "ll": [
      0.271282,
      51.575557
-    ]
-   },
-   {
-    "badge": "A121",
-    "title": "Monarchs Way (UNK)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.032284,
-     51.683544
-    ]
-   },
-   {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.098252,
-     51.593518
-    ]
-   },
-   {
-    "badge": "A21",
-    "title": "Bromley Road (Lewisham)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.018946,
-     51.438144
     ]
    }
   ]
