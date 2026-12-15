@@ -2,7 +2,7 @@
  "mc": [
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-200.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -32,11 +32,17 @@
     7.4135
    ],
    "place": "Граница Монако и Кап-д'Ай",
-   "tg": "https://news.mc/2026/12/15/teslas-european-driving-breakthrough-raises-questions-for-monacos-cross-border-motorists/"
+   "tg": "https://news.mc/2026/12/15/teslas-european-driving-breakthrough-raises-questions-for-monacos-cross-border-motorists/",
+   "credit": {
+    "by": "Mister No",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Boulevard_Charles_III_-_panoramio.jpg",
+    "file": "File:Boulevard Charles III - panoramio.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-199.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -66,11 +72,17 @@
     7.4232
    ],
    "place": "Лицей Альбера I, Монако-Вилль",
-   "tg": "https://news.mc/2026/12/15/young-peoples-digital-safety-strategy-moves-forward-in-monaco/"
+   "tg": "https://news.mc/2026/12/15/young-peoples-digital-safety-strategy-moves-forward-in-monaco/",
+   "credit": {
+    "by": "Marc Biancheri",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Le_Lyc%C3%A9e_Albert_1er_de_Monaco.jpg",
+    "file": "File:Le Lycée Albert 1er de Monaco.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-198.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -100,7 +112,13 @@
     7.4207
    ],
    "place": "Министерство государства, Монако-Вилль",
-   "tg": "https://news.mc/2026/12/15/tv-monaco-board-reshuffle-signals-closer-ties-with-monaco-info/"
+   "tg": "https://news.mc/2026/12/15/tv-monaco-board-reshuffle-signals-closer-ties-with-monaco-info/",
+   "credit": {
+    "by": "Uhooep",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Minist%C3%A8re_d%27%C3%89tat,_Monaco.jpg",
+    "file": "File:Ministère d'État, Monaco.jpg"
+   }
   },
   {
    "views": 0,

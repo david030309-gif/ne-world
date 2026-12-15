@@ -53,7 +53,7 @@
     "Беэр-Шева: пять поездов в час в пик",
     "Из Рош-ха-Аина в Хайфу без пересадки"
    ],
-   "img": null,
+   "img": "img/il/il-166.jpg",
    "src": {
     "name": "NEWSru.co.il",
     "url": "https://www.newsru.co.il/finance/15dec2026/rakevet500.html"
@@ -67,7 +67,13 @@
     34.9573
    ],
    "place": "Хайфа Хоф-ха-Кармель",
-   "pic": "Haifa Hof HaCarmel railway station"
+   "pic": "Haifa Hof HaCarmel railway station",
+   "credit": {
+    "by": "Gal Ben-David",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hof_HaCarmel_railway_station_4.jpg",
+    "file": "File:Hof HaCarmel railway station 4.jpg"
+   }
   },
   {
    "id": "il-165",
