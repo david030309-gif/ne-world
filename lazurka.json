@@ -104,7 +104,7 @@
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-193.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -134,11 +134,17 @@
     7.4228
    ],
    "place": "Монако-Вилль",
-   "tg": "https://monaco-hebdo.com/actualites/judiciaire/comment-le-secretaire-detat-a-la-justice-veut-reduire-les-delais-judiciaires/"
+   "tg": "https://monaco-hebdo.com/actualites/judiciaire/comment-le-secretaire-detat-a-la-justice-veut-reduire-les-delais-judiciaires/",
+   "credit": {
+    "by": "AkesiPona",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monaco-Ville.jpg",
+    "file": "File:Monaco-Ville.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-192.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -168,7 +174,13 @@
     7.422
    ],
    "place": "Бульвар Альбера I, Монако",
-   "tg": "https://monaco-hebdo.com/politique/monaco-porte-a-3-000-euros-laide-a-lachat-de-velos-electriques/"
+   "tg": "https://monaco-hebdo.com/politique/monaco-porte-a-3-000-euros-laide-a-lachat-de-velos-electriques/",
+   "credit": {
+    "by": "Zairon",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monaco_Quai_Antoine_Ier.jpg",
+    "file": "File:Monaco Quai Antoine Ier.jpg"
+   }
   },
   {
    "views": 0,
