@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:02:15.243Z",
+ "updated": "2026-12-15T21:05:20.499Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 1,
   "items": [
    {
     "id": "bakerloo",
@@ -21,71 +21,13 @@
     "cause": "",
     "text": "Сильные задержки",
     "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets being accepted on London Buses, Lioness line and Thameslink."
-   },
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "последствия более раннего сбоя",
-    "text": "Сильные задержки, последствия более раннего сбоя",
-    "reason": "Mildmay Line: Severe delays due to an earlier faulty freight train at Stratford."
-   },
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Central Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "District Line: Minor delays between Turnham Green and Richmond due to earlier points failure at Turnham Green. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 18,
+  "total": 13,
   "items": [
-   {
-    "badge": "A10",
-    "title": "High Road (Haringey)",
-    "text": "Авария",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.070646,
-     51.588288
-    ]
-   },
-   {
-    "badge": "A406",
-    "title": "North Circular Road (Redbridge)",
-    "text": "Повреждение покрытия",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     0.044275,
-     51.576153
-    ]
-   },
    {
     "badge": "A240",
     "title": "Kingston Road (Kingston upon Thames,UNK)",
@@ -109,17 +51,6 @@
     ]
    },
    {
-    "badge": "A121",
-    "title": "Monarchs Way (UNK)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.032284,
-     51.683544
-    ]
-   },
-   {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -128,6 +59,39 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "A406",
+    "title": "North Circular Road (Redbridge)",
+    "text": "Повреждение покрытия",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.044275,
+     51.576153
+    ]
+   },
+   {
+    "badge": "A21",
+    "title": "Bromley Road (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.018946,
+     51.438144
+    ]
+   },
+   {
+    "badge": "A40",
+    "title": "Westway (Westminster)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.174278,
+     51.520091
     ]
    }
   ]
