@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:37:17.933Z",
+ "updated": "2026-12-15T11:12:32.106Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,49 +8,25 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 1,
   "items": [
    {
-    "id": "elizabeth",
-    "name": "Elizabeth",
-    "bg": "#6950A1",
-    "fg": "#fff",
-    "mode": "elizabeth-line",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "сбой сигнализации",
-    "text": "Небольшие задержки, сбой сигнализации",
-    "reason": "Minor delays between Whitechapel and Shenfield due to an earlier signal system failure. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "northern",
-    "name": "Northern",
-    "bg": "#000000",
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
+    "severity": 3,
+    "status": "Не ходит на части линии",
     "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Northern Line: Minor delays between Camden Town and Battersea Power Station via Charing Cross northbound only while we fix a faulty train at Embankment. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "нехватка персонала",
-    "text": "Небольшие задержки, нехватка персонала",
-    "reason": "Piccadilly Line: Minor delays between Rayners Lane and Uxbridge due to earlier shortage of available trains caused by significant leaf fall. GOOD SERVICE on the rest of the line."
+    "text": "Не ходит на части линии, неисправность поезда",
+    "reason": "District Line: No service between Earl's Court and Edgware Road and SEVERE DELAYS between Earl's Court and Wimbledon due to an earlier faulty train at Parsons Green. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses and South Western Railway via any reasonable route."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 19,
+  "total": 17,
   "items": [
    {
     "badge": "A240",
@@ -75,14 +51,14 @@
     ]
    },
    {
-    "badge": "A243",
-    "title": "Leatherhead Road (Kingston upon Thames)",
+    "badge": "A121",
+    "title": "Monarchs Way (UNK)",
     "text": "Дорожные работы",
     "severity": "Serious",
     "rank": 5,
     "ll": [
-     -0.316455,
-     51.344424
+     -0.032284,
+     51.683544
     ]
    },
    {
@@ -97,25 +73,25 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
     "ll": [
-     -0.214323,
-     51.465613
+     -0.098252,
+     51.593518
     ]
    },
    {
-    "badge": "A121",
-    "title": "Monarchs Way (UNK)",
+    "badge": "A21",
+    "title": "Bromley Road (Lewisham)",
     "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
+    "severity": "Moderate",
+    "rank": 3,
     "ll": [
-     -0.032284,
-     51.683544
+     -0.018946,
+     51.438144
     ]
    }
   ]
