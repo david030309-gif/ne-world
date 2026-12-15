@@ -82,7 +82,7 @@
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-194.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -112,7 +112,13 @@
     7.4197
    ],
    "place": "Площадь д'Арм, Кондамин",
-   "tg": "https://monaco-hebdo.com/economie/la-condamine-le-quartier-qui-monte-sans-perdre-son-charme/"
+   "tg": "https://monaco-hebdo.com/economie/la-condamine-le-quartier-qui-monte-sans-perdre-son-charme/",
+   "credit": {
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:March%C3%A9_de_la_Condamine_depuis_la_Place_d%27Armes_(Monaco).jpg",
+    "file": "File:Marché de la Condamine depuis la Place d'Armes (Monaco).jpg"
+   }
   },
   {
    "views": 0,
