@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:39:40.421Z",
+ "updated": "2026-12-15T14:32:47.382Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 1,
+  "total": 3,
   "items": [
    {
     "id": "district",
@@ -16,11 +16,35 @@
     "bg": "#00782A",
     "fg": "#fff",
     "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "District Line: No service between Turnham Green and Richmond while we fix a points failure at Turnham Green. GOOD SERVICE on the rest of the line. Tickets being accepted on London Buses and South Western Services."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "погода",
+    "text": "Не ходит на части линии, погода",
+    "reason": "Mildmay Line: No service between Highbury & Islington and Stratford due to a faulty freight train at Stratford. SEVERE DELAYS on the rest of the line."
+   },
+   {
+    "id": "bakerloo",
+    "name": "Bakerloo",
+    "bg": "#B36305",
+    "fg": "#fff",
+    "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "District Line: Minor delays between Edgware Road and Wimbledon due to an earlier faulty train at Parsons Green. GOOD SERVICE on the rest of the line."
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Bakerloo Line: Minor delays due to train cancellations."
    }
   ]
  },
@@ -51,6 +75,17 @@
     ]
    },
    {
+    "badge": "A127",
+    "title": "Southend Arterial Road (Havering)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     0.271282,
+     51.575557
+    ]
+   },
+   {
     "badge": "A121",
     "title": "Monarchs Way (UNK)",
     "text": "Дорожные работы",
@@ -59,17 +94,6 @@
     "ll": [
      -0.032284,
      51.683544
-    ]
-   },
-   {
-    "badge": "A404",
-    "title": "High Road (Brent)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.295859,
-     51.552904
     ]
    },
    {
