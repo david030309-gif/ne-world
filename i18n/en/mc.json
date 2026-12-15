@@ -329,66 +329,6 @@
   ],
   "pl": "Monte Carlo"
  },
- "mc-136": {
-  "src": "Брюссель вычёркивает Монако из списка стран с высоким риском отмывания денег",
-  "t": "Brussels is taking Monaco off its list of high-risk money-laundering countries",
-  "p": [
-   "The European Commission announced on 7 December that Monaco will be removed from the EU list of countries at high risk of money laundering and terrorist financing. It is the next step after 30 October, when the FATF took the principality off its \"grey\" list.",
-   "Algeria, Côte d'Ivoire, the DR Congo and Namibia are leaving the list along with Monaco, while Iraq, Kuwait and Papua New Guinea are being added. For now, though, this is only the Commission's decision: the European Parliament and the Council of the EU must review the document, and it will take effect 20 days after publication in the Official Journal.",
-   "Until then, European banks and companies are still required to apply enhanced checks to clients and money from Monaco. For residents and property buyers, this means the extra questions on transfers will not disappear straight away."
-  ],
-  "b": [
-   "The FATF grey list was left on 30 October.",
-   "In the EU, the Commission decided on 7 December.",
-   "It takes effect 20 days after publication."
-  ],
-  "pl": "Government of Monaco"
- },
- "mc-135": {
-  "src": "Минимальная зарплата в Монако выросла второй раз за полгода — 12,51 € в час",
-  "t": "Monaco's minimum wage rises for the second time in six months, to €12.51 an hour",
-  "p": [
-   "Since 1 December, Monaco's minimum hourly rate has been €12.51 gross, and a full month €2,114.19. It is the second increase in six months: in January it was €12.02, in June €12.31. The reason is that France raised its SMIC a month earlier, and under a 1963 law Monaco follows suit, only calculating on a 39-hour week.",
-   "On top of that, employers must pay a 5% supplement, so the actual minimum is about €13.14 an hour and €2,220 a month. Overtime starts at €15.64. Over the year, the rise comes to 49 cents an hour, roughly €83 a month.",
-   "The unions say this is not enough: the Union des Syndicats de Monaco is demanding a separate Monegasque minimum of €2,680 gross, almost €570 more. No new increase from 1 January has been announced yet."
-  ],
-  "b": [
-   "Hourly: €12.51 (plus a 5% supplement).",
-   "Monthly: €2,114.19 gross.",
-   "The unions want €2,680."
-  ],
-  "pl": "Monaco"
- },
- "mc-129": {
-  "src": "Чотти сокращает 206 должностей в мэрии и метрополии Ниццы, профсоюзы против",
-  "t": "Ciotti cuts 206 posts at Nice city hall and the Métropole, unions object",
-  "p": [
-   "Eric Ciotti, mayor of Nice and president of the Métropole, defended the plan on 5 December: in 2027 the city and Métropole administration will have 206 fewer posts. No layoffs are promised: the jobs will be freed up naturally — retirees will not be replaced and some fixed-term contracts will not be renewed. Staff moved to equivalent jobs will keep their allowances.",
-   "The joint administration of Nice and the Métropole currently has more than 140 departments, and Ciotti wants to cut their number by two thirds. He cites an EY audit: according to him, Nice has 11% more staff than comparable cities. At the same time, hiring continues where city hall sees a need — the municipal police, for example, will take on 200 people.",
-   "The unions are not convinced. According to the CGT, not a single union backed the reorganisation at the meeting on 30 November, and the CFTC warns of a hiring freeze and the demotion of 171 department heads. Black cloth has been hung on the doors of some offices. Back in November the opposition criticised the 2027 budget: €40 million in new borrowing and a €60 million savings plan that has still not been spelled out."
-  ],
-  "b": [
-   "206 posts will go in 2027, with no layoffs",
-   "Departments: more than 140 now, a third as many later",
-   "The police will hire 200 people"
-  ],
-  "pl": "Nice City Hall"
- },
- "mc-130": {
-  "src": "Монако вышло из «серого» списка, а проверки не ослабли: как теперь покупают квартиры",
-  "t": "Monaco is off the grey list, but checks have not eased: how flats are bought now",
-  "p": [
-   "Monaco was put on the FATF grey list on 28 June 2024 and has since come off it. But, as estate agencies told Monaco Hebdo, life has not got any easier: customer due diligence (KYC) has become a routine part of every deal. Miells checks every buyer and anyone renting a home for more than about €10,000 a month. A bank transfer for a deal, which used to take a few days, at one point took two to three weeks.",
-   "Particular attention goes to clients from high-risk countries (including Russia, Iran and North Korea) and to sectors where big money circulates: property, yachts, jewellery and watches. Penalties, however, are rare: according to Florian Valery of Barnes, there have been only a few fines and one administrative sanction — an agency's operations were temporarily suspended.",
-   "So that the same papers do not have to be gathered for every bank, notary and estate agent, the MonaFile platform was launched on 20 October 2026. It was created by a group of market players together with the Chamber of Real Estate: the client uploads documents once and chooses who to share them with."
-  ],
-  "b": [
-   "KYC checks for every buyer",
-   "Rentals from ~€10,000 a month are checked too",
-   "MonaFile: documents are uploaded once"
-  ],
-  "pl": "Monte Carlo"
- },
  "mc-97": {
   "t": "An uncensored \"La Vie parisienne\": Christian Lacroix stages Offenbach at the Monte-Carlo Opera",
   "p": [
@@ -898,5 +838,65 @@
    "Breil – Cuneo trains have been running since 6 December."
   ],
   "pl": "Airole station"
+ },
+ "mc-200": {
+  "t": "The EU has cleared Tesla's 'autopilot', but in Monaco it is still an open question: the principality is not in the EU",
+  "p": [
+   "On Tuesday, 15 December, EU member states voted to extend Tesla's driver-assistance system — formerly Full Self Driving (Supervised), known in Europe as Tesla Assisted Driving. The vote backed the Dutch vehicle regulator, which is handling the approval, and final sign-off from the European Commission is expected by the end of January. According to Tesla, a subscription will cost around €99 a month.",
+   "Before that, Tesla had to tighten its monitoring of driver attention and limit how far the car can exceed a detected speed limit. The system is not considered a full autopilot: the driver's hands and eyes stay on the road.",
+   "For Monaco the question remains open. The principality is not part of the EU, so Brussels' decision does not by itself apply to its roads. It is also unclear whether separate recognition is needed for cars with French number plates, in which thousands of workers from neighbouring communes drive into Monaco every day."
+  ],
+  "b": [
+   "EU member states voted on 15 December.",
+   "European Commission approval is expected by the end of January.",
+   "A subscription will cost around €99 a month."
+  ],
+  "pl": "Monaco–Cap-d'Ail border",
+  "src": "Евросоюз разрешил «автопилот» Tesla, но в Монако он пока под вопросом: княжество не в ЕС"
+ },
+ "mc-199": {
+  "t": "Children and social media: Monaco is drafting a national digital safety strategy for teenagers",
+  "p": [
+   "On Tuesday, 15 December, a meeting chaired by Minister of State Christophe Mirmand took place at the Lycée Albert I in Monaco-Ville. Officials, young people's representatives, associations and institutions sat around one table: the government is preparing a national strategy on how children and teenagers use digital services.",
+   "Six broad areas were discussed: how to better support young people and families, how to step up prevention and how to train the adults who work with children. The idea of restricting access to some services was also raised — following the example of neighbouring countries debating a social media ban for younger teenagers — but no bans have been adopted so far.",
+   "The final roadmap will not appear straight away: it will be introduced gradually from 2027."
+  ],
+  "b": [
+   "The meeting took place on 15 December at the Lycée Albert I.",
+   "Six areas were discussed, with no bans so far.",
+   "The strategy will be phased in from 2027."
+  ],
+  "pl": "Lycée Albert I, Monaco-Ville",
+  "src": "Соцсети и дети: Монако пишет национальную стратегию цифровой безопасности для подростков"
+ },
+ "mc-198": {
+  "t": "TV Monaco and Monaco Info to merge: half of the channel's board has been replaced",
+  "p": [
+   "TV Monaco, the channel launched three years ago, has a new board of directors. Producer and director Yann-Antony Noghès and media entrepreneur Fabrice Larue have joined, François Lallemand has replaced Marjorie Crovetto, and Élodie Kheng and Yvon Goutal have left. Monaco-Matin and News.mc reported the changes on 15 December.",
+   "The aim of the reshuffle is to bring TV Monaco closer to the local channel Monaco Info and eventually combine them into a single structure. A new chairman is due to be named soon, with the task of merging the two newsrooms.",
+   "Minister of State Christophe Mirmand confirmed that TV Monaco's technical broadcasting terms will be rewritten and that the channel will sign a performance contract with the state."
+  ],
+  "b": [
+   "New board members: Noghès, Larue and Lallemand.",
+   "The goal is one structure for both channels.",
+   "The channel will sign a performance contract with the state."
+  ],
+  "pl": "Ministry of State, Monaco-Ville",
+  "src": "TV Monaco и Monaco Info объединят: в совете директоров телеканала сменилась половина состава"
+ },
+ "mc-197": {
+  "t": "Who works in Monaco: 60% men, and almost half in business jobs, construction and hospitality",
+  "p": [
+   "On 14 December at the Ministry of State, IMSEE, Monaco's statistics institute, presented its first 'Skills Observatory' for 2025. The data came from the social insurance funds, and the jobs were sorted into categories using an AI tool the institute built itself.",
+   "The picture is this: men make up more than 60% of the private sector. Almost half of all employees work in three fields — office-based business jobs, construction, and hotels and restaurants. Building sites and kitchens are almost entirely male, while domestic staff, accounting and secretarial work are dominated by women. Professional athletes and senior executives are among the best paid.",
+   "The study will be repeated regularly: it is meant to help plan training and careers guidance."
+  ],
+  "b": [
+   "Men make up more than 60% of the private sector.",
+   "Almost half work in business, construction, or hotels and restaurants.",
+   "Athletes and senior executives earn the highest salaries."
+  ],
+  "pl": "Ministry of State, Monaco-Ville",
+  "src": "Кто работает в Монако: 60% мужчин, а почти половина людей — в бизнес-профессиях, стройке и ресторанах"
  }
 }
