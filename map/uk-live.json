@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:44:13.698Z",
+ "updated": "2026-12-15T04:15:56.378Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -13,19 +13,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 12,
+  "total": 11,
   "items": [
-   {
-    "badge": "A406",
-    "title": "Angel Road (Enfield)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.064144,
-     51.614623
-    ]
-   },
    {
     "badge": "A102",
     "title": "Blackwall Tunnel (Greenwich,Tower Hamlets)",
@@ -80,6 +69,17 @@
      -0.316455,
      51.344424
     ]
+   },
+   {
+    "badge": "A40",
+    "title": "Westway (Westminster)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.174278,
+     51.520091
+    ]
    }
   ]
  },
@@ -96,7 +96,10 @@
     "area": "The tidal Rivers Bure, Ant and Thurne",
     "county": "Norfolk",
     "river": "Bure, Ant, Thurne",
-    "ll": null
+    "ll": [
+     1.56221,
+     52.70167
+    ]
    }
   ]
  },
