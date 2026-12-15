@@ -517,101 +517,6 @@
   "pl": "Israel Museum",
   "src": "В Музее Израиля открылась выставка «Левиафана» — группы художников-репатриантов 70-х"
  },
- "il-100": {
-  "src": "Глава Управления общественного транспорта Идан Муалем уходит в отставку",
-  "t": "Public Transport Authority head Idan Mualem steps down",
-  "p": [
-   "Mualem is leaving his post as the government changes: according to media reports, the new transport minister will be Keren Terner, a former director general of the transport and finance ministries.",
-   "Terner is reported to plan to appoint Uri Apelbaum as the ministry's director general, and replacing Mualem would be one of his first steps.",
-   "Mualem is seen as close to the outgoing transport minister, Miri Regev. At Baran he will succeed Itzik Frank."
-  ],
-  "b": [
-   "Mualem led the authority for three years.",
-   "His new job is CEO of the Baran company.",
-   "Keren Terner is expected to become the new transport minister."
-  ],
-  "pl": "Jerusalem"
- },
- "il-101": {
-  "src": "В Эльаде остановили весь общественный транспорт после нападения на водителя автобуса",
-  "t": "All public transport halted in Elad after attack on bus driver",
-  "p": [
-   "At around 22:00 the previous evening, teenagers attacked the driver of a Metropoline route 180 bus after he told them off for running into the road. They knocked the driver to the ground and sprayed pepper spray in his face.",
-   "Magen David Adom treated him at the scene before he was taken to Beilinson Hospital with bruises and burns to his eyes.",
-   "Transport workers' union chairman Eyal Yadin said drivers would be protected, up to a complete halt of services. The Histadrut calls the strike a warning: services will stop again if drivers are not given protection."
-  ],
-  "b": [
-   "Buses in Elad have been off the road since 11:00 on Wednesday.",
-   "The Metropoline driver is in Beilinson Hospital.",
-   "The Histadrut threatens further stoppages."
-  ],
-  "pl": "Elad"
- },
- "il-102": {
-  "src": "Реформа сбережений: регулятор предупреждает, что комиссии вырастут на 300 млн шекелей в год",
-  "t": "Savings reform: regulator warns fees will rise by 300 million shekels a year",
-  "p": [
-   "The Finance Ministry wants to include the reform, unveiled in July, in the Economic Arrangements Law accompanying the 2027 budget. It proposes raising the ceiling on tax-advantaged contributions to 200,000 shekels, from about 83,000 a year now.",
-   "Under the regulator's main scenario, the extra costs would come to 310–340 million shekels a year, 183 million of it from higher management fees. If all the money moved to investment accounts, the costs would exceed 900 million.",
-   "An example from the document: someone with 200,000 shekels in an investment provident fund (kupat gemel) would pay 1,280–1,640 shekels a year more after switching to a comparable mutual fund. The estimate covers products with assets of around 235 billion shekels.",
-   "The Finance Ministry replied that the analysis ignores the benefits of competition and that the reform should lower costs for consumers."
-  ],
-  "b": [
-   "An extra 310–340 million shekels a year under the main scenario.",
-   "The ceiling on tax-advantaged contributions rises to 200,000 shekels from about 83,000.",
-   "The Finance Ministry believes competition will bring prices down."
-  ],
-  "pl": "Finance Ministry"
- },
- "il-107": {
-  "src": "Порт Тель-Авива обновят за 25 млн шекелей, тень и зелень появятся к июлю 2028",
-  "t": "Tel Aviv Port to get a ₪25 million upgrade, with shade and greenery by July 2028",
-  "p": [
-   "Tel Aviv City Hall and Atarim, the company that runs the port, announced a project worth about ₪25 million on 8 December. The port was redeveloped about 20 years ago; now the aim is to make it more pleasant for walking and shadier.",
-   "Three canopies will cover the market square, the main wooden boardwalk and the northern part of the port. Some of the paving at the Levant Fair grounds will be removed to plant trees and bring down the heat. The southern entrance, the entrance from Kaf-Gimel Yordei HaSira Street and the link to the mouth of the Yarkon River will also be upgraded.",
-   "The first stage covers the promenade, the boardwalks and the marina. The second stage deals with the Levant Fair grounds, Arieh Elhanani Square and the entrance from Rokach Street. The project was designed by Mayslits Kassif Roytman Architects."
-  ],
-  "b": [
-   "Three sun canopies covering about 1,750 sq m in total",
-   "50 seating spots and about 7,500 sq m of greenery will be added",
-   "The first stage covers the promenade, the second the Levant Fair grounds",
-   "Work is due to be completed by July 2028"
-  ],
-  "pl": "Tel Aviv Port"
- },
- "il-106": {
-  "src": "Тель-Авив расширит набережную, на улице Герберта Сэмюэла останется две полосы",
-  "t": "Tel Aviv to widen its seafront promenade, leaving Herbert Samuel Street with two lanes",
-  "p": [
-   "According to Globes, the Tel Aviv-Jaffa municipality is advancing a plan that gives pedestrians more space on the seafront promenade. The roadway of Herbert Samuel Street will be cut to two lanes.",
-   "The eastern service road with its parking spaces will be replaced by a footpath with trees, shade canopies, lawns and seating. The buildings along the street will be linked to the promenade by grassy slopes, steps and tiered benches.",
-   "The southern section, about 700 metres long, runs from HaCarmel Street to Opera Square at the junction with Allenby Street. The northern section, about 1.1 kilometres, stretches from Opera Square to Shlag Street. The article gives no timeline for the northern part.",
-   "Bus stops, water, sewage and lighting networks and city cameras will also be upgraded. Side streets up to HaYarkon Street will get wider pavements and new trees."
-  ],
-  "b": [
-   "The project covers about 100 dunams from HaCarmel Street to Shlag Street",
-   "The southern section of about 700 metres comes first, with work from early 2028 to mid-2029",
-   "Crossings on Herbert Samuel Street will be every 100 metres instead of the current 200",
-   "Parking and the eastern service road will give way to a pedestrian zone with trees and shade"
-  ],
-  "pl": "Tel Aviv, Herbert Samuel Street"
- },
- "il-105": {
-  "src": "По коалиционным соглашениям бюджет 2027 года пойдёт на голосование после закона о службе",
-  "t": "Under the coalition agreements, the 2027 budget will go to a vote after the service law",
-  "p": [
-   "According to Globes, the agreements state that the budget will be put to a vote only after the conscription law is passed. This refers to the Basic Law on service, which enshrines the status of Torah students.",
-   "The first reading of this law is scheduled for 120 days after the government is formed. A public committee will also be set up to prepare recommendations within two months.",
-   "The law on soldiers gives priority to those who have served. Service will count towards benefits and grants, and those who served will get discounts on municipal tax, electricity, water and public transport.",
-   "The parties agreed on a two-year budget. ₪1.4 billion is earmarked for yeshivas for 2027 and 2028. The status quo on Shabbat, the Western Wall, conversion and the Law of Return is maintained."
-  ],
-  "b": [
-   "The Knesset is to pass the Basic Law on service within 90 days of the government being formed",
-   "The 2027 budget and the Economic Arrangements Law will go to second and third readings only after it",
-   "The two-year budget is to be approved within 145 days of the government being formed",
-   "Those who served are promised discounts on arnona, electricity, water and fares"
-  ]
- },
  "il-108": {
   "src": "Кнессет отменил закон о комиссии по назначению судей: 65 голосов против 44",
   "t": "Knesset repeals judicial selection committee law, 65 votes to 44",
@@ -668,20 +573,6 @@
    "150–300 mm of rain fell in the centre of the country in a week.",
    "The winter forecast is 100–110% of normal rainfall in the north and centre.",
    "Snow is possible on the Golan Heights and in the Galilee."
-  ]
- },
- "il-112": {
-  "src": "Amazon заплатит 7,5 млрд долларов за технологию израильского стартапа Decart",
-  "t": "Amazon to pay $7.5 billion for Israeli start-up Decart's technology",
-  "p": [
-   "On 23 November Amazon signed a deal with Israeli AI company Decart to buy its Decart Optimization Stack technology for $7.5 billion in cash and shares, paid in instalments. The deal still needs regulatory approval.",
-   "The three founders, Dean Leitersdorf, Moshe Shalev and Orian Leitersdorf, are moving to Amazon along with a team of engineers. According to Calcalist, the founders will stay for at least five years, and a large part of the payment falls in the fifth year.",
-   "Decart was founded in 2023 and has about 100 employees. In May it raised $300 million at a valuation of around $4 billion, and it has raised more than $450 million in total. Before Amazon, it held talks with Nvidia and Anthropic, but no deal was reached with them."
-  ],
-  "b": [
-   "The deal is worth $7.5 billion.",
-   "The founders and the team are moving to Amazon.",
-   "As recently as May, Decart was valued at about $4 billion."
   ]
  },
  "il-117": {
@@ -933,5 +824,117 @@
    "Structures at illegal outposts have been demolished."
   ],
   "pl": "Judea and Samaria"
+ },
+ "il-161": {
+  "src": "Кнессет отменил закон, ограничивавший полномочия юрсоветника правительства",
+  "t": "Knesset repeals law that curbed the powers of the government's legal adviser",
+  "p": [
+   "Overnight into 15 December, the Knesset passed in second and third readings the repeal of the law changing the status of the government's legal adviser. 59 MKs voted in favour and 40 against.",
+   "The repealed law was passed by the previous Knesset on 15 July 2026. It allowed the government to take decisions without following the legal adviser's opinion (except in criminal cases) and to hire outside lawyers to defend its position in court.",
+   "The repeal bill was tabled by MK Meirav Cohen. She said all laws that violate the separation of powers will be repealed. Supporters of the old law argued that it gave the elected government more freedom of action; the new coalition calls it part of the judicial overhaul it is abandoning.",
+   "The repeal passed its first reading overnight into 1 December. Earlier, on 10 December, the Knesset also repealed the law on the judicial selection committee."
+  ],
+  "b": [
+   "59 votes in favour, 40 against.",
+   "The law had been in force since July 2026.",
+   "The legal adviser once again sets the government's position in court."
+  ],
+  "pl": "The Knesset"
+ },
+ "il-162": {
+  "src": "Пожар в «Мигдаль а-Ир»: у здания с 2016 года не было разрешения пожарной службы",
+  "t": "Migdal Ha'ir fire: the building had no fire service permit since 2016",
+  "p": [
+   "Late in the evening of 14 December, fire broke out in the 20-storey Migdal Ha'ir tower on Ben Yehuda Street in central Jerusalem. The building houses flats, offices, shops and hotels. Firefighters had the blaze fully under control during the night.",
+   "According to the fire service's final figures, 53 people were rescued and 28 were taken to hospital. Two are in serious condition, eight in moderate condition, and the rest were lightly hurt, mostly by smoke. Two firefighters also needed treatment.",
+   "The fire started on the third underground floor and, according to initial findings, spread upwards through a shaft carrying electrical equipment. Fire service experts are investigating the cause.",
+   "The building has had no valid fire service permit since 2016: the last inspection found violations, and the management company did not cooperate with inspectors. On 30 November it was given until 20 December to submit all documents."
+  ],
+  "b": [
+   "53 people were rescued, 28 are in hospital.",
+   "The fire spread through an electrical shaft.",
+   "The building had no fire service permit since 2016."
+  ],
+  "pl": "Ben Yehuda Street, Jerusalem"
+ },
+ "il-163": {
+  "src": "Национальный квантовый компьютер: в финал тендера вышли 12 компаний, среди них IBM",
+  "t": "National quantum computer: 12 companies, including IBM, reach the tender's final stage",
+  "p": [
+   "The tender committee of the Finance Ministry's Accountant General has cleared 12 companies for the next stage in the bid to build a national quantum computing platform in Israel, NEWSru.co.il reported on 15 December.",
+   "Six of the bidders are Israeli: QuamCore, Quantum Source, Quantum Art, Quantum Transistors, Q-Factor and Qarakal Quantum. From abroad come IBM, D-Wave Quantum, Pasqal, Anyon Systems, QpiAI and Nvision Quantum.",
+   "After further selection there will be up to five winners. They will build and run the platform in Israel for research in AI, cybersecurity, new materials and drugs, logistics, finance and defence. Bids will be judged on the maturity of the technology and on how stable and accessible the service will be.",
+   "The tender was announced in August by the Finance Ministry and the national AI directorate at the Prime Minister's Office. It is the first stage of the state's Nexus project to build its own quantum computing capacity."
+  ],
+  "b": [
+   "There are 12 bidders, half of them Israeli.",
+   "There will be up to five winners.",
+   "It is the first stage of the Nexus project."
+  ],
+  "pl": "Israel"
+ },
+ "il-164": {
+  "src": "В четверг возможны паводки у Мёртвого моря, в Араве и Негеве",
+  "t": "Flash floods possible on Thursday near the Dead Sea, in the Arava and the Negev",
+  "p": [
+   "The Israel Meteorological Service warns that flash floods are possible on Thursday, 17 December, above all in stream beds around the Dead Sea, in the Judean Desert, the Arava and the north-western Negev.",
+   "This week there is also a risk of flooding in coastal towns and the Shfela. Rain and strong winds are expected, and some hiking trails in various parts of the country will be closed.",
+   "Do not walk or drive into a stream bed with running water until the flow has completely subsided, and do not go near the bank during a flood: it may collapse.",
+   "Before a trip into nature, the Nature and Parks Authority advises checking whether the trail is open: call *3639 or visit the authority's website."
+  ],
+  "b": [
+   "The dangerous day is Thursday, 17 December.",
+   "Do not enter stream beds with running water.",
+   "Trail information is available on *3639."
+  ],
+  "pl": "Dead Sea"
+ },
+ "il-165": {
+  "src": "«Маккаби» и «Леумит» дают скидки на средства для похудения",
+  "t": "Maccabi and Leumit offer discounts on weight-loss treatments",
+  "p": [
+   "The Maccabi and Leumit health funds are expanding subsidies for weight-loss treatments, NEWSru.co.il reported on 15 December.",
+   "Maccabi will subsidise the Israeli-made Epitomee capsules. Members with Maccabi Zahav and Maccabi Sheli insurance will be able to buy a monthly pack for 642 shekels, 40% below the full price. It is sold on prescription in the health fund's pharmacies. Epitomee is a medical device with no active ingredient: in a study of 279 participants, average weight loss over 24 weeks was 6.6%.",
+   "Leumit is offering a 50% discount on Eli Lilly's Foundayo tablets for Leumit Zahav members. The full price of a monthly course in Israel ranges from 692 to 1146 shekels depending on the dose. It is a daily drug that works in a similar way to GLP-1.",
+   "At the end of November, other health funds had already announced 50% discounts: Maccabi and Meuhedet on Foundayo, and Clalit on Wegovy."
+  ],
+  "b": [
+   "Epitomee at Maccabi costs 642 shekels a month.",
+   "Leumit offers 50% off Foundayo.",
+   "A prescription and supplementary insurance are required."
+  ],
+  "pl": "Israel"
+ },
+ "il-166": {
+  "src": "С 26 декабря поезда пойдут чаще: Беэр-Шева, Модиин и прямой рейс в Хайфу",
+  "t": "More frequent trains from 26 December: Be'er Sheva, Modi'in and a direct service to Haifa",
+  "p": [
+   "Israel Railways is increasing train frequency on a number of lines across the country from Saturday evening, 26 December, NEWSru.co.il reported.",
+   "Be'er Sheva stations will have five trains an hour in each direction at peak times. On the Modi'in – Jerusalem line, trains will run twice an hour in each direction during peak hours.",
+   "The Rosh HaAyin North – Hadera West route is being extended to Haifa Hof HaCarmel station, with one train an hour. Residents of Rosh HaAyin, Tira – Kochav Yair, Tayibe and Hadera will be able to reach Haifa without changing trains.",
+   "In addition, trains will stop more often at Lehavim – Rahat, Kiryat Gat, Kiryat Malakhi, Mazkeret Batya, Ramla and Lod during most peak hours."
+  ],
+  "b": [
+   "The new timetable starts on the evening of 26 December.",
+   "Be'er Sheva gets five trains an hour at peak times.",
+   "Rosh HaAyin gets a direct service to Haifa."
+  ],
+  "pl": "Haifa Hof HaCarmel"
+ },
+ "il-167": {
+  "src": "Цены в ноябре снизились на 0,2%, а аренда продолжает дорожать",
+  "t": "Prices fell 0.2% in November, but rents keep rising",
+  "p": [
+   "The consumer price index fell by 0.2% in November compared with October, the Central Bureau of Statistics reported on 15 December. Analysts had expected a drop of 0.2–0.3%, so there was no surprise.",
+   "Over the past 12 months prices rose by 1.4%. That is within the target range of the government and the Bank of Israel of 1 to 3% a year.",
+   "The biggest falls were in hotels (down 5.4%), fresh fruit (down 4.6%), furniture and household goods (down 1.2%), and culture and entertainment (down 1.1%). Trips abroad and domestic flights became 0.7% cheaper. Communication services, by contrast, rose by 1%.",
+   "Rents went up 0.3% in November. Tenants renewing a lease pay on average 2.6% more than a year ago, and in new leases the increase reaches 4.8%."
+  ],
+  "b": [
+   "November prices fell 0.2%.",
+   "Annual inflation is 1.4%.",
+   "Rents in new leases are up 4.8%."
+  ],
+  "pl": "Israel"
  }
 }
