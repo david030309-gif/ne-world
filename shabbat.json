@@ -224,7 +224,7 @@
     "Закон действовал с июля 2026 года",
     "Юрсоветник снова определяет позицию правительства в суде"
    ],
-   "img": null,
+   "img": "img/il/il-161.jpg",
    "src": {
     "name": "NEWSru.co.il",
     "url": "https://www.newsru.co.il/israel/15dec2026/kn_106.html"
@@ -238,7 +238,13 @@
     35.2055
    ],
    "place": "Кнессет",
-   "pic": "Knesset building"
+   "pic": "Knesset building",
+   "credit": {
+    "by": "Clema12",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Knesset_front_side_-_2022.jpg",
+    "file": "File:Knesset front side - 2022.jpg"
+   }
   },
   {
    "id": "il-160",
