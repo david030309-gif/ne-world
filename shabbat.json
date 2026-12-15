@@ -154,7 +154,7 @@
     "Тема — возвращение американских круизов",
     "Хайфу видят частью коридора IMEC"
    ],
-   "img": null,
+   "img": "img/il/il-156.jpg",
    "src": {
     "name": "NEWSru.co.il",
     "url": "https://www.newsru.co.il/finance/15dec2026/cruise302.html"
@@ -168,7 +168,13 @@
     32.8215,
     35.001
    ],
-   "place": "Хайфа, порт"
+   "place": "Хайфа, порт",
+   "credit": {
+    "by": "Zvi Roger",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Port_of_Haifa_2752-1.jpg",
+    "file": "File:Port of Haifa 2752-1.jpg"
+   }
   },
   {
    "id": "il-155",
