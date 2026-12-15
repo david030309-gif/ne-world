@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:07:11.865Z",
+ "updated": "2026-12-15T17:31:28.561Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -10,6 +10,18 @@
   "ok": true,
   "total": 3,
   "items": [
+   {
+    "id": "bakerloo",
+    "name": "Bakerloo",
+    "bg": "#B36305",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "",
+    "text": "Сильные задержки",
+    "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets being accepted on London Buses, Lioness line and Thameslink."
+   },
    {
     "id": "mildmay",
     "name": "Mildmay",
@@ -23,18 +35,6 @@
     "reason": "Mildmay Line: Severe delays due to a earlier faulty freight train at Stratford."
    },
    {
-    "id": "bakerloo",
-    "name": "Bakerloo",
-    "bg": "#B36305",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Bakerloo Line: Minor delays due to train cancellations."
-   },
-   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
@@ -42,15 +42,15 @@
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip, and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Central Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 14,
+  "total": 16,
   "items": [
    {
     "badge": "A3205",
@@ -122,11 +122,23 @@
  },
  "floods": {
   "ok": true,
-  "total": 0,
+  "total": 1,
   "severe": 0,
   "warnings": 0,
-  "alerts": 0,
-  "items": []
+  "alerts": 1,
+  "items": [
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Severn Vyrnwy confluence",
+    "county": "Shropshire",
+    "river": "River Severn, River Vyrnwy",
+    "ll": [
+     -2.9956,
+     52.7687
+    ]
+   }
+  ]
  },
  "weather": {
   "ok": true,
