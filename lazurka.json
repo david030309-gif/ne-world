@@ -122,7 +122,7 @@
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-197.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -152,7 +152,13 @@
     7.4207
    ],
    "place": "Министерство государства, Монако-Вилль",
-   "tg": "https://news.mc/2026/12/15/landmark-study-reveals-the-changing-face-of-monacos-workforce/"
+   "tg": "https://news.mc/2026/12/15/landmark-study-reveals-the-changing-face-of-monacos-workforce/",
+   "credit": {
+    "by": "bogdan1971",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monaco-Ville,_Monaco_-_panoramio_(11),_(Veritas_RS_3_in_three-quarter_view).jpg",
+    "file": "File:Monaco-Ville, Monaco - panoramio (11), (Veritas RS 3 in three-quarter view).jpg"
+   }
   },
   {
    "views": 0,
