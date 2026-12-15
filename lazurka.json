@@ -82,7 +82,7 @@
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-191.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -112,7 +112,13 @@
     7.5527
    ],
    "place": "Станция Айроле",
-   "tg": "https://www.rfi.it/it/news-e-media/comunicati-stampa-e-news/2026/12/3/rfi---linea-ventimiglia---breil-sur-roya--prosegue-la-sospension.html"
+   "tg": "https://www.rfi.it/it/news-e-media/comunicati-stampa-e-news/2026/12/3/rfi---linea-ventimiglia---breil-sur-roya--prosegue-la-sospension.html",
+   "credit": {
+    "by": "Elisa Triolo",
+    "lic": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Airole_-_Stazione_ferroviaria.jpg",
+    "file": "File:Airole - Stazione ferroviaria.jpg"
+   }
   },
   {
    "views": 0,
