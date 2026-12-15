@@ -1,4 +1,18 @@
 {
+ "ch-1148": {
+  "src": "ИИ уже оставил без работы около 20 000 человек в Швейцарии",
+  "t": "AI has already cost around 20,000 people their jobs in Switzerland",
+  "p": [
+   "In November 144,040 people were registered as unemployed, 50% more than three years ago. About half of the increase is linked to artificial intelligence, 20 Minuten reports, citing a study by KOF and the University of Zurich. The authors believe that without AI there would be at least 20,000 fewer unemployed, possibly 30,000 fewer.",
+   "People with a university degree have been hit hardest. Among them the number of unemployed rose by 129% over four years, among those with higher vocational education by 65%, and among everyone else by less than 40%. Age and experience make almost no difference.",
+   "The most job cuts are among programmers, marketers, mechanical engineers, journalists and translators. Finding a new job in these professions is also harder. Benefits for these unemployed cost Switzerland roughly an extra 150 million francs a month."
+  ],
+  "b": [
+   "In November 144,040 people were registered as unemployed, 50% more than three years ago.",
+   "The authors believe that without AI there would be at least 20,000 fewer unemployed, possibly 30,000 fewer.",
+   "People with a university degree have been hit hardest."
+  ]
+ },
  "ch-1147": {
   "src": "Правительство предупреждает о российской дезинформации против Швейцарии",
   "t": "Government warns of Russian disinformation targeting Switzerland",
