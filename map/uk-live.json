@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:44:56.552Z",
+ "updated": "2026-12-15T20:02:15.243Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 4,
   "items": [
    {
     "id": "bakerloo",
@@ -45,13 +45,36 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "District Line: Minor delays between Turnham Green and Richmond due to earlier points failure at Turnham Green. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 19,
+  "total": 18,
   "items": [
+   {
+    "badge": "A10",
+    "title": "High Road (Haringey)",
+    "text": "Авария",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.070646,
+     51.588288
+    ]
+   },
    {
     "badge": "A406",
     "title": "North Circular Road (Redbridge)",
@@ -61,17 +84,6 @@
     "ll": [
      0.044275,
      51.576153
-    ]
-   },
-   {
-    "badge": "A3205",
-    "title": "Battersea Park Road (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.144663,
-     51.478433
     ]
    },
    {
@@ -86,36 +98,36 @@
     ]
    },
    {
-    "badge": "A4",
-    "title": "Bath Road (Hillingdon)",
-    "text": "Авария",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.447142,
-     51.481129
-    ]
-   },
-   {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.15332,
-     51.504823
-    ]
-   },
-   {
-    "badge": "A127",
-    "title": "Southend Arterial Road (Havering)",
+    "badge": "A3205",
+    "title": "Battersea Park Road (Wandsworth)",
     "text": "Дорожные работы",
     "severity": "Serious",
     "rank": 5,
     "ll": [
-     0.271282,
-     51.575557
+     -0.144663,
+     51.478433
+    ]
+   },
+   {
+    "badge": "A121",
+    "title": "Monarchs Way (UNK)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.032284,
+     51.683544
+    ]
+   },
+   {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.098252,
+     51.593518
     ]
    }
   ]
