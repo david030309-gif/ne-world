@@ -2,7 +2,7 @@
  "mc": [
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-196.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -32,11 +32,17 @@
     7.27
    ],
    "place": "Площадь Массена, Ницца",
-   "tg": "https://www.nicemag.fr/article/8410/noel-et-nouvel-an-a-nice-quatre-journees-de-greve-annoncees-chez-lignes-d-azur"
+   "tg": "https://www.nicemag.fr/article/8410/noel-et-nouvel-an-a-nice-quatre-journees-de-greve-annoncees-chez-lignes-d-azur",
+   "credit": {
+    "by": "Scanné par Claude_villetaneuse",
+    "lic": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Gilletta_94_-_NICE_-_Place_Mass%C3%A9na_-_Casino_Municipal.jpg",
+    "file": "File:Gilletta 94 - NICE - Place Masséna - Casino Municipal.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-195.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -66,7 +72,13 @@
     7.4232
    ],
    "place": "Дворец правосудия, Монако-Вилль",
-   "tg": "https://monaco-hebdo.com/actualites/judiciaire/les-avoirs-criminels-aux-encheres-rapportent-plus-de-330-000-euros-a-letat-monegasque/"
+   "tg": "https://monaco-hebdo.com/actualites/judiciaire/les-avoirs-criminels-aux-encheres-rapportent-plus-de-330-000-euros-a-letat-monegasque/",
+   "credit": {
+    "by": "Uhooep",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Palais_de_justice_de_Monaco.jpg",
+    "file": "File:Palais de justice de Monaco.jpg"
+   }
   },
   {
    "views": 0,
