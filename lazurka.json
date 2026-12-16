@@ -2,7 +2,7 @@
  "mc": [
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-206.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -32,11 +32,17 @@
     7.4219
    ],
    "place": "Национальный совет, Монако-Вилль",
-   "tg": "https://monacolife.net/monacos-e2-1-billion-housing-programme-where-the-money-is-going/"
+   "tg": "https://monacolife.net/monacos-e2-1-billion-housing-programme-where-the-money-is-going/",
+   "credit": {
+    "by": "Jason M. C., Han",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rainy-day_Castles-sea_Series_-_Monaco_style_buildings_and_a_sea-residential_place.jpg",
+    "file": "File:Rainy-day Castles-sea Series - Monaco style buildings and a sea-residential place.jpg"
+   }
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-205.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -66,7 +72,13 @@
     7.2758
    ],
    "place": "Мэрия Ниццы",
-   "tg": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/suppression-de-plus-de-200-postes-a-la-metropole-et-la-ville-de-nice-une-reorganisation-qui-suscite-la-crainte-des-syndicats-3462560.html"
+   "tg": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/suppression-de-plus-de-200-postes-a-la-metropole-et-la-ville-de-nice-une-reorganisation-qui-suscite-la-crainte-des-syndicats-3462560.html",
+   "credit": {
+    "by": "Disdéri, André-Adolphe-Eugène (Paris, 28–03–1819 - Nice, 04–",
+    "lic": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel-de-Ville,_Paris_Mus%C3%A9es_20230607181340.jpg",
+    "file": "File:Hôtel-de-Ville, Paris Musées 20230607181340.jpg"
+   }
   },
   {
    "views": 0,
@@ -104,7 +116,7 @@
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-203.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -134,7 +146,13 @@
     7.427
    ],
    "place": "Hôtel de Paris",
-   "tg": "https://monacolife.net/inside-the-bal-de-noel-2026-and-the-e353000-raised-for-animal-welfare/"
+   "tg": "https://monacolife.net/inside-the-bal-de-noel-2026-and-the-e353000-raised-for-animal-welfare/",
+   "credit": {
+    "by": "Arnaud 25",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_Paris_Monte-Carlo_001.jpg",
+    "file": "File:Hôtel de Paris Monte-Carlo 001.jpg"
+   }
   },
   {
    "views": 0,
@@ -172,7 +190,7 @@
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-201.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -204,7 +222,13 @@
    "tg": "https://monacolife.net/festive-fiat-500s-return-to-monaco-for-the-eighth-christmas-parade/",
    "start": "2026-12-18T18:00:00+01:00",
    "end": "2026-12-18T19:30:00+01:00",
-   "when": "18 декабря"
+   "when": "18 декабря",
+   "credit": {
+    "by": "sam garza from Los Angeles, USA",
+    "lic": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Real_Monte_Carlo_Casino.jpg",
+    "file": "File:Real Monte Carlo Casino.jpg"
+   }
   },
   {
    "views": 0,
