@@ -1,27 +1,15 @@
 {
- "updated": "2026-12-16T23:01:38.182Z",
+ "updated": "2026-12-16T23:29:20.671Z",
  "sources": {
   "lines": "ok",
-  "roads": "ok",
+  "roads": "error: arr.filter is not a function",
   "floods": "ok",
   "weather": "ok"
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "items": [
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "происшествие с пассажиром",
-    "text": "Сильные задержки, происшествие с пассажиром",
-    "reason": "District Line: Severe delays between Wimbledon and Earl's Court eastbound only due to train cancellations. MINOR DELAYS between Upminster and Barking westbound only due to an earlier customer incident at Whitechapel. GOOD SERVICE on the rest of the line."
-   },
    {
     "id": "elizabeth",
     "name": "Elizabeth",
@@ -57,80 +45,35 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "District Line: Minor delays between Earl's Court and Wimbledon due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Metropolitan Line: Minor delays between Moor Park and Watford and between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
-  "ok": true,
-  "total": 12,
-  "items": [
-   {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.15332,
-     51.504823
-    ]
-   },
-   {
-    "badge": "A206",
-    "title": "Woolwich Road (Greenwich)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     0.042495,
-     51.491683
-    ]
-   },
-   {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.098252,
-     51.593518
-    ]
-   },
-   {
-    "badge": "A206",
-    "title": "Woolwich Road (Greenwich)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     0.04126,
-     51.491363
-    ]
-   },
-   {
-    "badge": "A12",
-    "title": "Eastern Avenue West (Barking & Dagenham,Redbridge)",
-    "text": "Weather",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.119759,
-     51.582281
-    ]
-   },
-   {
-    "badge": "A40",
-    "title": "Westway (Westminster)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.174278,
-     51.520091
-    ]
-   }
-  ]
+  "ok": false
  },
  "floods": {
   "ok": true,
