@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:25:58.770Z",
+ "updated": "2026-12-16T09:21:16.243Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -38,7 +38,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 12,
+  "total": 13,
   "items": [
    {
     "badge": "A219",
@@ -49,6 +49,28 @@
     "ll": [
      -0.214323,
      51.465613
+    ]
+   },
+   {
+    "badge": "A4000",
+    "title": "High Street (Ealing)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.276293,
+     51.508325
+    ]
+   },
+   {
+    "badge": "A121",
+    "title": "Monarchs Way (UNK)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.032284,
+     51.683544
     ]
    },
    {
@@ -83,38 +105,27 @@
      -0.174278,
      51.520091
     ]
-   },
-   {
-    "badge": "A4000",
-    "title": "High Street (Ealing)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.276293,
-     51.508325
-    ]
-   },
-   {
-    "badge": "A121",
-    "title": "Monarchs Way (UNK)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.032284,
-     51.683544
-    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 1,
+  "total": 2,
   "severe": 0,
   "warnings": 0,
-  "alerts": 1,
+  "alerts": 2,
   "items": [
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
+    "county": "Cumberland",
+    "river": "Derwent, Stonethwaite Beck",
+    "ll": [
+     -3.1482,
+     54.55941
+    ]
+   },
    {
     "level": 3,
     "label": "Может подняться вода",
