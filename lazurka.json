@@ -2,7 +2,7 @@
  "mc": [
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-209.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -32,7 +32,13 @@
     7.4228
    ],
    "place": "Правительство Монако, Монако-Вилль",
-   "tg": "https://monacolife.net/monaco-work-permits-go-fully-digital-as-hospitality-hiring-moves-online"
+   "tg": "https://monacolife.net/monaco-work-permits-go-fully-digital-as-hospitality-hiring-moves-online",
+   "credit": {
+    "by": "Aimelaime",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monaco_minist%C3%A8re_d%27%C3%A9tat.jpg",
+    "file": "File:Monaco ministère d'état.jpg"
+   }
   },
   {
    "views": 0,
