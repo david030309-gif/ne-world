@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:20:50.547Z",
+ "updated": "2026-12-16T07:27:33.036Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -11,22 +11,22 @@
   "total": 1,
   "items": [
    {
-    "id": "suffragette",
-    "name": "Suffragette",
-    "bg": "#18A95D",
+    "id": "victoria",
+    "name": "Victoria",
+    "bg": "#0098D4",
     "fg": "#fff",
-    "mode": "overground",
-    "severity": 7,
-    "status": "Сокращённое движение",
-    "cause": "",
-    "text": "Сокращённое движение",
-    "reason": "SUFFRAGETTE LINE: Tuesday 15, Wednesday 16, Thursday 17 and Friday 18 December, the 0548 train from Barking Riverside to Gospel Oak and the 0624 train from Gospel Oak to Barking Riverside will not run"
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Victoria Line: Minor delays due to an earlier points failure at Brixton."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 9,
+  "total": 10,
   "items": [
    {
     "badge": "A1080",
@@ -48,17 +48,6 @@
     "ll": [
      -0.018946,
      51.438144
-    ]
-   },
-   {
-    "badge": "A240",
-    "title": "Kingston Road (Kingston upon Thames,UNK)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.277156,
-     51.375679
     ]
    },
    {
@@ -92,6 +81,17 @@
     "ll": [
      0.271282,
      51.575557
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    }
   ]
