@@ -10,7 +10,7 @@ The site is in Russian, and David writes in Russian and English.
 | Key | Channel | Telegram | Status |
 |---|---|---|---|
 | `ch` | Ne Alpy 🇨🇭 | t.me/golosswiss | live |
-| `uk` | Ne Mayfair 🇬🇧 | t.me/NeMyfair | live |
+| `uk` | Ne Mayfair 🇬🇧 (shown as «Великобритания») | t.me/NeMyfair | live |
 | `eho` | ehoschweiz (youth CH, "Движ" tab) | t.me/ehochweiz | live |
 | `de` | Ne Kaputt 🇩🇪 (was Ne Ordnung until 29.11.2026) | — | coming soon |
 | `fr` | Ne Provence 🇫🇷 | — | coming soon |

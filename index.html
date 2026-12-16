@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Glob — русскоязычные новости там, где вы живёте</title>
-<meta name="description" content="Новости на русском для тех, кто живёт в Швейцарии, Британии, Монако и Израиле. Выберите страну на глобусе.">
+<meta name="description" content="Новости на русском для тех, кто живёт в Швейцарии, Великобритании, Монако и Израиле. Выберите страну на глобусе.">
 <link rel="canonical" href="https://david030309-gif.github.io/ne-world/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glob">
 <meta property="og:title" content="Glob — русскоязычные новости там, где вы живёте">
-<meta property="og:description" content="Новости на русском для тех, кто живёт в Швейцарии, Британии, Монако и Израиле.">
+<meta property="og:description" content="Новости на русском для тех, кто живёт в Швейцарии, Великобритании, Монако и Израиле.">
 <meta property="og:image" content="https://david030309-gif.github.io/ne-world/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -32,11 +32,11 @@
 <script>/* theme before first paint, so a light-mode phone never flashes dark */try{const t=localStorage.getItem('nwTheme');if(t?t==='light':matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.classList.add('lt')}catch(e){}</script>
 <script>/* start downloading the open country's news right away, before the app code arrives */try{const h=location.hash.slice(1),k=(h.match(/^(ch|uk|mc|il|ae|eho)/)||[])[1]||(h===''?localStorage.getItem('region'):null),F={ch:['data/ch.json','data/eho.json'],eho:['data/ch.json','data/eho.json'],uk:['data/uk.json'],mc:['lazurka.json'],il:['shabbat.json']};
  if(k&&F[k])window.__pre=Object.fromEntries(F[k].map(u=>[u,fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]))}catch(e){}</script>
-<script defer src="i18n.js?v=20"></script>
+<script defer src="i18n.js?v=21"></script>
 <script>/* globe libraries: loaded on demand (window.__lib), and right away only when the page opens on the globe */
 window.__lib=function(s){var L=window.__libs||(window.__libs={});return L[s]||(L[s]=new Promise(function(ok,no){var e=document.createElement('script');e.src=s;e.onload=ok;e.onerror=function(){delete L[s];no()};document.head.appendChild(e)}))};
 try{var gh=location.hash.slice(1);if(gh===''&&!localStorage.getItem('region')||gh==='globe'){__lib('d3.min.js');__lib('topojson-client.min.js')}}catch(e){}</script>
-<script defer src="app.js?v=42"></script>
+<script defer src="app.js?v=43"></script>
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>

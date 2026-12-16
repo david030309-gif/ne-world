@@ -22,10 +22,10 @@ const R={
      home:'Швейцария',chips:['Главная','Швейцария','Транспорт','Экономика','Происшествия','Политика','Общество','Здоровье','Спорт','Мир','Афиша'],
      tag:'Новости Швейцарии на русском',in:'Швейцарии',title:'Ne Alpy — новости Швейцарии на русском',files:[['data/ch.json','ch'],['data/eho.json','eho']],
      desc:'Новости Швейцарии на русском: транспорт, экономика, политика и жизнь в стране. Ne Alpy.'},
- uk:{id:'uk',name:'Ne Mayfair',label:'Лондон и Британия',iso:'826',coord:[-2.2,53.6],tz:'Europe/London',channel:'NeMyfair',logo:'logo-uk.webp',
-     home:'Британия',chips:['Главная','Британия','Лондон','Главное за ночь','Транспорт','Экономика','Происшествия','Политика','Общество','Здоровье','Спорт','Мир','Афиша'],
-     tag:'Новости Лондона и Британии на русском',in:'Британии',title:'Ne Mayfair — новости Лондона и Британии на русском',files:[['data/uk.json','uk']],
-     desc:'Новости Лондона и Британии на русском: метро, дороги, экономика и жизнь в стране. Ne Mayfair.'},
+ uk:{id:'uk',name:'Ne Mayfair',label:'Великобритания',iso:'826',coord:[-2.2,53.6],tz:'Europe/London',channel:'NeMyfair',logo:'logo-uk.webp',
+     home:'Великобритания',chips:['Главная','Великобритания','Лондон','Главное за ночь','Транспорт','Экономика','Происшествия','Политика','Общество','Здоровье','Спорт','Мир','Афиша'],
+     tag:'Новости Великобритании на русском',in:'Великобритании',title:'Ne Mayfair — новости Великобритании на русском',files:[['data/uk.json','uk']],
+     desc:'Новости Великобритании на русском: метро, дороги, экономика и жизнь в стране. Ne Mayfair.'},
  // Ne Lazurka: a site-only region (no Telegram channel). Its posts live in lazurka.json, written in Russian from local sources.
  mc:{id:'mc',name:'Ne Lazurka',label:'Монако и Ницца',iso:null,coord:[7.42,43.74],tz:'Europe/Monaco',channel:null,site:true,logo:'logo-mc-head.webp',
      about:'Монако и Ниццы',home:null,cities:['Монако','Ницца'],chips:['Главная','Монако','Ницца','Тусовки','Нетворкинг','Афиша','Спорт','Экономика','Общество','Транспорт','Происшествия'],
@@ -39,8 +39,8 @@ const R={
  // Ne Habibi: site-only like Lazurka and Shabbat (since 03.12.2026). Posts live in habibi.json, written in Russian from UAE sources.
  ae:{id:'ae',name:'Ne Habibi',label:'ОАЭ',iso:'784',coord:[55.3,25.2],tz:'Asia/Dubai',channel:null,site:true,logo:'logo-ae.webp',
      about:'ОАЭ',home:null,cities:['Дубай','Абу-Даби','Шарджа'],chips:['Главная','Дубай','Абу-Даби','Шарджа','Недвижимость','Экономика','Транспорт','Общество','Афиша','Спорт'],
-     tag:'Новости Дубая и ОАЭ на русском',in:'ОАЭ',title:'Ne Habibi — новости Дубая и ОАЭ на русском',files:[['habibi.json','ae',1]],
-     desc:'Новости Дубая и ОАЭ на русском: недвижимость, цены, транспорт, события и жизнь в Эмиратах. Ne Habibi.'}
+     tag:'Новости ОАЭ на русском',in:'ОАЭ',title:'Ne Habibi — новости ОАЭ на русском',files:[['habibi.json','ae',1]],
+     desc:'Новости ОАЭ на русском: недвижимость, цены, транспорт, события и жизнь в Эмиратах. Ne Habibi.'}
 };
 let DATA={}, region=null, chip='Главная', query='';
 const store={get(){try{return localStorage.getItem('region')}catch(e){return null}},set(v){try{localStorage.setItem('region',v)}catch(e){}}};
@@ -124,7 +124,7 @@ function adSlot(skip){const ad=curAd(skip);
  if(ad){const lead=firstSentence((ad.paras||[]).map(x=>String(x).replace(/<[^>]+>/g,' ')).join(' '))||'';
   return `<aside class="adslot adpost" aria-label="Реклама"><span class="kick kad">Реклама</span><a class="adlink" href="#${ad.id}">${ad.img?`<img class="adimg" src="${esc(sized(ad.img,'t'))}" data-f="${esc(ad.img)}" onerror="if(this.dataset.f){this.src=this.dataset.f;this.dataset.f=''}" alt="" loading="lazy" decoding="async" width="480" height="320">`:''}<span class="adh">${T(ad.title)}</span>${lead?`<span class="adx">${esc(lead)}</span>`:''}</a><span class="adm">На правах рекламы</span></aside>`}
  const u=AMG_TG?'https://t.me/'+AMG_TG.replace(/^@/,''):'ads.html',ext=AMG_TG?' target="_blank" rel="noopener"':'';
- return `<aside class="adslot" aria-label="Реклама"><span class="kick kad">Реклама</span><p class="adh">Здесь могла быть ваша реклама</p><p class="adx">Русскоязычные читатели в Швейцарии, Британии, Монако, Ницце и Израиле. Пост, баннер или спецпроект — в одной стране или во всех.</p><a class="btn" href="${u}"${ext}>Купить рекламу${AMG_TG?' ↗':''}</a><span class="adm">Alpine Media Group${AMG_TG?' · @'+esc(AMG_TG.replace(/^@/,'')):''}</span></aside>`}
+ return `<aside class="adslot" aria-label="Реклама"><span class="kick kad">Реклама</span><p class="adh">Здесь могла быть ваша реклама</p><p class="adx">Русскоязычные читатели в Швейцарии, Великобритании, Монако, Ницце и Израиле. Пост, баннер или спецпроект — в одной стране или во всех.</p><a class="btn" href="${u}"${ext}>Купить рекламу${AMG_TG?' ↗':''}</a><span class="adm">Alpine Media Group${AMG_TG?' · @'+esc(AMG_TG.replace(/^@/,'')):''}</span></aside>`}
 const firstSentence=t=>{const m=String(t).match(/^[^.!?…]{10,220}[.!?]/);return m?m[0]:''};
 /* search: «е» finds «ё», and Latin/German place names find the Russian ones */
 const QAL={zurich:'цюрих',zürich:'цюрих',zuerich:'цюрих',geneva:'женев',genève:'женев',geneve:'женев',genf:'женев',bern:'берн',berne:'берн',basel:'базел',bâle:'базел',lausanne:'лозанн',lugano:'лугано',luzern:'люцерн',lucerne:'люцерн',winterthur:'винтертур',zug:'цуг',london:'лондон',manchester:'манчестер',monaco:'монако',nice:'ницц',nizza:'ницц',israel:'израил',tel:'тель',jerusalem:'иерусалим',haifa:'хайф',switzerland:'швейцар',schweiz:'швейцар',suisse:'швейцар'};
@@ -520,7 +520,7 @@ function renderMapUK(){
  $('#feed').innerHTML=`<section class="ukv">
   <div class="ukhead"><h1>Ne Mayfair Live</h1><span class="tpill"><i></i>${t}</span></div>
   <p class="uksum">${U?ukSummary(U):'Загружаем свежие данные…'}</p>
-  <div class="lwrap ukl"><div class="lmap" id="lmap" role="region" aria-label="Карта Британии и Лондона"></div><div class="ljump">${Object.keys(UKB).map((k,i)=>`<button data-ukj="${k}"${i?'':' class="on"'}>${UKB[k][0]}</button>`).join('')}</div></div>
+  <div class="lwrap ukl"><div class="lmap" id="lmap" role="region" aria-label="Карта Великобритании и Лондона"></div><div class="ljump">${Object.keys(UKB).map((k,i)=>`<button data-ukj="${k}"${i?'':' class="on"'}>${UKB[k][0]}</button>`).join('')}</div></div>
   <div class="mleg ukleg2"><span><i style="background:#f59e0b;transform:rotate(45deg);border-radius:1px"></i>Трассы: ограничения</span><span><i style="background:#ef4444;transform:rotate(45deg);border-radius:1px"></i>Трассы: перекрыто</span><span><i style="background:#3b82f6"></i>Наводнение</span><span><i style="background:#8ab4ff"></i>Может подняться вода</span><span><i style="background:#fff"></i>Дороги Лондона</span></div>
   <div class="uklists">
    <section><h3>Метро, Elizabeth line, Overground</h3>${L?(L.items.length?L.items.slice(0,8).map(x=>`<div class="li">${badge(x.name,x.bg,x.fg)}<span>${esc(x.text)}</span></div>`).join('')+(L.items.length>8?`<p class="more3">ещё ${L.items.length-8} ${pl(L.items.length-8,['линия','линии','линий'])} с нарушениями в работе</p>`:''):'<p class="okl"><i class="g"></i>Все линии работают нормально</p>'):'<p class="more3">Данные загружаются</p>'}</section>
@@ -540,7 +540,7 @@ function renderMapUK(){
 /* Britain on the same dark OpenStreetMap base (since 01.12.2026): motorways (National Highways via the AMG server),
    floods (Environment Agency) and London road closures (TfL), with jumps Britain / London. Tube lines are listed below the map. */
 // all live coordinates from the AMG server and TfL come as [lon,lat]; Leaflet wants [lat,lon]
-const UKB={all:['Британия',[[50.0,-5.8],[55.9,1.8]]],ldn:['Лондон',[[51.33,-0.45],[51.65,0.2]]]};
+const UKB={all:['Великобритания',[[50.0,-5.8],[55.9,1.8]]],ldn:['Лондон',[[51.33,-0.45],[51.65,0.2]]]};
 let ukMap=null,ukView=null,ukTok=0;
 function ukLeaflet(U){
  const tok=++ukTok;
@@ -666,7 +666,7 @@ const HERO={
   list:[['Цюрих',47.3769,8.5417],['Женева',46.2044,6.1432],['Базель',47.5596,7.5886],['Берн',46.948,7.4474],['Лозанна',46.5197,6.6323],['Люцерн',47.0502,8.3093],['Лугано',46.0037,8.9511],['Санкт-Галлен',47.4245,9.3767],['Винтертур',47.4988,8.7237],['Биль',47.1368,7.2468],['Тун',46.758,7.628],['Цуг',47.1662,8.5155],['Аарау',47.3904,8.0457],['Шаффхаузен',47.6973,8.6349],['Фрибур',46.8065,7.1619],['Невшатель',46.99,6.9293],['Монтрё',46.4312,6.9107],['Сьон',46.2331,7.3606],['Кур',46.8508,9.532],['Локарно',46.1709,8.7995],['Интерлакен',46.6863,7.8632],['Давос',46.8027,9.836],['Церматт',46.0207,7.7491],['Санкт-Мориц',46.4908,9.8355]],
   time:()=>MAPS.ch.updated||'',
   stats:()=>(MAPS.ch.stats||[]).filter(([n])=>n&&n!=='0').slice(0,2).map(([n,l])=>`${n} ${l}`).join(' · ')||'поезда, дороги, лавины и предупреждения'},
- uk:{title:'Британия сейчас',cc:'gb',tz:'Europe/London',
+ uk:{title:'Великобритания сейчас',cc:'gb',tz:'Europe/London',
   main:[['Лондон',51.5074,-0.1278],['Манчестер',53.4808,-2.2426],['Эдинбург',55.9533,-3.1883]],
   list:[['Лондон',51.5074,-0.1278],['Манчестер',53.4808,-2.2426],['Бирмингем',52.4862,-1.8904],['Эдинбург',55.9533,-3.1883],['Глазго',55.8642,-4.2518],['Ливерпуль',53.4084,-2.9916],['Лидс',53.8008,-1.5491],['Бристоль',51.4545,-2.5879],['Кембридж',52.2053,0.1218],['Оксфорд',51.752,-1.2577],['Брайтон',50.8225,-0.1372],['Ньюкасл',54.9783,-1.6178],['Шеффилд',53.3811,-1.4701],['Ноттингем',52.9548,-1.1581],['Кардифф',51.4816,-3.1791],['Белфаст',54.5973,-5.9301],['Абердин',57.1497,-2.0943],['Бат',51.3811,-2.359],['Йорк',53.959,-1.0815],['Саутгемптон',50.9097,-1.4044]],
   time:()=>UKLIVE?hm(UKLIVE.updated,'Europe/London'):'',
@@ -1004,7 +1004,7 @@ function navStep(h){const top=NAV[NAV.length-1];
  if(top)Object.assign(top,{y:scrollY,chip,query,dzf,shown});
  if(NAV.length>1&&NAV[NAV.length-2].h===h){NAV.pop();return NAV[NAV.length-1]}
  NAV.push({h});return 'new'}
-const HOME_META=['Glob — русскоязычные новости там, где вы живёте','Новости на русском для тех, кто живёт в Швейцарии, Британии, Монако и Израиле. Выберите страну на глобусе.'];
+const HOME_META=['Glob — русскоязычные новости там, где вы живёте','Новости на русском для тех, кто живёт в Швейцарии, Великобритании, Монако и Израиле. Выберите страну на глобусе.'];
 function parseHash(h){const m=h.match(/^(ch|uk|mc|il|ae|eho)(?:-(\d+|dvizh|map))?$/);if(!m)return null;
  const k=m[1],reg=k==='eho'?'ch':k,post=/^\d+$/.test(m[2]||'');
  return {k,reg,post,dz:m[2]==='dvizh'||(k==='eho'&&!post),map:m[2]==='map'}}

@@ -12,9 +12,8 @@ document.documentElement.lang=lang;
 // [ru, en, de, fr]
 const W=`Главная|Top stories|Top|À la une
 Швейцария|Switzerland|Schweiz|Suisse
-Британия|Britain|Grossbritannien|Royaume-Uni
+Великобритания|United Kingdom|Grossbritannien|Royaume-Uni
 Лондон|London|London|Londres
-Лондон и Британия|London and Britain|London und Grossbritannien|Londres et Royaume-Uni
 Монако и Ницца|Monaco and Nice|Monaco und Nizza|Monaco et Nice
 Монако|Monaco|Monaco|Monaco
 Ницца|Nice|Nizza|Nice
@@ -26,7 +25,7 @@ const W=`Главная|Top stories|Top|À la une
 ОАЭ сейчас|UAE now|VAE jetzt|Les EAU maintenant
 Недвижимость|Property|Immobilien|Immobilier
 Погода, цены, транспорт и события Эмиратов|Weather, prices, transport and events in the Emirates|Wetter, Preise, Verkehr und Events in den Emiraten|Météo, prix, transports et événements aux Émirats
-Новости Дубая и ОАЭ на русском: недвижимость, цены, транспорт, события и жизнь в Эмиратах. Ne Habibi.|News from Dubai and the UAE in Russian: property, prices, transport, events and life in the Emirates. Ne Habibi.|News aus Dubai und den VAE auf Russisch. Ne Habibi.|L'actualité de Dubaï et des EAU en russe. Ne Habibi.
+Новости ОАЭ на русском: недвижимость, цены, транспорт, события и жизнь в Эмиратах. Ne Habibi.|News from the UAE in Russian: property, prices, transport, events and life in the Emirates. Ne Habibi.|News aus den VAE auf Russisch. Ne Habibi.|L'actualité de Dubaï et des EAU en russe. Ne Habibi.
 Иерусалим|Jerusalem|Jerusalem|Jérusalem
 Хайфа|Haifa|Haifa|Haïfa
 Транспорт|Transport|Verkehr|Transports
@@ -94,7 +93,7 @@ const W=`Главная|Top stories|Top|À la une
 Реклама в Glob|Advertise with Glob|Werben auf Glob|Publicité sur Glob
 Здесь могла быть ваша реклама|Your ad could be here|Hier könnte Ihre Werbung stehen|Votre publicité ici
 На правах рекламы|Sponsored|Anzeige|Contenu sponsorisé
-Русскоязычные читатели в Швейцарии, Британии, Монако, Ницце и Израиле. Пост, баннер или спецпроект — в одной стране или во всех.|Russian-speaking readers in Switzerland, Britain, Monaco, Nice and Israel. A post, a banner or a special project, in one country or in all of them.|Russischsprachige Leser in der Schweiz, in Grossbritannien, Monaco, Nizza und Israel. Beitrag, Banner oder Sonderprojekt, in einem Land oder in allen.|Des lecteurs russophones en Suisse, au Royaume-Uni, à Monaco, à Nice et en Israël. Publication, bannière ou opération spéciale, dans un pays ou dans tous.
+Русскоязычные читатели в Швейцарии, Великобритании, Монако, Ницце и Израиле. Пост, баннер или спецпроект — в одной стране или во всех.|Russian-speaking readers in Switzerland, Britain, Monaco, Nice and Israel. A post, a banner or a special project, in one country or in all of them.|Russischsprachige Leser in der Schweiz, in Grossbritannien, Monaco, Nizza und Israel. Beitrag, Banner oder Sonderprojekt, in einem Land oder in allen.|Des lecteurs russophones en Suisse, au Royaume-Uni, à Monaco, à Nice et en Israël. Publication, bannière ou opération spéciale, dans un pays ou dans tous.
 Купить рекламу|Buy an ad|Werbung buchen|Acheter une publicité
 Купить рекламу ↗|Buy an ad ↗|Werbung buchen ↗|Acheter une publicité ↗
 Конфиденциальность|Privacy|Datenschutz|Confidentialité
@@ -122,7 +121,7 @@ const W=`Главная|Top stories|Top|À la une
 Глобус: выберите страну|Globe: choose a country|Globus: Land wählen|Globe : choisissez un pays
 Закрыть|Close|Schliessen|Fermer
 Швейцария сейчас|Switzerland now|Schweiz jetzt|La Suisse maintenant
-Британия сейчас|Britain now|Grossbritannien jetzt|Le Royaume-Uni maintenant
+Великобритания сейчас|The UK now|Grossbritannien jetzt|Le Royaume-Uni maintenant
 Израиль сейчас|Israel now|Israel jetzt|Israël maintenant
 Лазурка сейчас|Riviera now|Riviera jetzt|La Riviera maintenant
 Выбрать свой город|Choose your city|Eigene Stadt wählen|Choisir ma ville
@@ -318,16 +317,16 @@ UV-индекс|UV index|UV-Index|indice UV
 жара|heat|Hitze|chaleur
 молнии|lightning|Blitze|éclairs
 Ne Alpy — новости Швейцарии на русском|Ne Alpy — news from Switzerland|Ne Alpy — News aus der Schweiz|Ne Alpy — l'actualité de la Suisse
-Ne Mayfair — новости Лондона и Британии на русском|Ne Mayfair — news from London and Britain|Ne Mayfair — News aus London und Grossbritannien|Ne Mayfair — l'actualité de Londres et du Royaume-Uni
+Ne Mayfair — новости Великобритании на русском|Ne Mayfair — UK news in Russian|Ne Mayfair — News aus Grossbritannien auf Russisch|Ne Mayfair — l'actualité du Royaume-Uni en russe
 Ne Lazurka — новости Монако и Ниццы на русском|Ne Lazurka — news from Monaco and Nice|Ne Lazurka — News aus Monaco und Nizza|Ne Lazurka — l'actualité de Monaco et Nice
 Ne Shabbat — новости Израиля на русском|Ne Shabbat — news from Israel|Ne Shabbat — News aus Israel|Ne Shabbat — l'actualité d'Israël
 Ne Kaputt — новости Германии на русском|Ne Kaputt — news from Germany|Ne Kaputt — News aus Deutschland|Ne Kaputt — l'actualité de l'Allemagne
-Ne Habibi — новости Дубая и ОАЭ на русском|Ne Habibi — news from Dubai and the UAE|Ne Habibi — News aus Dubai und den VAE|Ne Habibi — l'actualité de Dubaï et des EAU
-Новости Дубая и ОАЭ на русском|News from Dubai and the UAE|News aus Dubai und den VAE|L'actualité de Dubaï et des EAU
+Ne Habibi — новости ОАЭ на русском|Ne Habibi — news from the UAE|Ne Habibi — News aus den VAE|Ne Habibi — l'actualité de Dubaï et des EAU
+Новости ОАЭ на русском|News from the UAE|News aus den VAE|L'actualité de Dubaï et des EAU
 Дубай и ОАЭ на русском.|Dubai and the UAE in Russian.|Dubai und die VAE auf Russisch.|Dubaï et les EAU en russe.
 Ne Provence — новости Франции на русском|Ne Provence — news from France|Ne Provence — News aus Frankreich|Ne Provence — l'actualité de la France
 Новости Швейцарии на русском|News from Switzerland|News aus der Schweiz|L'actualité de la Suisse
-Новости Лондона и Британии на русском|News from London and Britain|News aus London und Grossbritannien|L'actualité de Londres et du Royaume-Uni
+Новости Великобритании на русском|UK news in Russian|News aus Grossbritannien auf Russisch|L'actualité du Royaume-Uni en russe
 Новости Монако и Ниццы на русском|News from Monaco and Nice|News aus Monaco und Nizza|L'actualité de Monaco et Nice
 Новости Израиля на русском|News from Israel|News aus Israel|L'actualité d'Israël
 Главные события страны, важные изменения и повседневная жизнь — в одном русскоязычном приложении.|The country's main stories, important changes and everyday life, all in one app.|Die wichtigsten Ereignisse, Änderungen und der Alltag des Landes in einer App.|Les grands événements du pays, les changements importants et la vie quotidienne, dans une seule application.
@@ -426,7 +425,7 @@ const P={   // plural nouns: [ru-forms regex, en, de, fr] → singular/plural
  'событие|события|событий':[['event','events'],['Event','Events'],['événement','événements']]};
 const plural=(n,ruWord)=>{for(const k in P)if(k.split('|').includes(ruWord)){const f=P[k][ix-1];const one=lang==='fr'?n<2:n==1;return one?f[0]:f[1]}return ruWord};
 const PAT=[
- [/^Все новости (.+)$/,m=>({en:'All news: ',de:'Alle News: ',fr:'Toute l\'actualité : '}[lang])+tr({'Швейцарии':'Швейцария','Британии':'Британия','Монако и Ниццы':'Монако и Ницца','Израиля':'Израиль'}[m[1]]||m[1])],
+ [/^Все новости (.+)$/,m=>({en:'All news: ',de:'Alle News: ',fr:'Toute l\'actualité : '}[lang])+tr({'Швейцарии':'Швейцария','Великобритании':'Великобритания','Монако и Ниццы':'Монако и Ницца','Израиля':'Израиль'}[m[1]]||m[1])],
  [/^← Все новости (.+)$/,m=>'← '+tr('Все новости '+m[1])],
  [/^← (.+)$/,m=>'← '+tr(m[1])],
  [/^обновлено в (\d\d:\d\d)$/,m=>({en:'updated at ',de:'aktualisiert um ',fr:'mis à jour à '}[lang])+m[1]],

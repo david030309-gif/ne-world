@@ -7,7 +7,7 @@ import { tidyParas } from './tg-core.mjs';   // same clean-up as the app: no pol
 const BASE = 'https://david030309-gif.github.io/ne-world/';
 const SRC = [
   ['ch', 'data/ch.json', null, { name: 'Ne Alpy', in: 'Швейцарии', tz: 'Europe/Zurich', logo: 'logo-ch.webp' }],
-  ['uk', 'data/uk.json', null, { name: 'Ne Mayfair', in: 'Британии', tz: 'Europe/London', logo: 'logo-uk.webp' }],
+  ['uk', 'data/uk.json', null, { name: 'Ne Mayfair', in: 'Великобритании', tz: 'Europe/London', logo: 'logo-uk.webp' }],
   ['eho', 'data/eho.json', null, { name: 'ehoschweiz', in: 'ehoschweiz', tz: 'Europe/Zurich', logo: 'logo-ch.webp', back: 'ch-dvizh', backText: 'Весь «Движ»', acc: 'ch' }],
   ['mc', 'lazurka.json', 'mc', { name: 'Ne Lazurka', in: 'Монако и Ниццы', tz: 'Europe/Monaco', logo: 'logo-mc-head.webp' }],
   ['il', 'shabbat.json', 'il', { name: 'Ne Shabbat', in: 'Израиля', tz: 'Asia/Jerusalem', logo: 'logo-il.webp' }],
