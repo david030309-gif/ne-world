@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:13:19.515Z",
+ "updated": "2026-12-16T21:25:19.327Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "items": [
    {
     "id": "bakerloo",
@@ -33,36 +33,13 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "victoria",
-    "name": "Victoria",
-    "bg": "#0098D4",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "Victoria Line: Minor delays due to an earlier points failure at Brixton."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 16,
+  "total": 15,
   "items": [
-   {
-    "badge": "A23",
-    "title": "Thornton Road (Croydon)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.119229,
-     51.391198
-    ]
-   },
    {
     "badge": "A4202",
     "title": "Park Lane (Westminster)",
@@ -72,28 +49,6 @@
     "ll": [
      -0.15332,
      51.504823
-    ]
-   },
-   {
-    "badge": "A4127",
-    "title": "Greenford Road (Ealing)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.343346,
-     51.541916
-    ]
-   },
-   {
-    "badge": "!",
-    "title": "Park Road (Croydon)",
-    "text": "Мероприятие",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.084624,
-     51.397992
     ]
    },
    {
@@ -108,6 +63,17 @@
     ]
    },
    {
+    "badge": "A206",
+    "title": "Woolwich Road (Greenwich)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     0.04126,
+     51.491363
+    ]
+   },
+   {
     "badge": "A12",
     "title": "Eastern Avenue West (Barking & Dagenham,Redbridge)",
     "text": "Weather",
@@ -116,6 +82,28 @@
     "ll": [
      0.119759,
      51.582281
+    ]
+   },
+   {
+    "badge": "A21",
+    "title": "Bromley Road (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.018946,
+     51.438144
+    ]
+   },
+   {
+    "badge": "A40",
+    "title": "Westway (Westminster)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.174278,
+     51.520091
     ]
    }
   ]
