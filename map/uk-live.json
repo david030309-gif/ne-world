@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:09:49.119Z",
+ "updated": "2026-12-16T14:00:47.415Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -16,18 +16,29 @@
     "bg": "#0098D4",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
+    "severity": 6,
+    "status": "Сильные задержки",
     "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "Victoria Line: Minor delays due to an earlier points failure at Brixton."
+    "text": "Сильные задержки, проблема с путями",
+    "reason": "Victoria Line: Severe delays due to an earlier points failure at Brixton. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Great Northern, Thameslink, Southwestern Railway and Southeastern."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 15,
+  "total": 14,
   "items": [
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.15332,
+     51.504823
+    ]
+   },
    {
     "badge": "A121",
     "title": "Monarchs Way (UNK)",
@@ -73,25 +84,14 @@
     ]
    },
    {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.15332,
-     51.504823
-    ]
-   },
-   {
-    "badge": "A4000",
-    "title": "High Street (Ealing)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.276293,
-     51.508325
+     -0.214323,
+     51.465613
     ]
    }
   ]
