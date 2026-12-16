@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:15:47.226Z",
+ "updated": "2026-12-16T13:09:49.119Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -26,7 +26,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 16,
+  "total": 15,
   "items": [
    {
     "badge": "A121",
@@ -84,14 +84,14 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
+    "badge": "A4000",
+    "title": "High Street (Ealing)",
+    "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     -0.276293,
+     51.508325
     ]
    }
   ]
