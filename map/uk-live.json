@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:22:43.017Z",
+ "updated": "2026-12-16T05:01:52.582Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,24 +8,38 @@
  },
  "lines": {
   "ok": true,
-  "total": 0,
-  "items": []
+  "total": 2,
+  "items": [
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "сбой сигнализации",
+    "text": "Не ходит на части линии, сбой сигнализации",
+    "reason": "District Line: No service between Parsons Green and Wimbledon while we fix a signal failure at Wimbledon Park. GOOD SERVICE on the rest of the line. Tickets are being accepted on South Western Railway and London Buses via any reasonable route."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 5,
+    "status": "Частично закрыта",
+    "cause": "погода",
+    "text": "Частично закрыта, погода",
+    "reason": "MILDMAY LINE: Tuesday 15, Wednesday 16, Thursday 17 and Friday 18 December, until 0615 each morning, no southbound service from Willesden Junction to Shepherds Bush. The 0552 first train from Willesden Junction to Clapham Junction starts from Shepherd's Bush and the 0608 second train from Willesden Junction to Clapham Junction does not run. Use the next service at 0623 or local bus routes 220 or 228. The 0611 Stratford to Clapham Junction train starts at Shepherds Bush, and the 0651 Stratford to Richmond train starts at Acton Central."
+   }
+  ]
  },
  "roads": {
   "ok": true,
   "total": 10,
   "items": [
-   {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.098252,
-     51.593518
-    ]
-   },
    {
     "badge": "A206",
     "title": "Woolwich Road (Greenwich)",
@@ -35,6 +49,17 @@
     "ll": [
      0.042495,
      51.491683
+    ]
+   },
+   {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.098252,
+     51.593518
     ]
    },
    {
@@ -71,14 +96,14 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     0.058788,
-     51.554479
+     -0.214323,
+     51.465613
     ]
    }
   ]
