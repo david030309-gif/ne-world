@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:05:57.922Z",
+ "updated": "2026-12-16T19:40:14.676Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -50,7 +50,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 15,
+  "total": 16,
   "items": [
    {
     "badge": "A23",
@@ -86,17 +86,6 @@
     ]
    },
    {
-    "badge": "!",
-    "title": "Park Road (Croydon)",
-    "text": "Мероприятие",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.084624,
-     51.397992
-    ]
-   },
-   {
     "badge": "A4127",
     "title": "Greenford Road (Ealing)",
     "text": "Дорожные работы",
@@ -105,6 +94,17 @@
     "ll": [
      -0.343346,
      51.541916
+    ]
+   },
+   {
+    "badge": "!",
+    "title": "Park Road (Croydon)",
+    "text": "Мероприятие",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.084624,
+     51.397992
     ]
    },
    {
