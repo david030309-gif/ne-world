@@ -421,54 +421,6 @@
   ],
   "pl": "Talbiyeh"
  },
- "il-121": {
-  "src": "Кибуц Хацерим получит дешёвое электричество из батарей: сделка nGrid на 450 млн шекелей",
-  "t": "Kibbutz Hatzerim to get cheap electricity from batteries in NIS 450 million nGrid deal",
-  "p": [
-   "Israeli start-up nGrid Energy has signed its first major deal: together with Kibbutz Hatzerim in the Negev and Arava Power, it will build a storage system with a capacity of more than 60 MWh. Over 20 years, NIS 450 million worth of electricity is expected to pass through it, NIS 240 million of it solar power from Arava Power and the rest from the national grid.",
-   "The idea is simple: the batteries charge when electricity is cheap and release it at peak hours. When to charge and discharge is decided by an AI-based algorithm that takes into account prices (which change every half hour on the market), the weather forecast, the state of the batteries and the limits of the grid connection.",
-   "The kibbutz gets cheaper electricity, and the solar producer gets a guaranteed buyer for years to come. nGrid vice-president Adi Hachmon, who previously oversaw infrastructure at the Finance Ministry's Budget Department, says that more than half of the time the country uses less than half of the capacity of its power stations and lines.",
-   "The grid is built for peak demand that occurs only a few hours a year, so storage systems like this can cut the state's spending on new power stations and substations."
-  ],
-  "b": [
-   "The capacity is more than 60 MWh.",
-   "NIS 450 million of electricity will flow through it over 20 years.",
-   "Charging is managed by an AI algorithm."
-  ],
-  "pl": "Hatzerim"
- },
- "il-120": {
-  "src": "Salesforce ведёт переговоры о покупке израильской Noma за 1,6–1,7 млрд долларов",
-  "t": "Salesforce in talks to buy Israel's Noma for $1.6–1.7 billion",
-  "p": [
-   "Salesforce is discussing a purchase of the Israeli company Noma Security, Calcalist reported on 10 December. The deal is valued at $1.6–1.7 billion, but no agreement has been signed yet and the talks could still fall through.",
-   "Noma was founded in 2023 by Niv Braun and Alon Tron, who met in Unit 8200. The company protects artificial intelligence systems inside large companies: it finds all the AI agents, checks which data they can access and tracks threats in real time.",
-   "The start-up came out of stealth in October 2024 with $32 million and raised another $100 million in July 2025. In total Noma has received about $132 million in investment; the company says its annual revenue grew more than 13-fold in a year.",
-   "It would not be Salesforce's first Israeli acquisition: in 2024 it bought Own Company for $1.9 billion, and later Zoomin, Doti and Loops."
-  ],
-  "b": [
-   "The deal is valued at $1.6–1.7 billion.",
-   "The agreement has not been signed yet.",
-   "Noma has raised about $132 million."
-  ],
-  "pl": "Tel Aviv"
- },
- "il-119": {
-  "src": "Palo Alto Networks закрыла сразу три сделки по покупке израильских компаний",
-  "t": "Palo Alto Networks closes three acquisitions of Israeli companies at once",
-  "p": [
-   "Palo Alto Networks has completed the purchase of three Israeli companies, Calcalist reported on 10 December. The most expensive of them is Tamnoon, valued at around $70 million. Founded in 2021 by Dome9 alumni, the company helps fix cloud vulnerabilities quickly and had raised more than $18 million before the deal.",
-   "The second purchase is Beacon Security, a start-up founded in 2024. It gathers data from different security systems into a single picture for AI agents. In July Beacon raised $13 million in seed funding, and its annual revenue more than tripled in the first half of 2026. The deal is worth tens of millions of dollars.",
-   "The third is Botanica, a small team of about ten engineers and researchers that worked for six years without venture capital and did projects for Wiz, Microsoft and Oracle. It too was bought for an estimated tens of millions of dollars.",
-   "Israel has long been Palo Alto's main source of acquisitions: in February the company closed its deal for CyberArk, worth about $25 billion, and this year it also bought Koi Security for an estimated $400 million."
-  ],
-  "b": [
-   "Tamnoon was bought for about $70 million.",
-   "Beacon and Botanica cost tens of millions each.",
-   "The roughly $25 billion CyberArk deal closed in February."
-  ],
-  "pl": "Tel Aviv"
- },
  "il-118": {
   "src": "Кнессет утвердил правительство Айзенкота: 58 голосов «за», 50 «против»",
   "t": "Knesset approves Eisenkot government by 58 votes to 50",
@@ -516,36 +468,6 @@
   "w": "until 30 June 2027",
   "pl": "Israel Museum",
   "src": "В Музее Израиля открылась выставка «Левиафана» — группы художников-репатриантов 70-х"
- },
- "il-117": {
-  "src": "Bit снова поднимает комиссию: с января 1,1% с поступлений сверх 25 000 шекелей",
-  "t": "Bit raises its fee again: from January, 1.1% on receipts above 25,000 shekels",
-  "p": [
-   "Bank Hapoalim will raise the fee in its Bit payment app from 1 January 2027. The bank currently charges 0.8% on money received; from the new year it will charge 1.1%. This is the third increase in two years: in January 2025 the rate was 0.6%, and in May 2026 it went up to 0.8%.",
-   "The fee applies only to people who receive more than 25,000 shekels through Bit in a calendar year, and is charged on the amount above that threshold. For example, on 50,000 shekels a year users will pay 275 shekels instead of 200, and on 100,000 shekels, 825 instead of 600.",
-   "According to the bank, the change will affect about 9% of Bit's 3.7 million active users. At the same time, the maximum balance in the app has been raised from 20,000 to 50,000 shekels. At Bank Discount's rival PayBox, users on the basic plan can receive up to 50,000 shekels a year without a fee."
-  ],
-  "b": [
-   "The rate rises from 0.8% to 1.1% on 1 January.",
-   "Only receipts above ₪25,000 a year are charged.",
-   "About 9% of users will be affected."
-  ],
-  "pl": "Israel"
- },
- "il-116": {
-  "src": "Французская Carrefour заблокировала IPO своей израильской сети",
-  "t": "France's Carrefour blocks the IPO of its Israeli chain",
-  "p": [
-   "France's Carrefour International has opposed the listing of the Israeli Carrefour chain on the Tel Aviv Stock Exchange, Globes reported on 10 December. The French side cited changes in the ownership and control structure of the chain.",
-   "The IPO valued the company at about 800 million shekels and was expected to raise 250–300 million. Some of the shares were being sold by Electra Consumer Products, which owns 49.5% of the parent company. The listing was meant to help the Zalkind brothers' Elco group comply with the Concentration Law.",
-   "The Sapir group is now in talks with the owners: it wants to invest in the chain without a listing and merge the businesses, which requires approval from the Competition Authority. The Victory chain has decided not to buy shares. In 2025 Israeli Carrefour made a net profit of 16 million shekels, and in the first nine months of 2026 same-store sales fell by 2.3%."
-  ],
-  "b": [
-   "The IPO valued the company at about 800 million shekels.",
-   "France points to a change in control of the chain.",
-   "The Sapir group is discussing an investment without a listing."
-  ],
-  "pl": "Israel"
  },
  "il-125": {
   "src": "В субботу вечером в Тель-Авиве пройдут два митинга: против нового правительства и в его поддержку",
@@ -943,6 +865,86 @@
    "The meeting with Trump is next week in Florida.",
    "The dispute is over troops, police and disarming Hamas.",
    "Likud and Yashar are arguing over who agreed the plan."
+  ],
+  "pl": "Israel"
+ },
+ "il-179": {
+  "src": "Израильская Caesarstone подала на банкротство в США",
+  "t": "Israel's Caesarstone files for bankruptcy in the US",
+  "p": [
+   "Caesarstone, which makes engineered stone for kitchen countertops, filed for Chapter 11 protection from creditors under US bankruptcy law in a Delaware court on 15 December. The business keeps operating, and the process is meant to find a buyer for it, Globes reports.",
+   "The trigger was a California court ruling ordering the company to pay $47.7 million over a claim of health damage from working with its materials. Caesarstone disagrees with the ruling and may appeal. According to its 2025 annual report, lawsuits have been filed against it by 618 plaintiffs: 40 in Israel, 151 in Australia and 427 in the US. The plaintiffs link their lung diseases to quartz dust.",
+   "The Klirmark fund has promised up to $35 million in financing for the duration of the process, if the court approves it. On the day of the news the shares fell by more than 60%, and the company is now worth about $13 million; in 2015 it was valued at $2.5 billion.",
+   "Caesarstone's largest shareholder is Kibbutz Sdot Yam (30.2%). In Globes' assessment, shareholders will most likely get almost nothing, and the shares may be delisted from Nasdaq."
+  ],
+  "b": [
+   "The California lawsuit is worth $47.7 million.",
+   "The company's value has fallen to $13 million.",
+   "Kibbutz Sdot Yam owns 30.2%."
+  ],
+  "pl": "Sdot Yam"
+ },
+ "il-178": {
+  "src": "Cyera привлекла ещё миллиард долларов: компания стоит уже 20 млрд",
+  "t": "Cyera raises another billion dollars and is now worth $20 billion",
+  "p": [
+   "Israeli company Cyera, which protects corporate data, has raised $1 billion at a $20 billion valuation, Globes reported on 16 December. The round was led by Cyberstarts, the company's first investor, which backed it back in 2021. Blackstone, Goldman Sachs, Morgan Stanley, Coatue, Temasek, Sequoia and Accel are also taking part.",
+   "This is already its fourth funding of the year: in January Cyera received $400 million at a $9 billion valuation, in June $600 million at $12 billion, and in September another $400 million. In total the company has raised about $3.7 billion since it was founded.",
+   "The money will go towards new acquisitions, expansion into foreign markets and products to secure AI agents. Cyera recently bought Israel's Oasis Security for about $1 billion.",
+   "The company was founded in 2021 by Yotam Segev, Tamar Bar-Ilan and Yonatan Itai. According to Cyera, 40% of the 50 largest companies on the Fortune list work with it; it does not disclose its revenue."
+  ],
+  "b": [
+   "The new round is worth $1 billion.",
+   "The valuation is $20 billion.",
+   "It raised $2.4 billion in 2026."
+  ],
+  "pl": "Tel Aviv"
+ },
+ "il-177": {
+  "src": "Почти каждый третий израильский основатель стартапа переезжает за границу",
+  "t": "Almost one in three Israeli startup founders moves abroad",
+  "p": [
+   "Among Israelis who founded tech companies in 2024, 27.7% moved abroad to work on their startup. In 2023 the figure was 22%, and in 2022 it was 17.5%. These are the findings of a new study by the Israel Innovation Authority, reported by Globes on 16 December.",
+   "In about 30% of the companies founded in 2024, all of the Israeli founders live abroad. Around 71% of those do not hire any employees in Israel at all. By comparison, in startups where all the founders stayed at home, 85% of staff work in the country two years on; where all of them left, only 9% do.",
+   "The habit sticks: 61.4% of entrepreneurs who moved abroad for their first company also set up their next startups abroad. Among those who stayed, the figure is only 21.5%.",
+   "The study covered 5,557 founders of 3,878 tech companies, with data gathered from their LinkedIn profiles."
+  ],
+  "b": [
+   "27.7% of founders moved abroad (2024).",
+   "In 2022 the figure was 17.5%.",
+   "71% of such companies do not hire in Israel."
+  ],
+  "pl": "Israel"
+ },
+ "il-176": {
+  "src": "Беспорядки у въезда в Иерусалим: полиция создала следственную группу, суд отпустил задержанных",
+  "t": "Riots at the entrance to Jerusalem: police set up an investigation team, court releases detainees",
+  "p": [
+   "On the evening of 15 December, opponents of Prime Minister Gadi Eisenkot blocked traffic at the entrance to Jerusalem, near the Chords Bridge. The protest turned into riots: participants attacked drivers they took to be Arabs. A motorcyclist who fell off his motorcycle on Begin Highway, a bus driver and a woman driver were hurt. Police dispersed the crowd with a water cannon.",
+   "On the morning of 16 December, the Jerusalem District police set up a special investigation team to identify all the participants. Prime Minister Eisenkot condemned the attacks and said racism crosses a red line, while Internal Security Minister Yair Golan ordered a tough response.",
+   "Four detainees are suspected of attacking police officers and civilians. The Jerusalem Magistrate's Court refused to extend their detention and ordered them released under restrictive conditions. The police are appealing, and the release has been put on hold for now.",
+   "The Likud party said the same rules should apply to right-wing demonstrators as to left-wing ones, and that freedom of protest does not depend on one's views. A new demonstration against the government is planned for Saturday evening, 19 December, on Kaplan Street in Tel Aviv."
+  ],
+  "b": [
+   "Three drivers were hurt.",
+   "The court refused to extend the detention of four suspects.",
+   "The police are appealing the decision."
+  ],
+  "pl": "Jerusalem, Chords Bridge"
+ },
+ "il-175": {
+  "src": "Шекель слабеет: доллар почти по 3,40 — максимум за 15 месяцев",
+  "t": "Shekel weakens: dollar nears 3.40, a 15-month high",
+  "p": [
+   "On the morning of 16 December the dollar approached 3.40 shekels, the weakest the shekel has been in more than a year. Earlier this year the dollar cost about 2.80 shekels, Globes reports.",
+   "According to a Tel Aviv Stock Exchange economist, the shekel has lost 8.5% against the dollar since the end of October, the third-largest fall among 45 currencies. The dollar itself is gaining globally: the DXY index has risen about 7.7% since the start of the year.",
+   "One reason is the interest rate gap. The Bank of Israel cut its rate by 1 percentage point this year, while the US Federal Reserve raised its rate by 0.5 points, so the dollar now offers a higher return. In addition, institutional investors are hedging currency risk less often and are buying dollars.",
+   "The Bank of Israel will make its next rate decision on 4 January 2027; analysts expect the rate to stay at 3.25%. They name the state budget and the reaction of the rating agencies as the main tests for the shekel."
+  ],
+  "b": [
+   "The dollar is at almost 3.40 shekels.",
+   "The shekel is down 8.5% since the end of October.",
+   "The rate decision is due on 4 January."
   ],
   "pl": "Israel"
  }
