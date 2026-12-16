@@ -121,7 +121,7 @@
     "Суд отказался продлить арест четверым",
     "Полиция обжалует решение"
    ],
-   "img": null,
+   "img": "img/il/il-176.jpg",
    "src": {
     "name": "NEWSru.co.il",
     "url": "https://www.newsru.co.il/israel/16dec2026/j_166.html"
@@ -135,7 +135,13 @@
     31.7895,
     35.2026
    ],
-   "place": "Иерусалим, Мост струн"
+   "place": "Иерусалим, Мост струн",
+   "credit": {
+    "by": "Petdad",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jerusalem_Chords_Bridge.JPG",
+    "file": "File:Jerusalem Chords Bridge.JPG"
+   }
   },
   {
    "id": "il-175",
