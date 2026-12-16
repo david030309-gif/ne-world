@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:25:19.327Z",
+ "updated": "2026-12-16T21:59:46.364Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -69,6 +69,17 @@
     "severity": "Moderate",
     "rank": 4,
     "ll": [
+     0.042495,
+     51.491683
+    ]
+   },
+   {
+    "badge": "A206",
+    "title": "Woolwich Road (Greenwich)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
      0.04126,
      51.491363
     ]
@@ -93,17 +104,6 @@
     "ll": [
      -0.018946,
      51.438144
-    ]
-   },
-   {
-    "badge": "A40",
-    "title": "Westway (Westminster)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.174278,
-     51.520091
     ]
    }
   ]
