@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:31:36.697Z",
+ "updated": "2026-12-16T00:35:32.275Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,19 +8,19 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "items": [
    {
-    "id": "elizabeth",
-    "name": "Elizabeth",
-    "bg": "#6950A1",
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
     "fg": "#fff",
-    "mode": "elizabeth-line",
-    "severity": 7,
-    "status": "Сокращённое движение",
-    "cause": "нехватка персонала",
-    "text": "Сокращённое движение, нехватка персонала",
-    "reason": "ELIZABETH LINE: Tuesday 15 and Wednesday 16 December, the 2217 Abbey Wood to Reading train will terminate at Maidenhead. Customers travelling to Twyford and Reading should change at Maidenhead to the 2338 GWR service to Twyford and Reading. At Maidenhead, connecting westbound GWR trains to Twyford and Reading use Platform 1. For step-free interchange from platform 3 to platform 1, please use the lift to the main entrance, and then continue at street level under the railway bridge and up Shoppenhangers Road to the car park. Please ask staff to open the gate to platform 1, and allow extra time for your journey. The 2317 Reading to Paddington train is revised to start at Maidenhead at 2333, a later GWR service operates at 2350 from Reading to Paddington calling at Twyford, Reading and Slough"
+    "mode": "overground",
+    "severity": 5,
+    "status": "Частично закрыта",
+    "cause": "погода",
+    "text": "Частично закрыта, погода",
+    "reason": "MILDMAY LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, after 2345 each evening, no westbound service from Camden Road to Willesden Junction. The 2359 and 0015 services from Stratford will terminate at Camden Road. Use London Overground services from Euston to Willesden Junction, Northern line from Camden Town, or local bus routes 1, 24, 46 88 and 214 from Camden Road / Camden Town."
    },
    {
     "id": "bakerloo",
@@ -33,36 +33,13 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Bakerloo Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "District Line: Minor delays between Upminster and Barking due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 13,
+  "total": 10,
   "items": [
-   {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.098252,
-     51.593518
-    ]
-   },
    {
     "badge": "A206",
     "title": "Woolwich Road (Greenwich)",
@@ -75,14 +52,14 @@
     ]
    },
    {
-    "badge": "A406",
-    "title": "North Circular Road (Redbridge)",
-    "text": "Повреждение покрытия",
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
     "severity": "Moderate",
-    "rank": 3,
+    "rank": 4,
     "ll": [
-     0.044275,
-     51.576153
+     -0.098252,
+     51.593518
     ]
    },
    {
@@ -97,17 +74,6 @@
     ]
    },
    {
-    "badge": "A3205",
-    "title": "Battersea Park Road (Wandsworth)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.144663,
-     51.478433
-    ]
-   },
-   {
     "badge": "A240",
     "title": "Kingston Road (Kingston upon Thames,UNK)",
     "text": "Дорожные работы",
@@ -116,6 +82,28 @@
     "ll": [
      -0.277156,
      51.375679
+    ]
+   },
+   {
+    "badge": "A40",
+    "title": "Westway (Westminster)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.174278,
+     51.520091
+    ]
+   },
+   {
+    "badge": "A121",
+    "title": "Monarchs Way (UNK)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.032284,
+     51.683544
     ]
    }
   ]
