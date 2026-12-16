@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:09:49.846Z",
+ "updated": "2026-12-16T16:48:40.202Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,20 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 6,
   "items": [
+   {
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "происшествие с пассажиром",
+    "text": "Сильные задержки, происшествие с пассажиром",
+    "reason": "Central Line: Severe delays between Leytonstone and Epping/Hainault via Newbury Park due to a customer incident at Stratford. Tickets being accepted on London Buses. MINOR DELAYS on the rest of the line."
+   },
    {
     "id": "bakerloo",
     "name": "Bakerloo",
@@ -23,16 +35,40 @@
     "reason": "Bakerloo Line: Minor delays due to train cancellations."
    },
    {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
+    "id": "circle",
+    "name": "Circle",
+    "bg": "#FFD300",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "работа полиции",
+    "text": "Небольшие задержки, работа полиции",
+    "reason": "Circle Line: Minor delays between Edgware Road and Liverpool Street due to an earlier security alert at Liverpool Street."
+   },
+   {
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "работа полиции",
+    "text": "Небольшие задержки, работа полиции",
+    "reason": "Hammersmith and City Line: Minor delays between Edgware Road and Liverpool Street due to an earlier security alert at Liverpool Street."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
     "fg": "#fff",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping /Hainault due to train cancellations. GOOD SERVICE on the rest of the line."
+    "cause": "работа полиции",
+    "text": "Небольшие задержки, работа полиции",
+    "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Aldgate due to an earlier security alert at Liverpool Street."
    },
    {
     "id": "victoria",
@@ -50,7 +86,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 16,
+  "total": 15,
   "items": [
    {
     "badge": "A4202",
@@ -72,17 +108,6 @@
     "ll": [
      -0.032284,
      51.683544
-    ]
-   },
-   {
-    "badge": "A1203",
-    "title": "Limehouse Link (Tower Hamlets)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.020901,
-     51.508204
     ]
    },
    {
@@ -116,6 +141,17 @@
     "ll": [
      -0.018946,
      51.438144
+    ]
+   },
+   {
+    "badge": "A40",
+    "title": "Westway (Westminster)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.174278,
+     51.520091
     ]
    }
   ]
