@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:35:32.275Z",
+ "updated": "2026-12-16T01:42:58.275Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,33 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
-  "items": [
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 5,
-    "status": "Частично закрыта",
-    "cause": "погода",
-    "text": "Частично закрыта, погода",
-    "reason": "MILDMAY LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, after 2345 each evening, no westbound service from Camden Road to Willesden Junction. The 2359 and 0015 services from Stratford will terminate at Camden Road. Use London Overground services from Euston to Willesden Junction, Northern line from Camden Town, or local bus routes 1, 24, 46 88 and 214 from Camden Road / Camden Town."
-   },
-   {
-    "id": "bakerloo",
-    "name": "Bakerloo",
-    "bg": "#B36305",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Bakerloo Line: Minor delays due to train cancellations."
-   }
-  ]
+  "total": 0,
+  "items": []
  },
  "roads": {
   "ok": true,
