@@ -82,7 +82,7 @@
   },
   {
    "views": 0,
-   "img": null,
+   "img": "img/mc/mc-204.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -112,7 +112,13 @@
     7.4156
    ],
    "place": "Стадион «Луи II»",
-   "tg": "https://sports.yahoo.com/soccer/articles/paris-brunner-set-sign-monaco-102800180.html"
+   "tg": "https://sports.yahoo.com/soccer/articles/paris-brunner-set-sign-monaco-102800180.html",
+   "credit": {
+    "by": "Uhooep",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Arches_of_Stade_Louis_II.jpg",
+    "file": "File:Arches of Stade Louis II.jpg"
+   }
   },
   {
    "views": 0,
