@@ -87,7 +87,7 @@
     "«Эль Аль» стоит около 13 млрд шекелей",
     "Акции за 5 лет — плюс 1030%"
    ],
-   "img": null,
+   "img": "img/il/il-172.jpg",
    "src": {
     "name": "Globes",
     "url": "https://en.globes.co.il/en/article-institutions-revive-interest-in-el-al-harel-invests-nis-388m-1001567367"
@@ -101,7 +101,13 @@
     32.0055,
     34.8854
    ],
-   "place": "Аэропорт Бен-Гурион"
+   "place": "Аэропорт Бен-Гурион",
+   "credit": {
+    "by": "Tomás Del Coro from Las Vegas, Nevada, USA",
+    "lic": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:4X-EDD_El_Al_Israel_Airlines_Boeing_787-9_Dreamliner_s.n_63392_Haifa_(48063297278).jpg",
+    "file": "File:4X-EDD El Al Israel Airlines Boeing 787-9 Dreamliner s.n 63392 Haifa (48063297278).jpg"
+   }
   },
   {
    "id": "il-171",
@@ -122,7 +128,7 @@
     "У государства — «золотая акция»",
     "Минобороны и профсоюз против"
    ],
-   "img": null,
+   "img": "img/il/il-171.jpg",
    "src": {
     "name": "Globes",
     "url": "https://en.globes.co.il/en/article-hapag-lloyd-fimi-again-improve-zim-offer-1001567373"
@@ -136,7 +142,13 @@
     32.8191,
     34.9983
    ],
-   "place": "Хайфа"
+   "place": "Хайфа",
+   "credit": {
+    "by": "Gordon Leggett",
+    "lic": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2021-11-19_Damaged_container_ship,_MV_ZIM_KINGSTON_-_IMO_9389693.jpg",
+    "file": "File:2021-11-19 Damaged container ship, MV ZIM KINGSTON - IMO 9389693.jpg"
+   }
   },
   {
    "id": "il-170",
