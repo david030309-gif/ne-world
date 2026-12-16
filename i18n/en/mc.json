@@ -1,4 +1,50 @@
 {
+ "mc-209": {
+  "src": "Разрешение на работу — теперь PDF: Монако убрало последнюю бумажку при найме",
+  "t": "Work permits now come as a PDF: Monaco scraps the last piece of paper in hiring",
+  "p": [
+   "Hiring staff in Monaco has become noticeably simpler. Since March 2026 employers have been filing hiring forms, signing them electronically and paying the fees through the MonGuichet.mc portal, but the work permit itself was still issued separately. From December that step has moved online too: as soon as the Labour Department approves an application, the employer receives an email and downloads two electronically signed copies of the permit, one for the company and one for the employee.",
+   "The second change is for hotels and restaurants. Establishments authorised by the Labour Department can now register \"extras\" (temporary staff for an evening, a banquet or a season) directly in their MonGuichet.mc account, and both employer and worker sign the contract electronically. In Monaco, where restaurant life relies on waiters commuting from France and Italy, this saves days.",
+   "The paper route has not been abolished: those who file documents the old way can carry on doing so. The government calls this the completion of a reform launched in 2024, when vacancies, permit renewals and a database of job seekers' CVs with hiring priority went online."
+  ],
+  "b": [
+   "Work permits are now issued electronically straight away",
+   "Hotels and restaurants register \"extras\" online",
+   "Paper applications are still accepted"
+  ],
+  "pl": "Government of Monaco, Monaco-Ville"
+ },
+ "mc-208": {
+  "src": "Монако хочет свои фонды private equity: минус Люксембург, плюс 50–60 млн € в казну в год",
+  "t": "Monaco wants its own private equity funds: less Luxembourg, plus €50–60m a year for the treasury",
+  "p": [
+   "Monaco's banks and asset managers hold clients' money but have no home-grown vehicle for private investment: the 2007 funds law makes no provision for private equity funds. So such funds for the Principality's clients are registered abroad, most often in Luxembourg, taking income and jobs with them.",
+   "At a round table held by the junior chamber of commerce JCE Monaco on 3 December, Finance Minister Frédéric Cottalorda said the government has been preparing new rules for about a year and a half and intends to submit a bill to the National Council in 2027. By his estimate, it could bring the state €50–60m a year. Funds will not be required to invest in local companies, and Jersey and Guernsey are cited as models.",
+   "The market is worth it: according to Preqin, private equity funds worldwide managed $5.8 trillion at the end of 2023, and that figure could double by 2029. But participants warned that a law alone is not enough: interns in Monaco must be no older than 29, housing for them for six months is expensive, and hiring is slowed by priority rules for locals."
+  ],
+  "b": [
+   "Monaco does not yet have its own private equity funds",
+   "The bill is due in 2027",
+   "Forecast: €50–60m a year for the treasury"
+  ],
+  "pl": "Monte-Carlo"
+ },
+ "mc-207": {
+  "src": "Карл V, испанский гарнизон и 150 лет дипломатии: в Монако бесплатно показывают общую историю с Испанией",
+  "t": "Charles V, a Spanish garrison and 150 years of diplomacy: Monaco hosts a free exhibition on its shared history with Spain",
+  "p": [
+   "For almost 120 years Monaco lived under Spain's protection: in 1524 Emperor Charles V took the Principality under his wing, and in 1529 he visited the Rock in person. It all ended in 1641 with the Treaty of Péronne with Louis XIII; two months later the Spanish garrison was expelled from the fortress. This is the story told by the exhibition \"Monaco and Spain: Five Centuries of Shared History\".",
+   "The occasion is the 150th anniversary of Monaco's first permanent diplomatic mission in Spain, opened in 1876. The exhibition was put together by Monaco's embassy in Spain with the Principality's cultural affairs department; before Monaco it was shown in Madrid, Seville, Palma de Mallorca and Santander. Its stories include Queen Elisabeth Farnese's visit in 1714 and the restoration of relations under Prince Charles III in 1858.",
+   "It can be seen at the Auditorium Rainier III on boulevard Louis II until 30 December, from 13:00 to 18:00. Admission is free. The exhibition is closed on 24, 25 and 26 December."
+  ],
+  "b": [
+   "Until 30 December, 13:00–18:00",
+   "Auditorium Rainier III, free admission",
+   "Closed 24–26 December"
+  ],
+  "w": "until 30 December",
+  "pl": "Auditorium Rainier III"
+ },
  "mc-196": {
   "src": "Автобусы и трамваи Ниццы могут встать на Рождество и Новый год: два профсоюза Lignes d'Azur объявили забастовку",
   "t": "Nice's buses and trams could stop over Christmas and New Year: two Lignes d'Azur unions call a strike",
@@ -223,51 +269,6 @@
    "What exactly will change has not yet been said"
   ],
   "pl": "Palace of Justice, Monaco-Ville"
- },
- "mc-145": {
-  "src": "Вилла Alpha на Кап-Ферра ушла за 44,5 млн € — на 15 млн дешевле, чем просили",
-  "t": "Villa Alpha on Cap Ferrat sells for €44.5m — €15m below the asking price",
-  "p": [
-   "One of the best-known villas on the Saint-Jean-Cap-Ferrat peninsula, Villa Alpha above the Fosses bay, has changed hands for €44.5m. The deal was closed back in December 2025, and the price was revealed in the spring by the magazine Challenges.",
-   "The house was built in the 1970s for the Hollywood director Otto Preminger, and in 2009 Philippe Starck remodelled it completely. It has around 900 m² of living space, almost 7,000 m² of land, six bedrooms, eight bathrooms, an oval pool and its own access to the sea.",
-   "The asking price was €60m — the buyer negotiated about a quarter off. The sale was handled by the agency Douglas Elliman France-Monaco. For comparison: the Palais Vénitien in Cannes sold in the spring for more than €100m."
-  ],
-  "b": [
-   "The price was €44.5m, against an asking price of €60m.",
-   "The house has 900 m² and a garden of about 7,000 m².",
-   "Philippe Starck redesigned it in 2009."
-  ],
-  "pl": "Saint-Jean-Cap-Ferrat"
- },
- "mc-142": {
-  "src": "Бюджет Монако на 2027 год: НДС проседает на 74 млн €, спасают сделки с недвижимостью",
-  "t": "Monaco's 2027 budget: VAT down €74m, property deals save the day",
-  "p": [
-   "The Monaco government has tabled its draft budget for 2027: revenue of €2.343bn and spending of €2.339bn. The surplus is symbolic — €3.6m, against €8.8m in this year's budget. The document is analysed by the magazine Monaco Economie.",
-   "The main worry is tax. VAT is expected to bring in €73.6m less (−6.4%), and corporate tax €29.8m less (−10%). Transaction duties come to the rescue: from sales of flats and houses, the treasury expects to earn €40m more than in 2026 (+18%).",
-   "Spending, meanwhile, will rise: operating costs grow by 5.5% to €918.7m, civil service salaries will take €32m more, and construction and equipment €856m. Around €280m will go on housing for Monegasques. The National Council, led by Thomas Brezzo, is unhappy with how the government conducts its dialogue with it, so the vote promises to be tense."
-  ],
-  "b": [
-   "Surplus: €3.6m instead of €8.8m",
-   "VAT: −€73.6m",
-   "Duties on property sales: +€40m"
-  ],
-  "pl": "Ministry of State"
- },
- "mc-141": {
-  "src": "Чотти обещает Ницце миллиард евро вложений к 2032 году: конгресс-центр, «своя Salle des Étoiles» и трамвай до Драпа",
-  "t": "Ciotti promises Nice a billion euros of investment by 2032: a congress centre, its own \"Salle des Étoiles\" and a tram to Drap",
-  "p": [
-   "Nice mayor Éric Ciotti has set out how he wants to spend more than a billion euros by the end of his term in 2032. He presented the list on Ici Azur; Nice Mag reports the details.",
-   "In the west of the city, on the site of the MIN wholesale market, a new congress centre with an exhibition park could appear. The mayor proposes turning the temporary OcéaNice hall at Port Lympia into a permanent concert venue modelled on Monaco's Salle des Étoiles. The plans also include a new sports arena and a renovation of the Leyrit hall in the Saint-Roch district.",
-   "Moving the Théâtre National de Nice to the Gare du Sud is only being studied for now, and a tram from Nice to Drap via La Trinité is still on the cards. The city hall has not yet worked out what each project costs or where the money will come from. The 2027 budget's priorities are finishing the new police building and installing air conditioning in schools."
-  ],
-  "b": [
-   "More than €1bn by 2032",
-   "OcéaNice at the port — a permanent venue",
-   "Nice–Drap tram still in the plans"
-  ],
-  "pl": "Port Lympia, Nice"
  },
  "mc-97": {
   "t": "An uncensored \"La Vie parisienne\": Christian Lacroix stages Offenbach at the Monte-Carlo Opera",
