@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:59:46.364Z",
+ "updated": "2026-12-16T22:31:47.043Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,20 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 4,
   "items": [
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 7,
+    "status": "Сокращённое движение",
+    "cause": "",
+    "text": "Сокращённое движение",
+    "reason": "MILDMAY LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only."
+   },
    {
     "id": "bakerloo",
     "name": "Bakerloo",
@@ -33,12 +45,24 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "происшествие с пассажиром",
+    "text": "Небольшие задержки, происшествие с пассажиром",
+    "reason": "District Line: Minor delays between Upminster and Barking westbound only due to an earlier customer incident at Whitechapel. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 15,
+  "total": 14,
   "items": [
    {
     "badge": "A4202",
@@ -49,6 +73,17 @@
     "ll": [
      -0.15332,
      51.504823
+    ]
+   },
+   {
+    "badge": "A206",
+    "title": "Woolwich Road (Greenwich)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     0.04126,
+     51.491363
     ]
    },
    {
@@ -74,17 +109,6 @@
     ]
    },
    {
-    "badge": "A206",
-    "title": "Woolwich Road (Greenwich)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     0.04126,
-     51.491363
-    ]
-   },
-   {
     "badge": "A12",
     "title": "Eastern Avenue West (Barking & Dagenham,Redbridge)",
     "text": "Weather",
@@ -96,14 +120,14 @@
     ]
    },
    {
-    "badge": "A21",
-    "title": "Bromley Road (Lewisham)",
-    "text": "Дорожные работы",
+    "badge": "A40",
+    "title": "Westway (Westminster)",
+    "text": "Дорожные работы, сужение полос",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.018946,
-     51.438144
+     -0.174278,
+     51.520091
     ]
    }
   ]
