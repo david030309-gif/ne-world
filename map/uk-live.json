@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:53:34.680Z",
+ "updated": "2026-12-16T18:22:30.812Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 3,
   "items": [
    {
     "id": "bakerloo",
@@ -45,31 +45,19 @@
     "cause": "проблема с путями",
     "text": "Небольшие задержки, проблема с путями",
     "reason": "Victoria Line: Minor delays due to an earlier points failure at Brixton."
-   },
-   {
-    "id": "windrush",
-    "name": "Windrush",
-    "bg": "#DC241F",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Windrush Line: Minor delays between Surrey Quays and New Cross due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 14,
+  "total": 15,
   "items": [
    {
     "badge": "A23",
     "title": "Thornton Road (Croydon)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Serious",
-    "rank": 5,
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Severe",
+    "rank": 8,
     "ll": [
      -0.119229,
      51.391198
@@ -98,6 +86,28 @@
     ]
    },
    {
+    "badge": "!",
+    "title": "Park Road (Croydon)",
+    "text": "Мероприятие",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.084624,
+     51.397992
+    ]
+   },
+   {
+    "badge": "A4127",
+    "title": "Greenford Road (Ealing)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.343346,
+     51.541916
+    ]
+   },
+   {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -106,28 +116,6 @@
     "ll": [
      -0.098252,
      51.593518
-    ]
-   },
-   {
-    "badge": "A21",
-    "title": "Bromley Road (Lewisham)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.018946,
-     51.438144
-    ]
-   },
-   {
-    "badge": "A40",
-    "title": "Westway (Westminster)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.174278,
-     51.520091
     ]
    }
   ]
