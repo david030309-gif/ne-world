@@ -224,36 +224,6 @@
   ],
   "pl": "Palace of Justice, Monaco-Ville"
  },
- "mc-149": {
-  "src": "Пожар на авеню Маршал-Фош в Ницце: 22 человека вывели из дома, подозреваемый задержан",
-  "t": "Fire on Avenue Maréchal-Foch in Nice: 22 people evacuated, suspect arrested",
-  "p": [
-   "At around seven o'clock on the evening of 8 December, a fire broke out on the top floor of a five-storey residential building on Avenue Maréchal-Foch in central Nice. Twenty-two firefighters arrived with six vehicles, fought the blaze with two hoses and checked every floor, including from the outside with a turntable ladder.",
-   "Twenty-two people were led out of the building. A 70-year-old man with mild smoke inhalation was taken to Pasteur 2 hospital. The national and municipal police, gas engineers from GRDF and electricians from Enedis were on the scene.",
-   "Mayor Éric Ciotti said that same evening that almost all residents would be able to return to their flats and that the national police had arrested a suspect. The cause of the fire has not yet been given."
-  ],
-  "b": [
-   "22 firefighters, 6 vehicles",
-   "One person hurt, with mild smoke inhalation",
-   "A suspect has been arrested"
-  ],
-  "pl": "Avenue Maréchal-Foch, Nice"
- },
- "mc-146": {
-  "src": "Леклер закончил сезон-2026 шестым, а чемпионом стал 20-летний Антонелли",
-  "t": "Leclerc ends the 2026 season sixth as 20-year-old Antonelli takes the title",
-  "p": [
-   "The Formula 1 season ended on 6 December in Abu Dhabi. Charles Leclerc finished seventh there and stayed sixth in the drivers' standings: 262 points, 21 fewer than his Ferrari teammate Lewis Hamilton.",
-   "The Monegasque's best moment of the year was his win at Silverstone on 5 July; he took six podiums in all. The most painful stretch was June, with retirements in Monaco and Barcelona. Ferrari, meanwhile, finished second in the Constructors' Championship.",
-   "Kimi Antonelli sealed the title back on 1 November in Mexico City — at 20 he is the youngest champion in history: 10 wins and 442 points, 101 more than Verstappen. Ferrari team principal Frédéric Vasseur says there is only one goal for 2027 — the title; Leclerc will spend the winter in Maranello."
-  ],
-  "b": [
-   "Leclerc finished sixth with 262 points.",
-   "He won at Silverstone and took 6 podiums.",
-   "Ferrari came second among the constructors."
-  ],
-  "pl": "Sainte-Dévote corner"
- },
  "mc-145": {
   "src": "Вилла Alpha на Кап-Ферра ушла за 44,5 млн € — на 15 млн дешевле, чем просили",
   "t": "Villa Alpha on Cap Ferrat sells for €44.5m — €15m below the asking price",
@@ -268,21 +238,6 @@
    "Philippe Starck redesigned it in 2009."
   ],
   "pl": "Saint-Jean-Cap-Ferrat"
- },
- "mc-144": {
-  "src": "Забег U Giru de Natale 13 декабря: какие улицы у порта закроют и где нельзя парковаться",
-  "t": "U Giru de Natale run on 13 December: which streets by the port will close and where you can't park",
-  "p": [
-   "On Sunday, 13 December, the Christmas 10 km U Giru de Natale will run through Monaco — more than 2,000 runners are expected, against 1,900 last year. The start is at 10:30 on Boulevard Albert I; the course goes through the Palace Square, Casino Square and Larvotto, finishing at Port Hercule.",
-   "Parking on the Jules Soccal quay is banned from as early as 9 December, and on Darse Sud from the night of the 11th; both bans last until 14:00 on Sunday. On Sunday itself, from 7:00 to 15:00, the Esplanade des Pêcheurs, Route de la Piscine and part of Quai des États-Unis are closed, and Quai Antoine Ier from 8:00 until noon.",
-   "Entry to the adult race costs €24; online registration closes by Friday. The children's races over 1,000 and 1,600 m are free, starting at 9:00 and 9:30."
-  ],
-  "b": [
-   "The race is on 13 December, starting at 10:30.",
-   "Roads by the port are closed from 7:00 to 15:00.",
-   "The 10 km costs €24, and children run for free."
-  ],
-  "pl": "Port Hercule"
  },
  "mc-142": {
   "src": "Бюджет Монако на 2027 год: НДС проседает на 74 млн €, спасают сделки с недвижимостью",
@@ -314,21 +269,6 @@
   ],
   "pl": "Port Lympia, Nice"
  },
- "mc-137": {
-  "src": "Парковочное место в Монако стоит как квартира: обычное — от 350 000 €, двойное — больше миллиона",
-  "t": "A parking space in Monaco costs as much as a flat: from €350,000 for a standard one, over a million for a double",
-  "p": [
-   "In Monaco, a single parking space in a residential building sells for €300,000–350,000 on average, Monaco Hebdo reported on 8 December. According to estate agents, double spaces go for more than a million. The only cheaper options are open spaces without a garage box (from €50,000) and tiny bays for a Smart car, which can be had for under €200,000.",
-   "Petrini Exclusive Real Estate says that 60–63% of the flats it sells come with parking, and it bluntly advises against buying without one. The trouble with older buildings is that their spaces were designed for last century's cars. Wide boxes, like those at Château d'Azur, are particularly prized, while at Château Amiral the architecture eats into the usable space.",
-   "Another problem is charging electric cars: some buildings simply do not have enough power for a private socket. The public Monaco On stations help out, and charging there is free for now."
-  ],
-  "b": [
-   "A standard space: €300,000–350,000.",
-   "A double space: more than €1 million.",
-   "A space for a small car: under €200,000."
-  ],
-  "pl": "Monte Carlo"
- },
  "mc-97": {
   "t": "An uncensored \"La Vie parisienne\": Christian Lacroix stages Offenbach at the Monte-Carlo Opera",
   "p": [
@@ -359,36 +299,6 @@
   "w": "20 December",
   "pl": "Stade Charles-Ehrmann",
   "src": "Кубок Франции: «Монако» сыграет с клубом из Вильфранша и Больё, который на четыре лиги ниже"
- },
- "mc-147": {
-  "src": "В Ницце задержали 12 человек по делу о грабежах на авеню Жан-Медсен 17 октября",
-  "t": "Nice: 12 arrested over the looting on Avenue Jean-Médecin on 17 October",
-  "p": [
-   "Police carried out the operation on 9 December as part of the investigation into the unrest of 17 October on Avenue Jean-Médecin in Nice. The Nice prosecutor's office confirmed it. On that day, during a protest against the cost of living, the window of a JD Sports shop was smashed and goods were carried off.",
-   "According to the prosecutor's office, several thousand items and cash were stolen, with damage of about €135,000. The suspects were identified from video footage of the scene and phone data. Four have criminal records, and one is already serving a sentence handed down on 20 October.",
-   "Several other shops were looted the same day, including Micromania and Decathlon City. Nine people were already arrested on 4 November in the Decathlon case. The investigation continues; items that cannot be returned to their owners will be given to charities."
-  ],
-  "b": [
-   "Those arrested include 10 adults aged 18 to 48 and two teenagers born in 2011",
-   "The arrests took place in Nice, Cannes, Cagnes-sur-Mer and the Var department",
-   "Some of those arrested admitted taking part, and searches turned up stolen goods",
-   "Three of those arrested were found not to be involved and were released"
-  ],
-  "pl": "Avenue Jean-Médecin, Nice"
- },
- "mc-155": {
-  "src": "В горах над Ниццей — жёлтый уровень лавинной опасности, с пятницы снег, гололёд и сильный ветер",
-  "t": "Yellow avalanche risk in the mountains above Nice; snow, ice and strong winds from Friday",
-  "p": [
-   "Météo-France has issued a yellow avalanche warning for the Alpes-Maritimes for Thursday and Friday, 10 and 11 December. The same level applies in five other Alpine departments, from Alpes-de-Haute-Provence to Haute-Savoie.",
-   "Separate yellow warnings for strong wind, snow and ice are in force from 3 pm on Friday until late at night. Drivers in the mountains are advised not to travel unless necessary: some passes and stretches of road may be closed temporarily.",
-   "Skiers and snowshoers should stick to marked runs, with no off-piste or steep slopes, keep their distance within groups and check the latest avalanche bulletins."
-  ],
-  "b": [
-   "Avalanches: 10–11 December",
-   "Snow, wind and ice from 3 pm on Friday"
-  ],
-  "pl": "Isola 2000"
  },
  "mc-152": {
   "src": "Ницца построит регбийный стадион за 40 млн € — на 8–10 тысяч мест, почти половина из них VIP",
@@ -898,5 +808,95 @@
   ],
   "pl": "Ministry of State, Monaco-Ville",
   "src": "Кто работает в Монако: 60% мужчин, а почти половина людей — в бизнес-профессиях, стройке и ресторанах"
+ },
+ "mc-206": {
+  "src": "2,14 млн € за одну квартиру: сколько Монако тратит на жильё для своих граждан",
+  "t": "€2.14m per flat: what Monaco spends on housing for its citizens",
+  "p": [
+   "Monaco's National Housing Plan is now costed at €2.116bn — for around 990 flats for the Principality's citizens. Divided up fairly, taking all the related construction into account, each flat costs the state roughly €2.14m. By the end of 2025, €1.51bn had already been spent.",
+   "Housing is the largest item in the draft 2027 budget: €280.9m, of which €186.3m goes to the plan itself. The biggest building site is the Bel Air complex: €93.8m in a single year and 223 flats. The first tower is due to be handed over in January 2028, two more in December 2028. Larvotto Supérieur (35 flats), Lierres-Nathalie (60 flats) and Hector Otto will also receive funding.",
+   "The aim is to house three quarters of Monaco's citizens in state flats by 2032 (in 2022 it was around 62%). That requires delivering about 84 flats a year, but 2027 will be empty: minister Christophe Mirmand has admitted as much. Allocation will change, though — from the first quarter of 2027, applicants will rank the available options by preference themselves."
+  ],
+  "b": [
+   "The whole plan costs €2.116bn for ~990 flats",
+   "Bel Air: 223 flats, €93.8m in 2027",
+   "No new state flats in 2027"
+  ],
+  "pl": "National Council, Monaco-Ville"
+ },
+ "mc-205": {
+  "src": "Ницца сокращает 206 ставок в мэрии и метрополии — и одновременно нанимает 200 полицейских",
+  "t": "Nice cuts 206 posts at the town hall and metropole — while hiring 200 police officers",
+  "p": [
+   "Nice town hall and the Nice Côte d'Azur metropole will remove 206 administrative posts. Mayor and metropole president Éric Ciotti says Nice's staff costs are 11% above the average for comparable cities, and the budget can no longer bear it.",
+   "There will be no redundancies, according to the town hall: people retiring simply won't be replaced, and some contracts won't be renewed. Bonuses in the same posts won't be cut either. At the same time, the city wants to recruit 200 municipal police officers.",
+   "Unions, including the CGT, believe the workload on the remaining staff will grow and city services will get worse, and complain that they were not properly informed about the reorganisation. They are demanding negotiations with the town hall."
+  ],
+  "b": [
+   "206 posts are being cut",
+   "No redundancies: retirees won't be replaced",
+   "200 police officers are being hired"
+  ],
+  "pl": "Nice Town Hall"
+ },
+ "mc-204": {
+  "src": "Париса Бруннера оставляют в «Монако» до 2030 года — хотя он выбыл на три месяца",
+  "t": "Monaco to keep Paris Brunner until 2030 — even though he is out for three months",
+  "p": [
+   "Monaco plans to extend Paris Brunner's contract by two years, to 2030, Sky Sports Germany reports (the current deal runs until 2028). The 20-year-old forward has scored eight goals in 14 matches this season.",
+   "The club is preparing the extension despite an injury: Brunner has had muscle surgery and will miss around three months. Borussia Dortmund, the club he joined Monaco from, retains the right to buy the player back by matching any offer, and according to journalists their interest has not faded.",
+   "Talks on new contracts for Brunner and defender Mamadou Coulibaly became possible after France's financial watchdog, the DNCG, lifted Monaco's payroll restrictions ahead of the January transfer window."
+  ],
+  "b": [
+   "New contract until 2030",
+   "8 goals in 14 matches",
+   "Out for around three months"
+  ],
+  "pl": "Stade Louis II"
+ },
+ "mc-203": {
+  "src": "Гитара с 25 000 стразами ушла за 75 000 €: Bal de Noël собрал 353 000 € для приюта животных",
+  "t": "Guitar with 25,000 rhinestones sells for €75,000 as Bal de Noël raises €353,000 for animal shelter",
+  "p": [
+   "On Friday, 11 December, the Bal de Noël was held in the Empire room of the Hôtel de Paris — and raised €353,000. For the first time in the ball's 21-year history, the money goes to the animal welfare society SPA de Monaco: it turns 50 this year and has been headed by Princess Charlene since September 2022. The society's shelter, L'Abri in Peille, opened in 2024 and has room for 40 dogs and 40 cats.",
+   "Prince Albert and Princess Charlene attended. The top lot in the auction, run by Sotheby's, was a guitar by Fabrizio Paoletti depicting the Monte-Carlo Casino and studded with some 25,000 rhinestones — it sold for €75,000. Also on offer were a six-litre bottle of 2010 Médoc, a holiday in Morocco and an Explora Journeys cruise.",
+   "The Monaco Star Award went to chef Yannick Alléno, whose restaurants Pavyllon and L'Abysse at the Hôtel Hermitage hold three Michelin stars between them."
+  ],
+  "b": [
+   "€353,000 raised",
+   "Rhinestone guitar: €75,000",
+   "Money goes to the SPA de Monaco shelter"
+  ],
+  "pl": "Hôtel de Paris"
+ },
+ "mc-202": {
+  "src": "Сказка Monaco United закончилась: женская команда из Монако уступила «Ницце» в Кубке Франции",
+  "t": "Monaco United's fairy tale ends: Monaco women's team loses to Nice in the French Cup",
+  "p": [
+   "Monaco United's women's team, which plays in a regional league, reached the national stage of the French Cup for the first time in its history. Along the way it beat Cagnes Le Cros 5–2, AS Monaco's women's team 3–0 and Bastia in Corsica 4–2.",
+   "On Sunday, 13 December, at the Didier Deschamps stadium in Cap-d'Ail, the opponents were Nice. The visitors converted their first two chances, captain Rachel Robert pulled one back before half-time, but about ten minutes from the end a defensive error led to a penalty — final score 1–3.",
+   "In the league, Monaco United are three points behind the leaders, AS Monaco. The team plays its last match of the year at home on 20 December against Menton."
+  ],
+  "b": [
+   "Score 1–3, 13 December",
+   "First time in the national stage of the Cup",
+   "Next match on 20 December"
+  ],
+  "pl": "Didier Deschamps stadium, Cap-d'Ail"
+ },
+ "mc-201": {
+  "src": "Пятнадцать «Фиат 500» в гирляндах: 18 декабря по Монако проедет рождественский парад",
+  "t": "Fifteen Fiat 500s in fairy lights: a Christmas parade will drive through Monaco on 18 December",
+  "p": [
+   "On Friday, 18 December, the Club Fiat 500 Monte-Carlo is holding its eighth Christmas parade: 15 vintage Fiat 500s decorated with fairy lights and presents will drive through the Principality. The drivers will dress up as Santa Claus and Mrs Claus and hand out chocolate to children and adults.",
+   "It starts at 6pm from the open-air car park of the Fontvieille heliport, then the convoy heads along Boulevard Albert I and arrives at Place du Casino at around 7pm. There you can chat with the drivers and vote for the best car. Admission is free."
+  ],
+  "b": [
+   "18 December, starting at 6pm at the heliport",
+   "Finishing around 7pm at Place du Casino",
+   "Free"
+  ],
+  "w": "18 December",
+  "pl": "Place du Casino"
  }
 }

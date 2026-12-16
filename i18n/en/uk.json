@@ -803,22 +803,6 @@
    "He was granted asylum in Britain in 2015 and citizenship in 2020."
   ]
  },
- "uk-177": {
-  "src": "Сбой Microsoft продолжается, в Британии задеты NHS, аптеки и полиция",
-  "t": "Microsoft outage continues, hitting the NHS, pharmacies and police in Britain",
-  "p": [
-   "Outlook, Teams and other Microsoft 365 services have been failing since Thursday evening. In Britain there were almost 130,000 complaints about Outlook alone at the peak, and problems were reported in 74 countries.",
-   "The NHS email outage may delay prescriptions, the National Pharmacy Association warned. At some GP practices, patients cannot book appointments.",
-   "Police forces are affected too, including the Met, Greater Manchester, Hertfordshire and Dorset, and online reporting is not working everywhere. The government says it is working with Microsoft and has activated contingency plans.",
-   "Microsoft insists this is not a cyberattack. There are now signs of stabilisation, but not everything is working yet. The company says stuck emails will continue to be delivered for another 48 hours.",
-   "Incidents can be reported on 101, or 999 in an emergency. It is best to follow up important emails with a phone call today."
-  ],
-  "b": [
-   "Outlook, Teams and other Microsoft 365 services have been failing since Thursday evening.",
-   "In Britain there were almost 130,000 complaints about Outlook alone at the peak, and problems were reported in 74 countries.",
-   "The NHS email outage may delay prescriptions, the National Pharmacy Association warned."
-  ]
- },
  "uk-240": {
   "src": "JPMorgan хочет построить в Лондоне стеклянную пирамиду высотой 265 метров",
   "t": "JPMorgan wants to build a 265-metre glass pyramid in London",
@@ -877,6 +861,19 @@
    "New rules for paid subscriptions take effect on 1 January 2027, the government says.",
    "If you signed up online, you can also cancel online.",
    "The rules apply only to contracts made from 1 January."
+  ]
+ },
+ "uk-246": {
+  "src": "Две забастовки на метро Лондона перед Рождеством отменили",
+  "t": "Two pre-Christmas Tube strikes in London called off",
+  "p": [
+   "The RMT union has suspended the 24-hour strikes planned for this week. The decision followed talks with TfL. According to the union, management has brought new proposals for the first time in 18 months, including on union representation. Strikes scheduled for December and January have also been suspended.",
+   "The Underground is running a normal service this week, but the RMT still holds a mandate for further strikes."
+  ],
+  "b": [
+   "The RMT union has suspended the 24-hour strikes planned for this week.",
+   "The decision followed talks with TfL.",
+   "Strikes scheduled for December and January have also been suspended."
   ]
  }
 }
