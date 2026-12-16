@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:01:52.582Z",
+ "updated": "2026-12-16T05:39:27.904Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 3,
   "items": [
    {
     "id": "district",
@@ -20,7 +20,7 @@
     "status": "Не ходит на части линии",
     "cause": "сбой сигнализации",
     "text": "Не ходит на части линии, сбой сигнализации",
-    "reason": "District Line: No service between Parsons Green and Wimbledon while we fix a signal failure at Wimbledon Park. GOOD SERVICE on the rest of the line. Tickets are being accepted on South Western Railway and London Buses via any reasonable route."
+    "reason": "District Line: No service between Parsons Green and Wimbledon and SEVERE DELAYS between Earl's Court and Parsons Green while we fix a signal failure at Wimbledon Park. GOOD SERVICE on the rest of the line. Tickets are being accepted on South Western Railway and London Buses via any reasonable route."
    },
    {
     "id": "mildmay",
@@ -33,24 +33,25 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "MILDMAY LINE: Tuesday 15, Wednesday 16, Thursday 17 and Friday 18 December, until 0615 each morning, no southbound service from Willesden Junction to Shepherds Bush. The 0552 first train from Willesden Junction to Clapham Junction starts from Shepherd's Bush and the 0608 second train from Willesden Junction to Clapham Junction does not run. Use the next service at 0623 or local bus routes 220 or 228. The 0611 Stratford to Clapham Junction train starts at Shepherds Bush, and the 0651 Stratford to Richmond train starts at Acton Central."
+   },
+   {
+    "id": "lioness",
+    "name": "Lioness",
+    "bg": "#FAA61A",
+    "fg": "#111",
+    "mode": "overground",
+    "severity": 7,
+    "status": "Сокращённое движение",
+    "cause": "",
+    "text": "Сокращённое движение",
+    "reason": "LIONESS LINE: Tuesday 15, Wednesday 16, Thursday 17 and Friday 18 December, the 0529 train from Watford Junction to Euston will start from Harrow & Wealdstone at 0546"
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 9,
   "items": [
-   {
-    "badge": "A206",
-    "title": "Woolwich Road (Greenwich)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     0.042495,
-     51.491683
-    ]
-   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -96,14 +97,25 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
+    "badge": "A127",
+    "title": "Southend Arterial Road (Havering)",
+    "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     0.271282,
+     51.575557
+    ]
+   },
+   {
+    "badge": "A121",
+    "title": "Monarchs Way (UNK)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.032284,
+     51.683544
     ]
    }
   ]
