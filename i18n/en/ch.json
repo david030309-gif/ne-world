@@ -749,21 +749,6 @@
    "On board was Qatar's finance minister, who met President Guy Parmelin the same day."
   ]
  },
- "ch-1076": {
-  "src": "Deutsche Bank годами обслуживала российских олигархов через Швейцарию",
-  "t": "Deutsche Bank served Russian oligarchs through Switzerland for years",
-  "p": [
-   "Two whistleblowers handed journalists more than 15 million internal Deutsche Bank documents. It is the largest banking leak in history, bigger than the Panama Papers. The material was analysed by Tages-Anzeiger, Spiegel, the FT and the NYT.",
-   "According to the investigation, the bank looked after about 20 Russian oligarchs in Zurich and Geneva, including people whose closeness to Putin was well known inside the bank. As early as 2015, about 60% of Deutsche Bank's Russian business was concentrated in Switzerland. In 2014 Viktor Vekselberg had at least €870 million there, and Mikhail Fridman about €1.4 billion.",
-   "The Swiss units sometimes refused to hand over client data even to colleagues at head office, citing banking secrecy. The bank denies hiding Russian clients from the authorities.",
-   "In the case involving Suleiman Kerimov's circle, the Swiss Attorney General's office is investigating five people on suspicion of money laundering and sanctions violations."
-  ],
-  "b": [
-   "Two whistleblowers handed journalists more than 15 million internal Deutsche Bank documents.",
-   "It is the largest banking leak in history, bigger than the Panama Papers.",
-   "The material was analysed by Tages-Anzeiger, Spiegel, the FT and the NYT."
-  ]
- },
  "ch-1140": {
   "src": "Разбираешь гардероб перед праздниками?",
   "t": "Clearing out your wardrobe before the holidays?",
@@ -821,6 +806,20 @@
    "A left-wing coalition (SP, the Greens and the Unia union) has launched its campaign for the “Democracy Initiative”.",
    "Under it, anyone who has lived legally in Switzerland for 5 years would have the right to apply for citizenship.",
    "Applicants must have no serious criminal convictions, pose no security threat and have a basic knowledge of one of the national languages."
+  ]
+ },
+ "ch-1152": {
+  "src": "Мошенники пишут от имени Почты и указывают ваше настоящее имя и адрес",
+  "t": "Scammers pose as Swiss Post and use your real name and address",
+  "p": [
+   "A 20 Minuten reader received an email about a parcel supposedly waiting for her at a post office. To get it, she was asked to pay 2.90 francs within 48 hours by clicking a button. The email contained her full name and correct address.",
+   "Swiss Post says it is not aware of any leak of customer data. According to the company, scammers gather details from old data leaks and public sources. Similar reports came in last week as well, and a warning is already posted on Swiss Post's website.",
+   "Cybersecurity expert Marc Ruef says AI is making such emails ever more convincing. Check the sender's address and never pay through links in emails."
+  ],
+  "b": [
+   "A 20 Minuten reader received an email about a parcel supposedly waiting for her at a post office.",
+   "She was asked to pay 2.90 francs within 48 hours by clicking a button.",
+   "The email contained her full name and correct address."
   ]
  }
 }
