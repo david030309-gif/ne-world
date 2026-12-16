@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:39:38.213Z",
+ "updated": "2026-12-16T04:22:43.017Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -16,17 +16,6 @@
   "total": 10,
   "items": [
    {
-    "badge": "A206",
-    "title": "Woolwich Road (Greenwich)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     0.042495,
-     51.491683
-    ]
-   },
-   {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -35,6 +24,17 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "A206",
+    "title": "Woolwich Road (Greenwich)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     0.042495,
+     51.491683
     ]
    },
    {
@@ -71,14 +71,14 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     0.058788,
+     51.554479
     ]
    }
   ]
