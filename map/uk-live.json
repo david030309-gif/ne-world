@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:29:38.463Z",
+ "updated": "2026-12-17T16:11:26.647Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -23,18 +23,6 @@
     "reason": "Bakerloo Line: Severe delays due to an earlier signal failure at Kensal Green and due to train cancellations. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services."
    },
    {
-    "id": "elizabeth",
-    "name": "Elizabeth",
-    "bg": "#6950A1",
-    "fg": "#fff",
-    "mode": "elizabeth-line",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Severe delays between Paddington and Heathrow Airport/Reading due to an earlier trespasser on the track at Hanwell. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground, Great Western Railway and South Western Railway."
-   },
-   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
@@ -45,6 +33,18 @@
     "cause": "погода",
     "text": "Небольшие задержки, погода",
     "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "elizabeth",
+    "name": "Elizabeth",
+    "bg": "#6950A1",
+    "fg": "#fff",
+    "mode": "elizabeth-line",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Minor delays between Paddington and Heathrow Airport/Reading due to an earlier trespasser on the track at Hanwell."
    },
    {
     "id": "northern",
@@ -62,7 +62,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 14,
+  "total": 15,
   "items": [
    {
     "badge": "A243",
