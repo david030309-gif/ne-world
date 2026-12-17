@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:56:46.084Z",
+ "updated": "2026-12-17T15:29:38.463Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -62,7 +62,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 13,
+  "total": 14,
   "items": [
    {
     "badge": "A243",
@@ -73,6 +73,17 @@
     "ll": [
      -0.316455,
      51.344424
+    ]
+   },
+   {
+    "badge": "A406",
+    "title": "Southend Road (Waltham Forest)",
+    "text": "Сломанная машина",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.014362,
+     51.600434
     ]
    },
    {
@@ -106,17 +117,6 @@
     "ll": [
      -0.098252,
      51.593518
-    ]
-   },
-   {
-    "badge": "A13",
-    "title": "Thames Gateway (Havering)",
-    "text": "Сломанная машина",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.207357,
-     51.505203
     ]
    },
    {
