@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:00:14.813Z",
+ "updated": "2026-12-17T00:52:13.158Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 3,
   "items": [
    {
     "id": "mildmay",
@@ -21,18 +21,6 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "MILDMAY LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, after 2345 each evening, no westbound service from Camden Road to Willesden Junction. The 2359 and 0015 services from Stratford will terminate at Camden Road. Use London Overground services from Euston to Willesden Junction, Northern line from Camden Town, or local bus routes 1, 24, 46 88 and 214 from Camden Road / Camden Town."
-   },
-   {
-    "id": "lioness",
-    "name": "Lioness",
-    "bg": "#FAA61A",
-    "fg": "#111",
-    "mode": "overground",
-    "severity": 7,
-    "status": "Сокращённое движение",
-    "cause": "",
-    "text": "Сокращённое движение",
-    "reason": "LIONESS LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, the 2345 train from Euston to Watford Junction will terminate at Willesden Junction at 2359"
    },
    {
     "id": "central",
@@ -76,6 +64,28 @@
     ]
    },
    {
+    "badge": "A3211",
+    "title": "Victoria Embankment (Westminster)",
+    "text": "Emergency service incidents, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.124211,
+     51.501127
+    ]
+   },
+   {
+    "badge": "A206",
+    "title": "Woolwich Road (Greenwich)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     0.04126,
+     51.491363
+    ]
+   },
+   {
     "badge": "A206",
     "title": "Woolwich Road (Greenwich)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -98,17 +108,6 @@
     ]
    },
    {
-    "badge": "A206",
-    "title": "Woolwich Road (Greenwich)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     0.04126,
-     51.491363
-    ]
-   },
-   {
     "badge": "A40",
     "title": "Westway (Westminster)",
     "text": "Дорожные работы, сужение полос",
@@ -117,17 +116,6 @@
     "ll": [
      -0.174278,
      51.520091
-    ]
-   },
-   {
-    "badge": "A4127",
-    "title": "Greenford Road (Ealing)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.343346,
-     51.541916
     ]
    }
   ]
