@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:51:59.228Z",
+ "updated": "2026-12-17T21:23:49.593Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -38,8 +38,19 @@
  },
  "roads": {
   "ok": true,
-  "total": 12,
+  "total": 11,
   "items": [
+   {
+    "badge": "A40",
+    "title": "Western Avenue (Ealing,Hammersmith & Fulham)",
+    "text": "Опасность на дороге, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     -0.251276,
+     51.513993
+    ]
+   },
    {
     "badge": "A10",
     "title": "Kingsland Road (Hackney)",
@@ -63,17 +74,6 @@
     ]
    },
    {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.098252,
-     51.593518
-    ]
-   },
-   {
     "badge": "!",
     "title": "Charlton Church Lane (Greenwich)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -85,6 +85,17 @@
     ]
    },
    {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.098252,
+     51.593518
+    ]
+   },
+   {
     "badge": "A40",
     "title": "Westway (Westminster)",
     "text": "Дорожные работы, сужение полос",
@@ -93,17 +104,6 @@
     "ll": [
      -0.174278,
      51.520091
-    ]
-   },
-   {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
     ]
    }
   ]
@@ -165,10 +165,7 @@
     "area": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
     "county": "Cumberland",
     "river": "Derwent, Stonethwaite Beck",
-    "ll": [
-     -3.1482,
-     54.55941
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -176,10 +173,7 @@
     "area": "Rivers Duddon, Crake and Mill Beck",
     "county": "Cumberland, Westmorland and Furness",
     "river": "River Duddon, River Crake, Mill Beck",
-    "ll": [
-     -3.21857,
-     54.30575
-    ]
+    "ll": null
    }
   ]
  },
