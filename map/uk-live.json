@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:21:41.434Z",
+ "updated": "2026-12-17T17:54:45.468Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 5,
   "items": [
    {
     "id": "bakerloo",
@@ -23,6 +23,18 @@
     "reason": "Bakerloo Line: Severe delays due to due to train cancellations. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services."
    },
    {
+    "id": "elizabeth",
+    "name": "Elizabeth",
+    "bg": "#6950A1",
+    "fg": "#fff",
+    "mode": "elizabeth-line",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "проблема с путями",
+    "text": "Сильные задержки, проблема с путями",
+    "reason": "Severe delays between Whitechapel and Shenfield while we fix a faulty track at Forest Gate. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground and Greater Anglia."
+   },
+   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
@@ -33,6 +45,18 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "District Line: Minor delays between Upminster and Barking due to train cancellations. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "northern",
@@ -50,7 +74,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 15,
+  "total": 16,
   "items": [
    {
     "badge": "A243",
@@ -122,10 +146,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 3,
+  "total": 4,
   "severe": 0,
   "warnings": 0,
-  "alerts": 3,
+  "alerts": 4,
   "items": [
    {
     "level": 3,
@@ -136,6 +160,17 @@
     "ll": [
      -3.64452,
      50.28593
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "North Sea coast at Bridlington",
+    "county": "East Riding of Yorkshire",
+    "river": "North Sea",
+    "ll": [
+     -0.17992,
+     54.06263
     ]
    },
    {
