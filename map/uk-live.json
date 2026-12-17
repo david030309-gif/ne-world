@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:42:02.119Z",
+ "updated": "2026-12-17T02:21:49.225Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -24,17 +24,6 @@
     "ll": [
      -0.293553,
      51.529829
-    ]
-   },
-   {
-    "badge": "A3211",
-    "title": "Victoria Embankment (Westminster)",
-    "text": "Emergency service incidents, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.124211,
-     51.501127
     ]
    },
    {
@@ -68,6 +57,17 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "A3211",
+    "title": "Victoria Embankment (Westminster)",
+    "text": "Emergency service incidents",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.124211,
+     51.501127
     ]
    },
    {
