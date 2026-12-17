@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:29:13.626Z",
+ "updated": "2026-12-17T08:23:26.317Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "items": [
-   {
-    "id": "bakerloo",
-    "name": "Bakerloo",
-    "bg": "#B36305",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "пожарная тревога",
-    "text": "Не ходит на части линии, пожарная тревога",
-    "reason": "Bakerloo Line: No service between Lambeth North and Elephant & Castle while we investigate a a fire alarm at Elephant & Castle. Tickets are being accepted on London Buses"
-   },
    {
     "id": "northern",
     "name": "Northern",
@@ -50,8 +38,30 @@
  },
  "roads": {
   "ok": true,
-  "total": 9,
+  "total": 12,
   "items": [
+   {
+    "badge": "A243",
+    "title": "Leatherhead Road (Kingston upon Thames)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.316455,
+     51.344424
+    ]
+   },
+   {
+    "badge": "A406",
+    "title": "Southend Road (Waltham Forest)",
+    "text": "Авария",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     0.003039,
+     51.598617
+    ]
+   },
    {
     "badge": "A4127",
     "title": "Greenford Road (Ealing)",
@@ -61,6 +71,17 @@
     "ll": [
      -0.343346,
      51.541916
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    },
    {
@@ -83,39 +104,6 @@
     "ll": [
      -0.174278,
      51.520091
-    ]
-   },
-   {
-    "badge": "A3211",
-    "title": "Victoria Embankment (Westminster)",
-    "text": "Emergency service incidents",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.124211,
-     51.501127
-    ]
-   },
-   {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
-    ]
-   },
-   {
-    "badge": "A121",
-    "title": "Monarchs Way (UNK)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.032284,
-     51.683544
     ]
    }
   ]
