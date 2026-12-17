@@ -1,4 +1,19 @@
 {
+ "ch-1155": {
+  "src": "24 и 31 декабря магазины Швейцарии закроются раньше",
+  "t": "Swiss shops will close early on 24 and 31 December",
+  "p": [
+   "Lidl, Aldi, Migros, Coop and Denner will shorten their opening hours on Christmas Eve and New Year's Eve. The companies say it is a way of thanking staff for the busiest season of the year.",
+   "Lidl will close almost all its shops at 17:00 on Christmas Eve and most of them at 18:00 on New Year's Eve. In some cantons, such as Solothurn and Olten, local rules mean they close as early as 16:00. Aldi closes at 17:00 on both days.",
+   "Most Migros shops are open until 16:00 or 17:00, and Coop until between 16:00 and 18:00. Denner has no uniform hours; many of its branches will close at 16:00.",
+   "Shops at railway stations, airports and shopping centres stay open longer."
+  ],
+  "b": [
+   "Lidl, Aldi, Migros, Coop and Denner will shorten their opening hours on Christmas Eve and New Year's Eve.",
+   "The companies say it is a way of thanking staff for the busiest season of the year.",
+   "Lidl will close almost all its shops at 17:00 on Christmas Eve and most of them at 18:00 on New Year's Eve."
+  ]
+ },
  "ch-1154": {
   "src": "Неделя на лыжах в Швейцарии для семьи из четырёх человек стоит до 12 200 франков",
   "t": "A week of skiing in Switzerland for a family of four costs up to 12,200 francs",
@@ -735,21 +750,6 @@
    "Next weekend FLÂNEUR turns one in Zurich!",
    "To mark the occasion, on Saturday 21 November there is a walk through Calatrava's Zurich.",
    "Cash payment on the spot."
-  ]
- },
- "ch-1079": {
-  "src": "В пятницу ожидаются протесты в 11 городах Швейцарии",
-  "t": "Protests expected in 11 Swiss cities on Friday",
-  "p": [
-   "A youth strike against the rising military budget and cuts to social spending will take place on 20 November. It is organised by JUSO, the Young Greens, GSoA, Klimastreik and the VPOD union. Instead of weapons, they want investment in affordable housing, education, the climate and healthcare.",
-   "Basel at 14:00, De-Wette-Park<br>Zurich at 17:00, by the Landesmuseum<br>Bern and St. Gallen at 17:30, Münsterplatz and Kornhausplatz<br>Geneva and Neuchâtel at 18:00<br>Lausanne at 18:30, Montbenon",
-   "Protests are also expected in Bellinzona, Winterthur, Biel and Lugano. In Zurich, police have not allowed the march to go through the centre, because demonstrations there are not permitted during Advent.",
-   "The protest is part of a wave across Europe. In October, a demonstration in Paris turned into riots, with more than 1,200 people arrested. The organisers promise peaceful protests, but police in the cities are preparing for anything."
-  ],
-  "b": [
-   "It is organised by JUSO, the Young Greens, GSoA, Klimastreik and the VPOD union.",
-   "Instead of weapons, they want investment in affordable housing, education, the climate and healthcare.",
-   "In Zurich, police have not allowed the march to go through the centre, because demonstrations there are not permitted during Advent."
   ]
  },
  "ch-1140": {
