@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:28:03.416Z",
+ "updated": "2026-12-17T11:13:33.508Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -38,7 +38,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 13,
+  "total": 14,
   "items": [
    {
     "badge": "A243",
@@ -74,17 +74,6 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.214323,
-     51.465613
-    ]
-   },
-   {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -105,15 +94,26 @@
      -0.174278,
      51.520091
     ]
+   },
+   {
+    "badge": "A3211",
+    "title": "Victoria Embankment (Westminster)",
+    "text": "Emergency service incidents",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.124211,
+     51.501127
+    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 2,
+  "total": 1,
   "severe": 0,
   "warnings": 0,
-  "alerts": 2,
+  "alerts": 1,
   "items": [
    {
     "level": 3,
@@ -124,17 +124,6 @@
     "ll": [
      -3.1482,
      54.55941
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Severn Vyrnwy confluence",
-    "county": "Shropshire",
-    "river": "River Severn, River Vyrnwy",
-    "ll": [
-     -2.9956,
-     52.7687
     ]
    }
   ]
