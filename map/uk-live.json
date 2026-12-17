@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:56:17.672Z",
+ "updated": "2026-12-17T22:22:24.028Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 3,
   "items": [
    {
     "id": "bakerloo",
@@ -21,6 +21,18 @@
     "cause": "погода",
     "text": "Сильные задержки, погода",
     "reason": "Bakerloo Line: Severe delays due to due to train cancellations. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 7,
+    "status": "Сокращённое движение",
+    "cause": "",
+    "text": "Сокращённое движение",
+    "reason": "MILDMAY LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only."
    },
    {
     "id": "northern",
@@ -38,7 +50,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 12,
   "items": [
    {
     "badge": "A40",
@@ -63,17 +75,6 @@
     ]
    },
    {
-    "badge": "!",
-    "title": "Charlton Church Lane (Greenwich)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     0.032068,
-     51.486808
-    ]
-   },
-   {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -82,6 +83,17 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "!",
+    "title": "Charlton Church Lane (Greenwich)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     0.032068,
+     51.486808
     ]
    },
    {
