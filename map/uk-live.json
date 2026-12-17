@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:50:22.782Z",
+ "updated": "2026-12-17T17:21:41.434Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -18,9 +18,9 @@
     "mode": "tube",
     "severity": 6,
     "status": "Сильные задержки",
-    "cause": "сбой сигнализации",
-    "text": "Сильные задержки, сбой сигнализации",
-    "reason": "Bakerloo Line: Severe delays due to an earlier signal failure at Kensal Green and due to train cancellations. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services."
+    "cause": "погода",
+    "text": "Сильные задержки, погода",
+    "reason": "Bakerloo Line: Severe delays due to due to train cancellations. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services."
    },
    {
     "id": "central",
