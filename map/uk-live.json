@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:24:26.647Z",
+ "updated": "2026-12-17T14:14:30.868Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 4,
   "items": [
    {
     "id": "bakerloo",
@@ -23,6 +23,18 @@
     "reason": "Bakerloo Line: Severe delays between Queen's Park and Harrow & Wealdstone due to an earlier signal failure at Kensal Green. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services. GOOD SERVICE on the rest of the line."
    },
    {
+    "id": "elizabeth",
+    "name": "Elizabeth",
+    "bg": "#6950A1",
+    "fg": "#fff",
+    "mode": "elizabeth-line",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "проблема с путями",
+    "text": "Сильные задержки, проблема с путями",
+    "reason": "Severe delays between Paddington and Heathrow Airport/Reading due to an earlier trespasser on the track at Hanwell. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground, Great Western Railway and South Western Railway."
+   },
+   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
@@ -33,30 +45,6 @@
     "cause": "погода",
     "text": "Небольшие задержки, погода",
     "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "elizabeth",
-    "name": "Elizabeth",
-    "bg": "#6950A1",
-    "fg": "#fff",
-    "mode": "elizabeth-line",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Minor delays between Paddington and Reading / Heathrow Terminals while we fix a faulty train at Maidenhead. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "lioness",
-    "name": "Lioness",
-    "bg": "#FAA61A",
-    "fg": "#111",
-    "mode": "overground",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "сбой сигнализации",
-    "text": "Небольшие задержки, сбой сигнализации",
-    "reason": "Lioness Line: Minor delays due to an earlier signal failure at Kensal Green."
    },
    {
     "id": "northern",
@@ -74,7 +62,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 12,
+  "total": 13,
   "items": [
    {
     "badge": "A243",
@@ -121,6 +109,17 @@
     ]
    },
    {
+    "badge": "A13",
+    "title": "Thames Gateway (Havering)",
+    "text": "Сломанная машина",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.207357,
+     51.505203
+    ]
+   },
+   {
     "badge": "A40",
     "title": "Westway (Westminster)",
     "text": "Дорожные работы, сужение полос",
@@ -129,17 +128,6 @@
     "ll": [
      -0.174278,
      51.520091
-    ]
-   },
-   {
-    "badge": "A3211",
-    "title": "Victoria Embankment (Westminster)",
-    "text": "Emergency service incidents",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.124211,
-     51.501127
     ]
    }
   ]
