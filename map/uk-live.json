@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:14:30.868Z",
+ "updated": "2026-12-17T14:56:46.084Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -20,7 +20,7 @@
     "status": "Сильные задержки",
     "cause": "сбой сигнализации",
     "text": "Сильные задержки, сбой сигнализации",
-    "reason": "Bakerloo Line: Severe delays between Queen's Park and Harrow & Wealdstone due to an earlier signal failure at Kensal Green. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services. GOOD SERVICE on the rest of the line."
+    "reason": "Bakerloo Line: Severe delays due to an earlier signal failure at Kensal Green and due to train cancellations. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services."
    },
    {
     "id": "elizabeth",
