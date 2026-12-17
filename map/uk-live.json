@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:08:38.514Z",
+ "updated": "2026-12-17T20:16:29.216Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 3,
   "items": [
    {
     "id": "bakerloo",
@@ -21,18 +21,6 @@
     "cause": "погода",
     "text": "Сильные задержки, погода",
     "reason": "Bakerloo Line: Severe delays due to due to train cancellations. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services."
-   },
-   {
-    "id": "elizabeth",
-    "name": "Elizabeth",
-    "bg": "#6950A1",
-    "fg": "#fff",
-    "mode": "elizabeth-line",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Severe delays between Whitechapel and Shenfield while we fix a faulty track at Forest Gate. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground, London Buses, Liberty line, C2C and Greater Anglia."
    },
    {
     "id": "central",
@@ -62,28 +50,17 @@
  },
  "roads": {
   "ok": true,
-  "total": 16,
+  "total": 14,
   "items": [
    {
     "badge": "A10",
     "title": "Kingsland Road (Hackney)",
-    "text": "Asset issues",
+    "text": "Повреждение покрытия",
     "severity": "Serious",
     "rank": 5,
     "ll": [
      -0.076822,
      51.53923
-    ]
-   },
-   {
-    "badge": "A243",
-    "title": "Leatherhead Road (Kingston upon Thames)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.316455,
-     51.344424
     ]
    },
    {
@@ -98,17 +75,6 @@
     ]
    },
    {
-    "badge": "A4127",
-    "title": "Greenford Road (Ealing)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.343346,
-     51.541916
-    ]
-   },
-   {
     "badge": "A121",
     "title": "Monarchs Way (UNK)",
     "text": "Дорожные работы",
@@ -120,6 +86,17 @@
     ]
    },
    {
+    "badge": "!",
+    "title": "Charlton Church Lane (Greenwich)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     0.032068,
+     51.486808
+    ]
+   },
+   {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -128,6 +105,17 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "A40",
+    "title": "Westway (Westminster)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.174278,
+     51.520091
     ]
    }
   ]
