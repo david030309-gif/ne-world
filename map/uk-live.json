@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:13:33.508Z",
+ "updated": "2026-12-17T11:48:00.109Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,20 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 4,
   "items": [
+   {
+    "id": "elizabeth",
+    "name": "Elizabeth",
+    "bg": "#6950A1",
+    "fg": "#fff",
+    "mode": "elizabeth-line",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "неисправность поезда",
+    "text": "Сильные задержки, неисправность поезда",
+    "reason": "Severe delays between Paddington and Reading / Heathrow Terminals while we fix a faulty train at Maidenhead. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground."
+   },
    {
     "id": "central",
     "name": "Central",
@@ -21,6 +33,18 @@
     "cause": "погода",
     "text": "Небольшие задержки, погода",
     "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Mildmay Line: Minor delays while we fix a points failure at Stratford."
    },
    {
     "id": "northern",
