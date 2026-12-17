@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:16:21.387Z",
+ "updated": "2026-12-17T23:44:11.804Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "items": [
    {
     "id": "bakerloo",
@@ -21,18 +21,6 @@
     "cause": "погода",
     "text": "Сильные задержки, погода",
     "reason": "Bakerloo Line: Severe delays due to due to train cancellations. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services."
-   },
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 7,
-    "status": "Сокращённое движение",
-    "cause": "",
-    "text": "Сокращённое движение",
-    "reason": "MILDMAY LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only."
    },
    {
     "id": "northern",
@@ -50,19 +38,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 12,
+  "total": 10,
   "items": [
-   {
-    "badge": "A13",
-    "title": "Alfreds Way (Barking & Dagenham,Newham)",
-    "text": "Emergency service incidents, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     0.07958,
-     51.527258
-    ]
-   },
    {
     "badge": "A40",
     "title": "Western Avenue (Ealing,Hammersmith & Fulham)",
@@ -86,17 +63,6 @@
     ]
    },
    {
-    "badge": "!",
-    "title": "Charlton Church Lane (Greenwich)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     0.032068,
-     51.486808
-    ]
-   },
-   {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -108,6 +74,17 @@
     ]
    },
    {
+    "badge": "!",
+    "title": "Charlton Church Lane (Greenwich)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     0.032068,
+     51.486808
+    ]
+   },
+   {
     "badge": "A40",
     "title": "Westway (Westminster)",
     "text": "Дорожные работы, сужение полос",
@@ -116,6 +93,17 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.15332,
+     51.504823
     ]
    }
   ]
@@ -144,10 +132,7 @@
     "area": "South Devon coast from Start Point to Dawlish Warren",
     "county": "Devon, Torbay",
     "river": "South Devon Coast",
-    "ll": [
-     -3.64452,
-     50.28593
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -155,10 +140,7 @@
     "area": "North Sea coast at Bridlington",
     "county": "East Riding of Yorkshire",
     "river": "North Sea",
-    "ll": [
-     -0.17992,
-     54.06263
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -166,10 +148,7 @@
     "area": "Mid Bristol Avon area",
     "county": "Bath and North East Somerset, Wiltshire",
     "river": "Bristol River Avon",
-    "ll": [
-     -2.13772,
-     51.34434
-    ]
+    "ll": null
    },
    {
     "level": 3,
