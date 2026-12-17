@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:37:46.894Z",
+ "updated": "2026-12-17T04:24:03.561Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -13,17 +13,17 @@
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 9,
   "items": [
    {
-    "badge": "A40",
-    "title": "Western Avenue (Ealing)",
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
     "severity": "Moderate",
     "rank": 4,
     "ll": [
-     -0.293553,
-     51.529829
+     -0.098252,
+     51.593518
     ]
    },
    {
@@ -35,17 +35,6 @@
     "ll": [
      0.042495,
      51.491683
-    ]
-   },
-   {
-    "badge": "A1080",
-    "title": "Westbury Avenue (Haringey)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.098252,
-     51.593518
     ]
    },
    {
@@ -71,14 +60,25 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     0.058788,
+     51.554479
+    ]
+   },
+   {
+    "badge": "A4127",
+    "title": "Greenford Road (Ealing)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.343346,
+     51.541916
     ]
    }
   ]
