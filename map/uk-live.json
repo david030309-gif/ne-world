@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:10:45.227Z",
+ "updated": "2026-12-17T09:53:55.680Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,32 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "items": [
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "сбой сигнализации",
-    "text": "Сильные задержки, сбой сигнализации",
-    "reason": "District Line: Severe delays between Turnham Green and Richmond due to an earlier signal system failure at Turnham Green. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "northern",
-    "name": "Northern",
-    "bg": "#000000",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Northern Line: Severe delays from Camden Town to Battersea Power Station via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line. Tickets will be accepted on London Buses and Southeastern services via any reasonable route."
-   },
    {
     "id": "central",
     "name": "Central",
@@ -45,12 +21,24 @@
     "cause": "погода",
     "text": "Небольшие задержки, погода",
     "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "northern",
+    "name": "Northern",
+    "bg": "#000000",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Northern Line: Minor delays between Camden Town and Battersea Power Station via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 12,
+  "total": 13,
   "items": [
    {
     "badge": "A243",
@@ -64,17 +52,6 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.214323,
-     51.465613
-    ]
-   },
-   {
     "badge": "A4127",
     "title": "Greenford Road (Ealing)",
     "text": "Дорожные работы",
@@ -83,6 +60,28 @@
     "ll": [
      -0.343346,
      51.541916
+    ]
+   },
+   {
+    "badge": "A121",
+    "title": "Monarchs Way (UNK)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.032284,
+     51.683544
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    },
    {
@@ -105,17 +104,6 @@
     "ll": [
      -0.174278,
      51.520091
-    ]
-   },
-   {
-    "badge": "A3211",
-    "title": "Victoria Embankment (Westminster)",
-    "text": "Emergency service incidents",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.124211,
-     51.501127
     ]
    }
   ]
