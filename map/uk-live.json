@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:23:49.593Z",
+ "updated": "2026-12-17T21:56:17.672Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -38,7 +38,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 11,
+  "total": 10,
   "items": [
    {
     "badge": "A40",
@@ -60,17 +60,6 @@
     "ll": [
      -0.076822,
      51.53923
-    ]
-   },
-   {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.15332,
-     51.504823
     ]
    },
    {
@@ -104,6 +93,17 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.15332,
+     51.504823
     ]
    }
   ]
@@ -165,7 +165,10 @@
     "area": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
     "county": "Cumberland",
     "river": "Derwent, Stonethwaite Beck",
-    "ll": null
+    "ll": [
+     -3.1482,
+     54.55941
+    ]
    },
    {
     "level": 3,
@@ -173,7 +176,10 @@
     "area": "Rivers Duddon, Crake and Mill Beck",
     "county": "Cumberland, Westmorland and Furness",
     "river": "River Duddon, River Crake, Mill Beck",
-    "ll": null
+    "ll": [
+     -3.21857,
+     54.30575
+    ]
    }
   ]
  },
