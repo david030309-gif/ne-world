@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:46:12.757Z",
+ "updated": "2026-12-18T13:37:31.779Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 2,
   "items": [
    {
     "id": "bakerloo",
@@ -16,11 +16,11 @@
     "bg": "#B36305",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
+    "severity": 6,
+    "status": "Сильные задержки",
     "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Bakerloo Line: Minor delays due to train cancellations."
+    "text": "Сильные задержки",
+    "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Lioness line, London Northwestern Railway and Thameslink."
    },
    {
     "id": "central",
@@ -33,42 +33,6 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "circle",
-    "name": "Circle",
-    "bg": "#FFD300",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "Circle Line: Minor delays due to an earlier track inspection at Aldgate."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "District Line: Minor delays due to an earlier track inspection at Aldgate."
-   },
-   {
-    "id": "hammersmith-city",
-    "name": "Hammersmith & City",
-    "bg": "#F3A9BB",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "Hammersmith and City Line: Minor delays due to an earlier track inspection at Aldgate."
    }
   ]
  },
@@ -132,24 +96,24 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
+    "badge": "A4000",
+    "title": "High Street (Ealing)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     0.058788,
-     51.554479
+     -0.276293,
+     51.508325
     ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 8,
+  "total": 9,
   "severe": 0,
   "warnings": 0,
-  "alerts": 8,
+  "alerts": 9,
   "items": [
    {
     "level": 3,
@@ -160,6 +124,17 @@
     "ll": [
      -2.05331,
      51.53083
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Christchurch Harbour",
+    "county": "Bournemouth, Christchurch and Poole",
+    "river": "English Channel",
+    "ll": [
+     -1.76465,
+     50.72976
     ]
    },
    {
