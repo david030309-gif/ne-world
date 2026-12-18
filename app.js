@@ -753,11 +753,13 @@ function needLeaflet(){if(window.L)return Promise.resolve();return needLeaflet.p
 const MCB={mc:[[43.7265,7.4105],[43.7485,7.4395]],nice:[[43.690,7.245],[43.712,7.285]],all:[[43.684,7.235],[43.752,7.447]]};
 let mcf='Всё',mcMap=null,mcLayer=null,mcMk={};
 const MCF={'Всё':p=>1,'Движ':p=>['Тусовки','Афиша','Нетворкинг'].includes(p.cat),'Тусовки':p=>p.cat==='Тусовки','Афиша':p=>p.cat==='Афиша','Нетворкинг':p=>p.cat==='Нетворкинг','Спорт':p=>p.cat==='Спорт','Новости':p=>!p.start&&!['Тусовки','Афиша','Нетворкинг'].includes(p.cat)};
-function mcPins(){const fresh=p=>p.start?new Date(p.end||p.start)>Date.now():Date.now()-new Date(p.date)<14*864e5||['Тусовки','Нетворкинг'].includes(p.cat);
+// a post whose «end» (or «start», for events without an end) is in the past is over: it leaves the maps (David, 18.12.2026)
+const gone=p=>{const e=p.end||p.start;return !!e&&new Date(e)<=Date.now()};
+function mcPins(){const fresh=p=>!gone(p)&&(p.start||Date.now()-new Date(p.date)<14*864e5&&!['Тусовки','Афиша','Нетворкинг'].includes(p.cat));   // a party or show without a date is a report of something already over
  return DATA.mc.filter(p=>p.geo&&fresh(p)&&MCF[mcf](p))}
 function mcEvRow(p){const [d,m]=p.start?mcDate(p):['',''],now=mcNow(p);
  return `<button class="ev" data-mcev="${p.id}"><span class="bd mcb" style="--c:${mcCol(p.cat)}">${now?'сейчас':p.start?`${d} ${m}`:esc(p.cat)}</span><span><b>${esc(p.title)}</b><small>${esc(p.place||p.city)}${p.when?' · '+esc(p.when):''}</small></span></button>`}
-function renderMapMC(){const ev=mcEvents(),now=ev.filter(mcNow),next=ev.filter(p=>!mcNow(p)),news=DATA.mc.filter(p=>!p.start&&p.geo&&Date.now()-new Date(p.date)<7*864e5).slice(0,8);
+function renderMapMC(){const ev=mcEvents(),now=ev.filter(mcNow),next=ev.filter(p=>!mcNow(p)),news=DATA.mc.filter(p=>!p.start&&p.geo&&!gone(p)&&Date.now()-new Date(p.date)<7*864e5).slice(0,8);
  $('#feed').innerHTML=`<section class="mapv mcmapv">
   <div class="mapcard"><div class="mhead"><b>Лазурка Live</b><span class="mlive"><i class="live"></i><span class="mcwx">${mcWxLine()}</span></span></div>
    <div class="mcfl">${Object.keys(MCF).map(k=>`<button class="${k===mcf?'on':''}" data-mcf="${k}">${k}</button>`).join('')}</div>
@@ -862,7 +864,7 @@ function ilPaint(){document.querySelectorAll('.ilwx').forEach(e=>e.textContent=i
  document.querySelectorAll('.ilshb').forEach(e=>e.innerHTML=shabbatLine());
  if(ilMap&&ilMap._wx){ilMap._wx.clearLayers();(ILW.c||[]).forEach((c,i)=>{if(!c)return;const [n,a,b]=ILC[i];
   L.marker([a,b],{icon:L.divIcon({className:'lic',html:`<span class="ilwxm"><b>${deg(c.temperature_2m)}</b>${esc(n)}</span>`,iconSize:null}),interactive:false,zIndexOffset:-500}).addTo(ilMap._wx)})}}
-function ilPins(){return (DATA.il||[]).filter(p=>p.geo&&Date.now()-new Date(p.date)<21*864e5&&ILF[ilf](p))}
+function ilPins(){return (DATA.il||[]).filter(p=>p.geo&&!gone(p)&&(p.start||Date.now()-new Date(p.date)<21*864e5)&&ILF[ilf](p))}
 function ilRow(p){return `<button class="ev" data-ilev="${p.id}"><span class="bd mcb" style="--c:${ilCol(p.cat)}">${esc(p.cat)}</span><span><b>${esc(p.title)}</b><small>${esc(p.place||p.city)} · ${when(p.date,'Asia/Jerusalem')}</small></span></button>`}
 function loadQuakes(){if(ilQuakes)return Promise.resolve(ilQuakes);
  const st=new Date(Date.now()-30*864e5).toISOString().slice(0,10);
