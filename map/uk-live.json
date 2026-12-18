@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:56:37.079Z",
+ "updated": "2026-12-18T21:23:10.873Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 6,
   "items": [
    {
     "id": "bakerloo",
@@ -47,6 +47,18 @@
     "reason": "Circle Line: Minor delays between Hammersmith and Liverpool Street due to a track inspection at Aldgate. GOOD SERVICE on the rest of the line."
    },
    {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "District Line: Minor delays between Earl's Court and Tower Hill eastbound only due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
     "id": "hammersmith-city",
     "name": "Hammersmith & City",
     "bg": "#F3A9BB",
@@ -74,14 +86,14 @@
  },
  "roads": {
   "ok": true,
-  "total": 7,
+  "total": 6,
   "items": [
    {
     "badge": "A40",
     "title": "Western Avenue (Ealing,Hammersmith & Fulham)",
     "text": "Опасность на дороге, дорога частично перекрыта",
-    "severity": "Severe",
-    "rank": 8,
+    "severity": "Serious",
+    "rank": 6,
     "ll": [
      -0.251276,
      51.513993
