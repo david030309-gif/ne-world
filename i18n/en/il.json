@@ -453,22 +453,6 @@
   ],
   "src": "«Праздник праздников» в Хайфе: с 10 по 20 декабря концерты, экскурсии и парад скаутов"
  },
- "il-49": {
-  "t": "Israel Museum opens exhibition on Leviathan, a group of 1970s immigrant artists",
-  "p": [
-   "Since 1 December the Israel Museum in Jerusalem has been showing “Reverse Sky”, an exhibition devoted to the Leviathan group, an association of artists that stood out in Israeli art in the 1970s and 80s.",
-   "The group included Mikhail Grobman, Avraham Ofek and Shmuel Ackerman; Boris Yukhvets and Lena Zaidel joined later. Most members had immigrated in the 1970s, and back in the 1960s Grobman had been part of Moscow's unofficial art scene. Leviathan combined Jewish themes with contemporary art, and its actions sparked a debate in the press over what art should be: universal or distinctly one's own, national.",
-   "The exhibition features wall-sized photographs of the group's performances in the Judean Desert and by the Dead Sea, drawings, paintings and prints from those years, as well as a scroll several metres long that Ackerman recreated especially for the show. The curator is Galia Bar Or. A catalogue with texts by Grobman and the group's manifestos accompanies the exhibition."
-  ],
-  "b": [
-   "The exhibition runs until 30 June 2027.",
-   "Wall-sized photos of actions in the desert and by the Dead Sea.",
-   "A catalogue with the group's manifestos and texts by Grobman."
-  ],
-  "w": "until 30 June 2027",
-  "pl": "Israel Museum",
-  "src": "В Музее Израиля открылась выставка «Левиафана» — группы художников-репатриантов 70-х"
- },
  "il-125": {
   "src": "В субботу вечером в Тель-Авиве пройдут два митинга: против нового правительства и в его поддержку",
   "t": "Two rallies in Tel Aviv on Saturday night: one against the new government, one in support of it",
@@ -947,5 +931,20 @@
    "The rate decision is due on 4 January."
   ],
   "pl": "Israel"
+ },
+ "il-180": {
+  "src": "Налоговое управление разослало сотни писем владельцам нераскрытой криптовалюты",
+  "t": "Tax Authority sends hundreds of letters to holders of undeclared cryptocurrency",
+  "p": [
+   "According to Globes, the Tax Authority's unit for cryptocurrency and undeclared capital has sent hundreds of letters over the past month to people who earned income from digital assets and did not declare it. Hundreds more letters went to those who concealed financial income abroad. Some recipients have never filed an annual return at all; others file regularly, but the authority suspects their returns are incomplete.",
+   "The letter, headed as a request to bring digital-asset reporting into compliance, demands that recipients file returns for the relevant years, including the income of their spouse in Israel and abroad, and pay the tax within 120 days. The authority reminds them that selling a digital asset, including exchanging it for another asset, is an event that must be declared.",
+   "The mailing follows the weak results of the voluntary disclosure programme, which ended on 31 August 2026. About ₪1.89 billion of hidden capital was declared and about ₪153 million in tax was collected, although the state had expected two to three billion. Only 203 applications concerned cryptocurrency, covering capital of about ₪482.5 million."
+  ],
+  "b": [
+   "Recipients must report and pay the tax within 120 days of receiving the letter.",
+   "Selling cryptocurrency, or exchanging it for another cryptocurrency, counts as a taxable transaction.",
+   "Interest and indexation are added to the debt, so it grows over time.",
+   "The voluntary disclosure programme brought in about ₪153 million in tax instead of the expected two to three billion."
+  ]
  }
 }
