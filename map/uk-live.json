@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:58:07.282Z",
+ "updated": "2026-12-18T12:46:12.757Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,44 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 6,
+  "total": 5,
   "items": [
-   {
-    "id": "circle",
-    "name": "Circle",
-    "bg": "#FFD300",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Circle Line: Severe delays due to an earlier track inspection at Aldgate. Tickets are being accepted on London Buses."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "District Line: Severe delays due to an earlier track inspection at Aldgate. Tickets being accepted on London Buses."
-   },
-   {
-    "id": "hammersmith-city",
-    "name": "Hammersmith & City",
-    "bg": "#F3A9BB",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Hammersmith and City Line: Severe delays due to an earlier track inspection at Aldgate. Tickets are being accepted on London Buses."
-   },
    {
     "id": "bakerloo",
     "name": "Bakerloo",
@@ -71,16 +35,40 @@
     "reason": "Central Line: Minor delays due to train cancellations."
    },
    {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
+    "id": "circle",
+    "name": "Circle",
+    "bg": "#FFD300",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Circle Line: Minor delays due to an earlier track inspection at Aldgate."
+   },
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
     "fg": "#fff",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
     "cause": "проблема с путями",
     "text": "Небольшие задержки, проблема с путями",
-    "reason": "Metropolitan Line: Minor delays between Baker Street and Aldgate while we conduct a track inspection at Aldgate. GOOD SERVICE on the rest of the line."
+    "reason": "District Line: Minor delays due to an earlier track inspection at Aldgate."
+   },
+   {
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Hammersmith and City Line: Minor delays due to an earlier track inspection at Aldgate."
    }
   ]
  },
@@ -144,14 +132,14 @@
     ]
    },
    {
-    "badge": "!",
-    "title": "the Mall (Westminster)",
-    "text": "Мероприятие",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.138844,
-     51.502582
+     0.058788,
+     51.554479
     ]
    }
   ]
