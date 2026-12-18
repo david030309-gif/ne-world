@@ -774,21 +774,6 @@
    "A maximum of 9 months is counted: £14,130 and £10,827."
   ]
  },
- "uk-180": {
-  "src": "На Eurotunnel будут сдавать отпечатки пальцев, не выходя из машины",
-  "t": "Eurotunnel passengers will give fingerprints without leaving the car",
-  "p": [
-   "The European Commission has allowed Eurotunnel owner Getlink to trial a new checking scheme for the EU Entry/Exit System (EES), the Guardian reports. Under its rules, Britons, like all non-EU nationals, give fingerprints and a facial photo when entering and leaving the Schengen area.",
-   "There are already 120 kiosks each at Folkestone and Calais. A car pulls up to a kiosk, and passengers scan their passports, fingerprints and faces straight from their seats. Police monitor the kiosks by camera, as with the e-gates at Rome and Paris airports.",
-   "The trial will run for two years, after which the scheme could become permanent. Without it, Getlink feared queues miles long at the terminal.",
-   "It is not yet known when the kiosks will start working. France has still not connected them to its EES system, and EES itself is still not fully operational in 9 of the 27 EU countries."
-  ],
-  "b": [
-   "There are already 120 kiosks each at Folkestone and Calais.",
-   "A car pulls up to a kiosk, and passengers scan their passports, fingerprints and faces straight from their seats.",
-   "Police monitor the kiosks by camera, as with the e-gates at Rome and Paris airports."
-  ]
- },
  "uk-240": {
   "src": "JPMorgan хочет построить в Лондоне стеклянную пирамиду высотой 265 метров",
   "t": "JPMorgan wants to build a 265-metre glass pyramid in London",
@@ -872,6 +857,19 @@
    "On the morning of 17 December, flight EZY8083 from Gatwick to Palma could not land at the first attempt.",
    "The crew went around, checked the system, but the wing flaps still would not work.",
    "The pilots landed the Airbus A319 without them, at high speed."
+  ]
+ },
+ "uk-249": {
+  "src": "Посол Украины в Британии Валерий Залужный объявил об отставке",
+  "t": "Ukraine's ambassador to Britain Valerii Zaluzhnyi announces resignation",
+  "p": [
+   "The former commander-in-chief of Ukraine's armed forces has headed the embassy in London since 2024. According to Ukrainian media, he intends to run for president. A source in Zelensky's office told the Financial Times that Zaluzhnyi needs to speak to the president in order to resign, while a diplomatic source said Zelensky learned of the decision from the media.",
+   "According to an Ipsos poll, Zaluzhnyi would get 23% in a hypothetical election and Zelensky 20%, the Telegraph reports."
+  ],
+  "b": [
+   "The former commander-in-chief of Ukraine's armed forces has headed the embassy in London since 2024.",
+   "According to Ukrainian media, he intends to run for president.",
+   "According to an Ipsos poll, Zaluzhnyi would get 23% in a hypothetical election and Zelensky 20%."
   ]
  }
 }
