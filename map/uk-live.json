@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:00:27.597Z",
+ "updated": "2026-12-18T06:51:43.673Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "items": [
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 5,
-    "status": "Частично закрыта",
-    "cause": "погода",
-    "text": "Частично закрыта, погода",
-    "reason": "MILDMAY LINE: Tuesday 15, Wednesday 16, Thursday 17 and Friday 18 December, until 0615 each morning, no southbound service from Willesden Junction to Shepherds Bush. The 0552 first train from Willesden Junction to Clapham Junction starts from Shepherd's Bush and the 0608 second train from Willesden Junction to Clapham Junction does not run. Use the next service at 0623 or local bus routes 220 or 228. The 0611 Stratford to Clapham Junction train starts at Shepherds Bush, and the 0651 Stratford to Richmond train starts at Acton Central."
-   },
    {
     "id": "suffragette",
     "name": "Suffragette",
@@ -65,6 +53,17 @@
    },
    {
     "badge": "A40",
+    "title": "Westway (Westminster)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.174278,
+     51.520091
+    ]
+   },
+   {
+    "badge": "A40",
     "title": "Western Avenue (Ealing,Hammersmith & Fulham)",
     "text": "Опасность на дороге",
     "severity": "Moderate",
@@ -75,14 +74,14 @@
     ]
    },
    {
-    "badge": "A40",
-    "title": "Westway (Westminster)",
-    "text": "Дорожные работы, сужение полос",
+    "badge": "A4000",
+    "title": "High Street (Ealing)",
+    "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.174278,
-     51.520091
+     -0.276293,
+     51.508325
     ]
    },
    {
@@ -97,25 +96,14 @@
     ]
    },
    {
-    "badge": "A121",
-    "title": "Monarchs Way (UNK)",
-    "text": "Дорожные работы",
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.032284,
-     51.683544
-    ]
-   },
-   {
-    "badge": "A4000",
-    "title": "High Street (Ealing)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.276293,
-     51.508325
+     -0.214323,
+     51.465613
     ]
    }
   ]
