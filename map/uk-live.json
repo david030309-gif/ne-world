@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:09:00.298Z",
+ "updated": "2026-12-18T01:01:44.664Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 3,
   "items": [
    {
     "id": "mildmay",
@@ -35,18 +35,6 @@
     "reason": "Bakerloo Line: Severe delays due to due to train cancellations. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services."
    },
    {
-    "id": "lioness",
-    "name": "Lioness",
-    "bg": "#FAA61A",
-    "fg": "#111",
-    "mode": "overground",
-    "severity": 7,
-    "status": "Сокращённое движение",
-    "cause": "",
-    "text": "Сокращённое движение",
-    "reason": "LIONESS LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, the 2345 train from Euston to Watford Junction will terminate at Willesden Junction at 2359"
-   },
-   {
     "id": "northern",
     "name": "Northern",
     "bg": "#000000",
@@ -62,28 +50,17 @@
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 7,
   "items": [
    {
-    "badge": "A40",
-    "title": "Western Avenue (Ealing,Hammersmith & Fulham)",
-    "text": "Опасность на дороге, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
+    "badge": "!",
+    "title": "Charlton Church Lane (Greenwich)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
     "ll": [
-     -0.251276,
-     51.513993
-    ]
-   },
-   {
-    "badge": "A10",
-    "title": "Kingsland Road (Hackney)",
-    "text": "Повреждение покрытия",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.076822,
-     51.53923
+     0.032068,
+     51.486808
     ]
    },
    {
@@ -98,17 +75,6 @@
     ]
    },
    {
-    "badge": "!",
-    "title": "Charlton Church Lane (Greenwich)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     0.032068,
-     51.486808
-    ]
-   },
-   {
     "badge": "A40",
     "title": "Westway (Westminster)",
     "text": "Дорожные работы, сужение полос",
@@ -120,14 +86,36 @@
     ]
    },
    {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.15332,
-     51.504823
+     0.058788,
+     51.554479
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
+    ]
+   },
+   {
+    "badge": "A121",
+    "title": "Monarchs Way (UNK)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.032284,
+     51.683544
     ]
    }
   ]
