@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:17:34.788Z",
+ "updated": "2026-12-18T22:54:10.430Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,43 +8,19 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 1,
   "items": [
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Central Line: Minor delays due to train cancellations."
-   },
    {
     "id": "hammersmith-city",
     "name": "Hammersmith & City",
     "bg": "#F3A9BB",
     "fg": "#111",
     "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "Hammersmith and City Line: Minor delays between Hammersmith and Liverpool Street while we fix a track fault at Aldgate. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Aldgate while we fix a track fault at Aldgate. GOOD SERVICE on the rest of the line."
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "",
+    "text": "Сильные задержки",
+    "reason": "Hammersmith and City Line: Severe delays due to train cancellations."
    }
   ]
  },
