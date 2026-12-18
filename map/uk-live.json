@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:50:08.469Z",
+ "updated": "2026-12-18T20:20:42.034Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "items": [
    {
     "id": "mildmay",
@@ -33,24 +33,12 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "circle",
-    "name": "Circle",
-    "bg": "#FFD300",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Circle Line: Minor delays anti-clockwise due to the temporary unavailability of train operators. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 9,
+  "total": 8,
   "items": [
    {
     "badge": "A40",
@@ -61,17 +49,6 @@
     "ll": [
      -0.251276,
      51.513993
-    ]
-   },
-   {
-    "badge": "A40",
-    "title": "Western Avenue (Ealing)",
-    "text": "Asset issues",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.292657,
-     51.529702
     ]
    },
    {
@@ -87,6 +64,17 @@
    },
    {
     "badge": "A40",
+    "title": "Western Avenue (Ealing)",
+    "text": "Asset issues",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.292657,
+     51.529702
+    ]
+   },
+   {
+    "badge": "A40",
     "title": "Westway (Westminster)",
     "text": "Дорожные работы, сужение полос",
     "severity": "Moderate",
@@ -97,14 +85,14 @@
     ]
    },
    {
-    "badge": "A4",
-    "title": "Piccadilly (Westminster)",
-    "text": "Сломанная машина",
+    "badge": "A3220",
+    "title": "Battersea Bridge Road (Kensington & Chelsea,Wandsworth)",
+    "text": "Авария",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.140227,
-     51.507878
+     -0.170117,
+     51.478523
     ]
    },
    {
