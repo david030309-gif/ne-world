@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:44:03.824Z",
+ "updated": "2026-12-18T05:24:04.995Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -62,17 +62,6 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
-    ]
-   },
-   {
     "badge": "A118",
     "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
@@ -81,6 +70,17 @@
     "ll": [
      0.058788,
      51.554479
+    ]
+   },
+   {
+    "badge": "A121",
+    "title": "Monarchs Way (UNK)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.032284,
+     51.683544
     ]
    },
    {
