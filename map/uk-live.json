@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50:32.879Z",
+ "updated": "2026-12-18T02:29:43.626Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -13,19 +13,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 7,
+  "total": 8,
   "items": [
-   {
-    "badge": "!",
-    "title": "Charlton Church Lane (Greenwich)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     0.032068,
-     51.486808
-    ]
-   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -35,6 +24,17 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "!",
+    "title": "Charlton Church Lane (Greenwich)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     0.032068,
+     51.486808
     ]
    },
    {
@@ -49,6 +49,17 @@
     ]
    },
    {
+    "badge": "A40",
+    "title": "Western Avenue (Ealing,Hammersmith & Fulham)",
+    "text": "Опасность на дороге",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.251276,
+     51.513993
+    ]
+   },
+   {
     "badge": "A118",
     "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
@@ -57,17 +68,6 @@
     "ll": [
      0.058788,
      51.554479
-    ]
-   },
-   {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
     ]
    },
    {
