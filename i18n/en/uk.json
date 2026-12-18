@@ -1,4 +1,18 @@
 {
+ "uk-248": {
+  "src": "Сегодня самый загруженный день на британских дорогах перед Рождеством. Пик придётся на вторую половину дня",
+  "t": "Today is the busiest day on Britain’s roads before Christmas. The peak will come in the afternoon",
+  "p": [
+   "The AA estimates that around 24.9 million vehicles will be on the roads today. The worst congestion is expected where the M4 meets the M5 near Bristol, on the M25 near Heathrow, on the M6 and M42 near Birmingham, on the M60 near Manchester and on the M8 between Glasgow and Edinburgh. Inrix warns of long queues on the M20 in Kent.",
+   "A further peak is expected on 23 and 24 December. Trains will also be packed this weekend, and Birmingham New Street is closed until 29 December.",
+   "Set off early and check your route before you leave, the Guardian advises."
+  ],
+  "b": [
+   "The AA estimates that around 24.9 million vehicles will be on the roads today.",
+   "Inrix warns of long queues on the M20 in Kent.",
+   "A further peak is expected on 23 and 24 December."
+  ]
+ },
  "uk-239": {
   "src": "Умер Дон Маклин, автор песни American Pie",
   "t": "Don McLean, who wrote American Pie, has died",
@@ -773,20 +787,6 @@
    "There are already 120 kiosks each at Folkestone and Calais.",
    "A car pulls up to a kiosk, and passengers scan their passports, fingerprints and faces straight from their seats.",
    "Police monitor the kiosks by camera, as with the e-gates at Rome and Paris airports."
-  ]
- },
- "uk-179": {
-  "src": "На британской авиабазе с американскими военными объявили тревогу из-за предполагаемого беспилотника",
-  "t": "Alert at a British air base with US forces over a suspected drone",
-  "p": [
-   "Personnel at RAF Lakenheath were ordered to take shelter. The US Air Force confirmed it had responded to suspicious drone activity. There were no injuries or damage.",
-   "Local MP Nick Timothy said the incident was over and there was no threat to residents. It is not yet known who launched the drone.",
-   "Ne Mayfair | NEWS"
-  ],
-  "b": [
-   "Personnel at RAF Lakenheath were ordered to take shelter.",
-   "The US Air Force confirmed it had responded to suspicious drone activity.",
-   "There were no injuries or damage."
   ]
  },
  "uk-240": {
