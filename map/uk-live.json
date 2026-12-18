@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:21:43.745Z",
+ "updated": "2026-12-18T17:51:22.842Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 3,
   "items": [
    {
     "id": "bakerloo",
@@ -45,24 +45,12 @@
     "cause": "неисправность поезда",
     "text": "Небольшие задержки, неисправность поезда",
     "reason": "District Line: Minor delays between Barking and Upminster due to an earlier faulty train at Barons Court. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge due to earlier trespassers on the track at Eastcote. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 13,
   "items": [
    {
     "badge": "A40",
@@ -76,6 +64,17 @@
     ]
    },
    {
+    "badge": "A13",
+    "title": "Newham Way (Newham)",
+    "text": "Авария",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     0.045545,
+     51.52022
+    ]
+   },
+   {
     "badge": "A40",
     "title": "Western Avenue (Ealing)",
     "text": "Asset issues",
@@ -84,17 +83,6 @@
     "ll": [
      -0.292657,
      51.529702
-    ]
-   },
-   {
-    "badge": "A121",
-    "title": "Monarchs Way (UNK)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.032284,
-     51.683544
     ]
    },
    {
@@ -120,24 +108,24 @@
     ]
    },
    {
-    "badge": "A4000",
-    "title": "High Street (Ealing)",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.276293,
-     51.508325
+     0.058788,
+     51.554479
     ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 26,
+  "total": 27,
   "severe": 0,
   "warnings": 0,
-  "alerts": 26,
+  "alerts": 27,
   "items": [
    {
     "level": 3,
@@ -214,6 +202,17 @@
     "ll": [
      -3.68379,
      50.61404
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "South Somerset Rivers, Upper Reaches",
+    "county": "Dorset Council, Somerset",
+    "river": "River Parrett, River Isle",
+    "ll": [
+     -2.85611,
+     50.96685
     ]
    },
    {
