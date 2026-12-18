@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:48:49.118Z",
+ "updated": "2026-12-18T08:34:01.598Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -53,17 +53,6 @@
    },
    {
     "badge": "A40",
-    "title": "Westway (Westminster)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.174278,
-     51.520091
-    ]
-   },
-   {
-    "badge": "A40",
     "title": "Western Avenue (Ealing,Hammersmith & Fulham)",
     "text": "Опасность на дороге",
     "severity": "Moderate",
@@ -71,6 +60,17 @@
     "ll": [
      -0.251276,
      51.513993
+    ]
+   },
+   {
+    "badge": "A40",
+    "title": "Westway (Westminster)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.174278,
+     51.520091
     ]
    },
    {
@@ -96,24 +96,24 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
+    "badge": "A121",
+    "title": "Monarchs Way (UNK)",
+    "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     -0.032284,
+     51.683544
     ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 7,
+  "total": 9,
   "severe": 0,
   "warnings": 0,
-  "alerts": 7,
+  "alerts": 9,
   "items": [
    {
     "level": 3,
@@ -151,12 +151,34 @@
    {
     "level": 3,
     "label": "Может подняться вода",
+    "area": "Middle River Tamar",
+    "county": "Cornwall, Devon",
+    "river": "River Tamar, River Lyd, River Thrushel",
+    "ll": [
+     -4.2789,
+     50.62406
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
     "area": "Upper Teme",
     "county": "Herefordshire, Shropshire",
     "river": "River Teme, River Onny, River Corve",
     "ll": [
      -2.8852,
      52.40735
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper River Tamar",
+    "county": "Cornwall, Devon",
+    "river": "River Tamar, River Strat, River Neet, River Ottery, River Kensey",
+    "ll": [
+     -4.39732,
+     50.72813
     ]
    },
    {
