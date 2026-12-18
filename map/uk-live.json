@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:51:22.842Z",
+ "updated": "2026-12-18T18:21:14.290Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "items": [
-   {
-    "id": "bakerloo",
-    "name": "Bakerloo",
-    "bg": "#B36305",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Bakerloo Line: Minor delays due to train cancellations."
-   },
    {
     "id": "central",
     "name": "Central",
