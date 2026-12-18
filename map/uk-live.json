@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:16:59.606Z",
+ "updated": "2026-12-18T16:51:15.493Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,20 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 4,
   "items": [
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Metropolitan Line: No service between Harrow-on-the-Hill and Uxbridge while we deal with trespassers on the track at Eastcote. GOOD SERVICE on the rest of the line."
+   },
    {
     "id": "bakerloo",
     "name": "Bakerloo",
@@ -50,7 +62,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 13,
+  "total": 12,
   "items": [
    {
     "badge": "A40",
@@ -122,10 +134,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 9,
+  "total": 17,
   "severe": 0,
   "warnings": 0,
-  "alerts": 9,
+  "alerts": 17,
   "items": [
    {
     "level": 3,
@@ -207,6 +219,17 @@
    {
     "level": 3,
     "label": "Может подняться вода",
+    "area": "River Lynher",
+    "county": "Cornwall",
+    "river": "River Lynher",
+    "ll": [
+     -4.37839,
+     50.50719
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
     "area": "Mid Bristol Avon area",
     "county": "Bath and North East Somerset, Wiltshire",
     "river": "Bristol River Avon",
@@ -218,12 +241,89 @@
    {
     "level": 3,
     "label": "Может подняться вода",
+    "area": "River Monnow and tributaries in England",
+    "county": "Herefordshire",
+    "river": "River Monnow",
+    "ll": [
+     -2.90963,
+     51.99375
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
     "area": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
     "county": "Cumberland",
     "river": "Derwent, Stonethwaite Beck",
     "ll": [
      -3.1482,
      54.55941
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "North Cornwall Rivers",
+    "county": "Cornwall",
+    "river": "River Camel, River Allen, Bodmin Town Leat, River Valency",
+    "ll": [
+     -4.73563,
+     50.53015
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Fowey",
+    "county": "Cornwall",
+    "river": "River Fowey",
+    "ll": [
+     -4.59489,
+     50.48082
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Lower River Tamar",
+    "county": "Cornwall, Devon",
+    "river": "River Tamar",
+    "ll": [
+     -4.20859,
+     50.50207
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Helford and Fal Rivers",
+    "county": "Cornwall",
+    "river": "River Kenwyn, Rover Allen, River Fal, River Tinney",
+    "ll": [
+     -4.90318,
+     50.34259
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "West Cornwall Rivers",
+    "county": "Cornwall",
+    "river": "River Hayle, Perrancoombe Stream, Bolingey Stream, Portreath Stream, Newlyn Coombe River",
+    "ll": [
+     -5.40613,
+     50.15847
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "St Austell and Par Rivers",
+    "county": "Cornwall",
+    "river": "River Par, Mevagissey Stream",
+    "ll": [
+     -4.74562,
+     50.37807
     ]
    }
   ]
