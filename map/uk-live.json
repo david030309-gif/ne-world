@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:16:34.733Z",
+ "updated": "2026-12-18T03:58:31.741Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -71,14 +71,14 @@
     ]
    },
    {
-    "badge": "A121",
-    "title": "Monarchs Way (UNK)",
-    "text": "Дорожные работы",
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.032284,
-     51.683544
+     -0.214323,
+     51.465613
     ]
    }
   ]
