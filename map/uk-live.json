@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:37:31.779Z",
+ "updated": "2026-12-18T14:27:14.555Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 4,
   "items": [
    {
     "id": "bakerloo",
@@ -23,6 +23,18 @@
     "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Lioness line, London Northwestern Railway and Thameslink."
    },
    {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "проблема с путями",
+    "text": "Сильные задержки, проблема с путями",
+    "reason": "Piccadilly Line: Severe delays between Hammersmith and Cockfosters eastbound only while we conduct a track inspection at King's Cross St Pancras. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses."
+   },
+   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
@@ -33,19 +45,31 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Jubilee Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 11,
+  "total": 12,
   "items": [
    {
     "badge": "A40",
     "title": "Western Avenue (Ealing,Hammersmith & Fulham)",
-    "text": "Опасность на дороге",
+    "text": "Опасность на дороге, дорога частично перекрыта",
     "severity": "Serious",
-    "rank": 5,
+    "rank": 6,
     "ll": [
      -0.251276,
      51.513993
@@ -96,14 +120,14 @@
     ]
    },
    {
-    "badge": "A4000",
-    "title": "High Street (Ealing)",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.276293,
-     51.508325
+     0.058788,
+     51.554479
     ]
    }
   ]
