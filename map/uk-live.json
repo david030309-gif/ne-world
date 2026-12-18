@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:05:34.147Z",
+ "updated": "2026-12-18T10:43:58.384Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -50,7 +50,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 11,
+  "total": 10,
   "items": [
    {
     "badge": "A40",
