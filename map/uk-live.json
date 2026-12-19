@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:56:35.554Z",
+ "updated": "2026-12-19T18:19:45.596Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 6,
+  "total": 7,
   "items": [
    {
     "id": "waterloo-city",
@@ -80,7 +80,19 @@
     "status": "Сильные задержки",
     "cause": "работа полиции",
     "text": "Сильные задержки, работа полиции",
-    "reason": "Victoria Line: Severe delays on the entire line due to an earlier police investigation. Tickets are being accepted by London Buses, Weaver line, Suffragette line, Great Northern, Greater Anglia, South western and South eastern service via any reasonable route."
+    "reason": "Victoria Line: Severe delays due to an earlier police investigation. Tickets are being accepted by London Buses, Weaver line, Suffragette line, Great Northern, Greater Anglia, South western and South eastern service via any reasonable route."
+   },
+   {
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Hammersmith and City Line: Minor delays due to train cancellations."
    }
   ]
  },
@@ -88,17 +100,6 @@
   "ok": true,
   "total": 11,
   "items": [
-   {
-    "badge": "A3",
-    "title": "Malden Way (Kingston upon Thames,Merton)",
-    "text": "Авария, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.250154,
-     51.395535
-    ]
-   },
    {
     "badge": "A20",
     "title": "Lee High Road (Lewisham)",
@@ -111,14 +112,14 @@
     ]
    },
    {
-    "badge": "A200",
-    "title": "Evelyn Street (Lewisham)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
+    "badge": "A3",
+    "title": "Malden Way (Kingston upon Thames,Merton)",
+    "text": "Авария, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
     "ll": [
-     -0.033196,
-     51.484653
+     -0.250154,
+     51.395535
     ]
    },
    {
@@ -144,6 +145,17 @@
     ]
    },
    {
+    "badge": "A200",
+    "title": "Evelyn Street (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.033196,
+     51.484653
+    ]
+   },
+   {
     "badge": "A219",
     "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы, сужение полос",
@@ -158,10 +170,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 21,
+  "total": 22,
   "severe": 0,
   "warnings": 0,
-  "alerts": 21,
+  "alerts": 22,
   "items": [
    {
     "level": 3,
@@ -238,6 +250,17 @@
     "ll": [
      -3.41868,
      50.83944
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Lower Frome and tributaries",
+    "county": "Dorset Council",
+    "river": "River Frome",
+    "ll": [
+     -2.26258,
+     50.69446
     ]
    },
    {
