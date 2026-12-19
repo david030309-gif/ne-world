@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:00:13.074Z",
+ "updated": "2026-12-19T19:31:42.665Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -44,7 +44,7 @@
     "status": "Сильные задержки",
     "cause": "проблема с путями",
     "text": "Сильные задержки, проблема с путями",
-    "reason": "Central Line: Severe delays between Leytonstone and Hainault via Newbury Park while we fix a points failure at Newbury Park. Tickets being accepted by London Buses. MINOR DELAYS on the rest of the line."
+    "reason": "Central Line: Severe delays between North Acton and West Ruislip / Ealing Broadway and MINOR DELAYS on the rest of the line due to an earlier points failure at Newbury Park. Tickets are being accepted on London Buses."
    },
    {
     "id": "district",
@@ -98,19 +98,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 11,
+  "total": 10,
   "items": [
-   {
-    "badge": "A20",
-    "title": "Lee High Road (Lewisham)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.002694,
-     51.458832
-    ]
-   },
    {
     "badge": "A3",
     "title": "Malden Way (Kingston upon Thames,Merton)",
@@ -131,6 +120,17 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "A20",
+    "title": "Lee High Road (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.002694,
+     51.458832
     ]
    },
    {
@@ -170,10 +170,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 23,
+  "total": 24,
   "severe": 0,
   "warnings": 0,
-  "alerts": 23,
+  "alerts": 24,
   "items": [
    {
     "level": 3,
@@ -371,6 +371,17 @@
     "ll": [
      -2.13772,
      51.34434
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Adur East Branch",
+    "county": "East Sussex, West Sussex",
+    "river": "Adur",
+    "ll": [
+     -0.21887,
+     50.96028
     ]
    },
    {
