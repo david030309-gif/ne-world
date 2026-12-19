@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:39:14.310Z",
+ "updated": "2026-12-19T12:09:29.004Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -74,8 +74,19 @@
  },
  "roads": {
   "ok": true,
-  "total": 4,
+  "total": 7,
   "items": [
+   {
+    "badge": "A20",
+    "title": "Lee High Road (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.002694,
+     51.458832
+    ]
+   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -99,6 +110,17 @@
     ]
    },
    {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
+    ]
+   },
+   {
     "badge": "A118",
     "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
@@ -110,14 +132,14 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
+    "badge": "A3031",
+    "title": "Albert Bridge Road (Kensington & Chelsea,Wandsworth)",
+    "text": "Дорожные работы, дорога частично перекрыта",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     -0.167217,
+     51.48322
     ]
    }
   ]
@@ -157,7 +179,10 @@
     "area": "Christchurch Harbour",
     "county": "Bournemouth, Christchurch and Poole",
     "river": "English Channel",
-    "ll": null
+    "ll": [
+     -1.76465,
+     50.72976
+    ]
    },
    {
     "level": 3,
@@ -385,7 +410,10 @@
     "area": "Helford and Fal Rivers",
     "county": "Cornwall",
     "river": "River Kenwyn, Rover Allen, River Fal, River Tinney",
-    "ll": null
+    "ll": [
+     -4.90318,
+     50.34259
+    ]
    },
    {
     "level": 3,
@@ -404,7 +432,10 @@
     "area": "River Dart area",
     "county": "Devon, Torbay",
     "river": "River Dart",
-    "ll": null
+    "ll": [
+     -3.80442,
+     50.50858
+    ]
    },
    {
     "level": 3,
