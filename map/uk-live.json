@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:28:27.493Z",
+ "updated": "2026-12-19T17:56:35.554Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 8,
+  "total": 6,
   "items": [
    {
     "id": "waterloo-city",
@@ -81,30 +81,6 @@
     "cause": "работа полиции",
     "text": "Сильные задержки, работа полиции",
     "reason": "Victoria Line: Severe delays on the entire line due to an earlier police investigation. Tickets are being accepted by London Buses, Weaver line, Suffragette line, Great Northern, Greater Anglia, South western and South eastern service via any reasonable route."
-   },
-   {
-    "id": "circle",
-    "name": "Circle",
-    "bg": "#FFD300",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Circle Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "сбой сигнализации",
-    "text": "Небольшие задержки, сбой сигнализации",
-    "reason": "Metropolitan Line: Minor delays between Moor Park and Amersham due to an earlier signalling failure. After the 16:48 departure from Amersham, the next southbound train will be at 17:48. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -168,14 +144,14 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     0.058788,
-     51.554479
+     -0.214323,
+     51.465613
     ]
    }
   ]
