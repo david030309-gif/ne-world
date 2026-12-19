@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:47:20.203Z",
+ "updated": "2026-12-19T07:33:17.371Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -23,16 +23,16 @@
     "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
    },
    {
-    "id": "northern",
-    "name": "Northern",
-    "bg": "#000000",
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
     "fg": "#fff",
     "mode": "tube",
     "severity": 6,
     "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Northern Line: Severe delays between Edgware and Golders Green while we fix a points failure at Edgware. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses."
+    "cause": "погода",
+    "text": "Сильные задержки, погода",
+    "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "central",
@@ -44,19 +44,19 @@
     "status": "Небольшие задержки",
     "cause": "погода",
     "text": "Небольшие задержки, погода",
-    "reason": "Central Line: Minor delays between Leytonstone and Epping due to train cancellations. GOOD SERVICE on the rest of the line."
+    "reason": "Central Line: Minor delays between White City and Ealing Broadway due to train cancellations. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
+    "id": "northern",
+    "name": "Northern",
+    "bg": "#000000",
     "fg": "#fff",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "District Line: Minor delays between Turnham Green and Ealing Broadway westbound only due to train cancellations. GOOD SERVICE on the rest of the line."
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Northern Line: Minor delays between Edgware and Golders Green while we fix a points failure at Edgware. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -64,17 +64,6 @@
   "ok": true,
   "total": 5,
   "items": [
-   {
-    "badge": "!",
-    "title": "High Road Leytonstone (Waltham Forest)",
-    "text": "Авария, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     0.010757,
-     51.56784
-    ]
-   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -95,6 +84,17 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "M25",
+    "title": "M25 (UNK)",
+    "text": "Авария",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.199297,
+     51.258487
     ]
    },
    {
@@ -123,10 +123,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 30,
+  "total": 31,
   "severe": 0,
   "warnings": 1,
-  "alerts": 29,
+  "alerts": 30,
   "items": [
    {
     "level": 2,
@@ -214,6 +214,17 @@
     "ll": [
      -3.68379,
      50.61404
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Middle Stour and tributaries",
+    "county": "Dorset Council",
+    "river": "River Stour, River Lodden",
+    "ll": [
+     -2.12433,
+     50.81799
     ]
    },
    {
