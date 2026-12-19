@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:47:21.607Z",
+ "updated": "2026-12-19T04:25:44.416Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,19 +8,31 @@
  },
  "lines": {
   "ok": true,
-  "total": 1,
+  "total": 2,
   "items": [
    {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
+    "id": "waterloo-city",
+    "name": "Waterloo & City",
+    "bg": "#95CDBA",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 4,
+    "status": "Закрыта (плановые работы)",
+    "cause": "погода",
+    "text": "Закрыта (плановые работы), погода",
+    "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+   },
+   {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "проблема с путями",
-    "text": "Небольшие задержки, проблема с путями",
-    "reason": "Central Line: Minor delays between White City and Ealing Broadway due to an trespasser on the track in the East Acton area. GOOD SERVICE on the rest of the line."
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "погода",
+    "text": "Сильные задержки, погода",
+    "reason": "Piccadilly Line: Severe delays between Arnos Grove and Cockfosters due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -384,7 +396,10 @@
     "area": "River Uck",
     "county": "East Sussex",
     "river": "Uck",
-    "ll": null
+    "ll": [
+     0.11121,
+     50.96537
+    ]
    },
    {
     "level": 3,
