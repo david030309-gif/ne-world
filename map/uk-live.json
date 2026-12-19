@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:12:27.113Z",
+ "updated": "2026-12-19T03:47:21.607Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -20,13 +20,13 @@
     "status": "Небольшие задержки",
     "cause": "проблема с путями",
     "text": "Небольшие задержки, проблема с путями",
-    "reason": "Central Line: Minor delays between White City and Ealing Broadway while we deal with a trespasser on the track in the East Acton area. GOOD SERVICE on the rest of the line."
+    "reason": "Central Line: Minor delays between White City and Ealing Broadway due to an trespasser on the track in the East Acton area. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 5,
+  "total": 4,
   "items": [
    {
     "badge": "A1080",
@@ -51,14 +51,14 @@
     ]
    },
    {
-    "badge": "A124",
-    "title": "Longbridge Road (Barking & Dagenham,Redbridge)",
-    "text": "Авария",
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     0.114354,
-     51.551583
+     -0.214323,
+     51.465613
     ]
    },
    {
@@ -71,27 +71,27 @@
      0.058788,
      51.554479
     ]
-   },
-   {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
-    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 29,
+  "total": 30,
   "severe": 0,
-  "warnings": 0,
+  "warnings": 1,
   "alerts": 29,
   "items": [
+   {
+    "level": 2,
+    "label": "Наводнение ожидается",
+    "area": "River Yarty from Yarcombe to Axminster",
+    "county": "Devon",
+    "river": "River Yarty",
+    "ll": [
+     -3.04176,
+     50.81086
+    ]
+   },
    {
     "level": 3,
     "label": "Может подняться вода",
@@ -384,10 +384,7 @@
     "area": "River Uck",
     "county": "East Sussex",
     "river": "Uck",
-    "ll": [
-     0.11121,
-     50.96537
-    ]
+    "ll": null
    },
    {
     "level": 3,
