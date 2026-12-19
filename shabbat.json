@@ -19,7 +19,7 @@
     "Перед стартом нужны показательные рейсы и лицензия Управления гражданской авиации",
     "Это первая израильская авиакомпания с крупными самолётами примерно за 25 лет"
    ],
-   "img": null,
+   "img": "img/il/il-181.jpg",
    "src": {
     "name": "Calcalist Tech",
     "url": "https://www.calcalistech.com/ctechnews/article/27fi6rua9"
@@ -35,7 +35,13 @@
     34.8867
    ],
    "place": "Аэропорт Бен-Гурион",
-   "pic": "Аэропорт Бен-Гурион"
+   "pic": "Аэропорт Бен-Гурион",
+   "credit": {
+    "by": "Вячеслав Ребров",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB_%E2%84%96_3_(%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82_%D0%91%D0%B5%D0%BD_%D0%93%D1%83%D1%80%D0%B8%D0%BE%D0%BD)_-_panoramio.jpg",
+    "file": "File:Терминал № 3 (аэропорт Бен Гурион) - panoramio.jpg"
+   }
   },
   {
    "id": "il-180",
