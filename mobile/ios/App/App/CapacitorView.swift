@@ -16,5 +16,15 @@ class GlobViewController: CAPBridgeViewController {
         super.capacitorDidLoad()
         webView?.allowsBackForwardNavigationGestures = true
         webView?.allowsLinkPreview = false
+        // pull down at the top of any page to load the newest news (reloads the same page)
+        let rc = UIRefreshControl()
+        rc.tintColor = .systemGray
+        rc.addTarget(self, action: #selector(pullToRefresh(_:)), for: .valueChanged)
+        webView?.scrollView.refreshControl = rc
+    }
+
+    @objc private func pullToRefresh(_ rc: UIRefreshControl) {
+        webView?.reload()
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) { rc.endRefreshing() }
     }
 }
