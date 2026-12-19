@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:03:20.677Z",
+ "updated": "2026-12-19T06:47:20.203Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 4,
   "items": [
    {
     "id": "waterloo-city",
@@ -23,16 +23,40 @@
     "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
    },
    {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
+    "id": "northern",
+    "name": "Northern",
+    "bg": "#000000",
     "fg": "#fff",
     "mode": "tube",
     "severity": 6,
     "status": "Сильные задержки",
-    "cause": "нехватка персонала",
-    "text": "Сильные задержки, нехватка персонала",
-    "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge due to unavailability of Train care depot staff. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses."
+    "cause": "проблема с путями",
+    "text": "Сильные задержки, проблема с путями",
+    "reason": "Northern Line: Severe delays between Edgware and Golders Green while we fix a points failure at Edgware. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses."
+   },
+   {
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Central Line: Minor delays between Leytonstone and Epping due to train cancellations. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "District Line: Minor delays between Turnham Green and Ealing Broadway westbound only due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
