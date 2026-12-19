@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:40:56.808Z",
+ "updated": "2026-12-19T23:07:10.804Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 8,
+  "total": 9,
   "items": [
    {
     "id": "waterloo-city",
@@ -56,19 +56,19 @@
     "status": "Сильные задержки",
     "cause": "погода",
     "text": "Сильные задержки, погода",
-    "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) and MINOR DELAYS between Upminster and Earl's Court due to train cancellations. Tickets being accepted by London Buses. GOOD SERVICE on the rest of the line."
+    "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellation. Tickets being accepted by London Buses. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
     "fg": "#fff",
-    "mode": "overground",
+    "mode": "tube",
     "severity": 6,
     "status": "Сильные задержки",
-    "cause": "сбой сигнализации",
-    "text": "Сильные задержки, сбой сигнализации",
-    "reason": "Mildmay Line: Severe delays due to an earlier signal failure at Canonbury and due to train cancellations. London Underground and accepting tickets via any reasonable route."
+    "cause": "нехватка персонала",
+    "text": "Сильные задержки, нехватка персонала",
+    "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to unavailability of depot staff. Tickets are being accepted on London Buses."
    },
    {
     "id": "victoria",
@@ -105,12 +105,24 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Hammersmith and City Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "сбой сигнализации",
+    "text": "Небольшие задержки, сбой сигнализации",
+    "reason": "Mildmay Line: Minor delays due to an earlier signal failure at Canonbury and due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 9,
+  "total": 10,
   "items": [
    {
     "badge": "A1080",
