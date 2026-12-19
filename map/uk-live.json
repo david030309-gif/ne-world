@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:49:50.908Z",
+ "updated": "2026-12-19T10:16:46.733Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -62,7 +62,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 6,
+  "total": 5,
   "items": [
    {
     "badge": "A1080",
@@ -73,17 +73,6 @@
     "ll": [
      -0.098252,
      51.593518
-    ]
-   },
-   {
-    "badge": "A1203",
-    "title": "Limehouse Link (Tower Hamlets)",
-    "text": "Сломанная машина",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.032324,
-     51.50881
     ]
    },
    {
@@ -109,17 +98,6 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
-    ]
-   },
-   {
     "badge": "A118",
     "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
@@ -128,6 +106,17 @@
     "ll": [
      0.058788,
      51.554479
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    }
   ]
