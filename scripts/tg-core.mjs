@@ -53,19 +53,51 @@ export function cut(s, n = 78) {
   const c = s.slice(0, n); return c.slice(0, Math.max(c.lastIndexOf(' '), n - 12)).replace(/[,;:\s]+$/, '') + '…';
 }
 
-// categories (fixed keyword rules, checked in order)
+// categories. The editor's choice in cats.json always wins (update-posts.mjs). For a post the editor has not seen yet,
+// the bot learns from every post the editor already sorted (trainCats/guessCat, a small word-count model, no AI);
+// when it is not sure, the post goes to «Общество» rather than to a wrong rubric. catOf = keyword rules, used only
+// where no model exists (the browser's live posts) and only on the title, where a word rarely means something else.
 export const CATS = [
   ['Главное за ночь', /за ночь/i],
-  ['Транспорт', /поезд|sbb|сбб|метро|tfl|автобус|трамва|аэропорт|рейс|авиа|eurostar|дорог|трасс|пробк|туннел|вокзал|забастовк.*(транспорт|машинист)|swiss\b|easyjet|heathrow|хитроу/i],
-  ['Происшествия', /полици|арест|задержа|погиб|пострада|пожар|авари|убий|нападени|ограблен|кокаин|наркотик|суд\b|осуждён|приговор|взрыв|эвакуац|подозрительн/i],
-  ['Здоровье', /врач|больниц|nhs|здоровь|вакцин|лекарств|болезн|вирус|грипп|медицин|пациент|аптек/i],
-  ['Экономика', /франк|фунт|банк|цен[аыу]|инфляц|налог|зарплат|аренд|ипотек|бюджет|компани|рынок|акци|млрд|млн|экономик|магазин|coop|migros|tesco|работ[уа] |вакансии|пенси/i],
-  ['Политика', /правительств|парламент|министр|выбор|референдум|голосован|совет|партия|премьер|санкци|закон/i],
-  ['Спорт', /футбол|хоккей|теннис|матч|чемпионат|олимпи|лыж|гонк|спорт|премьер-лиг/i],
-  ['Афиша', /концерт|фестиваль|выставк|музе|кино|фильм|сериал|театр|ярмарк|рождественск|шоу\b|top gear/i],
-  ['Мир', /росси|украин|сша|трамп|европ|ес\b|китай|израил|германи|франци/i],
+  ['Транспорт', /поезд|\bsbb\b|\bсбб\b|\bметро\b|\btfl\b|автобус|трамва|аэропорт|авиарейс|\bрейс|\beasyjet|\bswiss\b|eurostar|пробк|\bтуннел|вокзал|электрич|машинист|\bga\b|halbtax|\bтрасс[аеыу]? a\d|\bm\d{1,2}\b|\ba\d\b/i],
+  ['Происшествия', /полици|арест|задержа|погиб|пострада|пожар|авари|убий|нападени|ограблен|наркотик|осужд|приговор|взрыв|эвакуац|мошенни|лавин|утонул|стрельб|ранен/i],
+  ['Здоровье', /врач|больниц|\bnhs\b|здоровь|вакцин|лекарств|болезн|вирус|грипп|медицин|пациент|аптек/i],
+  ['Политика', /правительств|парламент|министр|выбор|референдум|голосован|федеральн\w* совет|партия|премьер|санкци|закон|депутат|инициатив/i],
+  ['Экономика', /франк|фунт|\bбанк|цен[аыуе]\b|подорож|дорожа|инфляц|налог|зарплат|аренд|ипотек|бюджет|\bрынок|акци[ия]|экономик|безработ|пенси/i],
+  ['Спорт', /футбол|хоккей|теннис|\bматч|чемпионат|олимпи|\bлыжн|гонк|спорт|премьер-лиг|\bбокс|\bринг\b/i],
+  ['Афиша', /концерт|фестиваль|выставк|музе|\bкино|фильм|сериал|театр|ярмарк|рождественск\w* рын|\bшоу\b/i],
+  ['Мир', /росси|украин|\bсша\b|трамп|китай|израил|путин|зеленск/i],
 ];
 export const catOf = t => (CATS.find(([, re]) => re.test(t)) || ['Общество'])[0];
+
+const STOP = new Set('и в во на не что по с со это как из за от для о об у к а но же то он она они его её их был была были будет уже ещё или ли бы так все всё этот эта эти также при до после над под между через только около более менее году года лет'.split(' '));
+const words = (title, body) => {
+  const out = [];
+  for (const [txt, w] of [[title, 3], [body, 1]])
+    for (const x of String(txt || '').toLowerCase().replace(/ё/g, 'е').replace(/<[^>]+>/g, ' ').match(/[a-zа-я0-9]+/g) || [])
+      if (x.length >= 3 && !STOP.has(x) && !/^\d+$/.test(x)) for (let i = 0; i < w; i++) out.push(x.slice(0, 6));
+  return out;
+};
+/** examples: [{title, body, cat}] sorted by the editor. Returns a model for guessCat. */
+export function trainCats(examples) {
+  const cnt = {}, docs = {}, vocab = new Set(); let n = 0;
+  for (const e of examples) {
+    if (!e.cat || e.cat === 'Служебное' || e.cat === 'Главное за ночь') continue;
+    const c = cnt[e.cat] || (cnt[e.cat] = new Map()); docs[e.cat] = (docs[e.cat] || 0) + 1; n++;
+    for (const x of words(e.title, e.body)) { c.set(x, (c.get(x) || 0) + 1); vocab.add(x); }
+  }
+  const tot = {}; for (const k in cnt) { let s = 0; for (const v of cnt[k].values()) s += v; tot[k] = s; }
+  return { cnt, docs, tot, n, V: vocab.size };
+}
+/** Best rubric for a post and how sure the model is (margin in log points; below ~8 = not sure). */
+export function guessCat(m, title, body) {
+  if (!m || !m.n) return { cat: 'Общество', margin: 0 };
+  const w = words(title, body), sc = [];
+  for (const k in m.cnt) { let s = Math.log(m.docs[k] / m.n); const c = m.cnt[k], d = m.tot[k] + 0.5 * m.V; for (const x of w) s += Math.log(((c.get(x) || 0) + 0.5) / d); sc.push([k, s]); }
+  sc.sort((a, b) => b[1] - a[1]);
+  return { cat: sc[0][0], margin: sc.length > 1 ? sc[0][1] - sc[1][1] : 99 };
+}
+export const SURE = 6;
 export const bgUrl = st => ((st || '').match(/background-image:\s*url\(['"]?([^'")]+)/) || [])[1] || null;
 const views = v => { v = (v || '').trim().replace(',', '.'); const n = parseFloat(v) || 0; return Math.round(/k/i.test(v) ? n * 1000 : /m/i.test(v) ? n * 1e6 : n); };
 
@@ -115,7 +147,7 @@ export function toPost(p, key, channel, img) {
   const post = { id, tg: `https://t.me/${channel}/${p.num}`, date: p.date, views: p.views, title: p.title, paras: p.ad ? p.paras : tidyParas(p.paras) };
   if (p.ad) return Object.assign(post, { ad: true, img: img || null, ar: p.ar || null });
   if (key === 'eho') return Object.assign(post, { video: p.video, dur: p.dur, urgent: p.urgent, sub: p.sub, ...(img ? { img, ar: p.ar || 1.25 } : {}) });
-  const cat = catOf(text);
+  const cat = catOf(p.title);   // title only: in the full text words like «дороже» or «трасса» (ski run) misled the rules
   return Object.assign(post, { bullets: sentences(unent(post.paras.join(' '))).filter(s => s.length >= 25 && s.length <= 110 && !/^[\d,;:)–—-]/.test(s)).slice(0, 3),   // whole sentences only, never cut with «…»
     cat, img, video: p.video,
     digest: cat === 'Главное за ночь', london: key === 'uk' && /лондон|london|tfl|метро|темз|хитроу|heathrow/i.test(text), urgent: p.urgent });

@@ -5,7 +5,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import * as cheerio from 'cheerio';
 
-import { CHANNELS, fromMessage, toPost } from './tg-core.mjs';
+import { CHANNELS, fromMessage, toPost, trainCats, guessCat, SURE } from './tg-core.mjs';
 
 const FILE = process.argv[2] || 'posts.json';
 const SOURCE = process.env.POSTS_HTML_DIR || '';   // for local tests: read <dir>/<channel>.html instead of the web
@@ -65,13 +65,16 @@ async function saveImage(url, path) {
 // data/<key>.json holds the newest FEED posts (what the app loads first), data/<key>-all.json all of them (loaded on demand).
 // BACKFILL=1 (workflow input) also walks the channel back page by page (t.me/s/<channel>?before=N) to its first post.
 // cats.json: rubric chosen by the editor (Claude's scheduled task «Ne Globus — рубрики»), {id: "Рубрика"} or
-// {id: "Рубрика|Лондон"}; it wins over the keyword rules every run.
+// {id: "Рубрика|Лондон"}; it always wins. Posts not in cats.json yet get the rubric learned from the sorted ones.
 const FEED = 60, BACKFILL = !!process.env.BACKFILL;
 const data = JSON.parse(await readFile(FILE, 'utf8'));
 // posts removed by hand stay removed: list their ids in hidden.json, e.g. ["ch-1101"]
 const HIDDEN = new Set(JSON.parse(await readFile('hidden.json', 'utf8').catch(() => '[]')));
 const CATO = JSON.parse(await readFile('cats.json', 'utf8').catch(() => '{}'));
 await mkdir('img', { recursive: true });
+// learn the rubrics from every post the editor already sorted (both channels), for posts the editor has not seen yet
+const MODEL = trainCats(['ch', 'uk'].flatMap(k => (data[k] || []).filter(p => CATO[p.id])
+  .map(p => ({ title: p.title, body: (p.paras || []).join(' '), cat: String(CATO[p.id]).split('|')[0] }))));
 const report = {};
 for (const { key, channel } of CHANNELS) {
   const list = data[key] || (data[key] = []);
@@ -98,7 +101,11 @@ for (const { key, channel } of CHANNELS) {
     if (!posts.length || !isFinite(oldest) || oldest <= 1 || (before && oldest >= before) || pages > 400) break;
     before = oldest; await new Promise(r => setTimeout(r, 700));
   }
-  for (const p of list) { const o = CATO[p.id]; if (!o) continue; const [c, l] = String(o).split('|');
+  for (const p of list) { if (p.ad || key === 'eho') continue; const o = CATO[p.id];
+    if (!o) {   // not sorted by the editor yet: the learned guess when it is sure, else the neutral «Общество»
+      const night = /^(главное )?за ночь/i.test(p.title || ''), g = guessCat(MODEL, p.title, (p.paras || []).join(' '));
+      p.cat = night ? 'Главное за ночь' : g.margin >= SURE ? g.cat : 'Общество'; p.digest = night; continue; }
+    const [c, l] = String(o).split('|');
     if (c) { p.cat = c; p.digest = c === 'Главное за ночь'; } if (key === 'uk') p.london = l === 'Лондон' || (l == null && p.london); }
   list.sort((a, b) => new Date(b.date) - new Date(a.date));
   data[key] = list.filter(p => !HIDDEN.has(p.id));
