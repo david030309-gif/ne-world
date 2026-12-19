@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:32:16.701Z",
+ "updated": "2026-12-19T06:03:20.677Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -32,25 +32,14 @@
     "status": "Сильные задержки",
     "cause": "нехватка персонала",
     "text": "Сильные задержки, нехватка персонала",
-    "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge due to unavailability of depot staff. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses."
+    "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge due to unavailability of Train care depot staff. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 6,
+  "total": 5,
   "items": [
-   {
-    "badge": "M11",
-    "title": "M11 (Redbridge)",
-    "text": "Emergency service incidents, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     0.038012,
-     51.594356
-    ]
-   },
    {
     "badge": "!",
     "title": "High Road Leytonstone (Waltham Forest)",
@@ -85,17 +74,6 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
-    ]
-   },
-   {
     "badge": "A118",
     "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
@@ -104,6 +82,17 @@
     "ll": [
      0.058788,
      51.554479
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    }
   ]
@@ -297,7 +286,10 @@
     "area": "River Monnow and tributaries in England",
     "county": "Herefordshire",
     "river": "River Monnow",
-    "ll": null
+    "ll": [
+     -2.90963,
+     51.99375
+    ]
    },
    {
     "level": 3,
