@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:11:54.544Z",
+ "updated": "2026-12-19T11:39:14.310Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -74,7 +74,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 5,
+  "total": 4,
   "items": [
    {
     "badge": "A1080",
@@ -85,17 +85,6 @@
     "ll": [
      -0.098252,
      51.593518
-    ]
-   },
-   {
-    "badge": "A2204",
-    "title": "Ferry Approach (Greenwich)",
-    "text": "Задержки",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.061266,
-     51.495237
     ]
    },
    {
@@ -168,10 +157,7 @@
     "area": "Christchurch Harbour",
     "county": "Bournemouth, Christchurch and Poole",
     "river": "English Channel",
-    "ll": [
-     -1.76465,
-     50.72976
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -399,10 +385,7 @@
     "area": "Helford and Fal Rivers",
     "county": "Cornwall",
     "river": "River Kenwyn, Rover Allen, River Fal, River Tinney",
-    "ll": [
-     -4.90318,
-     50.34259
-    ]
+    "ll": null
    },
    {
     "level": 3,
