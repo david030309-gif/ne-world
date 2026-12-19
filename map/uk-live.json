@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:31:42.665Z",
+ "updated": "2026-12-19T19:58:23.563Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -98,19 +98,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 8,
   "items": [
-   {
-    "badge": "A3",
-    "title": "Malden Way (Kingston upon Thames,Merton)",
-    "text": "Авария, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.250154,
-     51.395535
-    ]
-   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -145,14 +134,14 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
+    "badge": "A200",
+    "title": "Evelyn Street (Lewisham)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     0.058788,
-     51.554479
+     -0.033196,
+     51.484653
     ]
    },
    {
@@ -165,15 +154,26 @@
      -0.214323,
      51.465613
     ]
+   },
+   {
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.058788,
+     51.554479
+    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 24,
+  "total": 28,
   "severe": 0,
   "warnings": 0,
-  "alerts": 24,
+  "alerts": 28,
   "items": [
    {
     "level": 3,
@@ -184,6 +184,17 @@
     "ll": [
      -2.05331,
      51.53083
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Mole and its tributaries from Kinnersley Manor to South Hersham",
+    "county": "Surrey",
+    "river": "River Mole",
+    "ll": [
+     -0.32897,
+     51.26756
     ]
    },
    {
@@ -239,6 +250,17 @@
     "ll": [
      -2.74036,
      50.75397
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream",
+    "county": "Surrey, West Sussex",
+    "river": "Ifield Brook, River Mole, Gatwick Stream, Burstow Stream",
+    "ll": [
+     -0.17359,
+     51.15541
     ]
    },
    {
@@ -305,6 +327,28 @@
     "ll": [
      -2.85611,
      50.96685
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper Ouse",
+    "county": "East Sussex, West Sussex",
+    "river": "River Ouse",
+    "ll": [
+     -0.00701,
+     50.97866
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Western Rother",
+    "county": "Hampshire, West Sussex",
+    "river": "Western Rother",
+    "ll": [
+     -0.72489,
+     50.98655
     ]
    },
    {
