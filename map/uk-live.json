@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:54:12.447Z",
+ "updated": "2026-12-19T22:14:27.818Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -66,9 +66,9 @@
     "mode": "tube",
     "severity": 6,
     "status": "Сильные задержки",
-    "cause": "неисправность поезда",
-    "text": "Сильные задержки, неисправность поезда",
-    "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations and MINOR DELAYS between Earl's Court and Tower Hill eastbound only due to an earlier faulty train at Temple. Tickets being accepted by London Buses. GOOD SERVICE on the rest of the line."
+    "cause": "погода",
+    "text": "Сильные задержки, погода",
+    "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets being accepted by London Buses. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "victoria",
