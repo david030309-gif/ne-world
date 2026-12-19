@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:09:29.004Z",
+ "updated": "2026-12-19T12:52:08.413Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -20,7 +20,7 @@
     "status": "Не ходит на части линии",
     "cause": "происшествие с пассажиром",
     "text": "Не ходит на части линии, происшествие с пассажиром",
-    "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to an earlier customer incident. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route."
+    "reason": "Bakerloo Line: No service between Stonebridge Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to an earlier customer incident. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route."
    },
    {
     "id": "waterloo-city",
@@ -146,10 +146,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 31,
+  "total": 25,
   "severe": 0,
   "warnings": 1,
-  "alerts": 30,
+  "alerts": 24,
   "items": [
    {
     "level": 2,
@@ -176,12 +176,12 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "Christchurch Harbour",
-    "county": "Bournemouth, Christchurch and Poole",
-    "river": "English Channel",
+    "area": "Upper Stour and tributaries",
+    "county": "Dorset Council, Somerset, Wiltshire",
+    "river": "River Stour, River Lodden, River Shreen",
     "ll": [
-     -1.76465,
-     50.72976
+     -2.33431,
+     50.93909
     ]
    },
    {
@@ -297,17 +297,6 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "Middle River Tamar",
-    "county": "Cornwall, Devon",
-    "river": "River Tamar, River Lyd, River Thrushel",
-    "ll": [
-     -4.2789,
-     50.62406
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "Upper Teme",
     "county": "Herefordshire, Shropshire",
     "river": "River Teme, River Onny, River Corve",
@@ -325,17 +314,6 @@
     "ll": [
      -4.39732,
      50.72813
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Lynher",
-    "county": "Cornwall",
-    "river": "River Lynher",
-    "ll": [
-     -4.37839,
-     50.50719
     ]
    },
    {
@@ -380,39 +358,6 @@
     "ll": [
      -4.73563,
      50.53015
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Fowey",
-    "county": "Cornwall",
-    "river": "River Fowey",
-    "ll": [
-     -4.59489,
-     50.48082
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Lower River Tamar",
-    "county": "Cornwall, Devon",
-    "river": "River Tamar",
-    "ll": [
-     -4.20859,
-     50.50207
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Helford and Fal Rivers",
-    "county": "Cornwall",
-    "river": "River Kenwyn, Rover Allen, River Fal, River Tinney",
-    "ll": [
-     -4.90318,
-     50.34259
     ]
    },
    {
@@ -468,17 +413,6 @@
     "ll": [
      0.11121,
      50.96537
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "St Austell and Par Rivers",
-    "county": "Cornwall",
-    "river": "River Par, Mevagissey Stream",
-    "ll": [
-     -4.74562,
-     50.37807
     ]
    },
    {
