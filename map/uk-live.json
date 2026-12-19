@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:45:28.320Z",
+ "updated": "2026-12-19T11:11:54.544Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -16,11 +16,11 @@
     "bg": "#B36305",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 2,
-    "status": "Не ходит",
-    "cause": "проблема с путями",
-    "text": "Не ходит, проблема с путями",
-    "reason": "Bakerloo Line: No service on the entire line while emergency services deal with a casualty on the track at Marylebone. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route."
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "происшествие с пассажиром",
+    "text": "Не ходит на части линии, происшествие с пассажиром",
+    "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to an earlier customer incident. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route."
    },
    {
     "id": "waterloo-city",
@@ -278,7 +278,10 @@
     "area": "Tern and Perry catchments",
     "county": "Shropshire, Staffordshire, Telford and Wrekin",
     "river": "River Tern, River Perry",
-    "ll": null
+    "ll": [
+     -2.52261,
+     52.76361
+    ]
    },
    {
     "level": 3,
@@ -418,10 +421,7 @@
     "area": "River Dart area",
     "county": "Devon, Torbay",
     "river": "River Dart",
-    "ll": [
-     -3.80442,
-     50.50858
-    ]
+    "ll": null
    },
    {
     "level": 3,
