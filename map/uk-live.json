@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:14:27.818Z",
+ "updated": "2026-12-19T22:40:56.808Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 7,
+  "total": 8,
   "items": [
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "сбой сигнализации",
-    "text": "Не ходит на части линии, сбой сигнализации",
-    "reason": "Mildmay Line: No service between Stratford and Camden Road while we fix a signal failure at Canonbury. SEVERE DELAYS on the rest of the line due to train cancellations."
-   },
    {
     "id": "waterloo-city",
     "name": "Waterloo & City",
@@ -68,7 +56,19 @@
     "status": "Сильные задержки",
     "cause": "погода",
     "text": "Сильные задержки, погода",
-    "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets being accepted by London Buses. GOOD SERVICE on the rest of the line."
+    "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) and MINOR DELAYS between Upminster and Earl's Court due to train cancellations. Tickets being accepted by London Buses. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "сбой сигнализации",
+    "text": "Сильные задержки, сбой сигнализации",
+    "reason": "Mildmay Line: Severe delays due to an earlier signal failure at Canonbury and due to train cancellations. London Underground and accepting tickets via any reasonable route."
    },
    {
     "id": "victoria",
@@ -81,6 +81,18 @@
     "cause": "работа полиции",
     "text": "Сильные задержки, работа полиции",
     "reason": "Victoria Line: Severe delays due to an earlier police investigation. Tickets are being accepted by London Buses, Weaver line, Suffragette line, Great Northern, Greater Anglia, South western and South eastern service via any reasonable route."
+   },
+   {
+    "id": "windrush",
+    "name": "Windrush",
+    "bg": "#DC241F",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "сбой сигнализации",
+    "text": "Сильные задержки, сбой сигнализации",
+    "reason": "Windrush Line: Severe delays between Surrey Quays and Clapham Junction while we fix a signal failure at Denmark Hill. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "hammersmith-city",
@@ -145,6 +157,17 @@
     ]
    },
    {
+    "badge": "A200",
+    "title": "Evelyn Street (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.033196,
+     51.484653
+    ]
+   },
+   {
     "badge": "A219",
     "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы, сужение полос",
@@ -153,17 +176,6 @@
     "ll": [
      -0.214323,
      51.465613
-    ]
-   },
-   {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
     ]
    }
   ]
