@@ -24,13 +24,20 @@
   function walk(n) { if (n.nodeType !== 1) return; fixEl(n); if (n.querySelectorAll) { var l = n.querySelectorAll('[src],[srcset],[style],[poster],[data-f]'); for (var i = 0; i < l.length; i++) fixEl(l[i]); } }
   new MutationObserver(function (ms) {
     for (var i = 0; i < ms.length; i++) { var m = ms[i]; if (m.type === 'attributes') fixEl(m.target); else for (var j = 0; j < m.addedNodes.length; j++) walk(m.addedNodes[j]); }
-  }).observe(document.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ['src', 'srcset', 'style', 'poster', 'data-f'] });
+  // 'style' is not watched for changes (maps and animations change it many times a second); new elements are still fixed in walk()
+  }).observe(document.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ['src', 'srcset', 'poster', 'data-f'] });
   // Android back button follows the app's own history; on the globe it leaves the app
   document.addEventListener('DOMContentLoaded', function () {
     var C = window.Capacitor, P = C && C.Plugins;
     if (P && P.App) P.App.addListener('backButton', function (e) {
       if (e && e.canGoBack && location.hash && location.hash !== '#globe') history.back(); else P.App.exitApp();
     });
-    if (P && P.StatusBar) { try { P.StatusBar.setOverlaysWebView({ overlay: true }); } catch (x) {} }
+    if (P && P.StatusBar) {
+      try { P.StatusBar.setOverlaysWebView({ overlay: true }); } catch (x) {}
+      // status bar text follows the app's own theme: dark text on the light theme, white on dark pages and maps
+      var H = document.documentElement, last = '';
+      var sync = function () { var st = H.classList.contains('lt') && !H.classList.contains('onmap') ? 'LIGHT' : 'DARK'; if (st !== last) { last = st; try { P.StatusBar.setStyle({ style: st }); } catch (x) {} } };
+      new MutationObserver(sync).observe(H, { attributes: true, attributeFilter: ['class'] }); sync();
+    }
   });
 })();

@@ -6,7 +6,8 @@
  --bg:#0B0B0C;--ink:#F2F1ED;--ink2:#CFCDC8;--mut:#9A9AA1;--line:#26262A;--rule:#F2F1ED;--soft:#161618;--urg:#ff4d55;
  --acc:#F2F1ED;--acc-ink:#0B0B0C;
  --serif:Literata,Georgia,'Times New Roman',serif;--sans:Onest,system-ui,-apple-system,'Segoe UI',sans-serif;
- --s1:12px;--s2:24px;--s3:56px;--max:1200px;--pad:24px;--hdh:56px}
+ --s1:12px;--s2:24px;--s3:56px;--max:1200px;--pad:24px;--hdh:56px;
+ --sat:env(safe-area-inset-top,0px)}
 :root[data-r=ch]{--acc:#ff4d55}:root[data-r=uk]{--acc:#7c9dff}:root[data-r=mc]{--acc:#e3b75a}:root[data-r=il]{--acc:#7cc0f2}:root[data-r=ae]{--acc:#3fcf8e}
 :root.lt{color-scheme:light;--bg:#F6F4EF;--ink:#141414;--ink2:#2E2D2A;--mut:#5F5E5A;--line:#DDD8CE;--rule:#141414;--soft:#ECE8DF;--urg:#c8102e;--acc:#141414;--acc-ink:#fff}
 :root.lt[data-r=ch]{--acc:#c8102e}:root.lt[data-r=uk]{--acc:#1f4fd1}:root.lt[data-r=mc]{--acc:#8a6110}:root.lt[data-r=il]{--acc:#1765a8}:root.lt[data-r=ae]{--acc:#0a7a46}
@@ -93,8 +94,8 @@ img{max-width:100%}
  .brand,.ph1,.plead,.phint,.clist,.pfoot{margin-left:var(--pad);margin-right:var(--pad)}
  /* phones (04.12.2026, David): the first screen is the Earth itself, a little wider than the phone; the list comes when you swipe down */
  #picker{overflow-x:clip}
- .brand{order:1;position:absolute;top:0;left:0;right:0;z-index:2;margin:0;padding:14px var(--pad)}
- .pglobe{--gw:max(280px,min(128vw,calc(100svh - 250px)));order:2;display:block;padding:58px 0 18px;overflow:visible}
+ .brand{order:1;position:absolute;top:0;left:0;right:0;z-index:2;margin:0;padding:calc(14px + var(--sat)) var(--pad) 14px}
+ .pglobe{--gw:max(280px,min(128vw,calc(100svh - 250px - var(--sat))));order:2;display:block;padding:calc(58px + var(--sat)) 0 18px;overflow:visible}
  #gslot{width:var(--gw);margin-left:calc((100vw - var(--gw)) / 2)}
  .ph1{order:3;font-size:30px;text-align:center;margin-top:0;margin-bottom:8px}
  .plead{display:none}
@@ -105,7 +106,7 @@ img{max-width:100%}
  #soon{left:var(--pad);right:var(--pad);bottom:calc(var(--pad) + env(safe-area-inset-bottom,0px));width:auto}
 }
 /* ---------- header ---------- */
-#hd{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+#hd{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line);padding-top:var(--sat)}
 .bar{max-width:var(--max);margin:0 auto;height:var(--hdh);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:0 var(--pad)}
 .cwrap{position:relative;justify-self:start}
 .cty{display:flex;align-items:center;gap:8px;min-height:44px;font:600 15px var(--sans)}
@@ -124,7 +125,7 @@ img{max-width:100%}
 .logo span{font:700 21px/1 var(--serif);white-space:nowrap}
 .tools{justify-self:end;display:flex;gap:2px}
 .ib{width:44px;height:44px;display:grid;place-items:center;color:var(--ink)}.ib:hover{color:var(--acc)}
-#sub{position:sticky;top:var(--hdh);z-index:29;background:var(--bg);border-bottom:1px solid var(--line)}
+#sub{position:sticky;top:calc(var(--hdh) + var(--sat));z-index:29;background:var(--bg);border-bottom:1px solid var(--line)}
 #sub.up{transform:translateY(calc(-100% - 1px))}
 #search{max-width:var(--max);margin:0 auto;padding:12px var(--pad) 4px}
 #q{width:100%;font:16px var(--sans);background:transparent;color:var(--ink);border:0;border-bottom:1px solid var(--rule);padding:10px 0;border-radius:0}
