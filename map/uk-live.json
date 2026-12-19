@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T08:12:10.603Z",
+ "updated": "2026-12-19T08:46:20.403Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
-  "floods": "ok",
+  "floods": "error: HTTP 503",
   "weather": "ok"
  },
  "lines": {
@@ -32,7 +32,7 @@
     "status": "Сильные задержки",
     "cause": "погода",
     "text": "Сильные задержки, погода",
-    "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses. GOOD SERVICE on the rest of the line."
+    "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses. MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "central",
@@ -44,19 +44,19 @@
     "status": "Небольшие задержки",
     "cause": "погода",
     "text": "Небольшие задержки, погода",
-    "reason": "Central Line: Minor delays between White City and Ealing Broadway due to train cancellations. GOOD SERVICE on the rest of the line."
+    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between, Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
     "fg": "#fff",
-    "mode": "tube",
+    "mode": "overground",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "сбой сигнализации",
-    "text": "Небольшие задержки, сбой сигнализации",
-    "reason": "Metropolitan Line: Minor delays between Moor Park and Watford while we fix a signalling failure. GOOD SERVICE on the rest of the line."
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Mildmay Line: Minor delays due to train cancellations."
    },
    {
     "id": "piccadilly",
@@ -110,17 +110,6 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
-    ]
-   },
-   {
     "badge": "A219",
     "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы, сужение полос",
@@ -130,369 +119,22 @@
      -0.214323,
      51.465613
     ]
+   },
+   {
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.058788,
+     51.554479
+    ]
    }
   ]
  },
  "floods": {
-  "ok": true,
-  "total": 32,
-  "severe": 0,
-  "warnings": 1,
-  "alerts": 31,
-  "items": [
-   {
-    "level": 2,
-    "label": "Наводнение ожидается",
-    "area": "River Yarty from Yarcombe to Axminster",
-    "county": "Devon",
-    "river": "River Yarty",
-    "ll": [
-     -3.04176,
-     50.81086
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper Bristol Avon area",
-    "county": "Gloucestershire, South Gloucestershire, Wiltshire",
-    "river": "Bristol River Avon",
-    "ll": [
-     -2.05331,
-     51.53083
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Christchurch Harbour",
-    "county": "Bournemouth, Christchurch and Poole",
-    "river": "English Channel",
-    "ll": [
-     -1.76465,
-     50.72976
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Axe area",
-    "county": "Devon, Dorset Council, Somerset",
-    "river": "River Coly, River Yarty, Umborne Brook",
-    "ll": [
-     -3.01594,
-     50.78851
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "South Devon coast from Start Point to Dawlish Warren",
-    "county": "Devon, Torbay",
-    "river": "South Devon Coast",
-    "ll": [
-     -3.64452,
-     50.28593
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Otter and Sid, and Exmouth area",
-    "county": "Devon, Somerset",
-    "river": "River Otter, River Sid",
-    "ll": [
-     -3.18402,
-     50.82516
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Clyst and Culm and their tributaries",
-    "county": "Devon, Somerset",
-    "river": "River Clyst, River Culm",
-    "ll": [
-     -3.41868,
-     50.83944
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Teign area",
-    "county": "Devon, Torbay",
-    "river": "River Teign, River Bovey, River Lemon, River Kenn",
-    "ll": [
-     -3.68379,
-     50.61404
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Lugg south of Leominster",
-    "county": "Herefordshire",
-    "river": "River Lugg",
-    "ll": [
-     -2.68563,
-     52.11056
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Middle Stour and tributaries",
-    "county": "Dorset Council",
-    "river": "River Stour, River Lodden",
-    "ll": [
-     -2.12433,
-     50.81799
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "South Somerset Rivers, Upper Reaches",
-    "county": "Dorset Council, Somerset",
-    "river": "River Parrett, River Isle",
-    "ll": [
-     -2.85611,
-     50.96685
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "North Sea coast at Bridlington",
-    "county": "East Riding of Yorkshire",
-    "river": "North Sea",
-    "ll": [
-     -0.17992,
-     54.06263
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Tern and Perry catchments",
-    "county": "Shropshire, Staffordshire, Telford and Wrekin",
-    "river": "River Tern, River Perry",
-    "ll": [
-     -2.52261,
-     52.76361
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Middle River Tamar",
-    "county": "Cornwall, Devon",
-    "river": "River Tamar, River Lyd, River Thrushel",
-    "ll": [
-     -4.2789,
-     50.62406
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper Teme",
-    "county": "Herefordshire, Shropshire",
-    "river": "River Teme, River Onny, River Corve",
-    "ll": [
-     -2.8852,
-     52.40735
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper River Tamar",
-    "county": "Cornwall, Devon",
-    "river": "River Tamar, River Strat, River Neet, River Ottery, River Kensey",
-    "ll": [
-     -4.39732,
-     50.72813
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Lynher",
-    "county": "Cornwall",
-    "river": "River Lynher",
-    "ll": [
-     -4.37839,
-     50.50719
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Mid Bristol Avon area",
-    "county": "Bath and North East Somerset, Wiltshire",
-    "river": "Bristol River Avon",
-    "ll": [
-     -2.13772,
-     51.34434
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Monnow and tributaries in England",
-    "county": "Herefordshire",
-    "river": "River Monnow",
-    "ll": [
-     -2.90963,
-     51.99375
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
-    "county": "Cumberland",
-    "river": "Derwent, Stonethwaite Beck",
-    "ll": [
-     -3.1482,
-     54.55941
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Exmoor Rivers",
-    "county": "Devon, Somerset",
-    "river": "River Barle, River Exe, River Lyn, River Mole, River Bray",
-    "ll": [
-     -3.82739,
-     51.01989
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "North Cornwall Rivers",
-    "county": "Cornwall",
-    "river": "River Camel, River Allen, Bodmin Town Leat, River Valency",
-    "ll": [
-     -4.73563,
-     50.53015
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Fowey",
-    "county": "Cornwall",
-    "river": "River Fowey",
-    "ll": [
-     -4.59489,
-     50.48082
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Lower River Tamar",
-    "county": "Cornwall, Devon",
-    "river": "River Tamar",
-    "ll": [
-     -4.20859,
-     50.50207
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Helford and Fal Rivers",
-    "county": "Cornwall",
-    "river": "River Kenwyn, Rover Allen, River Fal, River Tinney",
-    "ll": [
-     -4.90318,
-     50.34259
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Lower Torridge area",
-    "county": "Devon",
-    "river": "River Torridge, Kenwith Stream",
-    "ll": [
-     -4.1166,
-     50.91666
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Dart area",
-    "county": "Devon, Torbay",
-    "river": "River Dart",
-    "ll": [
-     -3.80442,
-     50.50858
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "West Cornwall Rivers",
-    "county": "Cornwall",
-    "river": "River Hayle, Perrancoombe Stream, Bolingey Stream, Portreath Stream, Newlyn Coombe River",
-    "ll": [
-     -5.40613,
-     50.15847
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "South Devon Rivers",
-    "county": "Devon",
-    "river": "River Avon, River Erme, River Harbourne",
-    "ll": [
-     -3.81669,
-     50.36763
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Uck",
-    "county": "East Sussex",
-    "river": "Uck",
-    "ll": [
-     0.11121,
-     50.96537
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "St Austell and Par Rivers",
-    "county": "Cornwall",
-    "river": "River Par, Mevagissey Stream",
-    "ll": [
-     -4.74562,
-     50.37807
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper Torridge area",
-    "county": "Devon",
-    "river": "River Torridge, River Waldon, River Lew",
-    "ll": [
-     -4.19873,
-     50.84928
-    ]
-   }
-  ]
+  "ok": false
  },
  "weather": {
   "ok": true,
