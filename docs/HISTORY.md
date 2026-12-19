@@ -308,4 +308,4 @@
 - David: wrong rubrics («24 и 31 декабря магазины закроются раньше» in Транспорт). Cause: the rubric task had not filled `cats.json` since 10.12, and the keyword rules read the whole text («дороже» matched «дорог» → Транспорт, a ski «трасса» too).
 - All 25 posts since then sorted by hand in `cats.json`.
 - New fallback in the bot: a small model learned from the ~950 sorted posts (about 3 in 4 right in a test), and «Общество» when unsure instead of a wrong rubric. Keyword rules now read only the title.
-- A cloud scheduled task «Glob — рубрики» sorts new Ne Alpy / Ne Mayfair posts into `cats.json` every 2 hours (it writes only to the repository, never to chat).
+- Still to decide (David): a scheduled task that sorts new posts into `cats.json` every 2 hours (creating it was blocked, waiting for David's yes).
