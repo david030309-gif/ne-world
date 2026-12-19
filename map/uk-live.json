@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:58:47.172Z",
+ "updated": "2026-12-19T21:27:03.084Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -98,7 +98,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 9,
   "items": [
    {
     "badge": "A1080",
@@ -134,14 +134,14 @@
     ]
    },
    {
-    "badge": "A200",
-    "title": "Evelyn Street (Lewisham)",
-    "text": "Дорожные работы",
+    "badge": "A4",
+    "title": "Chiswick Roundabout (Hounslow)",
+    "text": "Сломанная машина",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.033196,
-     51.484653
+     -0.281042,
+     51.491562
     ]
    },
    {
@@ -156,24 +156,24 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
+    "badge": "A200",
+    "title": "Evelyn Street (Lewisham)",
+    "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     -0.033196,
+     51.484653
     ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 28,
+  "total": 30,
   "severe": 0,
   "warnings": 0,
-  "alerts": 28,
+  "alerts": 30,
   "items": [
    {
     "level": 3,
@@ -225,7 +225,10 @@
     "area": "River Axe area",
     "county": "Devon, Dorset Council, Somerset",
     "river": "River Coly, River Yarty, Umborne Brook",
-    "ll": null
+    "ll": [
+     -3.01594,
+     50.78851
+    ]
    },
    {
     "level": 3,
@@ -277,7 +280,10 @@
     "area": "Lower Frome and tributaries",
     "county": "Dorset Council",
     "river": "River Frome",
-    "ll": null
+    "ll": [
+     -2.26258,
+     50.69446
+    ]
    },
    {
     "level": 3,
@@ -296,7 +302,10 @@
     "area": "River Lugg south of Leominster",
     "county": "Herefordshire",
     "river": "River Lugg",
-    "ll": null
+    "ll": [
+     -2.68563,
+     52.11056
+    ]
    },
    {
     "level": 3,
@@ -315,7 +324,10 @@
     "area": "South Somerset Rivers, Upper Reaches",
     "county": "Dorset Council, Somerset",
     "river": "River Parrett, River Isle",
-    "ll": null
+    "ll": [
+     -2.85611,
+     50.96685
+    ]
    },
    {
     "level": 3,
@@ -378,7 +390,10 @@
     "area": "Upper River Tamar",
     "county": "Cornwall, Devon",
     "river": "River Tamar, River Strat, River Neet, River Ottery, River Kensey",
-    "ll": null
+    "ll": [
+     -4.39732,
+     50.72813
+    ]
    },
    {
     "level": 3,
@@ -460,12 +475,34 @@
    {
     "level": 3,
     "label": "Может подняться вода",
+    "area": "Upper River Stour",
+    "county": "Kent",
+    "river": "Great Stour, East Stour, Aylesford Stream, Ruckinge Dyke, Whitewater Dyke, Stour",
+    "ll": [
+     0.87369,
+     51.13646
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
     "area": "River Uck",
     "county": "East Sussex",
     "river": "Uck",
     "ll": [
      0.11121,
      50.96537
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Rother and its tributaries from Turks Bridge to the Royal Military Canal",
+    "county": "East Sussex, Kent",
+    "river": "River Rother",
+    "ll": [
+     0.65248,
+     51.0179
     ]
    }
   ]
