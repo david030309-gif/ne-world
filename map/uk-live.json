@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:28:03.646Z",
+ "updated": "2026-12-19T14:02:51.635Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 6,
   "items": [
    {
     "id": "waterloo-city",
@@ -59,6 +59,18 @@
     "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between, Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
    },
    {
+    "id": "circle",
+    "name": "Circle",
+    "bg": "#FFD300",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Circle Line: Minor delays due to train cancellations."
+   },
+   {
     "id": "mildmay",
     "name": "Mildmay",
     "bg": "#006FE6",
@@ -74,8 +86,19 @@
  },
  "roads": {
   "ok": true,
-  "total": 7,
+  "total": 10,
   "items": [
+   {
+    "badge": "A406",
+    "title": "North Circular Road (Redbridge)",
+    "text": "Сломанная машина",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     0.043345,
+     51.577468
+    ]
+   },
    {
     "badge": "A20",
     "title": "Lee High Road (Lewisham)",
@@ -130,38 +153,16 @@
      0.058788,
      51.554479
     ]
-   },
-   {
-    "badge": "A3031",
-    "title": "Albert Bridge Road (Kensington & Chelsea,Wandsworth)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.167217,
-     51.48322
-    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 25,
+  "total": 17,
   "severe": 0,
-  "warnings": 1,
-  "alerts": 24,
+  "warnings": 0,
+  "alerts": 17,
   "items": [
-   {
-    "level": 2,
-    "label": "Наводнение ожидается",
-    "area": "River Yarty from Yarcombe to Axminster",
-    "county": "Devon",
-    "river": "River Yarty",
-    "ll": [
-     -3.04176,
-     50.81086
-    ]
-   },
    {
     "level": 3,
     "label": "Может подняться вода",
@@ -198,17 +199,6 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "South Devon coast from Start Point to Dawlish Warren",
-    "county": "Devon, Torbay",
-    "river": "South Devon Coast",
-    "ll": [
-     -3.64452,
-     50.28593
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "Rivers Otter and Sid, and Exmouth area",
     "county": "Devon, Somerset",
     "river": "River Otter, River Sid",
@@ -226,17 +216,6 @@
     "ll": [
      -3.41868,
      50.83944
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Teign area",
-    "county": "Devon, Torbay",
-    "river": "River Teign, River Bovey, River Lemon, River Kenn",
-    "ll": [
-     -3.68379,
-     50.61404
     ]
    },
    {
@@ -341,45 +320,12 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "Exmoor Rivers",
-    "county": "Devon, Somerset",
-    "river": "River Barle, River Exe, River Lyn, River Mole, River Bray",
-    "ll": [
-     -3.82739,
-     51.01989
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "North Cornwall Rivers",
     "county": "Cornwall",
     "river": "River Camel, River Allen, Bodmin Town Leat, River Valency",
     "ll": [
      -4.73563,
      50.53015
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Lower Torridge area",
-    "county": "Devon",
-    "river": "River Torridge, Kenwith Stream",
-    "ll": [
-     -4.1166,
-     50.91666
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Dart area",
-    "county": "Devon, Torbay",
-    "river": "River Dart",
-    "ll": [
-     -3.80442,
-     50.50858
     ]
    },
    {
@@ -396,34 +342,12 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "South Devon Rivers",
-    "county": "Devon",
-    "river": "River Avon, River Erme, River Harbourne",
-    "ll": [
-     -3.81669,
-     50.36763
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "River Uck",
     "county": "East Sussex",
     "river": "Uck",
     "ll": [
      0.11121,
      50.96537
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper Torridge area",
-    "county": "Devon",
-    "river": "River Torridge, River Waldon, River Lew",
-    "ll": [
-     -4.19873,
-     50.84928
     ]
    }
   ]
