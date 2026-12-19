@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:59:46.022Z",
+ "updated": "2026-12-19T05:32:16.701Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 1,
+  "total": 2,
   "items": [
    {
     "id": "waterloo-city",
@@ -21,13 +21,36 @@
     "cause": "погода",
     "text": "Закрыта (плановые работы), погода",
     "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+   },
+   {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "нехватка персонала",
+    "text": "Сильные задержки, нехватка персонала",
+    "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge due to unavailability of depot staff. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 5,
+  "total": 6,
   "items": [
+   {
+    "badge": "M11",
+    "title": "M11 (Redbridge)",
+    "text": "Emergency service incidents, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     0.038012,
+     51.594356
+    ]
+   },
    {
     "badge": "!",
     "title": "High Road Leytonstone (Waltham Forest)",
@@ -62,17 +85,6 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
-    ]
-   },
-   {
     "badge": "A219",
     "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы, сужение полос",
@@ -81,6 +93,17 @@
     "ll": [
      -0.214323,
      51.465613
+    ]
+   },
+   {
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.058788,
+     51.554479
     ]
    }
   ]
@@ -274,10 +297,7 @@
     "area": "River Monnow and tributaries in England",
     "county": "Herefordshire",
     "river": "River Monnow",
-    "ll": [
-     -2.90963,
-     51.99375
-    ]
+    "ll": null
    },
    {
     "level": 3,
