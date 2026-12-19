@@ -437,22 +437,6 @@
   ],
   "pl": "Knesset, Jerusalem"
  },
- "il-68": {
-  "t": "\"Holiday of Holidays\" in Haifa: concerts, tours and a scout parade from 10 to 20 December",
-  "w": "10–20 December",
-  "pl": "German Colony, Haifa",
-  "p": [
-   "On Sunday, 6 December, Haifa mayor Yona Yahav lit a Hanukkah menorah, a Christmas tree and a crescent on HaMeginim Square in the German Colony. This opened the season of the \"Holiday of Holidays\", which the city has held since 1993 together with the Beit HaGefen centre: in December, Hanukkah, Christmas and Muslim holidays are celebrated here.",
-   "The main programme runs from 10 to 20 December: concerts, including in churches, performances, workshops, city tours and activities for children. Most events take place at Beit HaGefen at 33–35 HaZionut Boulevard. Tickets for paid events cost roughly 50 to 160 shekels.",
-   "The highlight is the traditional Christmas parade of scout bands on 19 December at 14:30, admission free. The German Colony stays decorated and lit up until 1 January 2027, so an evening stroll there is still possible after the festival."
-  ],
-  "b": [
-   "The festival runs from 10 to 20 December.",
-   "The scout parade is on 19 December at 14:30 and is free.",
-   "The German Colony stays lit up until 1 January."
-  ],
-  "src": "«Праздник праздников» в Хайфе: с 10 по 20 декабря концерты, экскурсии и парад скаутов"
- },
  "il-125": {
   "src": "В субботу вечером в Тель-Авиве пройдут два митинга: против нового правительства и в его поддержку",
   "t": "Two rallies in Tel Aviv on Saturday night: one against the new government, one in support of it",
@@ -946,5 +930,22 @@
    "Interest and indexation are added to the debt, so it grows over time.",
    "The voluntary disclosure programme brought in about ₪153 million in tax instead of the expected two to three billion."
   ]
+ },
+ "il-181": {
+  "src": "Новая авиакомпания TUS.IL получила первый самолёт, билеты поступят в продажу скоро",
+  "t": "New airline TUS.IL receives its first plane, tickets to go on sale soon",
+  "p": [
+   "According to Calcalist, the new airline TUS.IL has taken delivery of its first Airbus A320. The aircraft flew into Ben Gurion Airport from Larnaca, ferried by a crew from Cyprus's TUS, which is helping with the launch.",
+   "The company was set up by the travel group Kavei Hofsha, which holds stakes in Greece's Blue Bird and Cyprus's TUS. Its CEO is Nir Dagan. The plane is described as the first of several; the report does not say how many there will be.",
+   "Before commercial flights can begin, the airline must complete demonstration flights and obtain a licence from the Civil Aviation Authority. Routes and fares have not been disclosed yet; the company promises attractive prices all year round.",
+   "If the launch goes ahead, TUS.IL will become the fifth airline with an Israeli licence and the fourth with large passenger aircraft, after El Al, Arkia and Israir."
+  ],
+  "b": [
+   "The first Airbus A320 flew in from Larnaca, ferried by a crew from Cyprus's TUS.",
+   "Ticket sales will open in the coming weeks; routes and fares have not been announced yet.",
+   "Demonstration flights and a Civil Aviation Authority licence are required before launch.",
+   "It is the first Israeli airline with large aircraft in about 25 years."
+  ],
+  "pl": "Ben Gurion Airport"
  }
 }

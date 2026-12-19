@@ -270,37 +270,6 @@
   ],
   "pl": "Palace of Justice, Monaco-Ville"
  },
- "mc-97": {
-  "t": "An uncensored \"La Vie parisienne\": Christian Lacroix stages Offenbach at the Monte-Carlo Opera",
-  "p": [
-   "Over the holidays the Monte-Carlo Opera is presenting Jacques Offenbach's 1866 operetta \"La Vie parisienne\" in its original, uncensored version. It is staged by fashion designer Christian Lacroix, who designed the costumes and sets and is directing for the first time.",
-   "Five performances will take place in the Salle Garnier from 23 to 31 December, the last on New Year's Eve. Gianluca Capuano conducts the orchestra Les Musiciens du Prince – Monaco; the score was restored together with the Palazzetto Bru Zane centre. The cast includes Alexandra Marcellier, Caroline Gauvin and Éric Huchet."
-  ],
-  "b": [
-   "23–31 December, five performances.",
-   "Salle Garnier, Monte-Carlo Casino.",
-   "The last performance is on New Year's Eve."
-  ],
-  "w": "23–31 December",
-  "pl": "Salle Garnier",
-  "src": "«Парижская жизнь» без цензуры: Кристиан Лакруа ставит Оффенбаха в Опере Монте-Карло"
- },
- "mc-88": {
-  "t": "Coupe de France: Monaco to play a club from Villefranche and Beaulieu four divisions below",
-  "p": [
-   "The draw for the round of 64 of the Coupe de France has paired Monaco with their neighbours: Riviera FC represents Villefranche-sur-Mer and Beaulieu-sur-Mer and plays in National 2, the fifth tier of French football. The club is only nine years old; it was founded in 2017.",
-   "To reach this stage Riviera FC came through six rounds and knocked out National 1 side Istres on penalties. Its own ground in Saint-Jean-Cap-Ferrat does not meet the requirements, so the match has been moved to the Stade Charles-Ehrmann in Nice.",
-   "Monaco have won the cup five times, most recently in 1991. The last time the clubs met was in the 2015/16 season, when Monaco won 10–2."
-  ],
-  "b": [
-   "Sunday, 20 December, 17:30.",
-   "Stade Charles-Ehrmann, Nice.",
-   "Monaco have won the cup five times."
-  ],
-  "w": "20 December",
-  "pl": "Stade Charles-Ehrmann",
-  "src": "Кубок Франции: «Монако» сыграет с клубом из Вильфранша и Больё, который на четыре лиги ниже"
- },
  "mc-152": {
   "src": "Ницца построит регбийный стадион за 40 млн € — на 8–10 тысяч мест, почти половина из них VIP",
   "t": "Nice to build a €40m rugby stadium with 8,000–10,000 seats, almost half of them VIP",
@@ -899,5 +868,37 @@
   ],
   "w": "18 December",
   "pl": "Place du Casino"
+ },
+ "mc-211": {
+  "src": "Теракт в базилике Ниццы, в апелляции подтверждено пожизненное без права на освобождение",
+  "t": "Nice basilica attack: life without parole upheld on appeal",
+  "p": [
+   "A special criminal court in Paris on Friday 18 December upheld the sentence handed down at first instance. The 27-year-old man was convicted over the attack at the Notre-Dame Basilica in Nice in October 2020, in which three people were killed.",
+   "According to Nice Mag, the prosecutor general asked for the sentence to stand. She said the convicted man still posed a criminological danger and that his radical views had not changed. She called the defendant's apologies a show.",
+   "The defence objected to the sentence itself, with the lawyer calling it a death penalty in all but name. The court sided with the prosecution. The convicted man may still appeal to the Court of Cassation."
+  ],
+  "b": [
+   "The appeal hearing ran from 7 to 18 December in Paris.",
+   "The court found the defendant guilty on all counts.",
+   "The prosecution asked for the sentence to be upheld, while the defence wanted the whole-life term reviewed.",
+   "An appeal to the Court of Cassation is still possible."
+  ],
+  "pl": "Notre-Dame Basilica, Nice"
+ },
+ "mc-210": {
+  "src": "Суд отклонил иск Седрика Эрру против камер видеонаблюдения в Бреиль-сюр-Ройя",
+  "t": "Court throws out Cédric Herrou's challenge to CCTV cameras in Breil-sur-Roya",
+  "p": [
+   "The administrative court in Nice on 17 December ruled inadmissible a complaint by Cédric Herrou and another resident of Breil-sur-Roya against the town's video surveillance system, Nice Mag reports. The hearing took place on 25 November.",
+   "Mayor Sébastien Olharan announced the installation of 43 cameras in April 2024; they were mounted in June 2024 and switched on in test mode. The prefecture granted its authorisation on 19 December 2024.",
+   "According to the court, the applicants challenged the mayor's public statements rather than the authorisation itself, and only the prefecture's decision can be contested. The court also found that running the cameras in test mode without processing any data could not seriously affect the rights of the people filmed."
+  ],
+  "b": [
+   "The cameras were installed in June 2024 and authorised by the prefecture on 19 December 2024.",
+   "The applicants challenged the mayor's statements, not the prefecture's authorisation.",
+   "The court found that such statements have no legal effect.",
+   "An earlier urgent application to have the cameras switched off was also rejected."
+  ],
+  "pl": "Breil-sur-Roya"
  }
 }
