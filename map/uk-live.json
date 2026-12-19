@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:01:33.933Z",
+ "updated": "2026-12-19T01:50:30.159Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,37 +8,12 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
-  "items": [
-   {
-    "id": "hammersmith-city",
-    "name": "Hammersmith & City",
-    "bg": "#F3A9BB",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "",
-    "text": "Сильные задержки",
-    "reason": "Hammersmith and City Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses."
-   },
-   {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "нехватка персонала",
-    "text": "Сильные задержки, нехватка персонала",
-    "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge due to lack of unavailability of depot staff. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses."
-   }
-  ]
+  "total": 0,
+  "items": []
  },
  "roads": {
   "ok": true,
-  "total": 5,
+  "total": 6,
   "items": [
    {
     "badge": "A1080",
@@ -74,14 +49,14 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
+    "badge": "A124",
+    "title": "Longbridge Road (Barking & Dagenham,Redbridge)",
+    "text": "Авария",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     0.114354,
+     51.551583
     ]
    },
    {
@@ -93,6 +68,17 @@
     "ll": [
      0.058788,
      51.554479
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    }
   ]
