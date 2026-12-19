@@ -18,8 +18,12 @@ jobs:
         with: { node-version: 24 }
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 21 }
-      - uses: android-actions/setup-android@v3
-      - run: yes | sdkmanager --licenses > /dev/null || true
+      - name: Android SDK licences and platform
+        run: |
+          SDK="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"; echo "sdk.dir=$SDK" > mobile/android/local.properties
+          SM="$SDK/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SM" --licenses > /dev/null || true
+          "$SM" --install "platforms;android-37" "build-tools;37.0.0" > /dev/null || "$SM" --list | grep -E 'platforms;android-3[6-9]|build-tools;3[6-9]' | head
       - working-directory: mobile
         run: npm ci && node build-www.mjs && npx cap sync android
       - working-directory: mobile/android
