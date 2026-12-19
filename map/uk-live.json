@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:29:07.576Z",
+ "updated": "2026-12-19T15:59:42.052Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -10,18 +10,6 @@
   "ok": true,
   "total": 7,
   "items": [
-   {
-    "id": "victoria",
-    "name": "Victoria",
-    "bg": "#0098D4",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "работа полиции",
-    "text": "Не ходит на части линии, работа полиции",
-    "reason": "Victoria Line: No service between Walthamstow Central and King's Cross St. Pancras and SEVERE DELAYS on the rest of the line while police respond to an incident."
-   },
    {
     "id": "waterloo-city",
     "name": "Waterloo & City",
@@ -59,6 +47,30 @@
     "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses. GOOD SERVICE on the rest of the line."
    },
    {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "",
+    "text": "Сильные задержки",
+    "reason": "Mildmay Line: Severe delays due to train cancellations."
+   },
+   {
+    "id": "victoria",
+    "name": "Victoria",
+    "bg": "#0098D4",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "работа полиции",
+    "text": "Сильные задержки, работа полиции",
+    "reason": "Victoria Line: Severe delays on the entire line due to an earlier police investigation. Tickets are being accepted by London Buses, Weaver line, Suffragette line, Great Northern, Greater Anglia, South western and South eastern service via any reasonable route."
+   },
+   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
@@ -81,36 +93,13 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Circle Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Mildmay Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 11,
+  "total": 10,
   "items": [
-   {
-    "badge": "A406",
-    "title": "North Circular Road (Redbridge)",
-    "text": "Сломанная машина",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     0.043345,
-     51.577468
-    ]
-   },
    {
     "badge": "A20",
     "title": "Lee High Road (Lewisham)",
@@ -120,6 +109,17 @@
     "ll": [
      -0.002694,
      51.458832
+    ]
+   },
+   {
+    "badge": "A200",
+    "title": "Evelyn Street (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.033196,
+     51.484653
     ]
    },
    {
@@ -170,10 +170,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 18,
+  "total": 19,
   "severe": 0,
   "warnings": 0,
-  "alerts": 18,
+  "alerts": 19,
   "items": [
    {
     "level": 3,
@@ -195,6 +195,17 @@
     "ll": [
      -2.33431,
      50.93909
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper River Medway",
+    "county": "East Sussex, Kent, Surrey, West Sussex",
+    "river": "River Medway",
+    "ll": [
+     0.12008,
+     51.11298
     ]
    },
    {
