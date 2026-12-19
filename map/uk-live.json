@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:19:45.596Z",
+ "updated": "2026-12-19T19:00:13.074Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -145,14 +145,14 @@
     ]
    },
    {
-    "badge": "A200",
-    "title": "Evelyn Street (Lewisham)",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.033196,
-     51.484653
+     0.058788,
+     51.554479
     ]
    },
    {
@@ -170,10 +170,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 22,
+  "total": 23,
   "severe": 0,
   "warnings": 0,
-  "alerts": 22,
+  "alerts": 23,
   "items": [
    {
     "level": 3,
@@ -349,6 +349,17 @@
     "ll": [
      -4.39732,
      50.72813
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Chertsey Bourne",
+    "county": "Bracknell Forest, Surrey, Windsor and Maidenhead",
+    "river": "Chertsey Bourne, The Moat, Moat",
+    "ll": [
+     -0.54411,
+     51.40163
     ]
    },
    {
