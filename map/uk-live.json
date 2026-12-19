@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:07:10.804Z",
+ "updated": "2026-12-19T23:30:21.219Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 9,
+  "total": 8,
   "items": [
    {
     "id": "waterloo-city",
@@ -95,18 +95,6 @@
     "reason": "Windrush Line: Severe delays between Surrey Quays and Clapham Junction while we fix a signal failure at Denmark Hill. GOOD SERVICE on the rest of the line."
    },
    {
-    "id": "hammersmith-city",
-    "name": "Hammersmith & City",
-    "bg": "#F3A9BB",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Hammersmith and City Line: Minor delays due to train cancellations."
-   },
-   {
     "id": "mildmay",
     "name": "Mildmay",
     "bg": "#006FE6",
@@ -122,8 +110,19 @@
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 8,
   "items": [
+   {
+    "badge": "A12",
+    "title": "Eastern Avenue (Redbridge)",
+    "text": "Авария, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     0.051693,
+     51.576129
+    ]
+   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -158,25 +157,14 @@
     ]
    },
    {
-    "badge": "A4",
-    "title": "Chiswick Roundabout (Hounslow)",
-    "text": "Сломанная машина",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.281042,
-     51.491562
-    ]
-   },
-   {
-    "badge": "A200",
-    "title": "Evelyn Street (Lewisham)",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.033196,
-     51.484653
+     0.058788,
+     51.554479
     ]
    },
    {
@@ -194,10 +182,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 30,
+  "total": 31,
   "severe": 0,
   "warnings": 0,
-  "alerts": 30,
+  "alerts": 31,
   "items": [
    {
     "level": 3,
@@ -527,6 +515,17 @@
     "ll": [
      0.65248,
      51.0179
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Ravensbourne area in the London Boroughs of Lewisham, Bromley, Greenwich and Croydon",
+    "county": "Bromley, Croydon, Greater London, Greenwich, Lewisham",
+    "river": "River Ravensbourne",
+    "ll": [
+     -0.00096,
+     51.42031
     ]
    }
   ]
