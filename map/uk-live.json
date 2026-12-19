@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:29:46.548Z",
+ "updated": "2026-12-19T14:59:15.044Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -32,7 +32,7 @@
     "status": "Сильные задержки",
     "cause": "погода",
     "text": "Сильные задержки, погода",
-    "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route."
+    "reason": "Bakerloo Line: Severe delays between Queen's Park and Harrow & Wealdstone and MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route."
    },
    {
     "id": "district",
@@ -158,10 +158,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 17,
+  "total": 18,
   "severe": 0,
   "warnings": 0,
-  "alerts": 17,
+  "alerts": 18,
   "items": [
    {
     "level": 3,
@@ -315,6 +315,17 @@
     "ll": [
      -3.1482,
      54.55941
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Seven catchment",
+    "county": "North Yorkshire",
+    "river": "River Seven",
+    "ll": [
+     -0.86206,
+     54.22369
     ]
    },
    {
