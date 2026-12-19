@@ -1,0 +1,12 @@
+{
+  "appId": "com.alpinemediagroup.glob",
+  "appName": "Glob",
+  "webDir": "www",
+  "backgroundColor": "#000000",
+  "android": { "backgroundColor": "#000000" },
+  "ios": { "backgroundColor": "#000000", "contentInset": "never", "scrollEnabled": true },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 600, "backgroundColor": "#000000", "showSpinner": false },
+    "StatusBar": { "overlaysWebView": true, "style": "DARK" }
+  }
+}

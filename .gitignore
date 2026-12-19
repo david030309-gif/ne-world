@@ -2,3 +2,5 @@ node_modules/
 __pycache__/
 drafts/
 _fonts/
+mobile/node_modules/
+mobile/www/
