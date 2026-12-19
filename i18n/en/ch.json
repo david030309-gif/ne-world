@@ -815,5 +815,16 @@
    "He complained that the US loses 35 billion dollars on trade with it, down from 50 billion before.",
    "“And it’s a small country."
   ]
+ },
+ "ch-1159": {
+  "src": "В Шаффхаузене не работают номера 112, 117 и 118",
+  "t": "Emergency numbers 112, 117 and 118 down in Schaffhausen",
+  "p": [
+   "According to Alertswiss, the police, fire and ambulance emergency numbers have completely failed in the canton of Schaffhausen. The outage affects the entire canton, and mobile internet may also be disrupted.",
+   "In an emergency, residents are advised to call the backup numbers:<br>+41 79 714 73 10<br>+41 79 946 02 30<br>+41 79 506 21 48<br>+41 79 383 64 81"
+  ],
+  "b": [
+   "The outage affects the entire canton, and mobile internet may also be disrupted."
+  ]
  }
 }
