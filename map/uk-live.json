@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:16:46.733Z",
+ "updated": "2026-12-19T10:45:28.320Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,20 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "items": [
+   {
+    "id": "bakerloo",
+    "name": "Bakerloo",
+    "bg": "#B36305",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 2,
+    "status": "Не ходит",
+    "cause": "проблема с путями",
+    "text": "Не ходит, проблема с путями",
+    "reason": "Bakerloo Line: No service on the entire line while emergency services deal with a casualty on the track at Marylebone. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route."
+   },
    {
     "id": "waterloo-city",
     "name": "Waterloo & City",
@@ -32,7 +44,7 @@
     "status": "Сильные задержки",
     "cause": "погода",
     "text": "Сильные задержки, погода",
-    "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses. MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line."
+    "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "central",
@@ -266,10 +278,7 @@
     "area": "Tern and Perry catchments",
     "county": "Shropshire, Staffordshire, Telford and Wrekin",
     "river": "River Tern, River Perry",
-    "ll": [
-     -2.52261,
-     52.76361
-    ]
+    "ll": null
    },
    {
     "level": 3,
