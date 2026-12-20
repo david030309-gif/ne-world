@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:47:42.829Z",
+ "updated": "2026-12-20T08:28:11.024Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -122,10 +122,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 31,
+  "total": 34,
   "severe": 0,
   "warnings": 0,
-  "alerts": 31,
+  "alerts": 34,
   "items": [
    {
     "level": 3,
@@ -191,6 +191,17 @@
     "ll": [
      -3.18402,
      50.82516
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper River Wey",
+    "county": "Hampshire, Surrey, West Sussex",
+    "river": "River Wey",
+    "ll": [
+     -0.80601,
+     51.16408
     ]
    },
    {
@@ -361,6 +372,17 @@
    {
     "level": 3,
     "label": "Может подняться вода",
+    "area": "Cuckmere River",
+    "county": "East Sussex",
+    "river": "Cuckmere River",
+    "ll": [
+     0.19718,
+     50.85065
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
     "area": "Mid Bristol Avon area",
     "county": "Bath and North East Somerset, Wiltshire",
     "river": "Bristol River Avon",
@@ -433,6 +455,17 @@
     "ll": [
      0.87369,
      51.13646
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Langney Haven",
+    "county": "East Sussex",
+    "river": "Langney Haven",
+    "ll": [
+     0.33522,
+     50.84123
     ]
    },
    {
