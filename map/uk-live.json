@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:59:21.118Z",
+ "updated": "2026-12-20T07:47:42.829Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 1,
+  "total": 3,
   "items": [
    {
     "id": "waterloo-city",
@@ -21,6 +21,30 @@
     "cause": "погода",
     "text": "Закрыта (плановые работы), погода",
     "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+   },
+   {
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Central Line: Minor delays between White City and West Ruislip due to an earlier faulty train at Snaresbrook. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "circle",
+    "name": "Circle",
+    "bg": "#FFD300",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Circle Line: Minor delays due to train cancellations."
    }
   ]
  },
@@ -62,17 +86,6 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
-    ]
-   },
-   {
     "badge": "A200",
     "title": "Evelyn Street (Lewisham)",
     "text": "Дорожные работы",
@@ -81,6 +94,17 @@
     "ll": [
      -0.033196,
      51.484653
+    ]
+   },
+   {
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.058788,
+     51.554479
     ]
    },
    {
