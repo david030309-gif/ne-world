@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:44:04.248Z",
+ "updated": "2026-12-20T02:15:57.686Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -16,11 +16,11 @@
     "bg": "#003688",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
+    "severity": 9,
+    "status": "Небольшие задержки",
     "cause": "происшествие с пассажиром",
-    "text": "Не ходит на части линии, происшествие с пассажиром",
-    "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses."
+    "text": "Небольшие задержки, происшествие с пассажиром",
+    "reason": "Piccadilly Line: Minor delays due to an earlier customer incident at Heathrow Terminal 5."
    }
   ]
  },
@@ -62,6 +62,17 @@
     ]
    },
    {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
+    ]
+   },
+   {
     "badge": "A118",
     "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
@@ -81,17 +92,6 @@
     "ll": [
      -0.033196,
      51.484653
-    ]
-   },
-   {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
     ]
    }
   ]
@@ -417,7 +417,10 @@
     "area": "River Uck",
     "county": "East Sussex",
     "river": "Uck",
-    "ll": null
+    "ll": [
+     0.11121,
+     50.96537
+    ]
    },
    {
     "level": 3,
