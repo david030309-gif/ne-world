@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:48:43.756Z",
+ "updated": "2026-12-20T21:29:28.803Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -85,14 +85,14 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     0.058788,
+     51.554479
     ]
    },
    {
@@ -110,10 +110,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 28,
+  "total": 29,
   "severe": 0,
   "warnings": 0,
-  "alerts": 28,
+  "alerts": 29,
   "items": [
    {
     "level": 3,
@@ -234,6 +234,17 @@
     "ll": [
      -0.72489,
      50.98655
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Lower River Medway",
+    "county": "Kent, Medway",
+    "river": "River Medway",
+    "ll": [
+     0.45715,
+     51.29468
     ]
    },
    {
