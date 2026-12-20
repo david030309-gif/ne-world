@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:09:12.224Z",
+ "updated": "2026-12-20T09:41:58.268Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -98,10 +98,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 36,
+  "total": 35,
   "severe": 0,
   "warnings": 0,
-  "alerts": 36,
+  "alerts": 35,
   "items": [
    {
     "level": 3,
@@ -189,17 +189,6 @@
     "ll": [
      -0.80601,
      51.16408
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream",
-    "county": "Surrey, West Sussex",
-    "river": "Ifield Brook, River Mole, Gatwick Stream, Burstow Stream",
-    "ll": [
-     -0.17359,
-     51.15541
     ]
    },
    {
@@ -403,23 +392,23 @@
    {
     "level": 3,
     "label": "Может подняться вода",
+    "area": "River Ivel in Hertfordshire and Central Bedfordshire",
+    "county": "Cambridgeshire, Central Bedfordshire, Hertfordshire",
+    "river": "River Ivel",
+    "ll": [
+     -0.31011,
+     52.07809
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
     "area": "River Beult from Pluckley and Bethersden to Stilebridge",
     "county": "Kent",
     "river": "River Beult",
     "ll": [
      0.62743,
      51.15763
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Seven catchment",
-    "county": "North Yorkshire",
-    "river": "River Seven",
-    "ll": [
-     -0.86206,
-     54.22369
     ]
    },
    {
@@ -480,23 +469,23 @@
    {
     "level": 3,
     "label": "Может подняться вода",
+    "area": "Bury Brook in Cambridgeshire",
+    "county": "Cambridgeshire",
+    "river": "Bury Brook",
+    "ll": [
+     -0.12943,
+     52.41172
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
     "area": "River Rother and its tributaries from Turks Bridge to the Royal Military Canal",
     "county": "East Sussex, Kent",
     "river": "River Rother",
     "ll": [
      0.65248,
      51.0179
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Ravensbourne area in the London Boroughs of Lewisham, Bromley, Greenwich and Croydon",
-    "county": "Bromley, Croydon, Greater London, Greenwich, Lewisham",
-    "river": "River Ravensbourne",
-    "ll": [
-     -0.00096,
-     51.42031
     ]
    }
   ]
