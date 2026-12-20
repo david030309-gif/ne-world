@@ -759,21 +759,6 @@
    "Farrell blames slow disciplinary procedures and lengthy court cases."
   ]
  },
- "uk-181": {
-  "src": "С 30 ноября студентам для британской визы нужно показать на счёте больше денег",
-  "t": "From 30 November, students need to show more money in the bank for a UK visa",
-  "p": [
-   "The Home Office is raising the financial requirement for the student visa. For London the amount goes up from £1,529 to £1,570 a month, and for the rest of the UK from £1,171 to £1,203. A maximum of 9 months is counted: £14,130 and £10,827.",
-   "The new amounts apply to applications made on or after 30 November, according to the statement of changes to the rules HC 584. Applications made earlier will be assessed under the old ones.",
-   "This does not affect those who have lived in the UK on a visa for 12 months or more. Nationals of a number of countries on the gov.uk list, including Kazakhstan, are also exempt.",
-   "Those applying at the end of November will have to show £369 more for 9 months in London and £288 more elsewhere."
-  ],
-  "b": [
-   "The Home Office is raising the financial requirement for the student visa.",
-   "For London the amount goes up from £1,529 to £1,570 a month, and for the rest of the UK from £1,171 to £1,203.",
-   "A maximum of 9 months is counted: £14,130 and £10,827."
-  ]
- },
  "uk-240": {
   "src": "JPMorgan хочет построить в Лондоне стеклянную пирамиду высотой 265 метров",
   "t": "JPMorgan wants to build a 265-metre glass pyramid in London",
@@ -870,6 +855,20 @@
    "The former commander-in-chief of Ukraine's armed forces has headed the embassy in London since 2024.",
    "According to Ukrainian media, he intends to run for president.",
    "According to an Ipsos poll, Zaluzhnyi would get 23% in a hypothetical election and Zelensky 20%."
+  ]
+ },
+ "uk-250": {
+  "src": "С понедельника в Британии начинают действовать новые правила частных парковок",
+  "t": "New rules for private car parks take effect across Britain from Monday",
+  "p": [
+   "After entering a car park, drivers will have at least 5 minutes to decide whether to stay or leave, and 10 minutes after their paid time ends to drive out without risking a fine. Private parking fines are capped at £100, and operators that break the code will lose access to DVLA data.",
+   "A fine can be challenged if you made an honest mistake or the situation was out of your control, for example if your car or the payment machine broke down. For a forgotten permit or a typo in your registration number, the charge on appeal will be no more than £20. A transition period applies to some of the rules. According to The Independent.",
+   "If you get a fine from a private car park, you now have more grounds to challenge it."
+  ],
+  "b": [
+   "Private parking fines are capped at £100, and operators that break the code will lose access to DVLA data.",
+   "For a forgotten permit or a typo in your registration number, the charge on appeal will be no more than £20.",
+   "A transition period applies to some of the rules."
   ]
  }
 }

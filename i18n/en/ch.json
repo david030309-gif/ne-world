@@ -548,21 +548,6 @@
   ],
   "src": "Игрок выиграл 47 миллионов франков в Swiss Lotto"
  },
- "ch-1089": {
-  "t": "Car carrying teenagers plunges into ravine in Ticino, 17-year-old killed",
-  "p": [
-   "During the night to Saturday near Sonvico, outside Lugano, a car left the Strada della Castellanza at a sharp bend. It fell into a ravine and came to a stop after about <b>70 metres</b>.",
-   "The driver was an 18-year-old from the Lugano area. Three others were in the car, an 18-year-old man and two 17-year-olds, all Swiss nationals.",
-   "Despite resuscitation attempts, the 17-year-old girl in the back seat could not be saved. The other three were taken to hospital; according to doctors' first assessment, their injuries are not serious.",
-   "It is not yet known why the car left the road, Ticino cantonal police said. Lugano police, firefighters, ambulance crews and Rega attended the scene."
-  ],
-  "b": [
-   "During the night to Saturday near Sonvico, outside Lugano, a car left the Strada…",
-   "It fell into a ravine and came to a stop after about 70 metres",
-   "The driver was an 18-year-old from the Lugano area"
-  ],
-  "src": "В Тичино машина с подростками слетела в овраг, 17-летняя погибла"
- },
  "ch-1121": {
   "t": "Britain warns of terror risk at Christmas markets, including in Switzerland",
   "p": [
@@ -691,18 +676,6 @@
    "Around 16% of tests are positive, a rate that has doubled in two weeks, 20 Minuten reports."
   ]
  },
- "ch-1084": {
-  "src": "Сегодня по всей Швейцарии выходят на Jugendstreik",
-  "t": "Jugendstreik protests across Switzerland today",
-  "p": [
-   "Teenagers and students are protesting against budget cuts and rising military spending. They want money for education, housing, health and the climate. Where and when • Basel, 14.00, De-Wette-Park • Bellinzona, 15.00…"
-  ],
-  "b": [
-   "Teenagers and students are protesting against budget cuts and rising military spending.",
-   "They want money for education, housing, health and the climate.",
-   "Where and when • Basel, 14.00, De-Wette-Park • Bellinzona, 15.00…"
-  ]
- },
  "ch-1140": {
   "src": "Разбираешь гардероб перед праздниками?",
   "t": "Clearing out your wardrobe before the holidays?",
@@ -799,6 +772,35 @@
   ],
   "b": [
    "The outage affects the entire canton, and mobile internet may also be disrupted."
+  ]
+ },
+ "ch-1163": {
+  "src": "Швейцарка провела 32 дня в миграционной тюрьме США и рассказала, что там творится",
+  "t": "Swiss woman spent 32 days in a US immigration jail and describes what goes on inside",
+  "p": [
+   "The 23-year-old was detained at Dallas airport while queuing at Starbucks with her American husband. Her visa had expired 11 months earlier, and her green card application was still being processed.",
+   "She says 70 women were held in one room with two showers and five toilets, the lights stayed on around the clock, there were worms in the food, and staff called them “animals”. The immigration agency ICE did not respond to Watson's questions.",
+   "She is now back home. She is barred from entering the US for 10 years, and her husband plans to move to be with her."
+  ],
+  "b": [
+   "Her visa had expired 11 months earlier, and her green card application was still being processed.",
+   "The immigration agency ICE did not respond to Watson's questions.",
+   "She is barred from entering the US for 10 years, and her husband plans to move to be with her."
+  ]
+ },
+ "ch-1162": {
+  "src": "Уволилась сама. Значит, три месяца без пособия?",
+  "t": "Quit your job? So that means three months without benefits?",
+  "p": [
+   "That's what they say in every expat chat. But is it true?",
+   "My name is Masha. I've lived in Germany for 9 years, 4 of them working as a project manager in IT. I ended my permanent contract with the company and found myself out of work.",
+   "And here is what I learned from my own experience:<br>you can avoid the Sperrzeit after resigning if you do THIS before you quit<br>“unemployed” and “job-seeking” are two different statuses, and it's important to know which one you need<br>there is a deadline for registering. Miss it and you'll lose money",
+   "I write about this and other ins and outs of life in Germany on my channel, along with personal stories about doctor visits, burnout and supermarket deals."
+  ],
+  "b": [
+   "That's what they say in every expat chat.",
+   "My name is Masha. I've lived in Germany for 9 years, 4 of them working as a project manager in IT.",
+   "I ended my permanent contract with the company and found myself out of work."
   ]
  }
 }
