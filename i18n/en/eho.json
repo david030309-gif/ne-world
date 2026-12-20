@@ -1,4 +1,13 @@
 {
+ "eho-453": {
+  "src": "Крипту теперь можно купить прямо в магазине",
+  "t": "You can now buy crypto right at the shop",
+  "p": [
+   "Ethereum, Solana and Bitcoin cards worth 50 to 500 francs are on sale at Coop, Manor, k kiosk, avec and the post office.",
+   "The fee is 12%. A 500-franc card gets you roughly 440 francs' worth of crypto."
+  ],
+  "b": []
+ },
  "eho-447": {
   "t": "Subway Surfers in Zurich",
   "p": [],
@@ -472,23 +481,6 @@
   ],
   "b": [],
   "src": "Интервью с Темным"
- },
- "eho-356": {
-  "t": "Kaif",
-  "p": [
-   "Interview with Amina",
-   "26 June — see you at Bellevue!",
-   "On the decks: DJ LAVEEN",
-   "Come to the party and get a chance to win the new AirPods Pro 3",
-   "Start: 23:00",
-   "Tickets:<br>CHF 20 online<br>CHF 25 at the door",
-   "Don't miss the most atmospheric night of this summer.<br>See you there!",
-   "How do you like the collab?",
-   "Kaif",
-   "1: Kaif"
-  ],
-  "b": [],
-  "src": "Kaif"
  },
  "eho-421": {
   "t": "C.P. COMPANY • STONE ISLAND — SPECIAL PRICES",
