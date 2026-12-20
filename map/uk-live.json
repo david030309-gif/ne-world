@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:11:27.767Z",
+ "updated": "2026-12-20T01:44:04.248Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,67 +8,19 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 1,
   "items": [
-   {
-    "id": "waterloo-city",
-    "name": "Waterloo & City",
-    "bg": "#95CDBA",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 4,
-    "status": "Закрыта (плановые работы)",
-    "cause": "погода",
-    "text": "Закрыта (плановые работы), погода",
-    "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "погода",
-    "text": "Сильные задержки, погода",
-    "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellation. Tickets being accepted by London Buses. GOOD SERVICE on the rest of the line."
-   },
    {
     "id": "piccadilly",
     "name": "Piccadilly",
     "bg": "#003688",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "нехватка персонала",
-    "text": "Сильные задержки, нехватка персонала",
-    "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to unavailability of depot staff. Tickets are being accepted on London Buses."
-   },
-   {
-    "id": "victoria",
-    "name": "Victoria",
-    "bg": "#0098D4",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "работа полиции",
-    "text": "Сильные задержки, работа полиции",
-    "reason": "Victoria Line: Severe delays due to an earlier police investigation. Tickets are being accepted by London Buses, Weaver line, Suffragette line, Great Northern, Greater Anglia, South western and South eastern service via any reasonable route."
-   },
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "сбой сигнализации",
-    "text": "Небольшие задержки, сбой сигнализации",
-    "reason": "Mildmay Line: Minor delays due to an earlier signal failure at Canonbury and due to train cancellations."
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "происшествие с пассажиром",
+    "text": "Не ходит на части линии, происшествие с пассажиром",
+    "reason": "Piccadilly Line: No service between Heathrow Terminal 2 & 3 and Terminal 5, and MINOR DELAYS on the rest of the line while we deal with a customer incident at Heathrow Terminal 5. Tickets are being accepted on London Buses."
    }
   ]
  },
@@ -110,6 +62,17 @@
     ]
    },
    {
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.058788,
+     51.554479
+    ]
+   },
+   {
     "badge": "A200",
     "title": "Evelyn Street (Lewisham)",
     "text": "Дорожные работы",
@@ -129,17 +92,6 @@
     "ll": [
      -0.214323,
      51.465613
-    ]
-   },
-   {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
     ]
    }
   ]
@@ -465,10 +417,7 @@
     "area": "River Uck",
     "county": "East Sussex",
     "river": "Uck",
-    "ll": [
-     0.11121,
-     50.96537
-    ]
+    "ll": null
    },
    {
     "level": 3,
