@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:28:11.024Z",
+ "updated": "2026-12-20T09:09:12.224Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 1,
   "items": [
    {
     "id": "waterloo-city",
@@ -21,30 +21,6 @@
     "cause": "погода",
     "text": "Закрыта (плановые работы), погода",
     "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
-   },
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Central Line: Minor delays between White City and West Ruislip due to an earlier faulty train at Snaresbrook. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "circle",
-    "name": "Circle",
-    "bg": "#FFD300",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Circle Line: Minor delays due to train cancellations."
    }
   ]
  },
@@ -122,10 +98,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 34,
+  "total": 36,
   "severe": 0,
   "warnings": 0,
-  "alerts": 34,
+  "alerts": 36,
   "items": [
    {
     "level": 3,
@@ -136,6 +112,17 @@
     "ll": [
      -2.05331,
      51.53083
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Blackwater and The Cove Brook",
+    "county": "Bracknell Forest, Hampshire, Surrey, Wokingham",
+    "river": "River Blackwater, Cove Brook",
+    "ll": [
+     -0.83247,
+     51.34357
     ]
    },
    {
@@ -202,17 +189,6 @@
     "ll": [
      -0.80601,
      51.16408
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "West Dorset Rivers and Streams",
-    "county": "Devon, Dorset Council",
-    "river": "River Asker, River Brit, River Bride, River Char, River Lim",
-    "ll": [
-     -2.74036,
-     50.75397
     ]
    },
    {
@@ -372,6 +348,17 @@
    {
     "level": 3,
     "label": "Может подняться вода",
+    "area": "Rivers Eden and Eden Brook",
+    "county": "Kent, Surrey, West Sussex",
+    "river": "Eden, Eden Brook",
+    "ll": [
+     0.04002,
+     51.19359
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
     "area": "Cuckmere River",
     "county": "East Sussex",
     "river": "Cuckmere River",
@@ -411,6 +398,17 @@
     "ll": [
      -3.1482,
      54.55941
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Beult from Pluckley and Bethersden to Stilebridge",
+    "county": "Kent",
+    "river": "River Beult",
+    "ll": [
+     0.62743,
+     51.15763
     ]
    },
    {
