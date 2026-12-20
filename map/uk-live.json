@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:10:14.401Z",
+ "updated": "2026-12-20T18:53:21.472Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -56,8 +56,8 @@
     "badge": "A41",
     "title": "Hendon Way (Barnet)",
     "text": "Авария, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
+    "severity": "Moderate",
+    "rank": 4,
     "ll": [
      -0.206542,
      51.566985
