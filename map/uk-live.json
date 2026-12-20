@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:09:01.461Z",
+ "updated": "2026-12-20T12:55:12.528Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -38,8 +38,19 @@
  },
  "roads": {
   "ok": true,
-  "total": 7,
+  "total": 9,
   "items": [
+   {
+    "badge": "A20",
+    "title": "Lee High Road (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.002694,
+     51.458832
+    ]
+   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -49,17 +60,6 @@
     "ll": [
      -0.098252,
      51.593518
-    ]
-   },
-   {
-    "badge": "A20",
-    "title": "Lee High Road (Lewisham)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.002694,
-     51.458832
     ]
    },
    {
@@ -74,17 +74,6 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
-    ]
-   },
-   {
     "badge": "A219",
     "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы, сужение полос",
@@ -93,6 +82,17 @@
     "ll": [
      -0.214323,
      51.465613
+    ]
+   },
+   {
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.058788,
+     51.554479
     ]
    },
    {
@@ -110,10 +110,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 32,
+  "total": 29,
   "severe": 0,
   "warnings": 0,
-  "alerts": 32,
+  "alerts": 29,
   "items": [
    {
     "level": 3,
@@ -146,17 +146,6 @@
     "ll": [
      -0.32897,
      51.26756
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper Stour and tributaries",
-    "county": "Dorset Council, Somerset, Wiltshire",
-    "river": "River Stour, River Lodden, River Shreen",
-    "ll": [
-     -2.33431,
-     50.93909
     ]
    },
    {
@@ -212,28 +201,6 @@
     "ll": [
      -3.41868,
      50.83944
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Lower Frome and tributaries",
-    "county": "Dorset Council",
-    "river": "River Frome",
-    "ll": [
-     -2.26258,
-     50.69446
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper Frome and tributaries",
-    "county": "Dorset Council",
-    "river": "Frome, Hooke, Sydling Water, Cerne",
-    "ll": [
-     -2.50868,
-     50.75128
     ]
    },
    {
