@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:40:17.302Z",
+ "updated": "2026-12-20T11:08:43.244Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -85,17 +85,6 @@
     ]
    },
    {
-    "badge": "A200",
-    "title": "Evelyn Street (Lewisham)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.033196,
-     51.484653
-    ]
-   },
-   {
     "badge": "A219",
     "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы, сужение полос",
@@ -105,15 +94,26 @@
      -0.214323,
      51.465613
     ]
+   },
+   {
+    "badge": "A200",
+    "title": "Evelyn Street (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.033196,
+     51.484653
+    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 33,
+  "total": 32,
   "severe": 0,
   "warnings": 0,
-  "alerts": 33,
+  "alerts": 32,
   "items": [
    {
     "level": 3,
@@ -256,17 +256,6 @@
     "ll": [
      -2.12433,
      50.81799
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "South Somerset Rivers, Upper Reaches",
-    "county": "Dorset Council, Somerset",
-    "river": "River Parrett, River Isle",
-    "ll": [
-     -2.85611,
-     50.96685
     ]
    },
    {
