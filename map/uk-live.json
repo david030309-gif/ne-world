@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T14:25:43.698Z",
+ "updated": "2026-12-20T15:04:52.516Z",
  "sources": {
   "lines": "ok",
-  "roads": "error: arr.filter is not a function",
+  "roads": "ok",
   "floods": "ok",
   "weather": "ok"
  },
@@ -37,14 +37,83 @@
   ]
  },
  "roads": {
-  "ok": false
+  "ok": true,
+  "total": 8,
+  "items": [
+   {
+    "badge": "A1080",
+    "title": "Westbury Avenue (Haringey)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     -0.098252,
+     51.593518
+    ]
+   },
+   {
+    "badge": "A20",
+    "title": "Lee High Road (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.002694,
+     51.458832
+    ]
+   },
+   {
+    "badge": "A40",
+    "title": "Westway (Westminster)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.174278,
+     51.520091
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
+    ]
+   },
+   {
+    "badge": "A200",
+    "title": "Evelyn Street (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.033196,
+     51.484653
+    ]
+   },
+   {
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.058788,
+     51.554479
+    ]
+   }
+  ]
  },
  "floods": {
   "ok": true,
-  "total": 29,
+  "total": 28,
   "severe": 0,
   "warnings": 0,
-  "alerts": 29,
+  "alerts": 28,
   "items": [
    {
     "level": 3,
@@ -121,17 +190,6 @@
     "ll": [
      -0.80601,
      51.16408
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Clyst and Culm and their tributaries",
-    "county": "Devon, Somerset",
-    "river": "River Clyst, River Culm",
-    "ll": [
-     -3.41868,
-     50.83944
     ]
    },
    {
