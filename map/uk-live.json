@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:00:05.454Z",
+ "updated": "2026-12-20T04:37:13.346Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -11,22 +11,22 @@
   "total": 1,
   "items": [
    {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
-    "fg": "#fff",
+    "id": "waterloo-city",
+    "name": "Waterloo & City",
+    "bg": "#95CDBA",
+    "fg": "#111",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "",
-    "text": "Сильные задержки",
-    "reason": "Piccadilly Line: Severe delays between Arnos Grove and Cockfosters and MINOR DELAYS on the rest of the line due to train cancellations."
+    "severity": 4,
+    "status": "Закрыта (плановые работы)",
+    "cause": "погода",
+    "text": "Закрыта (плановые работы), погода",
+    "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 7,
+  "total": 6,
   "items": [
    {
     "badge": "A1080",
@@ -62,17 +62,6 @@
     ]
    },
    {
-    "badge": "A200",
-    "title": "Evelyn Street (Lewisham)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.033196,
-     51.484653
-    ]
-   },
-   {
     "badge": "A118",
     "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
@@ -81,6 +70,17 @@
     "ll": [
      0.058788,
      51.554479
+    ]
+   },
+   {
+    "badge": "A200",
+    "title": "Evelyn Street (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.033196,
+     51.484653
     ]
    },
    {
@@ -351,7 +351,10 @@
     "area": "River Adur East Branch",
     "county": "East Sussex, West Sussex",
     "river": "Adur",
-    "ll": null
+    "ll": [
+     -0.21887,
+     50.96028
+    ]
    },
    {
     "level": 3,
@@ -414,7 +417,10 @@
     "area": "River Uck",
     "county": "East Sussex",
     "river": "Uck",
-    "ll": null
+    "ll": [
+     0.11121,
+     50.96537
+    ]
    },
    {
     "level": 3,
