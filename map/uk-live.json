@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:37:24.061Z",
+ "updated": "2026-12-20T16:28:01.057Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 4,
   "items": [
    {
     "id": "windrush",
@@ -35,6 +35,18 @@
     "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
    },
    {
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Central Line: Minor delays due to train cancellations."
+   },
+   {
     "id": "district",
     "name": "District",
     "bg": "#00782A",
@@ -44,14 +56,25 @@
     "status": "Небольшие задержки",
     "cause": "погода",
     "text": "Небольшие задержки, погода",
-    "reason": "District Line: Minor delays between Earl's Court and Kensington (Olympia) due to a train being damaged by vandalism. GOOD SERVICE on the rest of the line."
+    "reason": "District Line: Minor delays between Earl's Court and Kensington (Olympia) due to train cancellations . GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 9,
+  "total": 8,
   "items": [
+   {
+    "badge": "A41",
+    "title": "Hendon Way (Barnet)",
+    "text": "Авария, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     -0.206542,
+     51.566985
+    ]
+   },
    {
     "badge": "A20",
     "title": "Lee High Road (Lewisham)",
@@ -61,17 +84,6 @@
     "ll": [
      -0.002694,
      51.458832
-    ]
-   },
-   {
-    "badge": "A41",
-    "title": "Hendon Way (Barnet)",
-    "text": "Авария",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.206542,
-     51.566985
     ]
    },
    {
@@ -97,14 +109,14 @@
     ]
    },
    {
-    "badge": "A200",
-    "title": "Evelyn Street (Lewisham)",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.033196,
-     51.484653
+     0.058788,
+     51.554479
     ]
    },
    {
