@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:41:58.268Z",
+ "updated": "2026-12-20T10:12:34.979Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -26,7 +26,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 6,
+  "total": 7,
   "items": [
    {
     "badge": "A1080",
@@ -62,17 +62,6 @@
     ]
    },
    {
-    "badge": "A200",
-    "title": "Evelyn Street (Lewisham)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.033196,
-     51.484653
-    ]
-   },
-   {
     "badge": "A118",
     "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
@@ -81,6 +70,17 @@
     "ll": [
      0.058788,
      51.554479
+    ]
+   },
+   {
+    "badge": "A200",
+    "title": "Evelyn Street (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.033196,
+     51.484653
     ]
    },
    {
@@ -98,10 +98,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 35,
+  "total": 33,
   "severe": 0,
   "warnings": 0,
-  "alerts": 35,
+  "alerts": 33,
   "items": [
    {
     "level": 3,
@@ -282,34 +282,12 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "South East Somerset Rivers, Upper Reaches",
-    "county": "Dorset Council, Somerset",
-    "river": "River Yeo, River Cam, River Wriggle, Barwick Stream, West Coker Stream",
-    "ll": [
-     -2.59811,
-     50.90841
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "Tern and Perry catchments",
     "county": "Shropshire, Staffordshire, Telford and Wrekin",
     "river": "River Tern, River Perry",
     "ll": [
      -2.52261,
      52.76361
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper Teme",
-    "county": "Herefordshire, Shropshire",
-    "river": "River Teme, River Onny, River Corve",
-    "ll": [
-     -2.8852,
-     52.40735
     ]
    },
    {
