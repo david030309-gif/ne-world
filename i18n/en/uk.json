@@ -1,4 +1,18 @@
 {
+ "uk-251": {
+  "src": "Госпенсия в Британии с апреля вырастет до £250,70 в неделю. Пособия подорожают на 3,5%",
+  "t": "UK state pension to rise to £250.70 a week from April. Benefits go up 3.5%",
+  "p": [
+   "The Department for Work and Pensions (DWP) has published its rates for 2027/28, The Independent reports. The state pension will rise by 3.9% and other benefits by 3.5% from 12 April 2027.",
+   "The new state pension will be £250.70 a week instead of £241.30, or £13,036 a year, exceeding the £12,570 personal allowance for the first time. The basic state pension will rise to £192.10. Universal Credit for single people over 25 will be £443.21 a month instead of £424.90, and £695.71 for couples. Child Benefit goes up from 6 April, to £28 a week for the eldest child.",
+   "The benefit cap is frozen for the fifth year in a row. In London it is £16,967 a year for single people and £25,323 for families."
+  ],
+  "b": [
+   "The Department for Work and Pensions (DWP) has published its rates for 2027/28, The Independent reports.",
+   "The state pension will rise by 3.9% and other benefits by 3.5% from 12 April 2027.",
+   "The basic state pension will rise to £192.10."
+  ]
+ },
  "uk-248": {
   "src": "Сегодня самый загруженный день на британских дорогах перед Рождеством. Пик придётся на вторую половину дня",
   "t": "Today is the busiest day on Britain’s roads before Christmas. The peak will come in the afternoon",
@@ -742,21 +756,6 @@
    "On Sunday morning, 15 November, chunks of concrete fell from the roof of the Snow Hill tunnel between Farringdon and Blackfriars.",
    "The debris damaged the overhead wires.",
    "No injuries have been reported, and no cause has been given yet."
-  ]
- },
- "uk-182": {
-  "src": "В Шотландии 11 полицейских, осуждённых за преступления, до сих пор получают зарплату",
-  "t": "In Scotland, 11 police officers convicted of crimes are still being paid",
-  "p": [
-   "Police Scotland Chief Constable Jo Farrell admitted this in a letter to the Scottish Parliament's justice committee, the BBC reports. Eight of the eleven were convicted of violence against women and girls.",
-   "Another 80 officers are currently suspended, costing £4.5 million a year. Farrell blames slow disciplinary procedures and lengthy court cases. Even with irrefutable evidence, such an officer cannot be dismissed quickly under the current rules.",
-   "This year several Scottish police officers have already turned out to be rapists, and in October it emerged that 45 serving officers had been suspended over allegations of violence against women.",
-   "Farrell called the situation unacceptable and is asking for the rules to be updated. The committee will discuss fast-track dismissal of convicted officers this week."
-  ],
-  "b": [
-   "Eight of the eleven were convicted of violence against women and girls.",
-   "Another 80 officers are currently suspended, costing £4.5 million a year.",
-   "Farrell blames slow disciplinary procedures and lengthy court cases."
   ]
  },
  "uk-240": {
