@@ -533,21 +533,6 @@
   ],
   "src": "Шесть задержанных после антитеррористической операции у мечети в Нойхаузене"
  },
- "ch-1090": {
-  "t": "Player wins 47 million francs in Swiss Lotto",
-  "p": [
-   "Saturday's Swiss Lotto draw produced a jackpot of <b>47,139,443 francs</b>. It is the third-largest win in the lottery's history.",
-   "The winner matched the numbers 14, 21, 22, 29, 31, 32 and the lucky number 3. Their identity has not been disclosed. Two other players matched six numbers and will receive 500,000 francs each.",
-   "The record still dates from March 2024, when around 64.6 million francs were won. Wednesday's next draw will start at 1.5 million.",
-   "<b>Do you play the lottery?</b><br>Yes <b>👍</b><br>No <b>👎</b>"
-  ],
-  "b": [
-   "Saturday's Swiss Lotto draw produced a jackpot of 47,139,443 francs",
-   "It is the third-largest win in the lottery's history",
-   "The winner matched the numbers 14, 21, 22, 29, 31, 32 and the lucky number 3"
-  ],
-  "src": "Игрок выиграл 47 миллионов франков в Swiss Lotto"
- },
  "ch-1121": {
   "t": "Britain warns of terror risk at Christmas markets, including in Switzerland",
   "p": [
@@ -801,6 +786,19 @@
    "That's what they say in every expat chat.",
    "My name is Masha. I've lived in Germany for 9 years, 4 of them working as a project manager in IT.",
    "I ended my permanent contract with the company and found myself out of work."
+  ]
+ },
+ "ch-1164": {
+  "src": "Посол Швейцарии выпил шампанское с Лукашенко и похвалил его позицию",
+  "t": "Swiss ambassador drank champagne with Lukashenko and praised his stance",
+  "p": [
+   "Stefan Estermann, the new ambassador in Minsk, presented his credentials to Lukashenko.<br>According to the source, the ambassador said that Switzerland values “Lukashenko's clear position on peace in Europe”. Belarusian state TV showed the meeting on the news.",
+   "The human rights organisation Libereco called the move “cynical and wrong”, given that Belarus holds around 900 political prisoners. The Swiss Federal Department of Foreign Affairs (EDA) explains that this is a matter of protocol and that Switzerland recognises states, not governments. Sanctions are in force against Belarus."
+  ],
+  "b": [
+   "Stefan Estermann, the new ambassador in Minsk, presented his credentials to Lukashenko.",
+   "According to the source, the ambassador said that Switzerland values “Lukashenko's clear position on peace in Europe”.",
+   "Belarusian state TV showed the meeting on the news."
   ]
  }
 }
