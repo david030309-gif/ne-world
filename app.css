@@ -675,8 +675,8 @@ html.vt-back::view-transition-new(root){animation-name:vtInL}
  .bn img{width:24px;height:24px;display:block;opacity:.85}
  .bn.on{color:var(--acc)}
  .bn:active{transform:scale(.94)}
- :root.onmap #bnav{display:none}
- :root:not(.onmap) #seg{display:none!important}
+ #seg{display:none!important}
+ :root.lt.onmap #bnav{background:rgba(10,13,24,.72)}
  #searchBtn{display:none}
  #toGlobe{display:none!important}
  #feedview main{padding-bottom:calc(84px + env(safe-area-inset-bottom))}

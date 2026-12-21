@@ -323,3 +323,4 @@
 ## 21.12.2026 — after looking at Blick, 20 Minuten, BBC
 - Hooks instead of rubric names above headlines (`hooks.json`, first 96 written by hand); bottom navigation bar on phones replacing the top tabs and the big floating «Все страны» button (David: «даю добро»).
 - Next ideas from the comparison (not done yet): edge-to-edge photos on phones, video rail «Видео дня» with vertical swipe, autoplay muted video in articles, push notifications (needs the paid Apple account), saved stories.
+- 21.12.2026: the bottom bar shows on map pages too (David could not find a way out of the map).
