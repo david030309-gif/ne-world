@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:30:08.587Z",
+ "updated": "2026-12-21T17:15:22.681Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -11,18 +11,6 @@
   "total": 2,
   "items": [
    {
-    "id": "bakerloo",
-    "name": "Bakerloo",
-    "bg": "#B36305",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Bakerloo Line: Minor delays due to train cancellations."
-   },
-   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
@@ -33,6 +21,18 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "circle",
+    "name": "Circle",
+    "bg": "#FFD300",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Circle Line: Minor delays due to train cancellations."
    }
   ]
  },
@@ -40,6 +40,17 @@
   "ok": true,
   "total": 11,
   "items": [
+   {
+    "badge": "A4180",
+    "title": "West End Road (Hillingdon)",
+    "text": "Авария, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     -0.405409,
+     51.555487
+    ]
+   },
    {
     "badge": "A20",
     "title": "Lee High Road (Lewisham)",
@@ -60,17 +71,6 @@
     "ll": [
      0.01857,
      51.406081
-    ]
-   },
-   {
-    "badge": "A4180",
-    "title": "West End Road (Hillingdon)",
-    "text": "Авария, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.405409,
-     51.555487
     ]
    },
    {
