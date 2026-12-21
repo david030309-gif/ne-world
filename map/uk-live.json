@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:17:30.470Z",
+ "updated": "2026-12-21T13:28:46.069Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -11,18 +11,6 @@
   "total": 2,
   "items": [
    {
-    "id": "windrush",
-    "name": "Windrush",
-    "bg": "#DC241F",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "проблема с путями",
-    "text": "Не ходит на части линии, проблема с путями",
-    "reason": "Windrush Line: No service between Sydenham and West Croydon while we fix a points failure at Norwood Junction. London Buses are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line."
-   },
-   {
     "id": "bakerloo",
     "name": "Bakerloo",
     "bg": "#B36305",
@@ -33,12 +21,24 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Bakerloo Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "сбой сигнализации",
+    "text": "Небольшие задержки, сбой сигнализации",
+    "reason": "Metropolitan Line: Minor delays between Rickmansworth and Amersham/Chesham northbound only while we fix a signal failure at Chorleywood. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 11,
   "items": [
    {
     "badge": "A206",
@@ -85,14 +85,14 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     0.058788,
+     51.554479
     ]
    },
    {
@@ -110,10 +110,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 26,
+  "total": 27,
   "severe": 0,
   "warnings": 0,
-  "alerts": 26,
+  "alerts": 27,
   "items": [
    {
     "level": 3,
@@ -377,6 +377,17 @@
     "ll": [
      0.33522,
      50.84123
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Somerset coast at Porlock Weir",
+    "county": "Somerset",
+    "river": "Bristol Channel",
+    "ll": [
+     -3.60262,
+     51.2194
     ]
    },
    {
