@@ -63,9 +63,14 @@ const LANG=(window.NWI18N&&NWI18N.lang)||'ru',tr=s=>window.NWI18N?NWI18N.tr(s):s
    A story without a translation yet stays in Russian and says so in its kicker */
 function translate(list,T){if(!T)return list.map(p=>Object.assign({},p,{_ru:1}));return list.map(p=>{const x=T[p.id];if(!x)return Object.assign({},p,{_ru:1});
  return Object.assign({},p,{title:x.t||p.title,paras:x.p||p.paras,bullets:x.b||p.bullets,when:x.w||p.when,place:x.pl||p.place})})}
-function loadRegion(k){if(LOADED[k])return Promise.resolve();if(LOADING[k])return LOADING[k];
- return LOADING[k]=Promise.all(R[k].files.map(([u,key,wrapped])=>Promise.all([fetchJSON(u),LANG==='ru'?null:fetch(`i18n/${LANG}/${key}.json`,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([j,T])=>{let list=wrapped?(j&&j[key]):j;if(Array.isArray(list)){list=list.filter(p=>!HIDDEN.has(p.id)&&p.cat!=='Служебное').sort(byDate);DATA[key]=(LANG==='ru'?list:translate(list,T)).map(tidyPost)}})))
-  .then(()=>{LOADED[k]=true;DV++;DATA=mergeLive(DATA)}).finally(()=>{delete LOADING[k]})}
+/* force = a background refresh: the old data stays on screen until the new arrives, and the archive already loaded (ARCH) is kept
+   (before 21.12.2026 the refresh every 2 min threw it away: search and rubrics then knew only the newest 60 posts) */
+const RAW={};
+function loadRegion(k,force){if(LOADED[k]&&!force)return Promise.resolve();if(LOADING[k])return LOADING[k];
+ return LOADING[k]=Promise.all(R[k].files.map(([u,key,wrapped])=>Promise.all([fetchJSON(u),LANG==='ru'?null:fetch(`i18n/${LANG}/${key}.json`,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([j,T])=>{let list=wrapped?(j&&j[key]):j;if(Array.isArray(list)){list=list.filter(p=>!HIDDEN.has(p.id)&&p.cat!=='Служебное').sort(byDate);const raw=JSON.stringify([list,T]);if(force&&RAW[key]===raw)return;RAW[key]=raw;DV++;
+  const now=(LANG==='ru'?list:translate(list,T)).map(tidyPost),end=list.length?+new Date(list[list.length-1].date):0,have=new Set(now.map(p=>p.id));
+  DATA[key]=ARCH[key]?now.concat((DATA[key]||[]).filter(p=>!have.has(p.id)&&+new Date(p.date)<=end)):now}})))
+  .then(()=>{LOADED[k]=true;DATA=mergeLive(DATA)}).finally(()=>{delete LOADING[k]})}
 
 /* full history (David, 10.12.2026): data/<key>.json holds the newest 60 posts, data/<key>-all.json every post ever published.
    It is fetched only when the reader goes further: «Показать ещё» past the newest, a rubric, a search, or an old link. */
@@ -1586,9 +1591,8 @@ function pollLive(){const ks=liveKeys();if(!LIVE_RELAY||liveBusy||document.visib
     if(n){DATA=mergeLive(DATA);DV++;if(onFeedTop())paint()}
   }).catch(()=>{}).finally(()=>{liveBusy=false})}
 /* newer posts from the bot or the scheduled tasks: re-ask the open countries' files (304 when nothing changed) */
-function refreshPosts(){const ks=Object.keys(LOADED).filter(k=>LOADED[k]);if(!ks.length)return;
- const before=JSON.stringify(ks.map(k=>R[k].files.map(f=>DATA[f[1]])));
- ks.forEach(k=>{LOADED[k]=false});Promise.all(ks.map(loadRegion)).then(()=>{if(JSON.stringify(ks.map(k=>R[k].files.map(f=>DATA[f[1]])))!==before&&onFeedTop())paint()}).catch(()=>{})}
+function refreshPosts(){const ks=Object.keys(LOADED).filter(k=>LOADED[k]),was=DV;if(!ks.length)return;
+ Promise.all(ks.map(k=>loadRegion(k,1))).then(()=>{if(DV!==was&&onFeedTop())paint()}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){pollLive();refreshPosts()}});
 setInterval(pollLive,25e3);setInterval(refreshPosts,12e4);
 const onLiveView=()=>{const v=parseHash(location.hash.slice(1));return v&&!v.post&&!v.dz&&!document.hidden};
