@@ -481,7 +481,7 @@ html.vt-back::view-transition-new(root){animation-name:vtPopIn}
 @keyframes vtPopIn{from{transform:translateX(-26%);opacity:.7}}
 /* iOS draws no blur in the sliding pictures: header and bar are solid while a page moves, then turn back to glass softly */
 #hd,#sub,#bnav{transition:background-color .3s ease}
-html.vt-fwd #feedview #hd,html.vt-back #feedview #hd,html.vt-fwd #feedview #sub,html.vt-back #feedview #sub,html.vt-fwd #bnav:not(.art),html.vt-back #bnav:not(.art){transition:none!important;background-color:#10141f!important}
+html.vt-fwd #feedview #hd,html.vt-back #feedview #hd,html.vt-fwd #feedview #sub,html.vt-back #feedview #sub,html.vt-fwd #bnav:not(.art),html.vt-back #bnav:not(.art){transition:none!important;background-color:#10141f!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 html.lt.vt-fwd:not(.onmap) #feedview #hd,html.lt.vt-back:not(.onmap) #feedview #hd,html.lt.vt-fwd:not(.onmap) #feedview #sub,html.lt.vt-back:not(.onmap) #feedview #sub,html.lt.vt-fwd:not(.onmap) #bnav:not(.art),html.lt.vt-back:not(.onmap) #bnav:not(.art){background-color:#f1efea!important}
 /* long feeds: rows far below the screen are not laid out or painted until they come near */
 .row{content-visibility:auto;contain-intrinsic-size:auto 140px}
@@ -744,6 +744,7 @@ html.lt.vt-fwd:not(.onmap) #feedview #hd,html.lt.vt-back:not(.onmap) #feedview #
 /* ---------- motion pass (David, 21.12.2026: «как в Blick: плавно, без рывков») ---------- */
 /* the rubric row hides and comes back by sliding, not by snapping */
 #sub{transition:transform .34s cubic-bezier(.32,.72,0,1),background-color .3s ease}
+#sub.up{visibility:hidden;transition:transform .34s cubic-bezier(.32,.72,0,1),visibility 0s .34s}   /* off screen it is really gone: it showed through the header during page changes */
 /* photos fade in when they arrive instead of popping in (images already in memory show at once: .in.now) */
 #feed img:not(.in),#post img:not(.in){opacity:0}
 #feed img.in,#post img.in{transition:opacity .25s ease}
