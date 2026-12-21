@@ -1554,3 +1554,11 @@ if(!window.Capacitor&&'serviceWorker' in navigator)addEventListener('load',()=>n
   new MutationObserver(sync).observe(H,{attributes:true,attributeFilter:['class']});sync()}
  if(P.App)P.App.addListener('backButton',e=>{if(e&&e.canGoBack&&location.hash&&location.hash!=='#globe')history.back();else P.App.exitApp()})})();
 }
+// Fresh version check: the iPhone app (and any browser) can keep an old index.html for up to 10 min.
+// Ask the server for the current page, compare the app.js version, and reload once with a new address if it changed.
+{const cur=(document.querySelector('script[src*="app.js?v="]')||{}).src?.match(/v=(\d+)/)?.[1];
+ const chk=()=>{if(!cur||!navigator.onLine)return;fetch('./?nc='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{
+  const v=(t.match(/app\.js\?v=(\d+)/)||[])[1];if(!v||+v<=+cur)return;
+  try{if(sessionStorage.nwUpd===v)return;sessionStorage.nwUpd=v}catch(e){}
+  location.replace(location.pathname+'?u='+v+location.hash)}).catch(()=>{})};
+ setTimeout(chk,4000);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')chk()})}
