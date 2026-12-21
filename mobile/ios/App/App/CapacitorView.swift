@@ -1,5 +1,6 @@
 import SwiftUI
 import Capacitor
+import WebKit
 
 public struct CapacitorView: UIViewControllerRepresentable {
     public func makeUIViewController(context: Context) -> CAPBridgeViewController {
@@ -14,6 +15,8 @@ public struct CapacitorView: UIViewControllerRepresentable {
 class GlobViewController: CAPBridgeViewController {
     override func capacitorDidLoad() {
         super.capacitorDidLoad()
+        // Always start from the newest site: drop the web cache so an old index.html is never shown.
+        WKWebsiteDataStore.default().removeData(ofTypes: [WKWebsiteDataTypeDiskCache, WKWebsiteDataTypeMemoryCache], modifiedSince: .distantPast) { [weak self] in self?.webView?.reloadFromOrigin() }
         webView?.allowsBackForwardNavigationGestures = true
         webView?.allowsLinkPreview = false
         // pull down at the top of any page to load the newest news (reloads the same page)
