@@ -22,5 +22,12 @@ fs.copyFileSync(path.join(ROOT, 'mobile/native.js'), path.join(WWW, 'native.js')
 let js = fs.readFileSync(path.join(WWW, 'app.js'), 'utf8');
 js = js.replace("if('serviceWorker' in navigator)addEventListener", "if(!window.NW_NATIVE&&'serviceWorker' in navigator)addEventListener");
 fs.writeFileSync(path.join(WWW, 'app.js'), js);
+// the app shows the live site (capacitor.config.json server.url); this page shows only when there is no internet
+fs.writeFileSync(path.join(WWW, 'offline.html'), `<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Glob</title>
+<style>html,body{height:100%;margin:0;background:#0B0B0C;color:#F2F1ED;font:17px/1.45 -apple-system,system-ui,sans-serif}main{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px}
+img{height:64px;margin-bottom:28px}h1{font:600 24px -apple-system,system-ui;margin:0 0 10px}p{margin:0 0 28px;color:#b8b6b0}button{font:600 17px -apple-system,system-ui;background:#F2F1ED;color:#0B0B0C;border:0;border-radius:4px;padding:14px 26px}</style></head>
+<body><main><img src="brand/glob-mark.webp" alt=""><h1>Нет подключения к интернету</h1><p>Glob покажет свежие новости, как только связь появится.</p>
+<button onclick="location.href='https://david030309-gif.github.io/ne-world/'">Обновить</button></main>
+<script>addEventListener('online',()=>location.href='https://david030309-gif.github.io/ne-world/')</script></body></html>`);
 const size = (d) => fs.readdirSync(d, { withFileTypes: true }).reduce((s, e) => s + (e.isDirectory() ? size(path.join(d, e.name)) : fs.statSync(path.join(d, e.name)).size), 0);
 console.log('mobile/www ready:', (size(WWW) / 1e6).toFixed(1), 'MB');

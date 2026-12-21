@@ -310,3 +310,7 @@
 - New fallback in the bot: a small model learned from the ~950 sorted posts (about 3 in 4 right in a test), and «Общество» when unsure instead of a wrong rubric. Keyword rules now read only the title.
 - Still to decide (David): a scheduled task that sorts new posts into `cats.json` every 2 hours (creating it was blocked, waiting for David's yes).
 - 19.12.2026 evening: iOS app gets pull-to-refresh (pull down at the top of a page reloads it with the newest news), `GlobViewController` in `CapacitorView.swift`. The app already re-reads the news every 2 minutes and when it comes back to the screen.
+
+## 21.12.2026 — the app shows the live site
+- David: the iPhone app looked like a dead picture, new posts never came. The app had the interface packed inside and fetched only the news; it now simply opens the live site (`server.url`), so it updates exactly like the site, design changes included, without rebuilding. No internet → `offline.html`.
+- Site: `viewport-fit=cover` so the header sits below the iPhone status bar (`--sat`). Status bar style and Android back moved into `app.js` (only when `window.Capacitor`).

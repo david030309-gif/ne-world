@@ -1505,5 +1505,10 @@ applyTheme();route();
   const t=+sessionStorage.getItem(K)||0;sessionStorage.removeItem(K);if(t&&Date.now()-t>MIN){const h=location.hash.slice(1);
    // on the globe page: start fresh with the welcome screen (David, 28.11.2026); anywhere else: reload the same page, no welcome screen
    if(!h||h==='globe'){sessionStorage.removeItem('nwIntro');location.replace(location.pathname)}else location.reload()}}catch(e){}})}
-if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+if(!window.Capacitor&&'serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+/* inside the iOS/Android app (it shows this live site, mobile/): status bar over the page, its text follows the theme; Android back = app history */
+(()=>{const C=window.Capacitor;if(!C||!C.isNativePlatform||!C.isNativePlatform())return;const P=C.Plugins||{},H=document.documentElement;
+ if(P.StatusBar){try{P.StatusBar.setOverlaysWebView({overlay:true})}catch(e){}let last='';const sync=()=>{const st=H.classList.contains('lt')&&!H.classList.contains('onmap')?'LIGHT':'DARK';if(st!==last){last=st;try{P.StatusBar.setStyle({style:st})}catch(e){}}};
+  new MutationObserver(sync).observe(H,{attributes:true,attributeFilter:['class']});sync()}
+ if(P.App)P.App.addListener('backButton',e=>{if(e&&e.canGoBack&&location.hash&&location.hash!=='#globe')history.back();else P.App.exitApp()})})();
 }
