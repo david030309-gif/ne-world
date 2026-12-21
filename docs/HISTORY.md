@@ -318,3 +318,4 @@
 
 ## 21.12.2026 — one typeface
 - A designer advised a sans-serif for a tech product; David chose variant A from the mockups (Onest everywhere, compared with Inter Tight, Manrope, Geologica). Literata removed from the site, static pages and trust pages.
+- 21.12.2026: video posts get sharp pictures (a full-size frame of the video instead of Telegram's 320 px preview, `scripts/video-posters.py`). The article «Назад» button became a small quiet circle that shows only on a scroll back up or at the end (David found the pop-up on every pause distracting).

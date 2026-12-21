@@ -628,6 +628,14 @@ html.vt-back::view-transition-new(root){animation-name:vtInL}
 .tgt{max-width:0;overflow:hidden;white-space:nowrap;padding-left:0;transition:max-width .45s ease .28s,padding .45s ease .28s}
 .toglobe.on .tgt{max-width:140px;padding:0 14px 0 10px}
 .toglobe:hover{border-color:var(--acc)}
+/* «Назад» in an article: a quiet small circle, no label, no bounce (David, 21.12.2026) */
+.toglobe.back{height:44px;padding:2px;border-radius:22px;transition:opacity .25s ease,transform .3s ease}
+.toglobe.back:not(.on){transform:translateY(12px)}
+.toglobe.back .tgt{display:none}
+.toglobe.back .tgm{width:38px;height:38px;border:1px solid var(--glassb,rgba(255,255,255,.14))}
+.toglobe.back .tga{inset:7px;stroke:var(--ink2,#c9c7c0);stroke-width:2}
+.toglobe.back.on{opacity:.88}
+.toglobe.back.on .tga{animation:none}
 @media (prefers-reduced-motion:reduce){.toglobe,.tgt{transition:opacity .2s}.toglobe.on .tgm img{animation:none}}
 @media print{.toglobe{display:none}}
 

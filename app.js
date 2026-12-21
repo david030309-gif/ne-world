@@ -1405,7 +1405,16 @@ $('#chips').addEventListener('scroll',catMore,{passive:true});addEventListener('
   tg.classList.toggle('back',post);const L=tr(post?'Назад':'Все страны');if(lab.textContent!==L)lab.textContent=L;
   tg.setAttribute('aria-label',tr(post?'Назад к ленте':'Все страны на глобусе'));
   tg.classList.add('on');tg.tabIndex=0};
- addEventListener('scroll',()=>{off();clearTimeout(t);t=setTimeout(idle,420)},{passive:true});
+ /* in an article (David, 21.12.2026: popping up whenever reading paused was distracting) the small round «Назад»
+    shows only when the reader scrolls back up a little (a sign they want to leave) or reaches the end; scrolling down hides it */
+ let ly=scrollY,up=0;
+ addEventListener('scroll',()=>{const y=scrollY,dy=y-ly;ly=y;
+  if(inPost()&&!$('#feedview').hidden){clearTimeout(t);
+   if(dy>0){up=0;off();return}
+   up-=dy;const end=y+innerHeight>document.documentElement.scrollHeight-260;
+   if((up>36||end)&&y>=80)idle();return}
+  off();clearTimeout(t);t=setTimeout(idle,420)},{passive:true});
+ addEventListener('scroll',()=>{if(!inPost())return;const y=scrollY;if(y+innerHeight>document.documentElement.scrollHeight-260&&y>=80){clearTimeout(t);t=setTimeout(idle,300)}},{passive:true});
  addEventListener('hashchange',()=>{off();clearTimeout(t)});
  tg.addEventListener('click',()=>{off();if(!tg.classList.contains('back')){location.hash='#globe';return}
   const prev=NAV[NAV.length-2];if(prev&&!/-\d+$/.test(prev.h))history.back();else location.hash='#'+region})}
