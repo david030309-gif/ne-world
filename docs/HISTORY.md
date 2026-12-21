@@ -314,3 +314,4 @@
 ## 21.12.2026 — the app shows the live site
 - David: the iPhone app looked like a dead picture, new posts never came. The app had the interface packed inside and fetched only the news; it now simply opens the live site (`server.url`), so it updates exactly like the site, design changes included, without rebuilding. No internet → `offline.html`.
 - Site: `viewport-fit=cover` so the header sits below the iPhone status bar (`--sat`). Status bar style and Android back moved into `app.js` (only when `window.Capacitor`).
+- Found 21.12.2026: since the mobile commit of 19.12 every GitHub Pages deploy failed (tar: the Capacitor link `mobile/ios/App/CapApp-SPM/symlinks/capacitor-ios` points into node_modules, which is not in git), so the site and the app stayed frozen at 19.12. The link is no longer in git (`mobile/ios/.gitignore`); `npx cap sync ios` makes it again on the Mac. If the site stops updating, check the «pages build and deployment» runs first.
