@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:25:02.983Z",
+ "updated": "2026-12-21T23:54:55.702Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -23,22 +23,22 @@
     "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)"
    },
    {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
     "cause": "",
     "text": "Небольшие задержки",
-    "reason": "Central Line: Minor delays due to train cancellations."
+    "reason": "Hammersmith and City Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 6,
+  "total": 7,
   "items": [
    {
     "badge": "A1080",
@@ -85,17 +85,6 @@
     ]
    },
    {
-    "badge": "A200",
-    "title": "Evelyn Street (Lewisham)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.033196,
-     51.484653
-    ]
-   },
-   {
     "badge": "A118",
     "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
@@ -104,6 +93,17 @@
     "ll": [
      0.058788,
      51.554479
+    ]
+   },
+   {
+    "badge": "A200",
+    "title": "Evelyn Street (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.033196,
+     51.484653
     ]
    }
   ]
