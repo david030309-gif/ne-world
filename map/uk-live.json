@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:58:14.414Z",
+ "updated": "2026-12-21T10:50:01.494Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -35,16 +35,16 @@
     "reason": "Bakerloo Line: Minor delays due to train cancellations."
    },
    {
-    "id": "victoria",
-    "name": "Victoria",
-    "bg": "#0098D4",
+    "id": "elizabeth",
+    "name": "Elizabeth",
+    "bg": "#6950A1",
     "fg": "#fff",
-    "mode": "tube",
+    "mode": "elizabeth-line",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Victoria Line: Minor delays due to train cancellations."
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Minor delays between Whitechapel and Shenfield due to an earlier faulty train at Ilford. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -86,17 +86,6 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
-    ]
-   },
-   {
     "badge": "A219",
     "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы, сужение полос",
@@ -105,6 +94,17 @@
     "ll": [
      -0.214323,
      51.465613
+    ]
+   },
+   {
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.058788,
+     51.554479
     ]
    },
    {
@@ -122,10 +122,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 27,
+  "total": 26,
   "severe": 0,
   "warnings": 0,
-  "alerts": 27,
+  "alerts": 26,
   "items": [
    {
     "level": 3,
@@ -334,17 +334,6 @@
     "ll": [
      -3.1482,
      54.55941
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Ivel in Hertfordshire and Central Bedfordshire",
-    "county": "Cambridgeshire, Central Bedfordshire, Hertfordshire",
-    "river": "River Ivel",
-    "ll": [
-     -0.31011,
-     52.07809
     ]
    },
    {
