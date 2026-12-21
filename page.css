@@ -1,6 +1,6 @@
 /* Static pages (article pages for sharing, «О проекте», «Контакты» …). Same tokens as app.css. */
 :root{color-scheme:dark;--bg:#0B0B0C;--ink:#F2F1ED;--ink2:#CFCDC8;--mut:#9A9AA1;--line:#26262A;--rule:#F2F1ED;--acc:#F2F1ED;--acc-ink:#0B0B0C;
- --serif:Literata,Georgia,'Times New Roman',serif;--sans:Onest,system-ui,-apple-system,'Segoe UI',sans-serif;--pad:24px}
+ --serif:Onest,system-ui,-apple-system,'Segoe UI',sans-serif;--sans:Onest,system-ui,-apple-system,'Segoe UI',sans-serif;--pad:24px}
 :root[data-r=ch]{--acc:#ff4d55}:root[data-r=uk]{--acc:#7c9dff}:root[data-r=mc]{--acc:#e3b75a}:root[data-r=il]{--acc:#7cc0f2}
 :root.lt{color-scheme:light;--bg:#F6F4EF;--ink:#141414;--ink2:#2E2D2A;--mut:#5F5E5A;--line:#DDD8CE;--rule:#141414;--acc:#141414;--acc-ink:#fff}
 :root.lt[data-r=ch]{--acc:#c8102e}:root.lt[data-r=uk]{--acc:#1f4fd1}:root.lt[data-r=mc]{--acc:#8a6110}:root.lt[data-r=il]{--acc:#1765a8}
