@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:16:03.315Z",
+ "updated": "2026-12-21T02:18:57.260Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -360,7 +360,10 @@
     "area": "Upper River Stour",
     "county": "Kent",
     "river": "Great Stour, East Stour, Aylesford Stream, Ruckinge Dyke, Whitewater Dyke, Stour",
-    "ll": null
+    "ll": [
+     0.87369,
+     51.13646
+    ]
    },
    {
     "level": 3,
@@ -390,7 +393,10 @@
     "area": "Bury Brook in Cambridgeshire",
     "county": "Cambridgeshire",
     "river": "Bury Brook",
-    "ll": null
+    "ll": [
+     -0.12943,
+     52.41172
+    ]
    },
    {
     "level": 3,
