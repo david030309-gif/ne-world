@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:11:28.981Z",
+ "updated": "2026-12-21T15:54:55.420Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -62,17 +62,6 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.058788,
-     51.554479
-    ]
-   },
-   {
     "badge": "A200",
     "title": "Evelyn Street (Lewisham)",
     "text": "Дорожные работы",
@@ -81,6 +70,17 @@
     "ll": [
      -0.033196,
      51.484653
+    ]
+   },
+   {
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.058788,
+     51.554479
     ]
    },
    {
