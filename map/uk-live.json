@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:25:43.890Z",
+ "updated": "2026-12-20T23:59:58.504Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "items": [
    {
     "id": "waterloo-city",
@@ -33,24 +33,12 @@
     "cause": "погода",
     "text": "Небольшие задержки, погода",
     "reason": "District Line: Minor delays between Earl's Court and Kensington (Olympia) due to train cancellations. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Metropolitan Line: Minor delays between Moor Park and Amersham due to train cancellations. The next southbound departure will be 23:48. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 7,
   "items": [
    {
     "badge": "A1080",
@@ -86,6 +74,17 @@
     ]
    },
    {
+    "badge": "A200",
+    "title": "Evelyn Street (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.033196,
+     51.484653
+    ]
+   },
+   {
     "badge": "A118",
     "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
@@ -105,17 +104,6 @@
     "ll": [
      -0.214323,
      51.465613
-    ]
-   },
-   {
-    "badge": "A200",
-    "title": "Evelyn Street (Lewisham)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.033196,
-     51.484653
     ]
    }
   ]
@@ -287,10 +275,7 @@
     "area": "Chertsey Bourne",
     "county": "Bracknell Forest, Surrey, Windsor and Maidenhead",
     "river": "Chertsey Bourne, The Moat, Moat",
-    "ll": [
-     -0.54411,
-     51.40163
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -309,10 +294,7 @@
     "area": "Cuckmere River",
     "county": "East Sussex",
     "river": "Cuckmere River",
-    "ll": [
-     0.19718,
-     50.85065
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -320,10 +302,7 @@
     "area": "Mid Bristol Avon area",
     "county": "Bath and North East Somerset, Wiltshire",
     "river": "Bristol River Avon",
-    "ll": [
-     -2.13772,
-     51.34434
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -375,10 +354,7 @@
     "area": "North Cornwall Rivers",
     "county": "Cornwall",
     "river": "River Camel, River Allen, Bodmin Town Leat, River Valency",
-    "ll": [
-     -4.73563,
-     50.53015
-    ]
+    "ll": null
    },
    {
     "level": 3,
