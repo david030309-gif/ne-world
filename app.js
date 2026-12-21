@@ -1056,10 +1056,19 @@ setInterval(()=>{if(location.hash==='#il-map'){ILW.t=0;loadILW().then(ilPaint);i
    Navigation memory: every page the reader opens goes on NAV with where they were on it (scroll, rubric, search).
    Going back (browser back or swipe) puts the previous page back exactly where it was left. */
 const NAV=[];
+/* «Назад» in an article leaves the news, however many stories were opened in a row: back to the feed / search exactly where it was */
+let leaving=0;
+function leavePost(){let i=NAV.length-1;while(i>=0&&/-\d+$/.test(NAV[i].h))i--;
+ if(i>=0){leaving=1;history.go(i-(NAV.length-1))}else location.hash='#'+region}
+/* the page may reload itself (new version, 10 min away): the way back and the scroll position survive it */
+let bootY=0;
+addEventListener('pagehide',()=>{try{const t=NAV[NAV.length-1];if(t)Object.assign(t,{y:scrollY,chip,query,dzf,shown});sessionStorage.nwNav=JSON.stringify({t:Date.now(),n:NAV})}catch(e){}});
+try{const o=JSON.parse(sessionStorage.nwNav||'null');sessionStorage.removeItem('nwNav');if(o&&Date.now()-o.t<15e3&&o.n.length&&o.n[o.n.length-1].h===location.hash.slice(1)){const t=o.n[o.n.length-1];NAV.push(...o.n);bootY=t.y||0;if(t.chip)chip=t.chip;if(t.shown)shown=t.shown}}catch(e){}
 function navStep(h){const top=NAV[NAV.length-1];
  if(top&&top.h===h)return null;                       // same page re-rendered (live update, city change)
  if(top)Object.assign(top,{y:scrollY,chip,query,dzf,shown});
- if(NAV.length>1&&NAV[NAV.length-2].h===h){NAV.pop();return NAV[NAV.length-1]}
+ if(NAV.length>1&&NAV[NAV.length-2].h===h){leaving=0;NAV.pop();return NAV[NAV.length-1]}
+ if(leaving){leaving=0;let i=NAV.length-1;while(i>=0&&NAV[i].h!==h)i--;if(i>=0){NAV.length=i+1;return NAV[i]}}
  NAV.push({h});return 'new'}
 const HOME_META=['Glob — русскоязычные новости там, где вы живёте','Новости на русском для тех, кто живёт в Швейцарии, Великобритании, Монако и Израиле. Выберите страну на глобусе.'];
 function parseHash(h){const m=h.match(/^(ch|uk|mc|il|ae|eho)(?:-(\d+|dvizh|map|search))?$/);if(!m)return null;
@@ -1072,14 +1081,14 @@ function route(){
  const v=parseHash(h);
  if(!v){if(h==='globe'||!store.get()){show('picker');setMeta(HOME_META[0],HOME_META[1],BASE);if(!same)focusH1('#picker');return}
   NAV.pop();location.replace('#'+store.get());return}
- if(region!==v.reg){region=v.reg;sq='';if(!back){chip='Главная';query='';$('#q').value='';shown=PAGE}store.set(region);applyRegion()}
+ if(region!==v.reg){region=v.reg;sq='';if(!back&&!same){chip='Главная';query='';$('#q').value='';shown=PAGE}store.set(region);applyRegion()}
  show('feed');
  if(!same&&!back&&!v.post)shown=PAGE;
  paint(v);
  const y=back?back.y||0:same?scrollY:0;scrollTo(0,y);if(y)requestAnimationFrame(()=>scrollTo(0,y));
  if(v.search&&sFocus)focusSearch();
  if(!same&&!v.search)focusH1(v.post?'#post':'#feed');
- if(!LOADED[region])loadRegion(region).then(()=>{if(region===v.reg&&location.hash.slice(1)===h){paint(v);fadeIn(v.post?$('#post'):$('#feed'));if(v.post)focusH1('#post')}}).catch(()=>{if(region!==v.reg||location.hash.slice(1)!==h)return;$('#post').hidden=true;$('#feed').hidden=false;$('#feed').innerHTML='<div class="empty" role="alert"><h1 tabindex="-1" class="vh">Не удалось загрузить новости</h1><p>Не удалось загрузить новости. Проверьте интернет и попробуйте ещё раз.</p><button class="btn" data-retry>Повторить</button></div>'});
+ if(!LOADED[region])loadRegion(region).then(()=>{if(region===v.reg&&location.hash.slice(1)===h){paint(v);if(bootY){scrollTo(0,bootY);bootY=0}fadeIn(v.post?$('#post'):$('#feed'));if(v.post)focusH1('#post')}}).catch(()=>{if(region!==v.reg||location.hash.slice(1)!==h)return;$('#post').hidden=true;$('#feed').hidden=false;$('#feed').innerHTML='<div class="empty" role="alert"><h1 tabindex="-1" class="vh">Не удалось загрузить новости</h1><p>Не удалось загрузить новости. Проверьте интернет и попробуйте ещё раз.</p><button class="btn" data-retry>Повторить</button></div>'});
  // the live maps' data only where it is shown: the feed's top band and the map (never on an article or Движ)
  if(!v.post&&!v.dz&&region==='ch')loadCH().then(()=>paintNow());
  if(!v.post&&!v.dz&&region==='uk')loadUK().then(()=>paintNow());
@@ -1108,10 +1117,15 @@ function bpill(a){const el=$('#bnav'),p=el&&el.querySelector('.bpill');if(!p)ret
  const r=a.getBoundingClientRect(),b=el.getBoundingClientRect(),x=r.left-b.left,w=r.width,was=parseFloat(p.dataset.x||x);
  p.style.opacity=1;p.style.width=w+'px';p.style.transform=`translateX(${x}px)`;p.dataset.x=x;
  if(Math.abs(was-x)>4){p.classList.remove('drop');void p.offsetWidth;p.classList.add('drop')}}
+/* iOS spends a tap on stopping a rolling page and sends no click: the bar answers to the touch itself, so it always works at once */
+{const nb=$('#bnav');let b=null,x=0,y=0;
+ nb.addEventListener('touchstart',e=>{const t=e.changedTouches[0];b=e.target.closest('a,button');x=t.clientX;y=t.clientY},{passive:true});
+ nb.addEventListener('touchend',e=>{const t=e.changedTouches[0],a=b;b=null;if(!a||!a.isConnected||Math.hypot(t.clientX-x,t.clientY-y)>14)return;e.preventDefault();a.click()});
+ nb.addEventListener('touchcancel',()=>{b=null})}
 document.addEventListener('pointerdown',e=>{const a=e.target.closest('#bnav .bn');if(a&&a.dataset.bn!=='back')bpill(a)});
 addEventListener('resize',()=>bpill(document.querySelector('#bnav .bn.on')));
 document.addEventListener('click',e=>{const b=e.target.closest('#bnav [data-bn]');if(!b)return;const k=b.dataset.bn;
- if(k==='back'){e.preventDefault();const prev=NAV[NAV.length-2];if(prev&&!/-\d+$/.test(prev.h))history.back();else location.hash='#'+region}
+ if(k==='back'){e.preventDefault();leavePost()}
  if(k==='share'){e.preventDefault();const u=(document.querySelector('link[rel=canonical]')||{}).href||location.href,t=document.title;
   if(navigator.share)navigator.share({title:t,url:u}).catch(()=>{});else navigator.clipboard&&navigator.clipboard.writeText(u).then(()=>{const sp=b.querySelector('span');sp.textContent=tr('Ссылка скопирована');setTimeout(()=>sp.textContent=tr('Поделиться'),1800)})}
  if(k==='search'){e.preventDefault();openSearch()}});
@@ -1505,7 +1519,7 @@ $('#chips').addEventListener('scroll',catMore,{passive:true});addEventListener('
  addEventListener('scroll',()=>{if(!inPost())return;const y=scrollY;if(y+innerHeight>document.documentElement.scrollHeight-260&&y>=80){clearTimeout(t);t=setTimeout(idle,300)}},{passive:true});
  addEventListener('hashchange',()=>{off();clearTimeout(t)});
  tg.addEventListener('click',()=>{off();if(!tg.classList.contains('back')){location.hash='#globe';return}
-  const prev=NAV[NAV.length-2];if(prev&&!/-\d+$/.test(prev.h))history.back();else location.hash='#'+region})}
+  leavePost()})}
 {let lastY=0;addEventListener('scroll',()=>{if($('#feedview').hidden)return;const y=scrollY,sub=$('#sub');
   if(innerWidth<760&&y>160&&y>lastY+6)sub.classList.add('up');else if(y<lastY-6||y<160)sub.classList.remove('up');lastY=y},{passive:true})}
 
