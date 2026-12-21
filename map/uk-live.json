@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:51:11.328Z",
+ "updated": "2026-12-21T20:23:50.830Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -26,19 +26,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 7,
   "items": [
-   {
-    "badge": "A20",
-    "title": "Lee High Road (Lewisham)",
-    "text": "Дорожные работы",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.002694,
-     51.458832
-    ]
-   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -48,6 +37,17 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "A20",
+    "title": "Lee High Road (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.002694,
+     51.458832
     ]
    },
    {
@@ -84,14 +84,14 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
+    "badge": "A118",
+    "title": "Romford Road (Newham,Redbridge)",
+    "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.214323,
-     51.465613
+     0.058788,
+     51.554479
     ]
    }
   ]
