@@ -43,6 +43,8 @@ const R={
      desc:'Новости ОАЭ на русском: недвижимость, цены, транспорт, события и жизнь в Эмиратах. Ne Habibi.'}
 };
 let DATA={}, region=null, chip='Главная', query='';
+/* the drawn feed is kept while an article is open: coming back only shows it again (no redraw, no reloading photos). DV grows when data changes. */
+let DV=0,FKEY='';
 const store={get(){try{return localStorage.getItem('region')}catch(e){return null}},set(v){try{localStorage.setItem('region',v)}catch(e){}}};
 
 /* ---------- data: one file per country, loaded when the country is opened.
@@ -63,7 +65,7 @@ function translate(list,T){if(!T)return list.map(p=>Object.assign({},p,{_ru:1}))
  return Object.assign({},p,{title:x.t||p.title,paras:x.p||p.paras,bullets:x.b||p.bullets,when:x.w||p.when,place:x.pl||p.place})})}
 function loadRegion(k){if(LOADED[k])return Promise.resolve();if(LOADING[k])return LOADING[k];
  return LOADING[k]=Promise.all(R[k].files.map(([u,key,wrapped])=>Promise.all([fetchJSON(u),LANG==='ru'?null:fetch(`i18n/${LANG}/${key}.json`,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([j,T])=>{let list=wrapped?(j&&j[key]):j;if(Array.isArray(list)){list=list.filter(p=>!HIDDEN.has(p.id)&&p.cat!=='Служебное').sort(byDate);DATA[key]=(LANG==='ru'?list:translate(list,T)).map(tidyPost)}})))
-  .then(()=>{LOADED[k]=true;DATA=mergeLive(DATA)}).finally(()=>{delete LOADING[k]})}
+  .then(()=>{LOADED[k]=true;DV++;DATA=mergeLive(DATA)}).finally(()=>{delete LOADING[k]})}
 
 /* full history (David, 10.12.2026): data/<key>.json holds the newest 60 posts, data/<key>-all.json every post ever published.
    It is fetched only when the reader goes further: «Показать ещё» past the newest, a rubric, a search, or an old link. */
@@ -73,7 +75,7 @@ function loadArchive(){const ks=(R[region].files||[]).map(f=>f[1]).filter(k=>ARC
  if(!ks.length)return Promise.resolve(false);
  return Promise.all(ks.map(k=>ARCH[k]=fetchJSON(`data/${k}-all.json`).then(a=>{if(!Array.isArray(a))return 0;const have=new Set((DATA[k]||[]).map(p=>p.id));
    const add=a.filter(p=>!have.has(p.id)&&!HIDDEN.has(p.id)&&p.cat!=='Служебное').map(p=>tidyPost(LANG==='ru'?p:Object.assign({},p,{_ru:1})));
-   if(add.length)DATA[k]=(DATA[k]||[]).concat(add).sort(byDate);return add.length}).catch(()=>{delete ARCH[k];return 0})))
+   if(add.length){DATA[k]=(DATA[k]||[]).concat(add).sort(byDate);DV++}return add.length}).catch(()=>{delete ARCH[k];return 0})))
   .then(n=>n.some(Boolean))}
 /* ---------- dates ---------- */
 /* David (30.11.2026): no publication times, only the date. A breaking (live) story from today
@@ -369,7 +371,12 @@ function renderSearch(){const r=R[region],f=$('#feed');setMeta(tr('Поиск')+
  if(!f.querySelector('#sq'))f.innerHTML=`<h1 class="vh" tabindex="-1">Поиск по новостям</h1><div class="sbox"><label class="sfield">${SVGS.glass}<input id="sq" type="search" enterkeyhint="search" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Поиск по новостям" aria-label="Поиск по новостям"><button type="button" class="sclr" aria-label="Очистить" hidden>${SVGS.x}</button></label></div><div id="sres" aria-live="polite"></div>`;
  const i=$('#sq');if(i.value!==sq)i.value=sq;sres();
  if(!archDone()){const reg=region;loadArchive().then(()=>{if(reg===region&&$('#sres'))sres()})}
- if(sFocus){sFocus=false;i.focus({preventScroll:true})}}
+}
+/* iOS scrolls the page to «show» a focused field (the page opened 100 px down, the first rubrics were hidden): an invisible field is not scrolled to,
+   and for the first second any scroll that is not the reader's finger is undone */
+function focusSearch(){const i=$('#sq');sFocus=false;if(!i)return;i.style.opacity='0';i.focus({preventScroll:true});scrollTo(0,0);setTimeout(()=>{i.style.opacity=''},60);
+ let on=true;const back=()=>{if(on&&scrollY>0)scrollTo(0,0)},off=()=>{on=false;removeEventListener('scroll',back);window.visualViewport&&visualViewport.removeEventListener('resize',back)};
+ addEventListener('scroll',back,{passive:true});window.visualViewport&&visualViewport.addEventListener('resize',back);addEventListener('touchmove',off,{passive:true,once:true});setTimeout(off,1100)}
 function sres(){const box=$('#sres');if(!box)return;const r=R[region],q=sq.trim(),c=$('.sclr');if(c)c.hidden=!q;
  const save=[chip,query];
  if(!q){query='';const list=(r.chips||[]).filter((x,i)=>i&&(chip=x,filtered().length>0));[chip,query]=save;const rc=recent();
@@ -379,7 +386,7 @@ function sres(){const box=$('#sres');if(!box)return;const r=R[region],q=sq.trim(
  chip='Главная';query=q;const ps=filtered();[chip,query]=save;const n=ps.length;
  box.innerHTML=n?`<section class="sgrp"><p class="scount">${n} ${pl(n,['новость','новости','новостей'])}</p><div class="sl">${ps.slice(0,sMore).map(row).join('')}</div>${n>sMore?`<div class="more"><button type="button" class="btn" data-smore>Показать ещё</button></div>`:''}</section>`
   :`<section class="sgrp"><p class="empty">${archDone()?'По запросу «'+esc(q)+'» ничего не нашли.':'Ищем в архиве…'}</p></section>`}
-document.addEventListener('input',e=>{if(e.target.id!=='sq')return;sq=e.target.value;sMore=30;const c=$('.sclr');if(c)c.hidden=!sq.trim();clearTimeout(sT);sT=setTimeout(sres,110)});
+document.addEventListener('input',e=>{if(e.target.id!=='sq')return;sq=e.target.value;sMore=30;const c=$('.sclr');if(c)c.hidden=!sq.trim();clearTimeout(sT);sT=setTimeout(()=>{sres();if(scrollY>0)scrollTo(0,0)},110)});
 document.addEventListener('keydown',e=>{if(e.target.id==='sq'&&e.key==='Enter'){e.preventDefault();addRecent(sq);e.target.blur()}});
 document.addEventListener('click',e=>{
  if(e.target.closest('.sclr')){e.preventDefault();sq='';const i=$('#sq');i.value='';sres();i.focus({preventScroll:true});return}
@@ -1065,6 +1072,7 @@ function route(){
  if(!same&&!back&&!v.post)shown=PAGE;
  paint(v);
  const y=back?back.y||0:same?scrollY:0;scrollTo(0,y);if(y)requestAnimationFrame(()=>scrollTo(0,y));
+ if(v.search&&sFocus)focusSearch();
  if(!same&&!v.search)focusH1(v.post?'#post':'#feed');
  if(!LOADED[region])loadRegion(region).then(()=>{if(region===v.reg&&location.hash.slice(1)===h){paint(v);fadeIn(v.post?$('#post'):$('#feed'));if(v.post)focusH1('#post')}}).catch(()=>{if(region!==v.reg||location.hash.slice(1)!==h)return;$('#post').hidden=true;$('#feed').hidden=false;$('#feed').innerHTML='<div class="empty" role="alert"><h1 tabindex="-1" class="vh">Не удалось загрузить новости</h1><p>Не удалось загрузить новости. Проверьте интернет и попробуйте ещё раз.</p><button class="btn" data-retry>Повторить</button></div>'});
  // the live maps' data only where it is shown: the feed's top band and the map (never on an article or Движ)
@@ -1118,8 +1126,10 @@ function paint(v){v=v||parseHash(location.hash.slice(1));if(!v)return;
  if(v.post&&LOADED[region]&&!archDone()){$('#feed').innerHTML=LDHTML;$('#feed').hidden=false;$('#post').hidden=true;loadArchive().then(()=>paint());return}
  if(v.post&&LOADED[region]){document.title=tr('Новость не найдена')+' — '+r.name;$('#feed').innerHTML=`<h1 tabindex="-1" class="vh">Новость не найдена</h1><p class="empty">Этой новости больше нет на сайте. <a href="#${region}">Все новости ${esc(r.in)}</a></p>`;return}
  if(v.map&&!LOADED[region]){$('#feed').innerHTML=LDHTML;return}
- if(v.search){renderSearch(v);return}
- if(v.dz)renderDvizh();else if(v.map&&MAPS[region])renderMap();else renderFeed();
+ const fk=[region,v.dz,v.search?'s'+sq:'',chip,query,dzf,shown,DV].join('|'),keep=!v.map&&LOADED[region]&&!$('#feed .loading,#feed .ld');
+ if(keep&&!sFocus&&fk===FKEY&&$('#feed').children.length>1)return;
+ if(v.search)renderSearch(v);else if(v.dz)renderDvizh();else if(v.map&&MAPS[region])renderMap();else renderFeed();
+ FKEY=!v.map&&LOADED[region]?[region,v.dz,v.search?'s'+sq:'',chip,query,dzf,shown,DV].join('|'):'';
 }
 function paintNow(){const v=parseHash(location.hash.slice(1));if(v&&!v.post&&!v.dz&&!v.map&&LOADED[region]&&chip==='Главная'&&!query){const n=$('#feed .now');if(n){const t=document.createElement('div');t.innerHTML=mapStrip();const nn=t.querySelector('.now');if(nn){const ov=n.querySelector('.nmedia'),nv=nn.querySelector('.nmedia');if(ov&&nv)nv.replaceWith(ov);n.replaceWith(nn)}}}
  else if(v&&v.map&&(region==='ch'||region==='uk'))renderMap()}
@@ -1540,14 +1550,19 @@ document.addEventListener('click',e=>{
  const c=e.target.closest('button[data-id]');if(c){location.hash=c.dataset.id;return}
  const g=e.target.closest('button[data-go]');if(g){location.hash=g.dataset.go;return}
 });
-/* page changes inside a country slide softly (View Transitions; browsers without it just switch).
-   Deeper page (article, map) comes in from the right, going back slides the other way. The globe keeps its own fly. */
+/* page changes (David, 21.12.2026, after his screen recording):
+   opening / leaving an article = an iOS push (View Transitions, app.css); switching tabs (Новости, Движ, Карта, Поиск) = the content fades in,
+   header and bottom bar stay live. The browser's own scroll restoring is off: on «back» it scrolled the article to the feed's old position
+   for 5 frames before the feed appeared; NAV restores the position itself. */
+try{history.scrollRestoration='manual'}catch(e){}
 let lastH=location.hash.slice(1);
 const depth=h=>{const v=parseHash(h);return !v?0:v.post?3:(v.map||v.dz||v.search)?2:1};
 let uaT=false;addEventListener('popstate',e=>{uaT=!!e.hasUAVisualTransition});
 addEventListener('hashchange',()=>{const h=location.hash.slice(1),a=depth(lastH),b=depth(h),ua=uaT;lastH=h;uaT=false;
- if(!document.startViewTransition||!a||!b||ua||matchMedia('(prefers-reduced-motion: reduce)').matches||document.hidden){route();return}
- const cls=b>a||(a===3&&b===3)?'vt-fwd':b<a?'vt-back':'vt-fade',de=document.documentElement;de.classList.add(cls);
+ if(!a||!b||ua||matchMedia('(prefers-reduced-motion: reduce)').matches||document.hidden){route();return}
+ if(a<3&&b<3){route();const f=$('#feed');if(f.animate)f.animate([{opacity:0},{opacity:1}],{duration:220,easing:'ease-out'});return}
+ if(!document.startViewTransition||innerWidth>760){route();fadeIn(b===3?$('#post'):$('#feed'));return}
+ const cls=b===3?'vt-fwd':'vt-back',de=document.documentElement;de.classList.remove('vt-fwd','vt-back');de.classList.add(cls);
  try{const t=document.startViewTransition(()=>route());t.finished.finally(()=>de.classList.remove(cls))}catch(e){de.classList.remove(cls);route()}});
 addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenus();if($('#soon').classList.contains('on'))$('#soon').querySelector('.x')?.click()}});
 
@@ -1557,7 +1572,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenus();if($('#soon').c
 const LIVE_RELAY=(()=>{try{return localStorage.getItem('nwRelay')||''}catch(e){return ''}})()||'https://ne-world.david030309.workers.dev/';
 let LIVEP={};
 fetch('hidden.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(a=>{HIDDEN=new Set(a)}).catch(()=>{});
-fetch('hooks.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(o=>{HOOK=o||{};if(!$('#feedview').hidden)paint()}).catch(()=>{});
+fetch('hooks.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(o=>{HOOK=o||{};DV++;if(!$('#feedview').hidden)paint()}).catch(()=>{});
 function mergeLive(d){for(const k in LIVEP){if(!d[k])continue;const list=d[k],ids=new Set(list.map(p=>p.id));
   LIVEP[k]=LIVEP[k].filter(p=>!ids.has(p.id)&&!HIDDEN.has(p.id));   // once the bot has a post, its archived copy wins
   if(LIVEP[k].length)d[k]=[...LIVEP[k],...list].sort(byDate)}return d}
@@ -1568,7 +1583,7 @@ function liveKeys(){const v=parseHash(location.hash.slice(1));if(!v||v.map)retur
 function pollLive(){const ks=liveKeys();if(!LIVE_RELAY||liveBusy||document.visibilityState==='hidden'||!ks.length||!ks.some(k=>DATA[k]))return;liveBusy=true;
   import('./live/tg-live.mjs').then(m=>m.freshPosts(LIVE_RELAY,DATA,HIDDEN,ks)).then(fr=>{let n=0;
     for(const k in fr){const cur=LIVEP[k]||(LIVEP[k]=[]),ids=new Set(cur.map(p=>p.id));for(const p of fr[k])if(!ids.has(p.id)){cur.push(p);n++}}
-    if(n){DATA=mergeLive(DATA);if(onFeedTop())paint()}
+    if(n){DATA=mergeLive(DATA);DV++;if(onFeedTop())paint()}
   }).catch(()=>{}).finally(()=>{liveBusy=false})}
 /* newer posts from the bot or the scheduled tasks: re-ask the open countries' files (304 when nothing changed) */
 function refreshPosts(){const ks=Object.keys(LOADED).filter(k=>LOADED[k]);if(!ks.length)return;
@@ -1607,8 +1622,16 @@ function fadeIn(el){if(!el||el.hidden||!el.animate||matchMedia('(prefers-reduced
  document.querySelectorAll('#feed img,#post img').forEach(mark);
  const done=e=>{const t=e.target;if(t&&t.tagName==='IMG'&&t.closest&&t.closest('#feed,#post'))t.classList.add('in')};
  document.addEventListener('load',done,true);document.addEventListener('error',done,true)}
-/* iOS shows :active (the press feedback) only when the page listens to touches */
-document.addEventListener('touchstart',()=>{},{passive:true});
+/* press feedback (.press): only after the finger rests 80 ms, gone as soon as it moves or the page scrolls; a quick tap flashes it */
+{let el=null,t=0,x=0,y=0;const off=()=>{clearTimeout(t);if(el){const e=el;el=null;e.classList.remove('press')}};
+ document.addEventListener('pointerdown',e=>{off();if(e.pointerType==='mouse')return;const a=e.target.closest('#feed a[href],#post a[href],.srq,.srub a,#chips a,.btn');if(!a)return;
+  el=a;x=e.clientX;y=e.clientY;t=setTimeout(()=>{if(el)el.classList.add('press')},80)},{passive:true});
+ document.addEventListener('pointermove',e=>{if(el&&Math.hypot(e.clientX-x,e.clientY-y)>8)off()},{passive:true});
+ document.addEventListener('pointercancel',off,{passive:true});addEventListener('scroll',off,{passive:true});
+ document.addEventListener('pointerup',()=>{if(!el)return;el.classList.add('press');clearTimeout(t);t=setTimeout(off,160)},{passive:true})}
+/* photos start loading two screens ahead, so they are there when the reader arrives (iOS starts lazy photos too late) */
+{const io=window.IntersectionObserver&&new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){io.unobserve(e.target);(e.target.tagName==='IMG'?[e.target]:e.target.querySelectorAll('img[loading=lazy]')).forEach(i=>{i.loading='eager'})}},{rootMargin:'1800px 0px'});
+ if(io)new MutationObserver(ms=>{for(const m of ms)for(const n of m.addedNodes)if(n.nodeType===1&&n.querySelectorAll){if(n.matches('.row'))io.observe(n);n.querySelectorAll('.row').forEach(r=>io.observe(r));n.querySelectorAll('img[loading=lazy]').forEach(i=>{if(!i.closest('.row'))io.observe(i)})}}).observe($('#feed'),{childList:true,subtree:true})}
 /* tapping the tab you are already on scrolls back to the top, like in iOS apps */
 document.addEventListener('click',e=>{const a=e.target.closest('#bnav .bn.on');if(!a||a.dataset.bn==='search'&&$('#sq'))return;
  if(scrollY>0){e.preventDefault();scrollTo({top:0,behavior:'smooth'})}},true);

@@ -326,3 +326,4 @@
 - 21.12.2026: the bottom bar shows on map pages too (David could not find a way out of the map).
 - 21.12.2026: bottom bar restyled like Blick on iOS (floating glass capsule, sliding glass drop under the active tab); in an article it becomes «Назад» + «Поделиться».
 - 21.12.2026: search became its own page like Blick (field on top, recent searches, rubrics, live results without redrawing the feed); motion pass: bar/header stay during page changes, softer page slide, rubric row slides, photos fade in, press feedback; iOS app clears its cache on launch and has no bar above the keyboard.
+- 21.12.2026 (night, after David's iPhone recording): fixed the header vanishing during page changes, the article jumping to its end before «back», pages showing through each other (now an iOS push), search opening scrolled down, titles staying red after a tap, cards blinking while scrolling, unreadable article buttons; the feed is no longer redrawn on «back».
