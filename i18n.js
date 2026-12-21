@@ -63,6 +63,10 @@ const W=`Главная|Top stories|Top|À la une
 Все страны|All countries|Alle Länder|Tous les pays
 Назад|Back|Zurück|Retour
 Поиск|Search|Suche|Recherche
+Недавние запросы|Recent searches|Letzte Suchen|Recherches récentes
+Показать ещё|Show more|Mehr anzeigen|Afficher plus
+Очистить|Clear|Löschen|Effacer
+Ищем в архиве…|Searching the archive…|Suche im Archiv…|Recherche dans les archives…
 Страны|Countries|Länder|Pays
 Ссылка скопирована|Link copied|Link kopiert|Lien copié
 Показать более ранние новости|Show earlier news|Ältere Nachrichten zeigen|Afficher les nouvelles plus anciennes

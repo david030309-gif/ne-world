@@ -702,3 +702,68 @@ html.vt-back::view-transition-new(root){animation-name:vtInL}
  #feedview main{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
  #feedview .foot{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
 }
+
+/* ---------- search page (David, 21.12.2026, after Blick) ---------- */
+#kbp{position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;border:0;padding:0;font-size:16px;pointer-events:none}
+.sbox{position:sticky;top:calc(var(--hdh) + var(--sat));z-index:6;margin:calc(-1*var(--s2)) calc(-1*var(--pad)) 14px;padding:12px var(--pad);
+ background:rgba(10,13,24,.55);-webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4);border-bottom:1px solid var(--glassb,var(--line))}
+:root.lt .sbox{background:rgba(246,244,239,.72)}
+.sfield{display:flex;align-items:center;gap:10px;height:50px;padding:0 7px 0 16px;border-radius:25px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.13);color:var(--mut);transition:border-color .25s,background .25s}
+:root.lt .sfield{background:rgba(0,0,0,.05);border-color:rgba(0,0,0,.08)}
+.sfield:focus-within{border-color:color-mix(in srgb,var(--acc) 70%,transparent);background:rgba(255,255,255,.12)}
+.sfield>svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+#sq{flex:1;min-width:0;height:100%;border:0;background:none;color:var(--ink);font:17px var(--sans);caret-color:var(--acc);outline:0;-webkit-appearance:none;appearance:none;padding:0}
+#sq::-webkit-search-cancel-button,#sq::-webkit-search-decoration{-webkit-appearance:none;display:none}
+#sq::placeholder{color:var(--mut)}
+.sclr{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:0;background:rgba(255,255,255,.14);color:var(--ink);cursor:pointer;animation:sIn .2s ease-out}
+:root.lt .sclr{background:rgba(0,0,0,.08)}
+.sclr svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+@keyframes sIn{from{opacity:0;transform:scale(.6)}}
+#sres{min-height:60vh}
+#sres>section{animation:sFade .26s cubic-bezier(.2,.8,.2,1) both}
+@keyframes sFade{from{opacity:0;transform:translateY(6px)}}
+.shd{display:flex;align-items:baseline;justify-content:space-between}
+.sgrp .sec{margin:0 0 6px;border:0;padding:0}
+.slink{background:none;border:0;color:var(--acc);font:600 14px var(--sans);cursor:pointer;padding:8px 0}
+.srq{display:flex;align-items:center;gap:12px;width:100%;min-height:50px;background:none;border:0;border-bottom:1px solid var(--line);color:var(--ink);font:17px var(--sans);text-align:left;cursor:pointer;padding:0}
+.srq:last-child{border-bottom:0}
+.srq svg{width:19px;height:19px;flex:none;fill:none;stroke:var(--mut);stroke-width:1.8;stroke-linecap:round}
+.srub a{display:flex;align-items:center;justify-content:space-between;min-height:62px;border-bottom:1px solid var(--line);font:700 22px/1.15 var(--sans);color:var(--ink)}
+.srub a:last-child{border-bottom:0}
+.srub svg{width:20px;height:20px;fill:none;stroke:var(--mut);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.scount{margin:0 0 2px;color:var(--mut);font:600 13px var(--sans);letter-spacing:.04em;text-transform:uppercase}
+.sl .row:last-child{border-bottom:0}
+@media(min-width:761px){.sbox{position:relative;top:auto;margin:0 0 16px;border-radius:16px;border:1px solid var(--glassb,var(--line))}}
+
+/* ---------- motion pass (David, 21.12.2026: «как в Blick: плавно, без рывков») ---------- */
+/* the rubric row hides and comes back by sliding, not by snapping */
+#sub{transition:transform .34s cubic-bezier(.32,.72,0,1)}
+/* page changes: the bottom bar, header and rubric row stay where they are; only the page moves.
+   New page: comes in 48 px with a long iOS-like ease. Old page: steps 24 px away and fades quickly, so the two never read as a double image. */
+#bnav{view-transition-name:bnav}#sub{view-transition-name:sub}
+::view-transition-old(bnav),::view-transition-old(sub){display:none}
+::view-transition-new(bnav),::view-transition-new(sub),::view-transition-group(bnav),::view-transition-group(sub){animation:none}
+::view-transition-group(root){animation-duration:.4s}
+::view-transition-old(root){animation-duration:.2s;animation-timing-function:cubic-bezier(.4,0,1,1)}
+::view-transition-new(root){animation-duration:.4s;animation-timing-function:cubic-bezier(.22,1,.36,1)}
+@keyframes vtInR{from{opacity:0;transform:translateX(48px)}}
+@keyframes vtOutL{to{opacity:0;transform:translateX(-24px)}}
+@keyframes vtInL{from{opacity:0;transform:translateX(-48px)}}
+@keyframes vtOutR{to{opacity:0;transform:translateX(24px)}}
+html.vt-fade::view-transition-old(root){animation-name:vtFadeO;animation-duration:.16s}
+html.vt-fade::view-transition-new(root){animation-name:vtFadeI;animation-duration:.3s}
+@keyframes vtFadeO{to{opacity:0}}
+@keyframes vtFadeI{from{opacity:0;transform:translateY(8px)}}
+/* photos fade in when they arrive instead of popping in (images already in memory show at once: .in.now) */
+#feed img:not(.in),#post img:not(.in){opacity:0}
+#feed img.in,#post img.in{transition:opacity .45s ease}
+#feed img.now,#post img.now{transition:none}
+/* a light press feedback on phones: what you touch dims at once and comes back softly, like iOS lists */
+@media (hover:none){
+ #feed a[href],#post a[href],.srq,.srub a,#chips a,.btn{transition:opacity .3s ease,transform .3s cubic-bezier(.2,.8,.2,1)}
+ #feed a[href]:active,#post a[href]:active,.srq:active,.srub a:active,#chips a:active,.btn:active{opacity:.55;transition-duration:0s}
+ #feed .lead:active,#feed .tfeat:active,#feed .ctile:active,#feed .brief:active{opacity:.8;transform:scale(.985)}
+}
+@media(prefers-reduced-motion:reduce){#sub{transition:none}#feed img,#post img{opacity:1!important;transition:none!important}#sres>section{animation:none}}
+:root:not(.onmap) #sres>section{background:var(--glass);border:1px solid var(--glassb);border-radius:16px;padding:12px 16px 4px;margin-bottom:16px}
+#sres .sgrp .empty{padding:20px 0}

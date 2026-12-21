@@ -348,6 +348,47 @@ function tile(p){const tz=R.ch.tz,m=`<span class="tm">${when(p.date,tz)}${p.view
  if(!p.img)return `<a class="tile tnote" href="#${p.id}"><span class="tq" aria-hidden="true">«</span>${p.sub?'<span class="tkick">От подписчика</span>':''}<span class="tt">${T(p.sub?p.title.replace(/^От подписчика:\s*/,''):p.title)}</span>${m}</a>`;
  const badge=p.urgent?'<span class="tb red">Срочно</span>':p.video?`<span class="tb">▶ ${esc(p.dur||'видео')}</span>`:'';
  return `<a class="tile" href="#${p.id}"><span class="tim"><img src="${esc(sized(p.img,'t'))}" data-f="${esc(p.img)}" onerror="if(this.dataset.f){this.src=this.dataset.f;this.dataset.f=''}" alt="" loading="lazy" decoding="async" style="aspect-ratio:${p.ar||1.25}">${badge}</span><span class="tt">${T(p.title)}</span>${m}</a>`}
+/* ---------- search page (David, 21.12.2026, after Blick): its own page #<country>-search ----------
+   The field stays on top while results scroll. Before typing: recent searches and the rubrics (big rows, like Blick).
+   Results are drawn into their own box as you type, so the feed is never redrawn and nothing jumps.
+   iOS opens the keyboard only inside the tap itself, so the tap focuses a hidden field (#kbp) and the real one takes over. */
+let sq='',sFocus=false,sMore=30,sT=0;
+const recent=()=>{try{return JSON.parse(localStorage.getItem('nwRecent')||'[]')}catch(e){return []}};
+function addRecent(q){q=String(q||'').trim();if(q.length<2)return;try{localStorage.setItem('nwRecent',JSON.stringify([q,...recent().filter(x=>qn(x)!==qn(q))].slice(0,6)))}catch(e){}}
+const SVGS={glass:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>',
+ x:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg>',
+ clock:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>',
+ chev:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>'};
+function openSearch(){
+ let k=$('#kbp');if(!k){k=document.createElement('input');k.id='kbp';k.type='text';k.tabIndex=-1;k.setAttribute('aria-hidden','true');k.setAttribute('autocomplete','off');document.body.appendChild(k)}
+ if(matchMedia('(pointer:coarse)').matches)try{k.focus({preventScroll:true})}catch(e){}
+ const h=region+'-search';
+ if(location.hash.slice(1)===h){const i=$('#sq');if(i)i.focus({preventScroll:true});scrollTo({top:0,behavior:'smooth'});return}
+ sFocus=true;location.hash=h}
+function renderSearch(){const r=R[region],f=$('#feed');setMeta(tr('Поиск')+' — '+r.name,r.desc,BASE);
+ if(!f.querySelector('#sq'))f.innerHTML=`<h1 class="vh" tabindex="-1">Поиск по новостям</h1><div class="sbox"><label class="sfield">${SVGS.glass}<input id="sq" type="search" enterkeyhint="search" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Поиск по новостям" aria-label="Поиск по новостям"><button type="button" class="sclr" aria-label="Очистить" hidden>${SVGS.x}</button></label></div><div id="sres" aria-live="polite"></div>`;
+ const i=$('#sq');if(i.value!==sq)i.value=sq;sres();
+ if(!archDone()){const reg=region;loadArchive().then(()=>{if(reg===region&&$('#sres'))sres()})}
+ if(sFocus){sFocus=false;i.focus({preventScroll:true})}}
+function sres(){const box=$('#sres');if(!box)return;const r=R[region],q=sq.trim(),c=$('.sclr');if(c)c.hidden=!q;
+ const save=[chip,query];
+ if(!q){query='';const list=(r.chips||[]).filter((x,i)=>i&&(chip=x,filtered().length>0));[chip,query]=save;const rc=recent();
+  box.innerHTML=(rc.length?`<section class="sgrp"><div class="shd"><h2 class="sec">Недавние запросы</h2><button type="button" class="slink" data-srclear>Очистить</button></div>${rc.map(x=>`<button type="button" class="srq" data-sq="${esc(x)}">${SVGS.clock}<span>${esc(x)}</span></button>`).join('')}</section>`:'')
+   +(list.length?`<section class="sgrp"><h2 class="sec">Рубрики</h2><nav class="srub" aria-label="Рубрики">${list.map(x=>`<a href="#${region}" data-chip="${esc(x)}"><span>${esc(x)}</span>${SVGS.chev}</a>`).join('')}</nav></section>`:'');
+  return}
+ chip='Главная';query=q;const ps=filtered();[chip,query]=save;const n=ps.length;
+ box.innerHTML=n?`<section class="sgrp"><p class="scount">${n} ${pl(n,['новость','новости','новостей'])}</p><div class="sl">${ps.slice(0,sMore).map(row).join('')}</div>${n>sMore?`<div class="more"><button type="button" class="btn" data-smore>Показать ещё</button></div>`:''}</section>`
+  :`<section class="sgrp"><p class="empty">${archDone()?'По запросу «'+esc(q)+'» ничего не нашли.':'Ищем в архиве…'}</p></section>`}
+document.addEventListener('input',e=>{if(e.target.id!=='sq')return;sq=e.target.value;sMore=30;const c=$('.sclr');if(c)c.hidden=!sq.trim();clearTimeout(sT);sT=setTimeout(sres,110)});
+document.addEventListener('keydown',e=>{if(e.target.id==='sq'&&e.key==='Enter'){e.preventDefault();addRecent(sq);e.target.blur()}});
+document.addEventListener('click',e=>{
+ if(e.target.closest('.sclr')){e.preventDefault();sq='';const i=$('#sq');i.value='';sres();i.focus({preventScroll:true});return}
+ const rq=e.target.closest('[data-sq]');if(rq){sq=rq.dataset.sq;$('#sq').value=sq;addRecent(sq);sres();return}
+ if(e.target.closest('[data-srclear]')){try{localStorage.removeItem('nwRecent')}catch(x){}sres();return}
+ if(e.target.closest('[data-smore]')){sMore+=30;sres();return}
+ if(e.target.closest('#sres a.row'))addRecent(sq)});
+// scrolling the results puts the keyboard away, like in native apps
+addEventListener('touchmove',e=>{const a=document.activeElement;if(a&&a.id==='sq'&&!e.target.closest('.sbox'))a.blur()},{passive:true});
 function renderDvizh(){
  renderChips();
  const feed=$('#feed');if(!LOADED.ch){feed.innerHTML=LDHTML;return}
@@ -1009,9 +1050,9 @@ function navStep(h){const top=NAV[NAV.length-1];
  if(NAV.length>1&&NAV[NAV.length-2].h===h){NAV.pop();return NAV[NAV.length-1]}
  NAV.push({h});return 'new'}
 const HOME_META=['Glob — русскоязычные новости там, где вы живёте','Новости на русском для тех, кто живёт в Швейцарии, Великобритании, Монако и Израиле. Выберите страну на глобусе.'];
-function parseHash(h){const m=h.match(/^(ch|uk|mc|il|ae|eho)(?:-(\d+|dvizh|map))?$/);if(!m)return null;
+function parseHash(h){const m=h.match(/^(ch|uk|mc|il|ae|eho)(?:-(\d+|dvizh|map|search))?$/);if(!m)return null;
  const k=m[1],reg=k==='eho'?'ch':k,post=/^\d+$/.test(m[2]||'');
- return {k,reg,post,dz:m[2]==='dvizh'||(k==='eho'&&!post),map:m[2]==='map'}}
+ return {k,reg,post,dz:m[2]==='dvizh'||(k==='eho'&&!post),map:m[2]==='map',search:m[2]==='search'}}
 function route(){
  const h=location.hash.slice(1),st=navStep(h),back=st&&st!=='new'?st:null,same=st===null;
  closeMenus();
@@ -1019,13 +1060,13 @@ function route(){
  const v=parseHash(h);
  if(!v){if(h==='globe'||!store.get()){show('picker');setMeta(HOME_META[0],HOME_META[1],BASE);if(!same)focusH1('#picker');return}
   NAV.pop();location.replace('#'+store.get());return}
- if(region!==v.reg){region=v.reg;if(!back){chip='Главная';query='';$('#q').value='';shown=PAGE}store.set(region);applyRegion()}
+ if(region!==v.reg){region=v.reg;sq='';if(!back){chip='Главная';query='';$('#q').value='';shown=PAGE}store.set(region);applyRegion()}
  show('feed');
  if(!same&&!back&&!v.post)shown=PAGE;
  paint(v);
  const y=back?back.y||0:same?scrollY:0;scrollTo(0,y);if(y)requestAnimationFrame(()=>scrollTo(0,y));
- if(!same)focusH1(v.post?'#post':'#feed');
- if(!LOADED[region])loadRegion(region).then(()=>{if(region===v.reg&&location.hash.slice(1)===h){paint(v);if(v.post)focusH1('#post')}}).catch(()=>{if(region!==v.reg||location.hash.slice(1)!==h)return;$('#post').hidden=true;$('#feed').hidden=false;$('#feed').innerHTML='<div class="empty" role="alert"><h1 tabindex="-1" class="vh">Не удалось загрузить новости</h1><p>Не удалось загрузить новости. Проверьте интернет и попробуйте ещё раз.</p><button class="btn" data-retry>Повторить</button></div>'});
+ if(!same&&!v.search)focusH1(v.post?'#post':'#feed');
+ if(!LOADED[region])loadRegion(region).then(()=>{if(region===v.reg&&location.hash.slice(1)===h){paint(v);fadeIn(v.post?$('#post'):$('#feed'));if(v.post)focusH1('#post')}}).catch(()=>{if(region!==v.reg||location.hash.slice(1)!==h)return;$('#post').hidden=true;$('#feed').hidden=false;$('#feed').innerHTML='<div class="empty" role="alert"><h1 tabindex="-1" class="vh">Не удалось загрузить новости</h1><p>Не удалось загрузить новости. Проверьте интернет и попробуйте ещё раз.</p><button class="btn" data-retry>Повторить</button></div>'});
  // the live maps' data only where it is shown: the feed's top band and the map (never on an article or Движ)
  if(!v.post&&!v.dz&&region==='ch')loadCH().then(()=>paintNow());
  if(!v.post&&!v.dz&&region==='uk')loadUK().then(()=>paintNow());
@@ -1045,7 +1086,7 @@ function bnav(v,tabs){const el=$('#bnav');if(!el)return;const ic=k=>`<svg viewBo
   el.innerHTML=`<div class="bart"><button type="button" class="bg1" data-bn="back" aria-label="${tr('Назад')}">${ic('back')}</button><button type="button" class="bg2" data-bn="share">${ic('share')}<span>${tr('Поделиться')}</span></button></div>`;return}
  let h=it('#'+region,'news','Новости',tabs[0][2]);
  for(const [go,b,on] of tabs.slice(1))h+=it('#'+go,go.endsWith('dvizh')?'dz':'map',b==='Карта событий'?'Карта':b,on);
- h+=`<button type="button" class="bn" data-bn="search">${ic('search')}<span>${tr('Поиск')}</span></button>`;
+ h+=it('#'+region+'-search','search','Поиск',!!v.search,' data-bn="search"');
  h+=`<a href="#globe" class="bn" data-bn="globe"><img src="${LG('brand/glob-mark.webp')}" data-lg="brand/glob-mark.webp" alt="" width="24" height="24"><span>${tr('Страны')}</span></a>`;
  if(!el.querySelector('.bpill'))el.innerHTML='<span class="bpill" aria-hidden="true"></span><div class="bitems"></div>';
  el.querySelector('.bitems').innerHTML=h;requestAnimationFrame(()=>bpill(el.querySelector('.bn.on')))}
@@ -1054,30 +1095,30 @@ function bpill(a){const el=$('#bnav'),p=el&&el.querySelector('.bpill');if(!p)ret
  const r=a.getBoundingClientRect(),b=el.getBoundingClientRect(),x=r.left-b.left,w=r.width,was=parseFloat(p.dataset.x||x);
  p.style.opacity=1;p.style.width=w+'px';p.style.transform=`translateX(${x}px)`;p.dataset.x=x;
  if(Math.abs(was-x)>4){p.classList.remove('drop');void p.offsetWidth;p.classList.add('drop')}}
-document.addEventListener('pointerdown',e=>{const a=e.target.closest('#bnav .bn');if(a&&a.dataset.bn!=='back'&&a.dataset.bn!=='search')bpill(a)});
+document.addEventListener('pointerdown',e=>{const a=e.target.closest('#bnav .bn');if(a&&a.dataset.bn!=='back')bpill(a)});
 addEventListener('resize',()=>bpill(document.querySelector('#bnav .bn.on')));
 document.addEventListener('click',e=>{const b=e.target.closest('#bnav [data-bn]');if(!b)return;const k=b.dataset.bn;
  if(k==='back'){e.preventDefault();const prev=NAV[NAV.length-2];if(prev&&!/-\d+$/.test(prev.h))history.back();else location.hash='#'+region}
  if(k==='share'){e.preventDefault();const u=(document.querySelector('link[rel=canonical]')||{}).href||location.href,t=document.title;
   if(navigator.share)navigator.share({title:t,url:u}).catch(()=>{});else navigator.clipboard&&navigator.clipboard.writeText(u).then(()=>{const sp=b.querySelector('span');sp.textContent=tr('Ссылка скопирована');setTimeout(()=>sp.textContent=tr('Поделиться'),1800)})}
- if(k==='search'){e.preventDefault();const go=()=>{if($('#search').hidden)$('#searchBtn').click();else $('#q').focus();scrollTo({top:0,behavior:'smooth'})};
-  if(!$('#post').hidden){location.hash='#'+region;setTimeout(go,350)}else go()}});
+ if(k==='search'){e.preventDefault();openSearch()}});
 /* draw the current view from the current state (route, data arrival, live updates) */
 function paint(v){v=v||parseHash(location.hash.slice(1));if(!v)return;
- const r=R[region],tabs=[[region,'Новости',!v.dz&&!v.map&&!(v.post&&v.k==='eho')]];
+ const r=R[region],tabs=[[region,'Новости',!v.dz&&!v.map&&!v.search&&!(v.post&&v.k==='eho')]];
  if(region==='ch')tabs.push(['ch-dvizh','Движ',v.dz||(v.post&&v.k==='eho')]);
  if(MAPS[region])tabs.push([region+'-map',region==='mc'?'Карта событий':'Карта',v.map]);
  $('#seg').hidden=tabs.length<2;
  $('#seg').innerHTML=tabs.map(([go,b,on])=>`<a href="#${go}" ${on?'aria-current="page" class="on"':''}>${b}</a>`).join('');
  bnav(v,tabs);
  const p=v.post&&(DATA[v.k]||[]).find(x=>x.id===location.hash.slice(1));
- $('#feed').hidden=!!p;$('#post').hidden=!p;$('#catw').hidden=!!p||v.map;document.documentElement.classList.toggle('onmap',!!v.map&&!p);document.documentElement.classList.toggle('dz',v.dz||v.k==='eho');
+ $('#feed').hidden=!!p;$('#post').hidden=!p;$('#catw').hidden=!!p||v.map||v.search;document.documentElement.classList.toggle('onmap',!!v.map&&!p);document.documentElement.classList.toggle('dz',v.dz||v.k==='eho');
  applyTheme();glassBg();$('#themeBtn').hidden=!!v.map&&!p;   // map pages are always dark: no theme switch there
  if(p){renderPost(p,v.k);return}
  setMeta(v.dz?'Движ — ehoschweiz · Ne Alpy':v.map?`${MAPS[region].title} — ${r.name}`:r.title,r.desc,BASE);
  if(v.post&&LOADED[region]&&!archDone()){$('#feed').innerHTML=LDHTML;$('#feed').hidden=false;$('#post').hidden=true;loadArchive().then(()=>paint());return}
  if(v.post&&LOADED[region]){document.title=tr('Новость не найдена')+' — '+r.name;$('#feed').innerHTML=`<h1 tabindex="-1" class="vh">Новость не найдена</h1><p class="empty">Этой новости больше нет на сайте. <a href="#${region}">Все новости ${esc(r.in)}</a></p>`;return}
  if(v.map&&!LOADED[region]){$('#feed').innerHTML=LDHTML;return}
+ if(v.search){renderSearch(v);return}
  if(v.dz)renderDvizh();else if(v.map&&MAPS[region])renderMap();else renderFeed();
 }
 function paintNow(){const v=parseHash(location.hash.slice(1));if(v&&!v.post&&!v.dz&&!v.map&&LOADED[region]&&chip==='Главная'&&!query){const n=$('#feed .now');if(n){const t=document.createElement('div');t.innerHTML=mapStrip();const nn=t.querySelector('.now');if(nn){const ov=n.querySelector('.nmedia'),nv=nn.querySelector('.nmedia');if(ov&&nv)nv.replaceWith(ov);n.replaceWith(nn)}}}
@@ -1422,7 +1463,7 @@ function openCMenu(){const m=$('#cmenu');
  m.innerHTML=`<ul>${abc(Object.values(R)).map(r=>`<li><a href="#${r.id}" ${r.id===region?'aria-current="true"':''}>${flag(r.id)}<span>${esc(r.label)}</span></a></li>`).join('')}<li class="sep"><a href="#globe">Все страны на глобусе</a></li></ul>`;
  m.hidden=false;$('#regionBtn').setAttribute('aria-expanded','true');m.querySelector('a')?.focus()}
 $('#regionBtn').onclick=e=>{e.stopPropagation();$('#cmenu').hidden?openCMenu():closeMenus()};
-$('#searchBtn').onclick=()=>{const s=$('#search'),open=s.hidden;s.hidden=!open;$('#searchBtn').setAttribute('aria-expanded',String(open));if(open)$('#q').focus();else if(query){query='';$('#q').value='';paint()}};
+$('#searchBtn').onclick=()=>openSearch();
 $('#q').addEventListener('input',e=>{query=e.target.value.trim();shown=PAGE;paint()});
 $('#cmore').onclick=()=>{const n=$('#chips');n.scrollBy({left:n.clientWidth*.7,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
 $('#chips').addEventListener('scroll',catMore,{passive:true});addEventListener('resize',catMore);
@@ -1489,8 +1530,8 @@ document.addEventListener('click',e=>{
  const ph=e.target.closest('#phint');if(ph){const l=$('#choices');if(l)scrollTo({top:l.getBoundingClientRect().top+scrollY-12,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return}
  const nx=e.target.closest('[data-next]');if(nx){globe.peek(nx.dataset.next);return}
  const cr=e.target.closest('a.crow');if(cr&&!e.metaKey&&!e.ctrlKey){e.preventDefault();globe.fly(cr.dataset.r);return}
- const ch=e.target.closest('[data-chip]');if(ch){e.preventDefault();chip=ch.dataset.chip;if(ch.hasAttribute('data-clear')&&query){query='';$('#q').value='';$('#search').hidden=true;$('#searchBtn').setAttribute('aria-expanded','false')}shown=PAGE;if(location.hash.slice(1)!==region)location.hash=region;else{paint();scrollTo(0,0)}return}
- const f=e.target.closest('[data-dzf]');if(f){e.preventDefault();dzf=f.dataset.dzf;if(location.hash.slice(1)!=='ch-dvizh')location.hash='ch-dvizh';else paint();return}
+ const ch=e.target.closest('[data-chip]');if(ch){e.preventDefault();chip=ch.dataset.chip;if(ch.hasAttribute('data-clear')&&query){query='';$('#q').value='';$('#search').hidden=true;$('#searchBtn').setAttribute('aria-expanded','false')}shown=PAGE;if(location.hash.slice(1)!==region){const pv=NAV[NAV.length-2];if(pv&&pv.h===region)Object.assign(pv,{chip,query:'',y:0,shown:PAGE});location.hash=region}else{paint();scrollTo(0,0);fadeIn($('#feed'))}return}
+ const f=e.target.closest('[data-dzf]');if(f){e.preventDefault();dzf=f.dataset.dzf;if(location.hash.slice(1)!=='ch-dvizh')location.hash='ch-dvizh';else{paint();fadeIn($('#feed'))}return}
  if(e.target.closest('[data-more]')){shown+=PAGE;paint();return}
  const tv=e.target.closest('[data-tgv]');if(tv){playTg(tv);return}
  const sh=e.target.closest('[data-share]');if(sh){navigator.share({title:document.title,url:document.querySelector('link[rel=canonical]').href}).catch(()=>{});return}
@@ -1502,10 +1543,11 @@ document.addEventListener('click',e=>{
 /* page changes inside a country slide softly (View Transitions; browsers without it just switch).
    Deeper page (article, map) comes in from the right, going back slides the other way. The globe keeps its own fly. */
 let lastH=location.hash.slice(1);
-const depth=h=>{const v=parseHash(h);return !v?0:v.post?3:(v.map||v.dz)?2:1};
-addEventListener('hashchange',()=>{const h=location.hash.slice(1),a=depth(lastH),b=depth(h);lastH=h;
- if(!document.startViewTransition||!a||!b||a===b&&a!==1||matchMedia('(prefers-reduced-motion: reduce)').matches||document.hidden){route();return}
- const cls=b>a?'vt-fwd':b<a?'vt-back':'vt-fade',de=document.documentElement;de.classList.add(cls);
+const depth=h=>{const v=parseHash(h);return !v?0:v.post?3:(v.map||v.dz||v.search)?2:1};
+let uaT=false;addEventListener('popstate',e=>{uaT=!!e.hasUAVisualTransition});
+addEventListener('hashchange',()=>{const h=location.hash.slice(1),a=depth(lastH),b=depth(h),ua=uaT;lastH=h;uaT=false;
+ if(!document.startViewTransition||!a||!b||ua||matchMedia('(prefers-reduced-motion: reduce)').matches||document.hidden){route();return}
+ const cls=b>a||(a===3&&b===3)?'vt-fwd':b<a?'vt-back':'vt-fade',de=document.documentElement;de.classList.add(cls);
  try{const t=document.startViewTransition(()=>route());t.finished.finally(()=>de.classList.remove(cls))}catch(e){de.classList.remove(cls);route()}});
 addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenus();if($('#soon').classList.contains('on'))$('#soon').querySelector('.x')?.click()}});
 
@@ -1553,6 +1595,23 @@ if(!window.Capacitor&&'serviceWorker' in navigator)addEventListener('load',()=>n
  if(P.StatusBar){try{P.StatusBar.setOverlaysWebView({overlay:true})}catch(e){}let last='';const sync=()=>{const st=H.classList.contains('lt')&&!H.classList.contains('onmap')?'LIGHT':'DARK';if(st!==last){last=st;try{P.StatusBar.setStyle({style:st})}catch(e){}}};
   new MutationObserver(sync).observe(H,{attributes:true,attributeFilter:['class']});sync()}
  if(P.App)P.App.addListener('backButton',e=>{if(e&&e.canGoBack&&location.hash&&location.hash!=='#globe')history.back();else P.App.exitApp()})})();
+/* ---------- motion helpers (21.12.2026) ---------- */
+/* new content settles in softly instead of appearing at once */
+function fadeIn(el){if(!el||el.hidden||!el.animate||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ el.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:320,easing:'cubic-bezier(.22,1,.36,1)'})}
+/* photos: ones already in memory show at once, the rest fade in as they arrive (app.css: img.in / img.now) */
+{const mark=i=>{if(i.complete&&i.naturalWidth)i.classList.add('in','now')};
+ const mo=new MutationObserver(ms=>{for(const m of ms)for(const n of m.addedNodes)if(n.nodeType===1){if(n.tagName==='IMG')mark(n);else n.querySelectorAll&&n.querySelectorAll('img').forEach(mark)}
+  clearTimeout(mo.t);mo.t=setTimeout(()=>document.querySelectorAll('#feed img:not(.in),#post img:not(.in)').forEach(i=>{if(i.complete)i.classList.add('in')}),3000)});
+ ['#feed','#post'].forEach(s=>{const e=$(s);if(e)mo.observe(e,{childList:true,subtree:true})});
+ document.querySelectorAll('#feed img,#post img').forEach(mark);
+ const done=e=>{const t=e.target;if(t&&t.tagName==='IMG'&&t.closest&&t.closest('#feed,#post'))t.classList.add('in')};
+ document.addEventListener('load',done,true);document.addEventListener('error',done,true)}
+/* iOS shows :active (the press feedback) only when the page listens to touches */
+document.addEventListener('touchstart',()=>{},{passive:true});
+/* tapping the tab you are already on scrolls back to the top, like in iOS apps */
+document.addEventListener('click',e=>{const a=e.target.closest('#bnav .bn.on');if(!a||a.dataset.bn==='search'&&$('#sq'))return;
+ if(scrollY>0){e.preventDefault();scrollTo({top:0,behavior:'smooth'})}},true);
 }
 // Fresh version check: the iPhone app (and any browser) can keep an old index.html for up to 10 min.
 // Ask the server for the current page, compare the app.js version, and reload once with a new address if it changed.
@@ -1562,3 +1621,4 @@ if(!window.Capacitor&&'serviceWorker' in navigator)addEventListener('load',()=>n
   try{if(sessionStorage.nwUpd===v)return;sessionStorage.nwUpd=v}catch(e){}
   location.replace(location.pathname+'?u='+v+location.hash)}).catch(()=>{})};
  setTimeout(chk,4000);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')chk()})}
+
