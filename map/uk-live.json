@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:59:58.504Z",
+ "updated": "2026-12-21T01:16:03.315Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,37 +8,12 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
-  "items": [
-   {
-    "id": "waterloo-city",
-    "name": "Waterloo & City",
-    "bg": "#95CDBA",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 4,
-    "status": "Закрыта (плановые работы)",
-    "cause": "погода",
-    "text": "Закрыта (плановые работы), погода",
-    "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "District Line: Minor delays between Earl's Court and Kensington (Olympia) due to train cancellations. GOOD SERVICE on the rest of the line."
-   }
-  ]
+  "total": 0,
+  "items": []
  },
  "roads": {
   "ok": true,
-  "total": 7,
+  "total": 6,
   "items": [
    {
     "badge": "A1080",
@@ -74,17 +49,6 @@
     ]
    },
    {
-    "badge": "A200",
-    "title": "Evelyn Street (Lewisham)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.033196,
-     51.484653
-    ]
-   },
-   {
     "badge": "A118",
     "title": "Romford Road (Newham,Redbridge)",
     "text": "Дорожные работы",
@@ -104,6 +68,17 @@
     "ll": [
      -0.214323,
      51.465613
+    ]
+   },
+   {
+    "badge": "A200",
+    "title": "Evelyn Street (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.033196,
+     51.484653
     ]
    }
   ]
@@ -275,7 +250,10 @@
     "area": "Chertsey Bourne",
     "county": "Bracknell Forest, Surrey, Windsor and Maidenhead",
     "river": "Chertsey Bourne, The Moat, Moat",
-    "ll": null
+    "ll": [
+     -0.54411,
+     51.40163
+    ]
    },
    {
     "level": 3,
@@ -294,7 +272,10 @@
     "area": "Cuckmere River",
     "county": "East Sussex",
     "river": "Cuckmere River",
-    "ll": null
+    "ll": [
+     0.19718,
+     50.85065
+    ]
    },
    {
     "level": 3,
@@ -302,7 +283,10 @@
     "area": "Mid Bristol Avon area",
     "county": "Bath and North East Somerset, Wiltshire",
     "river": "Bristol River Avon",
-    "ll": null
+    "ll": [
+     -2.13772,
+     51.34434
+    ]
    },
    {
     "level": 3,
@@ -354,7 +338,10 @@
     "area": "North Cornwall Rivers",
     "county": "Cornwall",
     "river": "River Camel, River Allen, Bodmin Town Leat, River Valency",
-    "ll": null
+    "ll": [
+     -4.73563,
+     50.53015
+    ]
    },
    {
     "level": 3,
@@ -373,10 +360,7 @@
     "area": "Upper River Stour",
     "county": "Kent",
     "river": "Great Stour, East Stour, Aylesford Stream, Ruckinge Dyke, Whitewater Dyke, Stour",
-    "ll": [
-     0.87369,
-     51.13646
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -406,10 +390,7 @@
     "area": "Bury Brook in Cambridgeshire",
     "county": "Cambridgeshire",
     "river": "Bury Brook",
-    "ll": [
-     -0.12943,
-     52.41172
-    ]
+    "ll": null
    },
    {
     "level": 3,
