@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:15:22.681Z",
+ "updated": "2026-12-21T17:52:35.403Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -38,19 +38,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 11,
+  "total": 10,
   "items": [
-   {
-    "badge": "A4180",
-    "title": "West End Road (Hillingdon)",
-    "text": "Авария, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.405409,
-     51.555487
-    ]
-   },
    {
     "badge": "A20",
     "title": "Lee High Road (Lewisham)",
@@ -60,17 +49,6 @@
     "ll": [
      -0.002694,
      51.458832
-    ]
-   },
-   {
-    "badge": "A21",
-    "title": "Kentish Way (Bromley)",
-    "text": "Задержки",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     0.01857,
-     51.406081
     ]
    },
    {
@@ -85,6 +63,17 @@
     ]
    },
    {
+    "badge": "A21",
+    "title": "Kentish Way (Bromley)",
+    "text": "Задержки",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.01857,
+     51.406081
+    ]
+   },
+   {
     "badge": "A40",
     "title": "Westway (Westminster)",
     "text": "Дорожные работы, сужение полос",
@@ -96,24 +85,35 @@
     ]
    },
    {
-    "badge": "A118",
-    "title": "Romford Road (Newham,Redbridge)",
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
+    ]
+   },
+   {
+    "badge": "A200",
+    "title": "Evelyn Street (Lewisham)",
     "text": "Дорожные работы",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     0.058788,
-     51.554479
+     -0.033196,
+     51.484653
     ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 25,
+  "total": 24,
   "severe": 0,
   "warnings": 0,
-  "alerts": 25,
+  "alerts": 24,
   "items": [
    {
     "level": 3,
@@ -146,17 +146,6 @@
     "ll": [
      0.12008,
      51.11298
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper River Wey",
-    "county": "Hampshire, Surrey, West Sussex",
-    "river": "River Wey",
-    "ll": [
-     -0.80601,
-     51.16408
     ]
    },
    {
