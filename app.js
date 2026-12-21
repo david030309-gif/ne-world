@@ -1086,6 +1086,8 @@ function route(){
  if(!same&&!back&&!v.post)shown=PAGE;
  paint(v);
  const y=back?back.y||0:same?scrollY:0;scrollTo(0,y);if(y)requestAnimationFrame(()=>scrollTo(0,y));
+ /* the rubric row takes its place at once: during «back» it was still sliding away under the see-through header */
+ if(innerWidth<760){const sb=$('#sub');sb.style.transition='none';sb.classList.toggle('up',y>160);requestAnimationFrame(()=>requestAnimationFrame(()=>{sb.style.transition=''}))}
  if(v.search&&sFocus)focusSearch();
  if(!same&&!v.search)focusH1(v.post?'#post':'#feed');
  if(!LOADED[region])loadRegion(region).then(()=>{if(region===v.reg&&location.hash.slice(1)===h){paint(v);if(bootY){scrollTo(0,bootY);bootY=0}fadeIn(v.post?$('#post'):$('#feed'));if(v.post)focusH1('#post')}}).catch(()=>{if(region!==v.reg||location.hash.slice(1)!==h)return;$('#post').hidden=true;$('#feed').hidden=false;$('#feed').innerHTML='<div class="empty" role="alert"><h1 tabindex="-1" class="vh">Не удалось загрузить новости</h1><p>Не удалось загрузить новости. Проверьте интернет и попробуйте ещё раз.</p><button class="btn" data-retry>Повторить</button></div>'});
