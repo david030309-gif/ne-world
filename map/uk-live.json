@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:12:50.846Z",
+ "updated": "2026-12-21T19:51:11.328Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -26,7 +26,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 9,
+  "total": 10,
   "items": [
    {
     "badge": "A20",
@@ -73,17 +73,6 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
-    ]
-   },
-   {
     "badge": "A200",
     "title": "Evelyn Street (Lewisham)",
     "text": "Дорожные работы",
@@ -92,6 +81,17 @@
     "ll": [
      -0.033196,
      51.484653
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    }
   ]
