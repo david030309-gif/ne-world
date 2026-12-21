@@ -24,7 +24,7 @@ class GlobViewController: CAPBridgeViewController {
     }
 
     @objc private func pullToRefresh(_ rc: UIRefreshControl) {
-        webView?.reload()
+        webView?.reloadFromOrigin()   // skip the phone's cache, always the newest site
         DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) { rc.endRefreshing() }
     }
 }
