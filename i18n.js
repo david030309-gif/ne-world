@@ -64,6 +64,7 @@ const W=`Главная|Top stories|Top|À la une
 Назад|Back|Zurück|Retour
 Поиск|Search|Suche|Recherche
 Страны|Countries|Länder|Pays
+Ссылка скопирована|Link copied|Link kopiert|Lien copié
 Показать более ранние новости|Show earlier news|Ältere Nachrichten zeigen|Afficher les nouvelles plus anciennes
 Назад к ленте|Back to the feed|Zurück zum Feed|Retour au fil
 Германия и Франция скоро|Germany and France coming soon|Deutschland und Frankreich folgen bald|Allemagne et France bientôt

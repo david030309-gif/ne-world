@@ -1036,16 +1036,30 @@ const focusH1=sel=>setTimeout(()=>{let c=document.querySelector(sel);if(!c||c.hi
 /* bottom bar on phones (David, 21.12.2026, after Blick / 20 Minuten): Новости (Назад in an article) · Движ · Карта · Поиск · Страны.
    It replaces the top tabs and the floating «Все страны» button there; on wide screens the top tabs stay. */
 const BI={news:'<path d="M4 6h12v12H6a2 2 0 0 1-2-2zM16 9h4v7a2 2 0 0 1-2 2h-2M7 9h6M7 12h6M7 15h4"/>',back:'<path d="M15 5l-7 7 7 7"/>',dz:'<path d="M12 3l2.2 5.6L20 9l-4.5 3.7L17 19l-5-3.2L7 19l1.5-6.3L4 9l5.8-.4z"/>',
- map:'<path d="M9 4 3 6.5v13L9 17l6 2.5 6-2.5v-13L15 6.5 9 4zM9 4v13M15 6.5v13"/>',search:'<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/>'};
+ map:'<path d="M9 4 3 6.5v13L9 17l6 2.5 6-2.5v-13L15 6.5 9 4zM9 4v13M15 6.5v13"/>',search:'<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/>',share:'<path d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/>'};
 function bnav(v,tabs){const el=$('#bnav');if(!el)return;const ic=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${BI[k]}</svg>`;
  const it=(href,k,lab,on,extra='')=>`<a href="${href}" class="bn${on?' on':''}"${on?' aria-current="page"':''}${extra}>${ic(k)}<span>${tr(lab)}</span></a>`;
- let h=v.post?`<button type="button" class="bn" data-bn="back">${ic('back')}<span>${tr('Назад')}</span></button>`:it('#'+region,'news','Новости',tabs[0][2]);
+ el.classList.toggle('art',!!v.post);
+ if(v.post){   // in an article the bar turns into two glass buttons, like Blick: back on the left, share on the right
+  if(!el.querySelector('.bart'))el.innerHTML='';
+  el.innerHTML=`<div class="bart"><button type="button" class="bg1" data-bn="back" aria-label="${tr('Назад')}">${ic('back')}</button><button type="button" class="bg2" data-bn="share">${ic('share')}<span>${tr('Поделиться')}</span></button></div>`;return}
+ let h=it('#'+region,'news','Новости',tabs[0][2]);
  for(const [go,b,on] of tabs.slice(1))h+=it('#'+go,go.endsWith('dvizh')?'dz':'map',b==='Карта событий'?'Карта':b,on);
  h+=`<button type="button" class="bn" data-bn="search">${ic('search')}<span>${tr('Поиск')}</span></button>`;
  h+=`<a href="#globe" class="bn" data-bn="globe"><img src="${LG('brand/glob-mark.webp')}" data-lg="brand/glob-mark.webp" alt="" width="24" height="24"><span>${tr('Страны')}</span></a>`;
- el.innerHTML=h}
+ if(!el.querySelector('.bpill'))el.innerHTML='<span class="bpill" aria-hidden="true"></span><div class="bitems"></div>';
+ el.querySelector('.bitems').innerHTML=h;requestAnimationFrame(()=>bpill(el.querySelector('.bn.on')))}
+/* the liquid-glass drop under the active tab: it slides and stretches to the tab you tap, like iOS */
+function bpill(a){const el=$('#bnav'),p=el&&el.querySelector('.bpill');if(!p)return;if(!a){p.style.opacity=0;return}
+ const r=a.getBoundingClientRect(),b=el.getBoundingClientRect(),x=r.left-b.left,w=r.width,was=parseFloat(p.dataset.x||x);
+ p.style.opacity=1;p.style.width=w+'px';p.style.transform=`translateX(${x}px)`;p.dataset.x=x;
+ if(Math.abs(was-x)>4){p.classList.remove('drop');void p.offsetWidth;p.classList.add('drop')}}
+document.addEventListener('pointerdown',e=>{const a=e.target.closest('#bnav .bn');if(a&&a.dataset.bn!=='back'&&a.dataset.bn!=='search')bpill(a)});
+addEventListener('resize',()=>bpill(document.querySelector('#bnav .bn.on')));
 document.addEventListener('click',e=>{const b=e.target.closest('#bnav [data-bn]');if(!b)return;const k=b.dataset.bn;
  if(k==='back'){e.preventDefault();const prev=NAV[NAV.length-2];if(prev&&!/-\d+$/.test(prev.h))history.back();else location.hash='#'+region}
+ if(k==='share'){e.preventDefault();const u=(document.querySelector('link[rel=canonical]')||{}).href||location.href,t=document.title;
+  if(navigator.share)navigator.share({title:t,url:u}).catch(()=>{});else navigator.clipboard&&navigator.clipboard.writeText(u).then(()=>{const sp=b.querySelector('span');sp.textContent=tr('Ссылка скопирована');setTimeout(()=>sp.textContent=tr('Поделиться'),1800)})}
  if(k==='search'){e.preventDefault();const go=()=>{if($('#search').hidden)$('#searchBtn').click();else $('#q').focus();scrollTo({top:0,behavior:'smooth'})};
   if(!$('#post').hidden){location.hash='#'+region;setTimeout(go,350)}else go()}});
 /* draw the current view from the current state (route, data arrival, live updates) */
