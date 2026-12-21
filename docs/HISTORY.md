@@ -319,3 +319,7 @@
 ## 21.12.2026 — one typeface
 - A designer advised a sans-serif for a tech product; David chose variant A from the mockups (Onest everywhere, compared with Inter Tight, Manrope, Geologica). Literata removed from the site, static pages and trust pages.
 - 21.12.2026: video posts get sharp pictures (a full-size frame of the video instead of Telegram's 320 px preview, `scripts/video-posters.py`). The article «Назад» button became a small quiet circle that shows only on a scroll back up or at the end (David found the pop-up on every pause distracting).
+
+## 21.12.2026 — after looking at Blick, 20 Minuten, BBC
+- Hooks instead of rubric names above headlines (`hooks.json`, first 96 written by hand); bottom navigation bar on phones replacing the top tabs and the big floating «Все страны» button (David: «даю добро»).
+- Next ideas from the comparison (not done yet): edge-to-edge photos on phones, video rail «Видео дня» with vertical swipe, autoplay muted video in articles, push notifications (needs the paid Apple account), saved stories.

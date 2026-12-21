@@ -49,6 +49,8 @@ const store={get(){try{return localStorage.getItem('region')}catch(e){return nul
    cache:'no-cache' = the browser asks the server whether the file changed (ETag) and downloads it only if it did ---------- */
 const LOADED={},LOADING={};
 let HIDDEN=new Set();
+/* hooks (David, 21.12.2026, after Blick): a short line above the headline that pulls the reader in, written by the editor in hooks.json {id:"text"}; without one the rubric shows */
+let HOOK={};
 const byDate=(a,b)=>new Date(b.date)-new Date(a.date);
 /* a failed download is an error, not an empty list: the feed then says so and offers «Повторить» */
 function fetchJSON(u){const get=()=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),10000);
@@ -146,7 +148,7 @@ function filtered(){
 function score(p){const h=(Date.now()-new Date(p.date))/36e5;return (p.img?1:.35)*((p.views||0)+40)/Math.pow(h+6,0.9)}
 /* whole sentences only: a bullet the bot had to cut («…») is left out */
 const fullBullets=p=>(p.bullets||[]).filter(b=>b&&b.trim().length>=15&&!/…$|\.\.\.$/.test(b.trim()));
-const kick=(p,tz)=>{if(isAd(p))return '<span class="kick kad">Реклама</span>';const ru=p._ru?' · на русском':'';return p.urgent&&Date.now()-new Date(p.date)<864e5?`<span class="kick urg">Срочно${isToday(p.date,tz)?' · обновлено в '+hm(p.date,tz):''}${ru}</span>`:`<span class="kick">${esc(p.cat||'Движ')}${ru}</span>`};
+const kick=(p,tz)=>{if(isAd(p))return '<span class="kick kad">Реклама</span>';const ru=p._ru?' · на русском':'';return p.urgent&&Date.now()-new Date(p.date)<864e5?`<span class="kick urg">Срочно${isToday(p.date,tz)?' · обновлено в '+hm(p.date,tz):''}${ru}</span>`:(HOOK[p.id]?`<span class="kick hk">${esc(HOOK[p.id])}${ru}</span>`:`<span class="kick">${esc(p.cat||'Движ')}${ru}</span>`)};
 /* a list item shows the post's photo; a post without a photo is text only (no placeholder box) */
 /* the bots keep two smaller copies of every saved photo (scripts/thumbs.py): img/t (480 px) for thumbnails,
    img/m (1000 px) for the lead and the article. Photos still on Telegram's CDN (live posts) have none: the original is used. */
@@ -1031,6 +1033,21 @@ function route(){
 // focus moves for screen readers after the page has settled, so it never costs a frame of the transition
 const focusH1=sel=>setTimeout(()=>{let c=document.querySelector(sel);if(!c||c.hidden)c=$('#post').hidden?$('#feed'):$('#post');const e=c&&c.querySelector('h1');
  if(e&&document.activeElement!==e){if(!e.hasAttribute('tabindex'))e.setAttribute('tabindex','-1');e.focus({preventScroll:true})}},420);
+/* bottom bar on phones (David, 21.12.2026, after Blick / 20 Minuten): Новости (Назад in an article) · Движ · Карта · Поиск · Страны.
+   It replaces the top tabs and the floating «Все страны» button there; on wide screens the top tabs stay. */
+const BI={news:'<path d="M4 6h12v12H6a2 2 0 0 1-2-2zM16 9h4v7a2 2 0 0 1-2 2h-2M7 9h6M7 12h6M7 15h4"/>',back:'<path d="M15 5l-7 7 7 7"/>',dz:'<path d="M12 3l2.2 5.6L20 9l-4.5 3.7L17 19l-5-3.2L7 19l1.5-6.3L4 9l5.8-.4z"/>',
+ map:'<path d="M9 4 3 6.5v13L9 17l6 2.5 6-2.5v-13L15 6.5 9 4zM9 4v13M15 6.5v13"/>',search:'<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/>'};
+function bnav(v,tabs){const el=$('#bnav');if(!el)return;const ic=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${BI[k]}</svg>`;
+ const it=(href,k,lab,on,extra='')=>`<a href="${href}" class="bn${on?' on':''}"${on?' aria-current="page"':''}${extra}>${ic(k)}<span>${tr(lab)}</span></a>`;
+ let h=v.post?`<button type="button" class="bn" data-bn="back">${ic('back')}<span>${tr('Назад')}</span></button>`:it('#'+region,'news','Новости',tabs[0][2]);
+ for(const [go,b,on] of tabs.slice(1))h+=it('#'+go,go.endsWith('dvizh')?'dz':'map',b==='Карта событий'?'Карта':b,on);
+ h+=`<button type="button" class="bn" data-bn="search">${ic('search')}<span>${tr('Поиск')}</span></button>`;
+ h+=`<a href="#globe" class="bn" data-bn="globe"><img src="${LG('brand/glob-mark.webp')}" data-lg="brand/glob-mark.webp" alt="" width="24" height="24"><span>${tr('Страны')}</span></a>`;
+ el.innerHTML=h}
+document.addEventListener('click',e=>{const b=e.target.closest('#bnav [data-bn]');if(!b)return;const k=b.dataset.bn;
+ if(k==='back'){e.preventDefault();const prev=NAV[NAV.length-2];if(prev&&!/-\d+$/.test(prev.h))history.back();else location.hash='#'+region}
+ if(k==='search'){e.preventDefault();const go=()=>{if($('#search').hidden)$('#searchBtn').click();else $('#q').focus();scrollTo({top:0,behavior:'smooth'})};
+  if(!$('#post').hidden){location.hash='#'+region;setTimeout(go,350)}else go()}});
 /* draw the current view from the current state (route, data arrival, live updates) */
 function paint(v){v=v||parseHash(location.hash.slice(1));if(!v)return;
  const r=R[region],tabs=[[region,'Новости',!v.dz&&!v.map&&!(v.post&&v.k==='eho')]];
@@ -1038,6 +1055,7 @@ function paint(v){v=v||parseHash(location.hash.slice(1));if(!v)return;
  if(MAPS[region])tabs.push([region+'-map',region==='mc'?'Карта событий':'Карта',v.map]);
  $('#seg').hidden=tabs.length<2;
  $('#seg').innerHTML=tabs.map(([go,b,on])=>`<a href="#${go}" ${on?'aria-current="page" class="on"':''}>${b}</a>`).join('');
+ bnav(v,tabs);
  const p=v.post&&(DATA[v.k]||[]).find(x=>x.id===location.hash.slice(1));
  $('#feed').hidden=!!p;$('#post').hidden=!p;$('#catw').hidden=!!p||v.map;document.documentElement.classList.toggle('onmap',!!v.map&&!p);document.documentElement.classList.toggle('dz',v.dz||v.k==='eho');
  applyTheme();glassBg();$('#themeBtn').hidden=!!v.map&&!p;   // map pages are always dark: no theme switch there
@@ -1483,6 +1501,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenus();if($('#soon').c
 const LIVE_RELAY=(()=>{try{return localStorage.getItem('nwRelay')||''}catch(e){return ''}})()||'https://ne-world.david030309.workers.dev/';
 let LIVEP={};
 fetch('hidden.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(a=>{HIDDEN=new Set(a)}).catch(()=>{});
+fetch('hooks.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(o=>{HOOK=o||{};if(!$('#feedview').hidden)paint()}).catch(()=>{});
 function mergeLive(d){for(const k in LIVEP){if(!d[k])continue;const list=d[k],ids=new Set(list.map(p=>p.id));
   LIVEP[k]=LIVEP[k].filter(p=>!ids.has(p.id)&&!HIDDEN.has(p.id));   // once the bot has a post, its archived copy wins
   if(LIVEP[k].length)d[k]=[...LIVEP[k],...list].sort(byDate)}return d}

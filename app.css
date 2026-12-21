@@ -661,3 +661,24 @@ html.vt-back::view-transition-new(root){animation-name:vtInL}
 #intro .iname .iwm-lt,:root.lt #intro .iname .iwm:not(.iwm-lt){display:none}
 :root.lt #intro .iname .iwm-lt{display:block}
 .bmark .bwm{display:block;height:24px;width:auto}
+
+/* hooks: a short line in the accent above the headline, sentence case (rubric names stay in caps) */
+.kick.hk{text-transform:none;letter-spacing:0;font-size:14px;font-weight:600}
+/* bottom bar on phones (app.js bnav) */
+#bnav{display:none}
+@media(max-width:760px){
+ #bnav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:6px max(8px,env(safe-area-inset-left)) calc(6px + env(safe-area-inset-bottom));
+  background:rgba(10,13,24,.72);-webkit-backdrop-filter:blur(20px) saturate(1.5);backdrop-filter:blur(20px) saturate(1.5);border-top:1px solid var(--glassb,rgba(255,255,255,.1))}
+ :root.lt #bnav{background:rgba(246,244,239,.8)}
+ .bn{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;min-height:46px;justify-content:center;background:none;border:0;padding:0;color:var(--mut);font:600 10.5px/1 var(--sans);text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+ .bn svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+ .bn img{width:24px;height:24px;display:block;opacity:.85}
+ .bn.on{color:var(--acc)}
+ .bn:active{transform:scale(.94)}
+ :root.onmap #bnav{display:none}
+ :root:not(.onmap) #seg{display:none!important}
+ #searchBtn{display:none}
+ #toGlobe{display:none!important}
+ #feedview main{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+ #feedview .foot{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+}
