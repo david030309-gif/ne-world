@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:30:22.472Z",
+ "updated": "2026-12-22T18:11:55.385Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -16,11 +16,11 @@
     "bg": "#6950A1",
     "fg": "#fff",
     "mode": "elizabeth-line",
-    "severity": 3,
-    "status": "Не ходит на части линии",
+    "severity": 6,
+    "status": "Сильные задержки",
     "cause": "проблема с путями",
-    "text": "Не ходит на части линии, проблема с путями",
-    "reason": "No service between Hayes & Harlington and Reading, SEVERE DELAYS between Abbey Wood and Heathrow Airport and MINOR DELAYS on the rest of the line due to an earlier trespasser on the track at West Ealing. Tickets are being accepted on London Underground, DLR, London Buses, Great Western Railway, South Western Railway, Chiltern Railway's, Southeastern and Thameslink. Please use the Piccadilly line to travel between Heathrow Airport and Central London."
+    "text": "Сильные задержки, проблема с путями",
+    "reason": "Severe delays between Abbey Wood and Reading / Heathrow terminals and MINOR DELAYS between Whitechapel and Shenfield due to an earlier trespasser on the track at West Ealing. Tickets are being accepted on London Underground, DLR, London Buses, Great Western Railway, South Western Railway, Chiltern Railway's, Southeastern and Thameslink. Please use the Piccadilly line to travel between Heathrow Airport and Central London."
    },
    {
     "id": "central",
@@ -49,6 +49,17 @@
     "ll": [
      -0.119307,
      51.557953
+    ]
+   },
+   {
+    "badge": "A406",
+    "title": "North Circular Road (Redbridge)",
+    "text": "Авария",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     0.056875,
+     51.562498
     ]
    },
    {
@@ -93,17 +104,6 @@
     "ll": [
      -0.033196,
      51.484653
-    ]
-   },
-   {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
     ]
    }
   ]
