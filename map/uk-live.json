@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:08:07.823Z",
+ "updated": "2026-12-22T16:56:08.740Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 2,
   "items": [
    {
     "id": "elizabeth",
@@ -33,69 +33,22 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "circle",
-    "name": "Circle",
-    "bg": "#FFD300",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Circle Line: Minor delays due to an earlier faulty train at Edgware Road."
-   },
-   {
-    "id": "hammersmith-city",
-    "name": "Hammersmith & City",
-    "bg": "#F3A9BB",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Hammersmith and City Line: Minor delays due to an earlier faulty train at Edgware Road."
-   },
-   {
-    "id": "windrush",
-    "name": "Windrush",
-    "bg": "#DC241F",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Windrush Line: Minor delays between Highbury & Islington and New Cross / New Cross Gate / Clapham Junction and between, Sydenham and West Croydon due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 9,
+  "total": 8,
   "items": [
    {
     "badge": "A503",
     "title": "Seven Sisters Road (Islington)",
     "text": "Авария, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.119307,
-     51.557953
-    ]
-   },
-   {
-    "badge": "A205",
-    "title": "Westhorne Avenue (Greenwich)",
-    "text": "Emergency service incidents, дорога частично перекрыта",
     "severity": "Moderate",
     "rank": 4,
     "ll": [
-     0.036742,
-     51.452909
+     -0.119307,
+     51.557953
     ]
    },
    {
@@ -129,6 +82,17 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    },
    {
