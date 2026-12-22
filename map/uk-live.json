@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:56:08.740Z",
+ "updated": "2026-12-22T17:30:22.472Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -20,7 +20,7 @@
     "status": "Не ходит на части линии",
     "cause": "проблема с путями",
     "text": "Не ходит на части линии, проблема с путями",
-    "reason": "No service between Hayes & Harlington and Reading and SEVERE DELAYS between Abbey Wood and Heathrow Airport due to an earlier trespasser on the track at West Ealing. Tickets are being accepted on London Underground, DLR, London Buses, Great Western Railway, South Western Railway, Chiltern Railway's, Southeastern and Thameslink. GOOD SERVICE on the rest of the line. Please use the Piccadilly line to travel between Heathrow Airport and Central London."
+    "reason": "No service between Hayes & Harlington and Reading, SEVERE DELAYS between Abbey Wood and Heathrow Airport and MINOR DELAYS on the rest of the line due to an earlier trespasser on the track at West Ealing. Tickets are being accepted on London Underground, DLR, London Buses, Great Western Railway, South Western Railway, Chiltern Railway's, Southeastern and Thameslink. Please use the Piccadilly line to travel between Heathrow Airport and Central London."
    },
    {
     "id": "central",
@@ -38,14 +38,14 @@
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 9,
   "items": [
    {
     "badge": "A503",
     "title": "Seven Sisters Road (Islington)",
     "text": "Авария, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
+    "severity": "Serious",
+    "rank": 6,
     "ll": [
      -0.119307,
      51.557953
@@ -85,17 +85,6 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
-    ]
-   },
-   {
     "badge": "A200",
     "title": "Evelyn Street (Lewisham)",
     "text": "Дорожные работы",
@@ -104,6 +93,17 @@
     "ll": [
      -0.033196,
      51.484653
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    }
   ]
