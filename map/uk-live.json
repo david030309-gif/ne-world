@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:21:42.035Z",
+ "updated": "2026-12-22T22:54:33.179Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,20 @@
  },
  "lines": {
   "ok": true,
-  "total": 1,
+  "total": 2,
   "items": [
+   {
+    "id": "weaver",
+    "name": "Weaver",
+    "bg": "#9B0058",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 5,
+    "status": "Частично закрыта",
+    "cause": "погода",
+    "text": "Частично закрыта, погода",
+    "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)"
+   },
    {
     "id": "central",
     "name": "Central",
@@ -26,19 +38,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 5,
+  "total": 4,
   "items": [
-   {
-    "badge": "A503",
-    "title": "Seven Sisters Road (Islington)",
-    "text": "Авария, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.119307,
-     51.557953
-    ]
-   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
