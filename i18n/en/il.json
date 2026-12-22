@@ -421,22 +421,6 @@
   ],
   "pl": "Talbiyeh"
  },
- "il-118": {
-  "src": "Кнессет утвердил правительство Айзенкота: 58 голосов «за», 50 «против»",
-  "t": "Knesset approves Eisenkot government by 58 votes to 50",
-  "p": [
-   "On Thursday, 10 December, the Knesset voted confidence in the new government: 58 MKs voted for, 50 against, 11 abstained and one was absent. Straight after the vote, Gadi Eisenkot, the 66-year-old leader of the Yashar party, and his ministers were sworn in. It is Israel's 38th government, and Eisenkot is the country's 15th prime minister.",
-   "The coalition does not have 61 seats. The government passed because Ra'am backed it from outside, without a coalition agreement, and the MKs of the Joint List abstained. Avigdor Liberman became defence minister, Yair Lapid foreign minister and Yair Golan national security minister. Eisenkot kept the Interior Ministry for himself.",
-   "In his speech before the vote, Eisenkot called for unity and promised to set up a commission of inquiry into the events of 7 October 2023 in his very first week, to push ahead with the conscription law and to keep Iran from getting nuclear weapons.",
-   "Speaking before the vote, Benjamin Netanyahu called the new government one built on lies and dependent on Arab parties, and promised to return to power. His bloc sang the national anthem and walked out of the chamber before the result was announced. After the 27 October election, no bloc won 61 seats."
-  ],
-  "b": [
-   "58 MKs voted for, 50 against and 11 abstained.",
-   "Liberman takes defence, Lapid foreign affairs and Golan national security.",
-   "Ra'am supports the government from outside the coalition."
-  ],
-  "pl": "Knesset, Jerusalem"
- },
  "il-125": {
   "src": "В субботу вечером в Тель-Авиве пройдут два митинга: против нового правительства и в его поддержку",
   "t": "Two rallies in Tel Aviv on Saturday night: one against the new government, one in support of it",
@@ -947,5 +931,22 @@
    "It is the first Israeli airline with large aircraft in about 25 years."
   ],
   "pl": "Ben Gurion Airport"
+ },
+ "il-182": {
+  "src": "Аялон закрывали больше шести часов, после акции протеста задержали 45 человек",
+  "t": "Ayalon closed for more than six hours; 45 arrested after protest",
+  "p": [
+   "According to Globes and Ynet, thousands of people protesting against the government blocked the Ayalon Highway in Tel Aviv. Stones and metal objects were thrown at police, fireworks were set off and a police car was set on fire.",
+   "Police reported 45 arrests and 43 officers injured, 13 of whom were taken to hospital. The highway was closed in both directions for more than six hours.",
+   "Ynet and the Times of Israel report that some protesters went onto the tracks near HaShalom station and train services were halted. The transport minister called an emergency meeting with Israel Railways and the police.",
+   "In Eilat, five people were detained, four of them minors. In Jerusalem, police cleared the road at the entrance to the city. Sources describe the organisers differently; there is no official information about them."
+  ],
+  "b": [
+   "The Ayalon was closed for more than six hours before traffic was restored.",
+   "According to police, 43 officers were injured, 13 of whom were taken to hospital.",
+   "Protesters also went onto the railway tracks near HaShalom station.",
+   "Protests also took place in Eilat and at the entrance to Jerusalem."
+  ],
+  "pl": "Tel Aviv, Ayalon Highway"
  }
 }
