@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:29:25.539Z",
+ "updated": "2026-12-22T06:19:51.737Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,33 @@
  },
  "lines": {
   "ok": true,
-  "total": 0,
-  "items": []
+  "total": 2,
+  "items": [
+   {
+    "id": "liberty",
+    "name": "Liberty",
+    "bg": "#5D6061",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 2,
+    "status": "Не ходит",
+    "cause": "неисправность поезда",
+    "text": "Не ходит, неисправность поезда",
+    "reason": "Liberty Line: No service while we fix a faulty train."
+   },
+   {
+    "id": "northern",
+    "name": "Northern",
+    "bg": "#000000",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "пожарная тревога",
+    "text": "Небольшие задержки, пожарная тревога",
+    "reason": "Northern Line: Minor delays between Finchley Central and High Barnet while we respond to a fire alert at Woodside Park. GOOD SERVICE on the rest of the line."
+   }
+  ]
  },
  "roads": {
   "ok": true,
