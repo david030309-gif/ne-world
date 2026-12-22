@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:46:55.816Z",
+ "updated": "2026-12-22T14:30:42.190Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,20 @@
  },
  "lines": {
   "ok": true,
-  "total": 1,
+  "total": 2,
   "items": [
+   {
+    "id": "dlr",
+    "name": "DLR",
+    "bg": "#00A4A7",
+    "fg": "#fff",
+    "mode": "dlr",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Docklands Light Railway: Minor delays between Canning town and Stratford International while we fix a faulty train at Stratford High Street. GOOD SERVICE on all other routes."
+   },
    {
     "id": "windrush",
     "name": "Windrush",
@@ -26,14 +38,25 @@
  },
  "roads": {
   "ok": true,
-  "total": 6,
+  "total": 7,
   "items": [
+   {
+    "badge": "A10",
+    "title": "Kingsland High Street (Hackney)",
+    "text": "Сломанная машина",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.075325,
+     51.549895
+    ]
+   },
    {
     "badge": "A205",
     "title": "Westhorne Avenue (Greenwich)",
     "text": "Emergency service incidents, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
+    "severity": "Moderate",
+    "rank": 4,
     "ll": [
      0.036742,
      51.452909
@@ -81,17 +104,6 @@
     "ll": [
      -0.214323,
      51.465613
-    ]
-   },
-   {
-    "badge": "A200",
-    "title": "Evelyn Street (Lewisham)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.033196,
-     51.484653
     ]
    }
   ]
