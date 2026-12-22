@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:52:42.536Z",
+ "updated": "2026-12-22T11:26:59.277Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -110,10 +110,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 7,
+  "total": 2,
   "severe": 0,
   "warnings": 0,
-  "alerts": 7,
+  "alerts": 2,
   "items": [
    {
     "level": 3,
@@ -129,67 +129,12 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "Western Rother",
-    "county": "Hampshire, West Sussex",
-    "river": "Western Rother",
-    "ll": [
-     -0.72489,
-     50.98655
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Tern and Perry catchments",
-    "county": "Shropshire, Staffordshire, Telford and Wrekin",
-    "river": "River Tern, River Perry",
-    "ll": [
-     -2.52261,
-     52.76361
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "Chertsey Bourne",
     "county": "Bracknell Forest, Surrey, Windsor and Maidenhead",
     "river": "Chertsey Bourne, The Moat, Moat",
     "ll": [
      -0.54411,
      51.40163
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Adur East Branch",
-    "county": "East Sussex, West Sussex",
-    "river": "Adur",
-    "ll": [
-     -0.21887,
-     50.96028
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Langney Haven",
-    "county": "East Sussex",
-    "river": "Langney Haven",
-    "ll": [
-     0.33522,
-     50.84123
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Uck",
-    "county": "East Sussex",
-    "river": "Uck",
-    "ll": [
-     0.11121,
-     50.96537
     ]
    }
   ]
