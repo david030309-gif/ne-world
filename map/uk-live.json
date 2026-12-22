@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:08:59.321Z",
+ "updated": "2026-12-22T10:52:42.536Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,20 @@
  },
  "lines": {
   "ok": true,
-  "total": 1,
+  "total": 2,
   "items": [
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "District Line: Minor delays between Barking and Upminster due to an earlier faulty train at Barking. GOOD SERVICE on the rest of the line."
+   },
    {
     "id": "windrush",
     "name": "Windrush",
@@ -20,7 +32,7 @@
     "status": "Небольшие задержки",
     "cause": "погода",
     "text": "Небольшие задержки, погода",
-    "reason": "Windrush Line: Minor delays between Highbury & Islington and New Cross / New Cross Gate / Clapham Junction and between Sydenham and West Croydon due to train cancellations. GOOD SERVICE on the rest of the line."
+    "reason": "Windrush Line: Minor delays between Highbury & Islington and New Cross / New Cross Gate / Clapham Junction due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -73,17 +85,6 @@
     ]
    },
    {
-    "badge": "A200",
-    "title": "Evelyn Street (Lewisham)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.033196,
-     51.484653
-    ]
-   },
-   {
     "badge": "A219",
     "title": "Putney High Street (Wandsworth)",
     "text": "Дорожные работы, сужение полос",
@@ -93,15 +94,26 @@
      -0.214323,
      51.465613
     ]
+   },
+   {
+    "badge": "A200",
+    "title": "Evelyn Street (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.033196,
+     51.484653
+    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 12,
+  "total": 7,
   "severe": 0,
   "warnings": 0,
-  "alerts": 12,
+  "alerts": 7,
   "items": [
    {
     "level": 3,
@@ -112,17 +124,6 @@
     "ll": [
      -2.68563,
      52.11056
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper Ouse",
-    "county": "East Sussex, West Sussex",
-    "river": "River Ouse",
-    "ll": [
-     -0.00701,
-     50.97866
     ]
    },
    {
@@ -150,17 +151,6 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "Upper River Tamar",
-    "county": "Cornwall, Devon",
-    "river": "River Tamar, River Strat, River Neet, River Ottery, River Kensey",
-    "ll": [
-     -4.39732,
-     50.72813
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "Chertsey Bourne",
     "county": "Bracknell Forest, Surrey, Windsor and Maidenhead",
     "river": "Chertsey Bourne, The Moat, Moat",
@@ -172,45 +162,12 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "Cuckmere River",
-    "county": "East Sussex",
-    "river": "Cuckmere River",
-    "ll": [
-     0.19718,
-     50.85065
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "River Adur East Branch",
     "county": "East Sussex, West Sussex",
     "river": "Adur",
     "ll": [
      -0.21887,
      50.96028
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "North Cornwall Rivers",
-    "county": "Cornwall",
-    "river": "River Camel, River Allen, Bodmin Town Leat, River Valency",
-    "ll": [
-     -4.73563,
-     50.53015
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "West Cornwall Rivers",
-    "county": "Cornwall",
-    "river": "River Hayle, Perrancoombe Stream, Bolingey Stream, Portreath Stream, Newlyn Coombe River",
-    "ll": [
-     -5.40613,
-     50.15847
     ]
    },
    {
