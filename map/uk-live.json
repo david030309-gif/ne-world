@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:30:42.190Z",
+ "updated": "2026-12-22T15:19:30.261Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -11,16 +11,16 @@
   "total": 2,
   "items": [
    {
-    "id": "dlr",
-    "name": "DLR",
-    "bg": "#00A4A7",
+    "id": "elizabeth",
+    "name": "Elizabeth",
+    "bg": "#6950A1",
     "fg": "#fff",
-    "mode": "dlr",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Docklands Light Railway: Minor delays between Canning town and Stratford International while we fix a faulty train at Stratford High Street. GOOD SERVICE on all other routes."
+    "mode": "elizabeth-line",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "No service between Paddington and Reading/Heathrow Airport and SEVERE DELAYS between Paddington and Abbey Wood while we deal with a trespasser on the track at West Ealing. Tickets are being accepted on London Underground, DLR, London Buses, Great Western Railway, South Western Railway, Chiltern Railway's, Southeastern and Thameslink. GOOD SERVICE on the rest of the line. Please use the Piccadilly line to travel between Heathrow Airport and Central London."
    },
    {
     "id": "windrush",
@@ -32,25 +32,14 @@
     "status": "Небольшие задержки",
     "cause": "погода",
     "text": "Небольшие задержки, погода",
-    "reason": "Windrush Line: Minor delays between Highbury & Islington and New Cross / New Cross Gate / Clapham Junction due to train cancellations. GOOD SERVICE on the rest of the line."
+    "reason": "Windrush Line: Minor delays between Highbury & Islington and New Cross / New Cross Gate / Clapham Junction and between, Sydenham and West Croydon due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 7,
+  "total": 6,
   "items": [
-   {
-    "badge": "A10",
-    "title": "Kingsland High Street (Hackney)",
-    "text": "Сломанная машина",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.075325,
-     51.549895
-    ]
-   },
    {
     "badge": "A205",
     "title": "Westhorne Avenue (Greenwich)",
@@ -93,6 +82,17 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "A200",
+    "title": "Evelyn Street (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.033196,
+     51.484653
     ]
    },
    {
