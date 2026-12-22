@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:54:33.179Z",
+ "updated": "2026-12-22T23:22:03.404Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,32 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 4,
   "items": [
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Metropolitan Line: No service between Harrow-on-the-Hill and Uxbridge while we deal with a trespasser on the track at Eastcote. GOOD SERVICE on the rest of the line."
+   },
+   {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Piccadilly Line: No service between South Harrow and Uxbridge while we deal with a trespasser on the track at Eastcote. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line."
+   },
    {
     "id": "weaver",
     "name": "Weaver",
