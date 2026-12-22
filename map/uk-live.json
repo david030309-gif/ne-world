@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:11:55.385Z",
+ "updated": "2026-12-22T18:57:29.582Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -38,7 +38,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 9,
+  "total": 7,
   "items": [
    {
     "badge": "A503",
@@ -49,17 +49,6 @@
     "ll": [
      -0.119307,
      51.557953
-    ]
-   },
-   {
-    "badge": "A406",
-    "title": "North Circular Road (Redbridge)",
-    "text": "Авария",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     0.056875,
-     51.562498
     ]
    },
    {
@@ -96,14 +85,25 @@
     ]
    },
    {
-    "badge": "A200",
-    "title": "Evelyn Street (Lewisham)",
-    "text": "Дорожные работы",
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
     "severity": "Moderate",
     "rank": 3,
     "ll": [
-     -0.033196,
-     51.484653
+     -0.214323,
+     51.465613
+    ]
+   },
+   {
+    "badge": "A243",
+    "title": "Leatherhead Road (Kingston upon Thames)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 2,
+    "ll": [
+     -0.316455,
+     51.344424
     ]
    }
   ]
