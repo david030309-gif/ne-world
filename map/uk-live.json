@@ -1,27 +1,15 @@
 {
- "updated": "2026-12-22T07:34:43.797Z",
+ "updated": "2026-12-22T08:28:35.080Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
-  "floods": "error: HTTP 503",
+  "floods": "ok",
   "weather": "ok"
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 1,
   "items": [
-   {
-    "id": "liberty",
-    "name": "Liberty",
-    "bg": "#5D6061",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 2,
-    "status": "Не ходит",
-    "cause": "неисправность поезда",
-    "text": "Не ходит, неисправность поезда",
-    "reason": "Liberty Line: No service while we fix a faulty train."
-   },
    {
     "id": "windrush",
     "name": "Windrush",
@@ -85,17 +73,6 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
-    ]
-   },
-   {
     "badge": "A200",
     "title": "Evelyn Street (Lewisham)",
     "text": "Дорожные работы",
@@ -105,11 +82,270 @@
      -0.033196,
      51.484653
     ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
+    ]
    }
   ]
  },
  "floods": {
-  "ok": false
+  "ok": true,
+  "total": 22,
+  "severe": 0,
+  "warnings": 0,
+  "alerts": 22,
+  "items": [
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper Bristol Avon area",
+    "county": "Gloucestershire, South Gloucestershire, Wiltshire",
+    "river": "Bristol River Avon",
+    "ll": [
+     -2.05331,
+     51.53083
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Blackwater and The Cove Brook",
+    "county": "Bracknell Forest, Hampshire, Surrey, Wokingham",
+    "river": "River Blackwater, Cove Brook",
+    "ll": [
+     -0.83247,
+     51.34357
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper River Medway",
+    "county": "East Sussex, Kent, Surrey, West Sussex",
+    "river": "River Medway",
+    "ll": [
+     0.12008,
+     51.11298
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Lugg south of Leominster",
+    "county": "Herefordshire",
+    "river": "River Lugg",
+    "ll": [
+     -2.68563,
+     52.11056
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Middle Stour and tributaries",
+    "county": "Dorset Council",
+    "river": "River Stour, River Lodden",
+    "ll": [
+     -2.12433,
+     50.81799
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper Ouse",
+    "county": "East Sussex, West Sussex",
+    "river": "River Ouse",
+    "ll": [
+     -0.00701,
+     50.97866
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Western Rother",
+    "county": "Hampshire, West Sussex",
+    "river": "Western Rother",
+    "ll": [
+     -0.72489,
+     50.98655
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Lower River Medway",
+    "county": "Kent, Medway",
+    "river": "River Medway",
+    "ll": [
+     0.45715,
+     51.29468
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Tern and Perry catchments",
+    "county": "Shropshire, Staffordshire, Telford and Wrekin",
+    "river": "River Tern, River Perry",
+    "ll": [
+     -2.52261,
+     52.76361
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper River Tamar",
+    "county": "Cornwall, Devon",
+    "river": "River Tamar, River Strat, River Neet, River Ottery, River Kensey",
+    "ll": [
+     -4.39732,
+     50.72813
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Chertsey Bourne",
+    "county": "Bracknell Forest, Surrey, Windsor and Maidenhead",
+    "river": "Chertsey Bourne, The Moat, Moat",
+    "ll": [
+     -0.54411,
+     51.40163
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Rivers Eden and Eden Brook",
+    "county": "Kent, Surrey, West Sussex",
+    "river": "Eden, Eden Brook",
+    "ll": [
+     0.04002,
+     51.19359
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Cuckmere River",
+    "county": "East Sussex",
+    "river": "Cuckmere River",
+    "ll": [
+     0.19718,
+     50.85065
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Mid Bristol Avon area",
+    "county": "Bath and North East Somerset, Wiltshire",
+    "river": "Bristol River Avon",
+    "ll": [
+     -2.13772,
+     51.34434
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Adur East Branch",
+    "county": "East Sussex, West Sussex",
+    "river": "Adur",
+    "ll": [
+     -0.21887,
+     50.96028
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Beult from Pluckley and Bethersden to Stilebridge",
+    "county": "Kent",
+    "river": "River Beult",
+    "ll": [
+     0.62743,
+     51.15763
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "North Cornwall Rivers",
+    "county": "Cornwall",
+    "river": "River Camel, River Allen, Bodmin Town Leat, River Valency",
+    "ll": [
+     -4.73563,
+     50.53015
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "West Cornwall Rivers",
+    "county": "Cornwall",
+    "river": "River Hayle, Perrancoombe Stream, Bolingey Stream, Portreath Stream, Newlyn Coombe River",
+    "ll": [
+     -5.40613,
+     50.15847
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper River Stour",
+    "county": "Kent",
+    "river": "Great Stour, East Stour, Aylesford Stream, Ruckinge Dyke, Whitewater Dyke, Stour",
+    "ll": [
+     0.87369,
+     51.13646
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Langney Haven",
+    "county": "East Sussex",
+    "river": "Langney Haven",
+    "ll": [
+     0.33522,
+     50.84123
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Uck",
+    "county": "East Sussex",
+    "river": "Uck",
+    "ll": [
+     0.11121,
+     50.96537
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Rother and its tributaries from Turks Bridge to the Royal Military Canal",
+    "county": "East Sussex, Kent",
+    "river": "River Rother",
+    "ll": [
+     0.65248,
+     51.0179
+    ]
+   }
+  ]
  },
  "weather": {
   "ok": true,
