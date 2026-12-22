@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:26:59.277Z",
+ "updated": "2026-12-22T12:04:01.282Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 1,
   "items": [
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "District Line: Minor delays between Barking and Upminster due to an earlier faulty train at Barking. GOOD SERVICE on the rest of the line."
-   },
    {
     "id": "windrush",
     "name": "Windrush",
@@ -44,8 +32,8 @@
     "badge": "A205",
     "title": "Westhorne Avenue (Greenwich)",
     "text": "Emergency service incidents, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
+    "severity": "Serious",
+    "rank": 6,
     "ll": [
      0.036742,
      51.452909
