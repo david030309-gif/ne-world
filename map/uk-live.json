@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:31:52.546Z",
+ "updated": "2026-12-22T02:24:23.476Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -38,6 +38,17 @@
     ]
    },
    {
+    "badge": "A205",
+    "title": "Westhorne Avenue (Greenwich)",
+    "text": "Emergency service incidents",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     0.036742,
+     51.452909
+    ]
+   },
+   {
     "badge": "A40",
     "title": "Westway (Westminster)",
     "text": "Дорожные работы, сужение полос",
@@ -68,17 +79,6 @@
     "ll": [
      -0.214323,
      51.465613
-    ]
-   },
-   {
-    "badge": "A3",
-    "title": "Kennington Park Road (Lambeth,Southwark)",
-    "text": "Asset issues",
-    "severity": "Moderate",
-    "rank": 2,
-    "ll": [
-     -0.108417,
-     51.485893
     ]
    }
   ]
