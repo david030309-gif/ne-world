@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:57:29.582Z",
+ "updated": "2026-12-22T19:46:54.089Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -11,6 +11,18 @@
   "total": 2,
   "items": [
    {
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Central Line: No service between Liverpool Street and Epping/Hainault and SEVERE DELAYS on the rest of the line while we deal with a trespasser on the track at Leytonstone. Tickets are being accepted on London Buses, Elizabeth line, Great Western Railway, Chiltern Railway's and Greater Anglia."
+   },
+   {
     "id": "elizabeth",
     "name": "Elizabeth",
     "bg": "#6950A1",
@@ -21,31 +33,19 @@
     "cause": "проблема с путями",
     "text": "Сильные задержки, проблема с путями",
     "reason": "Severe delays between Abbey Wood and Reading / Heathrow terminals and MINOR DELAYS between Whitechapel and Shenfield due to an earlier trespasser on the track at West Ealing. Tickets are being accepted on London Underground, DLR, London Buses, Great Western Railway, South Western Railway, Chiltern Railway's, Southeastern and Thameslink. Please use the Piccadilly line to travel between Heathrow Airport and Central London."
-   },
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Central Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 7,
+  "total": 6,
   "items": [
    {
     "badge": "A503",
     "title": "Seven Sisters Road (Islington)",
     "text": "Авария, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
+    "severity": "Moderate",
+    "rank": 4,
     "ll": [
      -0.119307,
      51.557953
@@ -96,14 +96,14 @@
     ]
    },
    {
-    "badge": "A243",
-    "title": "Leatherhead Road (Kingston upon Thames)",
-    "text": "Дорожные работы",
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
     "severity": "Moderate",
     "rank": 2,
     "ll": [
-     -0.316455,
-     51.344424
+     -0.15332,
+     51.504823
     ]
    }
   ]
