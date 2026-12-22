@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:19:05.342Z",
+ "updated": "2026-12-22T10:08:59.321Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 1,
   "items": [
-   {
-    "id": "victoria",
-    "name": "Victoria",
-    "bg": "#0098D4",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Victoria Line: Minor delays due to train cancellations."
-   },
    {
     "id": "windrush",
     "name": "Windrush",
@@ -32,7 +20,7 @@
     "status": "Небольшие задержки",
     "cause": "погода",
     "text": "Небольшие задержки, погода",
-    "reason": "Windrush Line: Minor delays between Highbury & Islington and New Cross / New Cross Gate / Clapham Junction due to train cancellations. GOOD SERVICE on the rest of the line."
+    "reason": "Windrush Line: Minor delays between Highbury & Islington and New Cross / New Cross Gate / Clapham Junction and between Sydenham and West Croydon due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -85,17 +73,6 @@
     ]
    },
    {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
-    ]
-   },
-   {
     "badge": "A200",
     "title": "Evelyn Street (Lewisham)",
     "text": "Дорожные работы",
@@ -105,27 +82,27 @@
      -0.033196,
      51.484653
     ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
+    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 18,
+  "total": 12,
   "severe": 0,
   "warnings": 0,
-  "alerts": 18,
+  "alerts": 12,
   "items": [
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper River Medway",
-    "county": "East Sussex, Kent, Surrey, West Sussex",
-    "river": "River Medway",
-    "ll": [
-     0.12008,
-     51.11298
-    ]
-   },
    {
     "level": 3,
     "label": "Может подняться вода",
@@ -157,17 +134,6 @@
     "ll": [
      -0.72489,
      50.98655
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Lower River Medway",
-    "county": "Kent, Medway",
-    "river": "River Medway",
-    "ll": [
-     0.45715,
-     51.29468
     ]
    },
    {
@@ -206,17 +172,6 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "Rivers Eden and Eden Brook",
-    "county": "Kent, Surrey, West Sussex",
-    "river": "Eden, Eden Brook",
-    "ll": [
-     0.04002,
-     51.19359
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "Cuckmere River",
     "county": "East Sussex",
     "river": "Cuckmere River",
@@ -234,17 +189,6 @@
     "ll": [
      -0.21887,
      50.96028
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Beult from Pluckley and Bethersden to Stilebridge",
-    "county": "Kent",
-    "river": "River Beult",
-    "ll": [
-     0.62743,
-     51.15763
     ]
    },
    {
@@ -272,17 +216,6 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "Upper River Stour",
-    "county": "Kent",
-    "river": "Great Stour, East Stour, Aylesford Stream, Ruckinge Dyke, Whitewater Dyke, Stour",
-    "ll": [
-     0.87369,
-     51.13646
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "Langney Haven",
     "county": "East Sussex",
     "river": "Langney Haven",
@@ -300,17 +233,6 @@
     "ll": [
      0.11121,
      50.96537
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Rother and its tributaries from Turks Bridge to the Royal Military Canal",
-    "county": "East Sussex, Kent",
-    "river": "River Rother",
-    "ll": [
-     0.65248,
-     51.0179
     ]
    }
   ]
