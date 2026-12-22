@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T06:19:51.737Z",
+ "updated": "2026-12-22T07:34:43.797Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
-  "floods": "ok",
+  "floods": "error: HTTP 503",
   "weather": "ok"
  },
  "lines": {
@@ -23,16 +23,16 @@
     "reason": "Liberty Line: No service while we fix a faulty train."
    },
    {
-    "id": "northern",
-    "name": "Northern",
-    "bg": "#000000",
+    "id": "windrush",
+    "name": "Windrush",
+    "bg": "#DC241F",
     "fg": "#fff",
-    "mode": "tube",
+    "mode": "overground",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "пожарная тревога",
-    "text": "Небольшие задержки, пожарная тревога",
-    "reason": "Northern Line: Minor delays between Finchley Central and High Barnet while we respond to a fire alert at Woodside Park. GOOD SERVICE on the rest of the line."
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Windrush Line: Minor delays between Highbury & Islington and New Cross / New Cross Gate / Clapham Junction due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -40,6 +40,17 @@
   "ok": true,
   "total": 6,
   "items": [
+   {
+    "badge": "A205",
+    "title": "Westhorne Avenue (Greenwich)",
+    "text": "Emergency service incidents, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     0.036742,
+     51.452909
+    ]
+   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -63,17 +74,6 @@
     ]
    },
    {
-    "badge": "A205",
-    "title": "Westhorne Avenue (Greenwich)",
-    "text": "Emergency service incidents",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     0.036742,
-     51.452909
-    ]
-   },
-   {
     "badge": "A40",
     "title": "Westway (Westminster)",
     "text": "Дорожные работы, сужение полос",
@@ -82,17 +82,6 @@
     "ll": [
      -0.174278,
      51.520091
-    ]
-   },
-   {
-    "badge": "A200",
-    "title": "Evelyn Street (Lewisham)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.033196,
-     51.484653
     ]
    },
    {
@@ -105,270 +94,22 @@
      -0.214323,
      51.465613
     ]
+   },
+   {
+    "badge": "A200",
+    "title": "Evelyn Street (Lewisham)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.033196,
+     51.484653
+    ]
    }
   ]
  },
  "floods": {
-  "ok": true,
-  "total": 23,
-  "severe": 0,
-  "warnings": 0,
-  "alerts": 23,
-  "items": [
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper Bristol Avon area",
-    "county": "Gloucestershire, South Gloucestershire, Wiltshire",
-    "river": "Bristol River Avon",
-    "ll": [
-     -2.05331,
-     51.53083
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Blackwater and The Cove Brook",
-    "county": "Bracknell Forest, Hampshire, Surrey, Wokingham",
-    "river": "River Blackwater, Cove Brook",
-    "ll": [
-     -0.83247,
-     51.34357
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper River Medway",
-    "county": "East Sussex, Kent, Surrey, West Sussex",
-    "river": "River Medway",
-    "ll": [
-     0.12008,
-     51.11298
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Lugg south of Leominster",
-    "county": "Herefordshire",
-    "river": "River Lugg",
-    "ll": [
-     -2.68563,
-     52.11056
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Middle Stour and tributaries",
-    "county": "Dorset Council",
-    "river": "River Stour, River Lodden",
-    "ll": [
-     -2.12433,
-     50.81799
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper Ouse",
-    "county": "East Sussex, West Sussex",
-    "river": "River Ouse",
-    "ll": [
-     -0.00701,
-     50.97866
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Western Rother",
-    "county": "Hampshire, West Sussex",
-    "river": "Western Rother",
-    "ll": [
-     -0.72489,
-     50.98655
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Lower River Medway",
-    "county": "Kent, Medway",
-    "river": "River Medway",
-    "ll": [
-     0.45715,
-     51.29468
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Tern and Perry catchments",
-    "county": "Shropshire, Staffordshire, Telford and Wrekin",
-    "river": "River Tern, River Perry",
-    "ll": [
-     -2.52261,
-     52.76361
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper River Tamar",
-    "county": "Cornwall, Devon",
-    "river": "River Tamar, River Strat, River Neet, River Ottery, River Kensey",
-    "ll": [
-     -4.39732,
-     50.72813
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Chertsey Bourne",
-    "county": "Bracknell Forest, Surrey, Windsor and Maidenhead",
-    "river": "Chertsey Bourne, The Moat, Moat",
-    "ll": [
-     -0.54411,
-     51.40163
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Eden and Eden Brook",
-    "county": "Kent, Surrey, West Sussex",
-    "river": "Eden, Eden Brook",
-    "ll": [
-     0.04002,
-     51.19359
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Cuckmere River",
-    "county": "East Sussex",
-    "river": "Cuckmere River",
-    "ll": [
-     0.19718,
-     50.85065
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Mid Bristol Avon area",
-    "county": "Bath and North East Somerset, Wiltshire",
-    "river": "Bristol River Avon",
-    "ll": [
-     -2.13772,
-     51.34434
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Adur East Branch",
-    "county": "East Sussex, West Sussex",
-    "river": "Adur",
-    "ll": [
-     -0.21887,
-     50.96028
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
-    "county": "Cumberland",
-    "river": "Derwent, Stonethwaite Beck",
-    "ll": [
-     -3.1482,
-     54.55941
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Beult from Pluckley and Bethersden to Stilebridge",
-    "county": "Kent",
-    "river": "River Beult",
-    "ll": [
-     0.62743,
-     51.15763
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "North Cornwall Rivers",
-    "county": "Cornwall",
-    "river": "River Camel, River Allen, Bodmin Town Leat, River Valency",
-    "ll": [
-     -4.73563,
-     50.53015
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "West Cornwall Rivers",
-    "county": "Cornwall",
-    "river": "River Hayle, Perrancoombe Stream, Bolingey Stream, Portreath Stream, Newlyn Coombe River",
-    "ll": [
-     -5.40613,
-     50.15847
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper River Stour",
-    "county": "Kent",
-    "river": "Great Stour, East Stour, Aylesford Stream, Ruckinge Dyke, Whitewater Dyke, Stour",
-    "ll": [
-     0.87369,
-     51.13646
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Langney Haven",
-    "county": "East Sussex",
-    "river": "Langney Haven",
-    "ll": [
-     0.33522,
-     50.84123
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Uck",
-    "county": "East Sussex",
-    "river": "Uck",
-    "ll": [
-     0.11121,
-     50.96537
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Rother and its tributaries from Turks Bridge to the Royal Military Canal",
-    "county": "East Sussex, Kent",
-    "river": "River Rother",
-    "ll": [
-     0.65248,
-     51.0179
-    ]
-   }
-  ]
+  "ok": false
  },
  "weather": {
   "ok": true,
