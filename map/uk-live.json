@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:13:10.892Z",
+ "updated": "2026-12-22T21:45:27.357Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 1,
   "items": [
    {
     "id": "central",
@@ -21,18 +21,6 @@
     "cause": "проблема с путями",
     "text": "Сильные задержки, проблема с путями",
     "reason": "Central Line: Severe delays due to an earlier trespasser on the track at Leytonstone. Tickets are being accepted on London Buses, Elizabeth line, Great Western Railway, Chiltern Railway's and Greater Anglia."
-   },
-   {
-    "id": "elizabeth",
-    "name": "Elizabeth",
-    "bg": "#6950A1",
-    "fg": "#fff",
-    "mode": "elizabeth-line",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Severe delays between Paddington and Reading / Heathrow Airport and MINOR DELAYS on the rest of the line due to an earlier trespasser on the track at West Ealing. Tickets are being accepted on London Underground, London Buses, Great Western Railway, South Western Railway and Chiltern Railway's."
    }
   ]
  },
