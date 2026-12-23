@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:09:53.047Z",
+ "updated": "2026-12-23T10:53:11.817Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,13 +8,37 @@
  },
  "lines": {
   "ok": true,
-  "total": 0,
-  "items": []
+  "total": 1,
+  "items": [
+   {
+    "id": "dlr",
+    "name": "DLR",
+    "bg": "#00A4A7",
+    "fg": "#fff",
+    "mode": "dlr",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "проблема с путями",
+    "text": "Небольшие задержки, проблема с путями",
+    "reason": "Docklands Light Railway: Minor delays between Bank/Tower Gateway and Canary Wharf/Poplar while we fix a points failure at Bank. GOOD SERVICE on other DLR routes."
+   }
+  ]
  },
  "roads": {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "items": [
+   {
+    "badge": "A3",
+    "title": "Tolworth Rise North (Kingston upon Thames)",
+    "text": "Авария",
+    "severity": "Severe",
+    "rank": 7,
+    "ll": [
+     -0.27512,
+     51.384639
+    ]
+   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -63,22 +87,11 @@
  },
  "floods": {
   "ok": true,
-  "total": 2,
+  "total": 1,
   "severe": 0,
   "warnings": 0,
-  "alerts": 2,
+  "alerts": 1,
   "items": [
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Lugg south of Leominster",
-    "county": "Herefordshire",
-    "river": "River Lugg",
-    "ll": [
-     -2.68563,
-     52.11056
-    ]
-   },
    {
     "level": 3,
     "label": "Может подняться вода",
