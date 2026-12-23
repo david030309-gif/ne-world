@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:21:19.551Z",
+ "updated": "2026-12-23T17:08:45.822Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -23,22 +23,22 @@
     "reason": "Metropolitan Line: No service between Wembley Park and Aldgate and SEVERE DELAYS on the rest of the line while we fix a signal systems failure at Neasden. Tickets are being accepted on London Buses, Thameslink, Lioness line, Chiltern Railway's, and London Northwestern Railway. Please use the Jubilee line between Wembley Park and Baker Street."
    },
    {
-    "id": "hammersmith-city",
-    "name": "Hammersmith & City",
-    "bg": "#F3A9BB",
-    "fg": "#111",
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
+    "fg": "#fff",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Hammersmith and City Line: Minor delays due to train cancellations."
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Central Line: Minor delays between North Acton and West Ruislip / Ealing Broadway and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 9,
   "items": [
    {
     "badge": "A219",
@@ -110,11 +110,33 @@
  },
  "floods": {
   "ok": true,
-  "total": 1,
+  "total": 4,
   "severe": 0,
-  "warnings": 0,
-  "alerts": 1,
+  "warnings": 1,
+  "alerts": 3,
   "items": [
+   {
+    "level": 2,
+    "label": "Наводнение ожидается",
+    "area": "South Hayling and South Eastoke seafront",
+    "county": "Hampshire",
+    "river": "Langstone Harbour, The Solent",
+    "ll": [
+     -0.96176,
+     50.78148
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Christchurch Harbour",
+    "county": "Bournemouth, Christchurch and Poole",
+    "river": "English Channel",
+    "ll": [
+     -1.76465,
+     50.72976
+    ]
+   },
    {
     "level": 3,
     "label": "Может подняться вода",
@@ -124,6 +146,17 @@
     "ll": [
      -0.54411,
      51.40163
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "The Suffolk coast at Southwold",
+    "county": "Suffolk",
+    "river": "North Sea",
+    "ll": [
+     1.66107,
+     52.32853
     ]
    }
   ]
