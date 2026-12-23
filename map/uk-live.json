@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:25:59.311Z",
+ "updated": "2026-12-23T22:59:38.164Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,20 @@
  },
  "lines": {
   "ok": true,
-  "total": 1,
+  "total": 2,
   "items": [
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "сбой сигнализации",
+    "text": "Сильные задержки, сбой сигнализации",
+    "reason": "Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge and MINOR DELAYS between Harrow-on-the-Hill and Watford due to an earlier signal failure at Neasden. GOOD SERVICE on the rest of the line."
+   },
    {
     "id": "central",
     "name": "Central",
@@ -26,7 +38,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 6,
+  "total": 5,
   "items": [
    {
     "badge": "A101",
@@ -70,17 +82,6 @@
     "ll": [
      -0.174278,
      51.520091
-    ]
-   },
-   {
-    "badge": "A200",
-    "title": "Creek Road (Greenwich,Lewisham)",
-    "text": "Asset issues",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.014912,
-     51.481351
     ]
    },
    {
