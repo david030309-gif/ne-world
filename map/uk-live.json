@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:30:05.469Z",
+ "updated": "2026-12-23T09:19:31.416Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -26,7 +26,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 5,
+  "total": 4,
   "items": [
    {
     "badge": "A1080",
@@ -70,17 +70,6 @@
     "ll": [
      -0.214323,
      51.465613
-    ]
-   },
-   {
-    "badge": "A104",
-    "title": "Lea Bridge Road (Waltham Forest)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 2,
-    "ll": [
-     0.001738,
-     51.581698
     ]
    }
   ]
