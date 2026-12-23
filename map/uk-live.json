@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:32:37.279Z",
+ "updated": "2026-12-23T16:21:19.551Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -38,7 +38,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 8,
+  "total": 10,
   "items": [
    {
     "badge": "A219",
@@ -96,14 +96,14 @@
     ]
    },
    {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
+    "badge": "A20",
+    "title": "Sidcup Road (Greenwich)",
+    "text": "Дорожные работы, дорога частично перекрыта",
     "severity": "Moderate",
-    "rank": 2,
+    "rank": 3,
     "ll": [
-     -0.15332,
-     51.504823
+     0.063274,
+     51.434895
     ]
    }
   ]
