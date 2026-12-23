@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:59:38.164Z",
+ "updated": "2026-12-23T23:34:56.656Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -38,19 +38,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 5,
+  "total": 4,
   "items": [
-   {
-    "badge": "A101",
-    "title": "Rotherhithe Tunnel (Southwark)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     -0.054012,
-     51.499666
-    ]
-   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
