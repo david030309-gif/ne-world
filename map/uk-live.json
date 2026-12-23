@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:48:55.926Z",
+ "updated": "2026-12-23T15:32:37.279Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "items": [
    {
     "id": "metropolitan",
@@ -20,19 +20,7 @@
     "status": "Не ходит на части линии",
     "cause": "сбой сигнализации",
     "text": "Не ходит на части линии, сбой сигнализации",
-    "reason": "Metropolitan Line: No service between Wembley Park and Aldgate and MINOR DELAYS on the rest of the line while we fix a signal systems failure at Neasden. Tickets are being accepted on London Buses, Thameslink, Lioness line, Chiltern Railway's, and London Northwestern Railway. Please use the Jubilee line between Wembley Park and Baker Street."
-   },
-   {
-    "id": "circle",
-    "name": "Circle",
-    "bg": "#FFD300",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "сбой сигнализации",
-    "text": "Небольшие задержки, сбой сигнализации",
-    "reason": "Circle Line: Minor delays while we fix a signal systems failure at Neasden."
+    "reason": "Metropolitan Line: No service between Wembley Park and Aldgate and SEVERE DELAYS on the rest of the line while we fix a signal systems failure at Neasden. Tickets are being accepted on London Buses, Thameslink, Lioness line, Chiltern Railway's, and London Northwestern Railway. Please use the Jubilee line between Wembley Park and Baker Street."
    },
    {
     "id": "hammersmith-city",
@@ -42,9 +30,9 @@
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "сбой сигнализации",
-    "text": "Небольшие задержки, сбой сигнализации",
-    "reason": "Hammersmith and City Line: Minor delays while we fix a signal systems failure at Neasden."
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Hammersmith and City Line: Minor delays due to train cancellations."
    }
   ]
  },
@@ -97,14 +85,14 @@
     ]
    },
    {
-    "badge": "A302",
-    "title": "Bridge Street (Westminster)",
-    "text": "Сломанная машина",
+    "badge": "A3031",
+    "title": "Albert Bridge Road (Kensington & Chelsea,Wandsworth)",
+    "text": "Дорожные работы, дорога частично перекрыта",
     "severity": "Moderate",
-    "rank": 2,
+    "rank": 3,
     "ll": [
-     -0.125319,
-     51.50098
+     -0.167217,
+     51.48322
     ]
    },
    {
