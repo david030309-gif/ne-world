@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:54:44.079Z",
+ "updated": "2026-12-23T00:21:02.158Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -11,18 +11,6 @@
   "total": 4,
   "items": [
    {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "проблема с путями",
-    "text": "Не ходит на части линии, проблема с путями",
-    "reason": "Metropolitan Line: No service between Harrow-on-the-Hill and Uxbridge while we deal with a trespasser on the track at Rayners Lane. GOOD SERVICE on the rest of the line."
-   },
-   {
     "id": "piccadilly",
     "name": "Piccadilly",
     "bg": "#003688",
@@ -32,7 +20,7 @@
     "status": "Не ходит на части линии",
     "cause": "проблема с путями",
     "text": "Не ходит на части линии, проблема с путями",
-    "reason": "Piccadilly Line: No service between South Harrow and Uxbridge while we deal with a trespasser on the track at Rayners Lane. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line."
+    "reason": "Piccadilly Line: No service between South Harrow and Uxbridge while we deal with a trespasser on the track at Rayners Lane. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses."
    },
    {
     "id": "weaver",
@@ -57,6 +45,18 @@
     "cause": "проблема с путями",
     "text": "Сильные задержки, проблема с путями",
     "reason": "Central Line: Severe delays due to an earlier trespasser on the track at Leytonstone. Tickets are being accepted on London Buses, Elizabeth line, Great Western Railway, Chiltern Railway's and Greater Anglia."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "проблема с путями",
+    "text": "Сильные задержки, проблема с путями",
+    "reason": "Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge due to an earlier trespasser on the track at Rayners Lane. MINOR DELAYS on the rest of the line. Tickets are being accepted on London Buses."
    }
   ]
  },
