@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:21:02.158Z",
+ "updated": "2026-12-23T01:31:09.406Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,57 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
-  "items": [
-   {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "проблема с путями",
-    "text": "Не ходит на части линии, проблема с путями",
-    "reason": "Piccadilly Line: No service between South Harrow and Uxbridge while we deal with a trespasser on the track at Rayners Lane. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses."
-   },
-   {
-    "id": "weaver",
-    "name": "Weaver",
-    "bg": "#9B0058",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 5,
-    "status": "Частично закрыта",
-    "cause": "погода",
-    "text": "Частично закрыта, погода",
-    "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)"
-   },
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Central Line: Severe delays due to an earlier trespasser on the track at Leytonstone. Tickets are being accepted on London Buses, Elizabeth line, Great Western Railway, Chiltern Railway's and Greater Anglia."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge due to an earlier trespasser on the track at Rayners Lane. MINOR DELAYS on the rest of the line. Tickets are being accepted on London Buses."
-   }
-  ]
+  "total": 0,
+  "items": []
  },
  "roads": {
   "ok": true,
