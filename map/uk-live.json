@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:38:38.451Z",
+ "updated": "2026-12-23T21:16:20.748Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -11,18 +11,6 @@
   "total": 2,
   "items": [
    {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "сбой сигнализации",
-    "text": "Сильные задержки, сбой сигнализации",
-    "reason": "Metropolitan Line: Severe delays due to an earlier signal systems failure at Neasden. Tickets are being accepted on London Buses, Thameslink, Lioness line, Chiltern Railway's, and London Northwestern Railway services."
-   },
-   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
@@ -33,12 +21,24 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "сбой сигнализации",
+    "text": "Небольшие задержки, сбой сигнализации",
+    "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge due to an earlier signal systems failure at Neasden. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "items": [
    {
     "badge": "A1080",
@@ -71,6 +71,17 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "A200",
+    "title": "Creek Road (Greenwich,Lewisham)",
+    "text": "Asset issues",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.014912,
+     51.481351
     ]
    },
    {
