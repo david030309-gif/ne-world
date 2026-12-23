@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:03:09.076Z",
+ "updated": "2026-12-23T13:57:22.070Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,13 +8,37 @@
  },
  "lines": {
   "ok": true,
-  "total": 0,
-  "items": []
+  "total": 1,
+  "items": [
+   {
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Hammersmith and City Line: Minor delays due to train cancellations."
+   }
+  ]
  },
  "roads": {
   "ok": true,
   "total": 5,
   "items": [
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.214323,
+     51.465613
+    ]
+   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -46,17 +70,6 @@
     "ll": [
      -0.174278,
      51.520091
-    ]
-   },
-   {
-    "badge": "A219",
-    "title": "Putney High Street (Wandsworth)",
-    "text": "Дорожные работы, сужение полос",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.214323,
-     51.465613
     ]
    },
    {
