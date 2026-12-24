@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:25:56.319Z",
+ "updated": "2026-12-24T23:56:25.033Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 3,
   "items": [
    {
     "id": "district",
@@ -45,25 +45,24 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Central Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "последствия более раннего сбоя",
-    "text": "Небольшие задержки, последствия более раннего сбоя",
-    "reason": "Jubilee Line: Minor delays due to earlier faulty platform edge doors at Canada Water."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "items": [
+   {
+    "badge": "A406",
+    "title": "Angel Road (Enfield)",
+    "text": "Авария",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.053928,
+     51.613337
+    ]
+   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
