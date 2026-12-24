@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:30:26.277Z",
+ "updated": "2026-12-24T10:19:05.235Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,20 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "items": [
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "погода",
+    "text": "Не ходит на части линии, погода",
+    "reason": "Mildmay Line: No service between Clapham Junction and Willesden Junction, SEVERE DELAYS between Richmond and Willesden Junction and MINOR DELAYS on the rest of the line due to train cancellations. London Underground is accepting tickets via reasonable routes."
+   },
    {
     "id": "district",
     "name": "District",
@@ -47,22 +59,22 @@
     "reason": "Waterloo and City Line: Severe delays while we fix a signal system failure. Tickets are being accepted on London Buses."
    },
    {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
+    "id": "lioness",
+    "name": "Lioness",
+    "bg": "#FAA61A",
+    "fg": "#111",
     "mode": "overground",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Mildmay Line: No service between Willesden Junction and Richmond and MINOR DELAYS on the rest of the line due to train cancellations. London Underground is accepting tickets via reasonable routes."
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Lioness Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 6,
+  "total": 5,
   "items": [
    {
     "badge": "A13",
@@ -118,26 +130,15 @@
      -0.214323,
      51.465613
     ]
-   },
-   {
-    "badge": "A40",
-    "title": "Western Avenue (Hillingdon,UNK)",
-    "text": "Авария, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.472471,
-     51.559059
-    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 5,
+  "total": 6,
   "severe": 0,
   "warnings": 1,
-  "alerts": 4,
+  "alerts": 5,
   "items": [
    {
     "level": 2,
@@ -181,6 +182,17 @@
     "ll": [
      -0.28707,
      51.46896
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Hunstanton coast in Norfolk",
+    "county": "Norfolk",
+    "river": "North Sea",
+    "ll": [
+     0.48414,
+     52.92924
     ]
    },
    {
