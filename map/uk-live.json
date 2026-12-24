@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:25:43.345Z",
+ "updated": "2026-12-24T21:01:34.076Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -10,18 +10,6 @@
   "ok": true,
   "total": 5,
   "items": [
-   {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "погода",
-    "text": "Не ходит на части линии, погода",
-    "reason": "Jubilee Line: No service between London Bridge and Canary Wharf and SEVERE DELAYS on the rest of the line while we fix faulty platform edge doors at Canada Water. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink via any reasonable route."
-   },
    {
     "id": "district",
     "name": "District",
@@ -45,6 +33,18 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+   },
+   {
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "последствия более раннего сбоя",
+    "text": "Сильные задержки, последствия более раннего сбоя",
+    "reason": "Jubilee Line: Severe delays due to earlier faulty platform edge doors at Canada Water. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink via any reasonable route."
    },
    {
     "id": "mildmay",
@@ -74,19 +74,8 @@
  },
  "roads": {
   "ok": true,
-  "total": 5,
+  "total": 4,
   "items": [
-   {
-    "badge": "A13",
-    "title": "Newham Way (Newham)",
-    "text": "Авария, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     0.01084,
-     51.515919
-    ]
-   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -245,10 +234,7 @@
     "area": "Dee Estuary from Parkgate to Chester",
     "county": "Cheshire West and Chester, Wirral",
     "river": "Dee Estuary",
-    "ll": [
-     -3.04979,
-     53.26071
-    ]
+    "ll": null
    }
   ]
  },
