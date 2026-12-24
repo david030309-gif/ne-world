@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:24:58.919Z",
+ "updated": "2026-12-24T05:16:47.174Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,12 +8,37 @@
  },
  "lines": {
   "ok": true,
-  "total": 0,
-  "items": []
+  "total": 2,
+  "items": [
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 5,
+    "status": "Частично закрыта",
+    "cause": "погода",
+    "text": "Частично закрыта, погода",
+    "reason": "DISTRICT LINE: Christmas Eve, 24 December, no service between Earls Court and Kensington Olympia."
+   },
+   {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 5,
+    "status": "Частично закрыта",
+    "cause": "погода",
+    "text": "Частично закрыта, погода",
+    "reason": "PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge. Please use METROPOLITAN LINE services instead."
+   }
+  ]
  },
  "roads": {
   "ok": true,
-  "total": 5,
+  "total": 4,
   "items": [
    {
     "badge": "A1080",
@@ -24,17 +49,6 @@
     "ll": [
      -0.098252,
      51.593518
-    ]
-   },
-   {
-    "badge": "!",
-    "title": "Yarnton Way (Bexley)",
-    "text": "Опасность на дороге, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     0.133518,
-     51.495527
     ]
    },
    {
