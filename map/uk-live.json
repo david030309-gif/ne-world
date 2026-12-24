@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:19:05.235Z",
+ "updated": "2026-12-24T11:12:28.322Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 4,
   "items": [
    {
     "id": "mildmay",
@@ -20,7 +20,7 @@
     "status": "Не ходит на части линии",
     "cause": "погода",
     "text": "Не ходит на части линии, погода",
-    "reason": "Mildmay Line: No service between Clapham Junction and Willesden Junction, SEVERE DELAYS between Richmond and Willesden Junction and MINOR DELAYS on the rest of the line due to train cancellations. London Underground is accepting tickets via reasonable routes."
+    "reason": "Mildmay Line: No service between Richmond and Willesden Junction and SEVERE DELAYS on the rest of the line due to train cancellations. London Underground is accepting tickets via reasonable routes."
    },
    {
     "id": "district",
@@ -56,19 +56,7 @@
     "status": "Сильные задержки",
     "cause": "сбой сигнализации",
     "text": "Сильные задержки, сбой сигнализации",
-    "reason": "Waterloo and City Line: Severe delays while we fix a signal system failure. Tickets are being accepted on London Buses."
-   },
-   {
-    "id": "lioness",
-    "name": "Lioness",
-    "bg": "#FAA61A",
-    "fg": "#111",
-    "mode": "overground",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Lioness Line: Minor delays due to train cancellations."
+    "reason": "Waterloo and City Line: Severe delays due to a signal system failure. Tickets are being accepted on London Buses."
    }
   ]
  },
@@ -135,10 +123,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 6,
+  "total": 10,
   "severe": 0,
   "warnings": 1,
-  "alerts": 5,
+  "alerts": 9,
   "items": [
    {
     "level": 2,
@@ -198,12 +186,56 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "The Suffolk coast at Southwold",
-    "county": "Suffolk",
-    "river": "North Sea",
+    "area": "Mersey Estuary at Warrington",
+    "county": "Halton, Warrington",
+    "river": "Mersey Estuary",
     "ll": [
-     1.66107,
-     52.32853
+     -2.64631,
+     53.36908
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Irish Sea from New Brighton to Hoylake",
+    "county": "Wirral",
+    "river": "Irish Sea",
+    "ll": [
+     -3.12438,
+     53.41221
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Irish Sea from Hilbre Island to Heswall",
+    "county": "Cheshire West and Chester, Wirral",
+    "river": "Irish Sea",
+    "ll": [
+     -3.17332,
+     53.35421
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Mersey Estuary from Liverpool and Wirral to Widnes",
+    "county": "Cheshire West and Chester, Halton, Knowsley, Liverpool, Sefton, Wirral",
+    "river": "Mersey Estuary",
+    "ll": [
+     -2.98151,
+     53.39389
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Dee Estuary from Parkgate to Chester",
+    "county": "Cheshire West and Chester, Wirral",
+    "river": "Dee Estuary",
+    "ll": [
+     -3.04979,
+     53.26071
     ]
    }
   ]
