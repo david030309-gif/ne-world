@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:42:48.552Z",
+ "updated": "2026-12-24T09:30:26.277Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 4,
   "items": [
    {
     "id": "district",
@@ -33,18 +33,6 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
-   },
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "неисправность поезда",
-    "text": "Сильные задержки, неисправность поезда",
-    "reason": "Central Line: Severe delays between Leytonstone and White City, westbound only, due to an earlier faulty train at Bethnal Green. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "waterloo-city",
@@ -80,22 +68,11 @@
     "badge": "A13",
     "title": "Newham Way (Newham)",
     "text": "Авария, дорога частично перекрыта",
-    "severity": "Severe",
-    "rank": 8,
-    "ll": [
-     0.01084,
-     51.515919
-    ]
-   },
-   {
-    "badge": "A1261",
-    "title": "East India Dock Road Tunnel (Tower Hamlets)",
-    "text": "Авария, дорога частично перекрыта",
     "severity": "Serious",
     "rank": 6,
     "ll": [
-     0.000637,
-     51.51244
+     0.01084,
+     51.515919
     ]
    },
    {
@@ -140,6 +117,17 @@
     "ll": [
      -0.214323,
      51.465613
+    ]
+   },
+   {
+    "badge": "A40",
+    "title": "Western Avenue (Hillingdon,UNK)",
+    "text": "Авария, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.472471,
+     51.559059
     ]
    }
   ]
