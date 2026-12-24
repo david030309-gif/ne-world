@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:55:24.172Z",
+ "updated": "2026-12-24T08:42:48.552Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "items": [
    {
     "id": "district",
@@ -35,6 +35,18 @@
     "reason": "PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
    },
    {
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "неисправность поезда",
+    "text": "Сильные задержки, неисправность поезда",
+    "reason": "Central Line: Severe delays between Leytonstone and White City, westbound only, due to an earlier faulty train at Bethnal Green. GOOD SERVICE on the rest of the line."
+   },
+   {
     "id": "waterloo-city",
     "name": "Waterloo & City",
     "bg": "#95CDBA",
@@ -54,9 +66,9 @@
     "mode": "overground",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Mildmay Line: Minor delays due to train cancellations."
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Mildmay Line: No service between Willesden Junction and Richmond and MINOR DELAYS on the rest of the line due to train cancellations. London Underground is accepting tickets via reasonable routes."
    }
   ]
  },
@@ -68,8 +80,8 @@
     "badge": "A13",
     "title": "Newham Way (Newham)",
     "text": "Авария, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
+    "severity": "Severe",
+    "rank": 8,
     "ll": [
      0.01084,
      51.515919
@@ -134,10 +146,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "severe": 0,
   "warnings": 1,
-  "alerts": 3,
+  "alerts": 4,
   "items": [
    {
     "level": 2,
@@ -170,6 +182,17 @@
     "ll": [
      -0.54411,
      51.40163
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Tidal Thames riverside from Putney Bridge to Teddington Weir",
+    "county": "Greater London, Hammersmith and Fulham, Hounslow, Richmond upon Thames, Wandsworth",
+    "river": "River Thames",
+    "ll": [
+     -0.28707,
+     51.46896
     ]
    },
    {
