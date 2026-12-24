@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:56:55.455Z",
+ "updated": "2026-12-24T07:55:24.172Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -10,18 +10,6 @@
   "ok": true,
   "total": 4,
   "items": [
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "погода",
-    "text": "Не ходит на части линии, погода",
-    "reason": "Mildmay Line: No service between Richmond and Willesden Junction due to train cancellations. MINOR DELAYS on the rest of the line. London Underground are accepting valid tickets via any reasonable route."
-   },
    {
     "id": "district",
     "name": "District",
@@ -57,13 +45,47 @@
     "cause": "сбой сигнализации",
     "text": "Сильные задержки, сбой сигнализации",
     "reason": "Waterloo and City Line: Severe delays while we fix a signal system failure. Tickets are being accepted on London Buses."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Mildmay Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 4,
+  "total": 6,
   "items": [
+   {
+    "badge": "A13",
+    "title": "Newham Way (Newham)",
+    "text": "Авария, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     0.01084,
+     51.515919
+    ]
+   },
+   {
+    "badge": "A1261",
+    "title": "East India Dock Road Tunnel (Tower Hamlets)",
+    "text": "Авария, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     0.000637,
+     51.51244
+    ]
+   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
