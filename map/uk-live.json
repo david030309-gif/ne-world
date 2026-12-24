@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T03:29:28.324Z",
+ "updated": "2026-12-24T04:24:58.919Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
-  "floods": "error: HTTP 429",
+  "floods": "ok",
   "weather": "ok"
  },
  "lines": {
@@ -16,17 +16,6 @@
   "total": 5,
   "items": [
    {
-    "badge": "!",
-    "title": "Yarnton Way (Bexley)",
-    "text": "Опасность на дороге, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     0.133518,
-     51.495527
-    ]
-   },
-   {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -35,6 +24,17 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "!",
+    "title": "Yarnton Way (Bexley)",
+    "text": "Опасность на дороге, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 4,
+    "ll": [
+     0.133518,
+     51.495527
     ]
    },
    {
@@ -73,7 +73,57 @@
   ]
  },
  "floods": {
-  "ok": false
+  "ok": true,
+  "total": 4,
+  "severe": 0,
+  "warnings": 1,
+  "alerts": 3,
+  "items": [
+   {
+    "level": 2,
+    "label": "Наводнение ожидается",
+    "area": "South Hayling and South Eastoke seafront",
+    "county": "Hampshire",
+    "river": "Langstone Harbour, The Solent",
+    "ll": [
+     -0.96176,
+     50.78148
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Christchurch Harbour",
+    "county": "Bournemouth, Christchurch and Poole",
+    "river": "English Channel",
+    "ll": [
+     -1.76465,
+     50.72976
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Chertsey Bourne",
+    "county": "Bracknell Forest, Surrey, Windsor and Maidenhead",
+    "river": "Chertsey Bourne, The Moat, Moat",
+    "ll": [
+     -0.54411,
+     51.40163
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "The Suffolk coast at Southwold",
+    "county": "Suffolk",
+    "river": "North Sea",
+    "ll": [
+     1.66107,
+     52.32853
+    ]
+   }
+  ]
  },
  "weather": {
   "ok": true,
