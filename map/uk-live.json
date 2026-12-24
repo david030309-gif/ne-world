@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:30:16.230Z",
+ "updated": "2026-12-24T13:33:31.658Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -20,7 +20,7 @@
     "status": "Не ходит на части линии",
     "cause": "погода",
     "text": "Не ходит на части линии, погода",
-    "reason": "Mildmay Line: No service between Richmond and Willesden Junction and SEVERE DELAYS on the rest of the line due to train cancellations. London Underground is accepting tickets via reasonable routes."
+    "reason": "Mildmay Line: No service between Willesden Junction and Richmond / Clapham Junction and SEVERE DELAYS on the rest of the line due to train cancellations. London Underground is accepting tickets via reasonable routes."
    },
    {
     "id": "district",
@@ -135,10 +135,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 12,
+  "total": 11,
   "severe": 0,
   "warnings": 1,
-  "alerts": 11,
+  "alerts": 10,
   "items": [
    {
     "level": 2,
@@ -171,17 +171,6 @@
     "ll": [
      -3.64452,
      50.28593
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Chertsey Bourne",
-    "county": "Bracknell Forest, Surrey, Windsor and Maidenhead",
-    "river": "Chertsey Bourne, The Moat, Moat",
-    "ll": [
-     -0.54411,
-     51.40163
     ]
    },
    {
