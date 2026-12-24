@@ -18,7 +18,7 @@
     "В субботу и воскресенье похолодает, с 28 декабря дожди",
     "У берега много медуз, купаться только при спасателях"
    ],
-   "img": null,
+   "img": "img/il/il-188.jpg",
    "src": {
     "name": "NEWSru.co.il",
     "url": "https://www.newsru.co.il/israel/24dec2026/cl_il_135.html"
@@ -33,7 +33,13 @@
    ],
    "place": "Тель-Авив, набережная",
    "pic": "Tel Aviv beach promenade",
-   "end": "2026-12-27T23:59:00+02:00"
+   "end": "2026-12-27T23:59:00+02:00",
+   "credit": {
+    "by": "דר' אבישי טייכר",
+    "lic": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_51691_tel_aviv_beach_promenade.jpg",
+    "file": "File:PikiWiki Israel 51691 tel aviv beach promenade.jpg"
+   }
   },
   {
    "id": "il-187",
@@ -53,7 +59,7 @@
     "Для средней семьи это около 103 шекелей в год",
     "Главная причина — подорожавший доллар"
    ],
-   "img": null,
+   "img": "img/il/il-187.jpg",
    "src": {
     "name": "Israel National News",
     "url": "https://www.israelnationalnews.com/news/437798"
@@ -67,7 +73,13 @@
     34.8828
    ],
    "place": "Хадера, электростанция «Орот Рабин»",
-   "pic": "Orot Rabin power station Hadera"
+   "pic": "Orot Rabin power station Hadera",
+   "credit": {
+    "by": "Shabatashtiot",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Orot_rabin_power_station_03.jpg",
+    "file": "File:Orot rabin power station 03.jpg"
+   }
   },
   {
    "id": "il-186",
