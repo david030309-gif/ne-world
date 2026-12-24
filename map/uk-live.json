@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:22:40.878Z",
+ "updated": "2026-12-24T15:09:55.975Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 6,
   "items": [
    {
     "id": "mildmay",
@@ -21,6 +21,18 @@
     "cause": "погода",
     "text": "Не ходит на части линии, погода",
     "reason": "Mildmay Line: No service between Willesden Junction and Richmond and SEVERE DELAYS on the rest of the line due to train cancellations. London Underground is accepting tickets via reasonable routes."
+   },
+   {
+    "id": "northern",
+    "name": "Northern",
+    "bg": "#000000",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "проблема с путями",
+    "text": "Не ходит на части линии, проблема с путями",
+    "reason": "Northern Line: No service between Stockwell and Morden while we deal with a track fire at Morden. Tickets are being accepted by London Buses and London Trams. MINOR DELAYS on the rest of the line."
    },
    {
     "id": "district",
@@ -74,14 +86,14 @@
  },
  "roads": {
   "ok": true,
-  "total": 5,
+  "total": 6,
   "items": [
    {
     "badge": "A13",
     "title": "Newham Way (Newham)",
     "text": "Авария, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
+    "severity": "Severe",
+    "rank": 8,
     "ll": [
      0.01084,
      51.515919
@@ -91,8 +103,8 @@
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
+    "severity": "Serious",
+    "rank": 6,
     "ll": [
      -0.098252,
      51.593518
@@ -129,6 +141,17 @@
     "ll": [
      -0.214323,
      51.465613
+    ]
+   },
+   {
+    "badge": "A207",
+    "title": "Broadway (Bexley)",
+    "text": "Задержки",
+    "severity": "Moderate",
+    "rank": 2,
+    "ll": [
+     0.135346,
+     51.457924
     ]
    }
   ]
