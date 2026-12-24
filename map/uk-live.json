@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:15:27.260Z",
+ "updated": "2026-12-24T17:51:39.676Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 7,
+  "total": 6,
   "items": [
-   {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "погода",
-    "text": "Не ходит на части линии, погода",
-    "reason": "Jubilee Line: No service between Green Park and Stratford while we fix faulty platform edge doors at Canada Water. SEVERE DELAYS on the rest of the line. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink via any reasonable route."
-   },
    {
     "id": "mildmay",
     "name": "Mildmay",
@@ -71,16 +59,16 @@
     "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury park, and MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses."
    },
    {
-    "id": "circle",
-    "name": "Circle",
-    "bg": "#FFD300",
+    "id": "jubilee",
+    "name": "Jubilee",
+    "bg": "#A0A5A9",
     "fg": "#111",
     "mode": "tube",
     "severity": 6,
     "status": "Сильные задержки",
-    "cause": "проблема с путями",
-    "text": "Сильные задержки, проблема с путями",
-    "reason": "Circle Line: Severe delays due to an earlier obstruction on the track at Gloucester Road."
+    "cause": "последствия более раннего сбоя",
+    "text": "Сильные задержки, последствия более раннего сбоя",
+    "reason": "Jubilee Line: Severe delays due to earlier faulty platform edge doors at Canada Water. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink via any reasonable route."
    },
    {
     "id": "waterloo-city",
@@ -98,7 +86,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 6,
+  "total": 5,
   "items": [
    {
     "badge": "A13",
@@ -120,17 +108,6 @@
     "ll": [
      -0.098252,
      51.593518
-    ]
-   },
-   {
-    "badge": "A12",
-    "title": "Blackwall Tunnel Northern Approach (Tower Hamlets)",
-    "text": "Авария",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.009508,
-     51.517626
     ]
    },
    {
