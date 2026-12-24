@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:49:21.903Z",
+ "updated": "2026-12-24T23:25:56.319Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 4,
   "items": [
    {
     "id": "district",
@@ -33,18 +33,6 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
-   },
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "",
-    "text": "Сильные задержки",
-    "reason": "Mildmay Line: Severe delays due to train cancellations. London Underground is accepting tickets via reasonable routes."
    },
    {
     "id": "central",
@@ -168,7 +156,10 @@
     "area": "Tidal Thames riverside from Putney Bridge to Teddington Weir",
     "county": "Greater London, Hammersmith and Fulham, Hounslow, Richmond upon Thames, Wandsworth",
     "river": "River Thames",
-    "ll": null
+    "ll": [
+     -0.28707,
+     51.46896
+    ]
    },
    {
     "level": 3,
@@ -176,7 +167,10 @@
     "area": "Hunstanton coast in Norfolk",
     "county": "Norfolk",
     "river": "North Sea",
-    "ll": null
+    "ll": [
+     0.48414,
+     52.92924
+    ]
    },
    {
     "level": 3,
