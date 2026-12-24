@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:00:06.743Z",
+ "updated": "2026-12-24T06:56:55.455Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,20 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 4,
   "items": [
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "погода",
+    "text": "Не ходит на части линии, погода",
+    "reason": "Mildmay Line: No service between Richmond and Willesden Junction due to train cancellations. MINOR DELAYS on the rest of the line. London Underground are accepting valid tickets via any reasonable route."
+   },
    {
     "id": "district",
     "name": "District",
@@ -20,7 +32,7 @@
     "status": "Частично закрыта",
     "cause": "погода",
     "text": "Частично закрыта, погода",
-    "reason": "DISTRICT LINE: Christmas Eve, 24 December, no service between Earls Court and Kensington Olympia."
+    "reason": "DISTRICT LINE: Christmas Eve, 24 December, no service between Earls Court and Kensington (Olympia) due to our amended Christmas timetable."
    },
    {
     "id": "piccadilly",
@@ -32,19 +44,19 @@
     "status": "Частично закрыта",
     "cause": "погода",
     "text": "Частично закрыта, погода",
-    "reason": "PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge. Please use METROPOLITAN LINE services instead."
+    "reason": "PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
    },
    {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
+    "id": "waterloo-city",
+    "name": "Waterloo & City",
+    "bg": "#95CDBA",
+    "fg": "#111",
     "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Watford due to train cancellations. GOOD SERVICE on the rest of the line."
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "сбой сигнализации",
+    "text": "Сильные задержки, сбой сигнализации",
+    "reason": "Waterloo and City Line: Severe delays while we fix a signal system failure. Tickets are being accepted on London Buses."
    }
   ]
  },
