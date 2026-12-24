@@ -120,7 +120,7 @@
     "«Ракевет Исраэль» станет регулятором, как в случае с трамваями",
     "Гистадрут и рабочий комитет против"
    ],
-   "img": null,
+   "img": "img/il/il-185.jpg",
    "src": {
     "name": "NEWSru.co.il",
     "url": "https://www.newsru.co.il/finance/23dec2026/rakevet325.html"
@@ -134,7 +134,13 @@
     34.793
    ],
    "place": "Тель-Авив, станция «а-Шалом»",
-   "pic": "Israel Railways double-deck train"
+   "pic": "Israel Railways double-deck train",
+   "credit": {
+    "by": "Geogast",
+    "lic": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Power_sockets_in_Double-deck_train_in_Israel_(b).JPG",
+    "file": "File:Power sockets in Double-deck train in Israel (b).JPG"
+   }
   },
   {
    "id": "il-184",
