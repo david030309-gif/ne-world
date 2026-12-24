@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T00:07:15.423Z",
+ "updated": "2026-12-24T00:59:18.046Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
-  "floods": "error: HTTP 503",
+  "floods": "ok",
   "weather": "ok"
  },
  "lines": {
@@ -87,7 +87,57 @@
   ]
  },
  "floods": {
-  "ok": false
+  "ok": true,
+  "total": 4,
+  "severe": 0,
+  "warnings": 1,
+  "alerts": 3,
+  "items": [
+   {
+    "level": 2,
+    "label": "Наводнение ожидается",
+    "area": "South Hayling and South Eastoke seafront",
+    "county": "Hampshire",
+    "river": "Langstone Harbour, The Solent",
+    "ll": [
+     -0.96176,
+     50.78148
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Christchurch Harbour",
+    "county": "Bournemouth, Christchurch and Poole",
+    "river": "English Channel",
+    "ll": [
+     -1.76465,
+     50.72976
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Chertsey Bourne",
+    "county": "Bracknell Forest, Surrey, Windsor and Maidenhead",
+    "river": "Chertsey Bourne, The Moat, Moat",
+    "ll": [
+     -0.54411,
+     51.40163
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "The Suffolk coast at Southwold",
+    "county": "Suffolk",
+    "river": "North Sea",
+    "ll": [
+     1.66107,
+     52.32853
+    ]
+   }
+  ]
  },
  "weather": {
   "ok": true,
