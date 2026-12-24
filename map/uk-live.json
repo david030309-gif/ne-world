@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:30:27.542Z",
+ "updated": "2026-12-24T17:15:27.260Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 6,
+  "total": 7,
   "items": [
    {
     "id": "jubilee",
@@ -20,7 +20,19 @@
     "status": "Не ходит на части линии",
     "cause": "погода",
     "text": "Не ходит на части линии, погода",
-    "reason": "Jubilee Line: No service between Green Park and Stratford and SERVE DELAYS on the rest of the line while we fix faulty platform edge doors at Canada Water. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink services via any reasonable route."
+    "reason": "Jubilee Line: No service between Green Park and Stratford while we fix faulty platform edge doors at Canada Water. SEVERE DELAYS on the rest of the line. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink via any reasonable route."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 3,
+    "status": "Не ходит на части линии",
+    "cause": "погода",
+    "text": "Не ходит на части линии, погода",
+    "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and SERVRE DELAYS in the rest of the line due to train cancellations. London Underground is accepting tickets via reasonable routes."
    },
    {
     "id": "district",
@@ -47,16 +59,28 @@
     "reason": "PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
    },
    {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
     "fg": "#fff",
-    "mode": "overground",
+    "mode": "tube",
     "severity": 6,
     "status": "Сильные задержки",
     "cause": "",
     "text": "Сильные задержки",
-    "reason": "Mildmay Line: Severe delays due to train cancellations. London Underground is accepting tickets via reasonable routes."
+    "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury park, and MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses."
+   },
+   {
+    "id": "circle",
+    "name": "Circle",
+    "bg": "#FFD300",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "проблема с путями",
+    "text": "Сильные задержки, проблема с путями",
+    "reason": "Circle Line: Severe delays due to an earlier obstruction on the track at Gloucester Road."
    },
    {
     "id": "waterloo-city",
@@ -69,24 +93,12 @@
     "cause": "сбой сигнализации",
     "text": "Сильные задержки, сбой сигнализации",
     "reason": "Waterloo and City Line: Severe delays due to a signal system failure. Tickets are being accepted on London Buses."
-   },
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 7,
+  "total": 6,
   "items": [
    {
     "badge": "A13",
@@ -97,17 +109,6 @@
     "ll": [
      0.01084,
      51.515919
-    ]
-   },
-   {
-    "badge": "A12",
-    "title": "Blackwall Tunnel Northern Approach (Tower Hamlets)",
-    "text": "Авария, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.009701,
-     51.517564
     ]
    },
    {
@@ -123,13 +124,13 @@
    },
    {
     "badge": "A12",
-    "title": "Eastern Avenue (Redbridge,Waltham Forest)",
+    "title": "Blackwall Tunnel Northern Approach (Tower Hamlets)",
     "text": "Авария",
     "severity": "Serious",
     "rank": 5,
     "ll": [
-     0.022838,
-     51.573509
+     -0.009508,
+     51.517626
     ]
    },
    {
@@ -152,6 +153,17 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "A219",
+    "title": "Putney High Street (Wandsworth)",
+    "text": "Дорожные работы, сужение полос",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.214323,
+     51.465613
     ]
    }
   ]
