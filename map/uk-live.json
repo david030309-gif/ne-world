@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:22:27.755Z",
+ "updated": "2026-12-24T19:11:42.903Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -10,18 +10,6 @@
   "ok": true,
   "total": 5,
   "items": [
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "погода",
-    "text": "Не ходит на части линии, погода",
-    "reason": "Mildmay Line: No service between Willesden Junction and Shepherd's Bush and SERVRE DELAYS in the rest of the line due to train cancellations. London Underground is accepting tickets via reasonable routes."
-   },
    {
     "id": "district",
     "name": "District",
@@ -59,6 +47,18 @@
     "reason": "Jubilee Line: Severe delays due to earlier faulty platform edge doors at Canada Water. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink via any reasonable route."
    },
    {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "",
+    "text": "Сильные задержки",
+    "reason": "Mildmay Line: Severe delays due to train cancellations. London Underground is accepting tickets via reasonable routes."
+   },
+   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
@@ -80,8 +80,8 @@
     "badge": "A13",
     "title": "Newham Way (Newham)",
     "text": "Авария, дорога частично перекрыта",
-    "severity": "Severe",
-    "rank": 8,
+    "severity": "Serious",
+    "rank": 6,
     "ll": [
      0.01084,
      51.515919
@@ -91,8 +91,8 @@
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
+    "severity": "Moderate",
+    "rank": 4,
     "ll": [
      -0.098252,
      51.593518
