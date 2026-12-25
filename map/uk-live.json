@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:59:47.767Z",
+ "updated": "2026-12-25T17:35:22.398Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -281,10 +281,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 15,
+  "total": 14,
   "severe": 0,
   "warnings": 1,
-  "alerts": 14,
+  "alerts": 13,
   "items": [
    {
     "level": 2,
@@ -350,17 +350,6 @@
     "ll": [
      -3.1482,
      54.55941
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Tidal Thames riverside from Putney Bridge to Teddington Weir",
-    "county": "Greater London, Hammersmith and Fulham, Hounslow, Richmond upon Thames, Wandsworth",
-    "river": "River Thames",
-    "ll": [
-     -0.28707,
-     51.46896
     ]
    },
    {
