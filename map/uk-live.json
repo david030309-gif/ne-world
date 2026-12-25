@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T04:15:51.927Z",
+ "updated": "2026-12-25T05:07:09.956Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
-  "floods": "ok",
+  "floods": "error: HTTP 503",
   "weather": "ok"
  },
  "lines": {
@@ -280,123 +280,7 @@
   ]
  },
  "floods": {
-  "ok": true,
-  "total": 10,
-  "severe": 0,
-  "warnings": 1,
-  "alerts": 9,
-  "items": [
-   {
-    "level": 2,
-    "label": "Наводнение ожидается",
-    "area": "South Hayling and South Eastoke seafront",
-    "county": "Hampshire",
-    "river": "Langstone Harbour, The Solent",
-    "ll": [
-     -0.96176,
-     50.78148
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "South Devon coast from Start Point to Dawlish Warren",
-    "county": "Devon, Torbay",
-    "river": "South Devon Coast",
-    "ll": [
-     -3.64452,
-     50.28593
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Tidal Fal Estuary",
-    "county": "Cornwall",
-    "river": "South Cornwall Coast, Tidal Fal Estuary",
-    "ll": [
-     -5.11166,
-     50.20627
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Tidal Thames riverside from Putney Bridge to Teddington Weir",
-    "county": "Greater London, Hammersmith and Fulham, Hounslow, Richmond upon Thames, Wandsworth",
-    "river": "River Thames",
-    "ll": [
-     -0.28707,
-     51.46896
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Hunstanton coast in Norfolk",
-    "county": "Norfolk",
-    "river": "North Sea",
-    "ll": [
-     0.48414,
-     52.92924
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Mersey Estuary at Warrington",
-    "county": "Halton, Warrington",
-    "river": "Mersey Estuary",
-    "ll": [
-     -2.64631,
-     53.36908
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Irish Sea from New Brighton to Hoylake",
-    "county": "Wirral",
-    "river": "Irish Sea",
-    "ll": [
-     -3.12438,
-     53.41221
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Irish Sea from Hilbre Island to Heswall",
-    "county": "Cheshire West and Chester, Wirral",
-    "river": "Irish Sea",
-    "ll": [
-     -3.17332,
-     53.35421
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Mersey Estuary from Liverpool and Wirral to Widnes",
-    "county": "Cheshire West and Chester, Halton, Knowsley, Liverpool, Sefton, Wirral",
-    "river": "Mersey Estuary",
-    "ll": [
-     -2.98151,
-     53.39389
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Dee Estuary from Parkgate to Chester",
-    "county": "Cheshire West and Chester, Wirral",
-    "river": "Dee Estuary",
-    "ll": [
-     -3.04979,
-     53.26071
-    ]
-   }
-  ]
+  "ok": false
  },
  "weather": {
   "ok": true,
