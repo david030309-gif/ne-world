@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:39:06.553Z",
+ "updated": "2026-12-25T09:26:43.221Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -242,7 +242,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 3,
+  "total": 4,
   "items": [
    {
     "badge": "A1080",
@@ -264,6 +264,17 @@
     "ll": [
      -0.174278,
      51.520091
+    ]
+   },
+   {
+    "badge": "A10",
+    "title": "Bishopsgate (City of London,Tower Hamlets)",
+    "text": "Asset issues",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.08168,
+     51.516119
     ]
    },
    {
