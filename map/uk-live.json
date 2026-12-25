@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:06:06.978Z",
+ "updated": "2026-12-25T20:39:33.415Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -242,7 +242,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 4,
+  "total": 3,
   "items": [
    {
     "badge": "A1080",
@@ -275,17 +275,6 @@
     "ll": [
      -0.214323,
      51.465613
-    ]
-   },
-   {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Задержки",
-    "severity": "Moderate",
-    "rank": 2,
-    "ll": [
-     -0.155375,
-     51.508675
     ]
    }
   ]
