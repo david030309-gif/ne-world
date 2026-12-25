@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:11:10.073Z",
+ "updated": "2026-12-25T10:51:05.216Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -242,7 +242,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 4,
+  "total": 3,
   "items": [
    {
     "badge": "A1080",
@@ -264,17 +264,6 @@
     "ll": [
      -0.174278,
      51.520091
-    ]
-   },
-   {
-    "badge": "A10",
-    "title": "Bishopsgate (City of London,Tower Hamlets)",
-    "text": "Asset issues",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.08168,
-     51.516119
     ]
    },
    {
@@ -444,8 +433,24 @@
  },
  "weather": {
   "ok": true,
-  "total": 0,
-  "items": []
+  "total": 3,
+  "items": [
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: дождь",
+    "title": "Yellow warning of rain affecting Dumfries, Galloway, Lothian &amp; Borders"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: дождь",
+    "title": "Yellow warning of rain affecting Central, Tayside &amp; Fife"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: дождь",
+    "title": "Yellow warning of rain affecting Strathclyde"
+   }
+  ]
  },
  "motorways": {
   "ok": false,
