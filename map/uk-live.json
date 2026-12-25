@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:26:43.221Z",
+ "updated": "2026-12-25T10:11:10.073Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -292,10 +292,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 10,
+  "total": 13,
   "severe": 0,
   "warnings": 1,
-  "alerts": 9,
+  "alerts": 12,
   "items": [
    {
     "level": 2,
@@ -317,6 +317,28 @@
     "ll": [
      -3.64452,
      50.28593
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "South Cornwall coast from Lizard Point to Gribbin Head excluding the Tidal Fal Estuary",
+    "county": "Cornwall",
+    "river": "South Cornwall Coast",
+    "ll": [
+     -4.70175,
+     50.35387
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "South Cornwall coast from Gribbin Head to Rame Head",
+    "county": "Cornwall",
+    "river": "South Cornwall Coast",
+    "ll": [
+     -4.45951,
+     50.3715
     ]
    },
    {
@@ -361,6 +383,17 @@
     "ll": [
      -2.64631,
      53.36908
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "The tidal Rivers Bure, Ant and Thurne",
+    "county": "Norfolk",
+    "river": "Bure, Ant, Thurne",
+    "ll": [
+     1.56221,
+     52.70167
     ]
    },
    {
