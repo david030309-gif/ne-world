@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:59:38.864Z",
+ "updated": "2026-12-25T12:46:13.984Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -281,10 +281,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 13,
+  "total": 14,
   "severe": 0,
   "warnings": 1,
-  "alerts": 12,
+  "alerts": 13,
   "items": [
    {
     "level": 2,
@@ -339,6 +339,17 @@
     "ll": [
      -5.11166,
      50.20627
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
+    "county": "Cumberland",
+    "river": "Derwent, Stonethwaite Beck",
+    "ll": [
+     -3.1482,
+     54.55941
     ]
    },
    {
