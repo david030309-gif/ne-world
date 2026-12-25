@@ -27,7 +27,9 @@ jobs:
         run: |
           git config user.name "ne-world-bot"
           git config user.email "ne-world-bot@users.noreply.github.com"
-          git add -A ch uk eho mc il sitemap.xml robots.txt
+          git add -A ch uk eho mc il ae sitemap.xml robots.txt
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Article pages and sitemap"
+          git status --short | grep -v '^??' | head -20 || true   # files a script changed outside the list above; the runner is thrown away, so drop them, otherwise the pull below refuses
+          git checkout -- .
           for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done; exit 1
