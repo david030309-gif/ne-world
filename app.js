@@ -33,7 +33,7 @@ const R={
      desc:'Новости Монако и Ниццы на русском: деньги, недвижимость, события и жизнь на Лазурном берегу.'},
  // Ne Shabbat: site-only like Lazurka. Posts live in shabbat.json, written in Russian from Israeli sources.
  il:{id:'il',name:'Ne Shabbat',label:'Израиль',iso:'376',coord:[35.0,31.6],tz:'Asia/Jerusalem',channel:null,site:true,logo:'logo-il.webp',
-     about:'Израиля',home:null,cities:['Тель-Авив','Иерусалим','Хайфа'],chips:['Главная','Тель-Авив','Иерусалим','Хайфа','Политика','Безопасность','Экономика','Общество','Технологии','Транспорт'],
+     about:'Израиля',home:null,cities:['Тель-Авив','Иерусалим','Хайфа'],chips:['Главная','Тель-Авив','Иерусалим','Хайфа','Афиша','Нетворкинг','Спорт','Политика','Безопасность','Экономика','Общество','Технологии','Транспорт'],
      tag:'Новости Израиля на русском',in:'Израиля',title:'Ne Shabbat — новости Израиля на русском',files:[['shabbat.json','il',1]],
      desc:'Новости Израиля на русском: жизнь в стране, экономика, политика и время шаббата.'},
  // Ne Habibi: site-only like Lazurka and Shabbat (since 03.12.2026). Posts live in habibi.json, written in Russian from UAE sources.
@@ -246,7 +246,7 @@ function renderFeed(){
     <aside class="also" aria-labelledby="alsoh"><h2 class="sec" id="alsoh">Также важно</h2>${also.map(side).join('')}</aside></section>`;
   const sh=new Set([lead,...also,...pkg]);
   if(dig&&Date.now()-new Date(dig.date)<2*864e5)html+=brief(dig);
-  if(region==='mc')html+=mcEventsStrip();
+  if(region==='mc'||region==='il')html+=mcEventsStrip(region);
   const skip=new Set(['Главная',r.home,'Лондон','Главное за ночь',...(r.cities||[])]);
   const secs=[];
   for(const c of r.chips){if(skip.has(c))continue;
@@ -703,15 +703,18 @@ function mcWxTiles(){const t=[];
  if(MCW.air){const q=MCW.air.european_aqi,u=MCW.air.uv_index;if(q!=null)t.push([Math.round(q),'воздух (AQI) — '+(q<=20?'отличный':q<=40?'хороший':q<=60?'средний':q<=80?'плохой':'очень плохой'),'']);if(u!=null)t.push([u.toFixed(1).replace('.',','),'UV-индекс'+(u>=6?' — нужен крем':u>=3?' — умеренный':' — низкий'),''])}
  return t.length?t.map(([n,l,i])=>`<div class="wt">${i||''}<b>${n}</b><span>${l}</span></div>`).join(''):'<div><b>…</b><span>загружаем погоду</span></div>'}
 function mcPaint(){document.querySelectorAll('.mcwx,[data-nw=mc]').forEach(e=>e.textContent=mcWxLine());document.querySelectorAll('.mcwt').forEach(e=>e.innerHTML=mcWxTiles())}
-const mcEvents=()=>DATA.mc.filter(p=>p.start&&new Date(p.end||p.start)>Date.now()).sort((a,b)=>new Date(a.start)-new Date(b.start));
+/* events (posts with start/end) for the countries that have them: the strip in the feed and the date pins on the map */
+const EVTZ={mc:'Europe/Monaco',il:'Asia/Jerusalem'};
+const evList=k=>(DATA[k]||[]).filter(p=>p.start&&new Date(p.end||p.start)>Date.now()).sort((a,b)=>new Date(a.start)-new Date(b.start));
+const mcEvents=()=>evList('mc');
 const mcNow=p=>p.start&&new Date(p.start)<=Date.now()&&Date.now()<new Date(p.end||p.start);
-function mcDate(p){const d=new Date(p.start),parts=DTF('ru-RU',{timeZone:MCTZ,day:'numeric',month:'short'}).formatToParts(d),g=t=>(parts.find(x=>x.type===t)||{}).value||'';return [g('day'),g('month').replace('.','')]}   // day and month together: «3 июл», not the standalone «июль»
-function mcCard(p){const [d,m]=mcDate(p),now=mcNow(p);
+function mcDate(p,tz=MCTZ){const d=new Date(p.start),parts=DTF('ru-RU',{timeZone:tz,day:'numeric',month:'short'}).formatToParts(d),g=t=>(parts.find(x=>x.type===t)||{}).value||'';return [g('day'),g('month').replace('.','')]}   // day and month together: «3 июл», not the standalone «июль»
+function mcCard(p,tz=MCTZ){const [d,m]=mcDate(p,tz),now=mcNow(p);
  return `<a class="ev2" href="#${p.id}">${pic(p,'eth',240,180)}<span class="kick">${now?'Идёт сейчас':`${d} ${m}`} · ${esc(p.cat)}</span><span class="st">${T(p.title)}</span><span class="meta">${esc(p.place||p.city)}</span></a>`}
 function mcTop(){const ev=mcEvents(),n=ev.filter(mcNow).length;loadMCW().then(mcPaint);
  return nowBand('mc','Лазурка сейчас','',esc(mcWxLine()),`${n?`${n} ${pl(n,['событие идёт','события идут','событий идут'])} сейчас · `:''}${ev.length} ${pl(ev.length,['событие','события','событий'])} на карте`,`<div class="nrow"><a class="btn" href="#mc-map">Открыть карту событий</a></div>`)}
 /* upcoming events: one strip, after the news on top (stories first, listings second) */
-function mcEventsStrip(){const ev=mcEvents();return ev.length?`<section class="grp evs" aria-labelledby="evh"><h2 class="sec" id="evh">Ближайшие события</h2><div class="evrow">${ev.slice(0,8).map(mcCard).join('')}</div></section>`:''}
+function mcEventsStrip(k='mc'){const ev=evList(k);return ev.length?`<section class="grp evs" aria-labelledby="evh"><h2 class="sec" id="evh">Ближайшие события</h2><div class="evrow">${ev.slice(0,8).map(p=>mcCard(p,EVTZ[k])).join('')}</div></section>`:''}
 /* ---------- «<Страна> сейчас»: video hero on top of each live feed (not Lazurka, it has its own).
    Weather for three main cities, or the reader's own place first ("мой город": list, search or geolocation),
    the live-map counters and «Карта». To add a channel: a HERO entry + video/<key>.mp4 via video/sources.json. ---------- */
@@ -835,7 +838,7 @@ function renderMapMC(){const ev=mcEvents(),now=ev.filter(mcNow),next=ev.filter(p
  needLeaflet().then(()=>{const el=$('#lmap');if(!el)return;if(mcMap){mcMap.remove();mcMap=null}
   mcMap=L.map(el,{zoomSnap:.5,attributionControl:true}).fitBounds(MCB.mc);
   {const m=mcMap,b=()=>document.querySelector('[data-mcj].on')?.dataset.mcj||'mc';let moved=false;['pointerdown','wheel','touchstart'].forEach(t=>el.addEventListener(t,()=>{moved=true},{passive:true}));document.querySelectorAll('[data-mcj]').forEach(x=>x.addEventListener('click',()=>{moved=false}));   // the map box changes size (fonts, phone toolbar, 62vh): re-measure, and re-fit while the user hasn't moved it
-   const ro=new ResizeObserver(()=>{if(mcMap!==m){ro.disconnect();return}m.invalidateSize(false);if(!moved)m.fitBounds(MCB[b()]||MCB.mc,{animate:false})});ro.observe(el);requestAnimationFrame(()=>{m.invalidateSize(false);if(!moved)m.fitBounds(MCB.mc,{animate:false})})}
+   const ro=new ResizeObserver(()=>{if(mcMap!==m||!el.isConnected){ro.disconnect();return}m.invalidateSize(false);if(!moved)m.fitBounds(MCB[b()]||MCB.mc,{animate:false})});ro.observe(el);requestAnimationFrame(()=>{if(mcMap!==m||!el.isConnected)return;m.invalidateSize(false);if(!moved)m.fitBounds(MCB.mc,{animate:false})})}
   document.querySelectorAll('[data-mcj]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-mcj]').forEach(x=>x.classList.toggle('on',x===b));mcMap.flyToBounds(MCB[b.dataset.mcj],{duration:.8})});
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,className:'osmdark',attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · транспорт Ниццы: Lignes d\'Azur (open data)'}).addTo(mcMap);
   mcDistricts();mcTransit();
@@ -893,13 +896,16 @@ setInterval(()=>{if(location.hash==='#mc-map'||(location.hash==='#mc'&&chip==='�
    news pins from shabbat.json (geo), weather in 6 cities + Mediterranean and Red Sea (Open-Meteo), air and UV (Open-Meteo),
    Shabbat times (loadShabbat), earthquakes of the last 30 days (USGS, M2+), light rail lines (OpenStreetMap via Overpass, cached 7 days) ---------- */
 MAPS.il={title:'Израиль Live'};
-const IL_COL={'Политика':'#9b8cff','Безопасность':'#ff5a5f','Экономика':'#ffb020','Общество':'#3fa9ff','Технологии':'#2ecc71','Транспорт':'#ff8a3d'};
-const ilCol=c=>IL_COL[c]||'#a9a9b2';
+/* Israel map (David, 25.12.2026): events (Афиша, Нетворкинг, Спорт) and road/transport news only; other news stay in the feed */
+const IL_COL={'Афиша':'#ffb020','Нетворкинг':'#3fa9ff','Спорт':'#2ecc71','Транспорт':'#ff8a3d','ДТП':'#ff5a5f'};
+const ilCol=c=>IL_COL[c==='Происшествия'?'ДТП':c]||'#a9a9b2';
+const IL_TR=/ДТП|авари|столкнов|дорог|шоссе|трасс|автобус|поезд|трамва|метро|пробк|перекр|светофор/i;
+const ilTraffic=p=>!p.start&&(p.cat==='Транспорт'||(p.cat==='Происшествия'&&IL_TR.test(p.title+' '+(p.paras||[]).join(' '))));
 const ILC=[['Тель-Авив',32.0853,34.7818],['Иерусалим',31.7683,35.2137],['Хайфа',32.794,34.9896],['Беэр-Шева',31.2518,34.7913],['Эйлат',29.5577,34.9519],['Тверия',32.7922,35.5312]];
 const ILL=[['Ашдод',31.8044,34.6553],['Назарет',32.6996,35.3035],['Мёртвое море',31.45,35.47],['Нетания',32.3215,34.8532]];
 const ILB={ta:[[32.03,34.74],[32.14,34.86]],jer:[[31.73,35.16],[31.82,35.26]],haifa:[[32.76,34.95],[32.84,35.06]],all:[[29.45,34.25],[33.35,35.9]]};
 const ILW={};let ilf='Всё',ilMap=null,ilLayer=null,ilMk={},ilQuakes=null;
-const ILF={'Всё':p=>1,...Object.fromEntries(Object.keys(IL_COL).map(k=>[k,p=>p.cat===k]))};
+const ILF={'Всё':p=>1,'Афиша':p=>p.cat==='Афиша','Нетворкинг':p=>p.cat==='Нетворкинг','Спорт':p=>p.cat==='Спорт','Транспорт':p=>!p.start};
 function loadILW(){if(ILW.t&&Date.now()-ILW.t<6e5)return Promise.resolve();
  const la=ILC.map(c=>c[1]).join(','),lo=ILC.map(c=>c[2]).join(',');
  const W=`https://api.open-meteo.com/v1/forecast?latitude=${la}&longitude=${lo}&current=temperature_2m,weather_code,wind_speed_10m&timezone=Asia%2FJerusalem&forecast_days=1`;
@@ -909,7 +915,7 @@ function loadILW(){if(ILW.t&&Date.now()-ILW.t<6e5)return Promise.resolve();
   const ws=Array.isArray(w)?w:[w],ss=s?(Array.isArray(s)?s:[s]):[];
   Object.assign(ILW,{c:ws.map(x=>x&&x.current),sea:ss.map(x=>x&&x.current),air:a&&a.current,t:Date.now()})}).catch(()=>{})}
 const aqiWord=v=>v==null?'—':v<=20?'отличный':v<=40?'хороший':v<=60?'средний':v<=80?'плохой':'очень плохой';
-function ilWxLine(){const c=ILW.c&&ILW.c[0];return c?`Тель-Авив ${deg(c.temperature_2m)} · море ${deg(ILW.sea&&ILW.sea[0]&&ILW.sea[0].sea_surface_temperature)}`:'погода, море и новости на карте'}
+function ilWxLine(){const c=ILW.c&&ILW.c[0];return c?`Тель-Авив ${deg(c.temperature_2m)} · море ${deg(ILW.sea&&ILW.sea[0]&&ILW.sea[0].sea_surface_temperature)}`:'погода, море и события на карте'}
 function ilTiles(){const t=[],c=ILW.c||[];
  ILC.forEach(([n],i)=>{if(c[i])t.push([deg(c[i].temperature_2m),n])});
  const s=ILW.sea||[];if(s[0])t.push([deg(s[0].sea_surface_temperature),'Средиземное море']);if(s[1])t.push([deg(s[1].sea_surface_temperature),'Красное море, Эйлат']);
@@ -919,7 +925,8 @@ function ilPaint(){document.querySelectorAll('.ilwx').forEach(e=>e.textContent=i
  document.querySelectorAll('.ilshb').forEach(e=>e.innerHTML=shabbatLine());
  if(ilMap&&ilMap._wx){ilMap._wx.clearLayers();(ILW.c||[]).forEach((c,i)=>{if(!c)return;const [n,a,b]=ILC[i];
   L.marker([a,b],{icon:L.divIcon({className:'lic',html:`<span class="ilwxm"><b>${deg(c.temperature_2m)}</b>${esc(n)}</span>`,iconSize:null}),interactive:false,zIndexOffset:-500}).addTo(ilMap._wx)})}}
-function ilPins(){return (DATA.il||[]).filter(p=>p.geo&&!gone(p)&&(p.start||Date.now()-new Date(p.date)<21*864e5)&&ILF[ilf](p))}
+function ilPins(){return (DATA.il||[]).filter(p=>p.geo&&!gone(p)&&(p.start?new Date(p.end||p.start)>Date.now():ilTraffic(p)&&Date.now()-new Date(p.date)<7*864e5)&&ILF[ilf](p))}
+function ilEvRow(p){const [d,m]=mcDate(p,'Asia/Jerusalem');return `<button class="ev" data-ilev="${p.id}"><span class="bd mcb" style="--c:${ilCol(p.cat)}">${mcNow(p)?'сейчас':`${d} ${m}`}</span><span><b>${esc(p.title)}</b><small>${esc(p.cat)} · ${esc(p.place||p.city)}${p.when?' · '+esc(p.when):''}</small></span></button>`}
 function ilRow(p){return `<button class="ev" data-ilev="${p.id}"><span class="bd mcb" style="--c:${ilCol(p.cat)}">${esc(p.cat)}</span><span><b>${esc(p.title)}</b><small>${esc(p.place||p.city)} · ${when(p.date,'Asia/Jerusalem')}</small></span></button>`}
 function loadQuakes(){if(ilQuakes)return Promise.resolve(ilQuakes);
  const st=new Date(Date.now()-30*864e5).toISOString().slice(0,10);
@@ -1003,23 +1010,24 @@ function ilRoads(m){
   ILNOW.rd=is.length?`${jam?jam+' '+pl(jam,['пробка','пробки','пробок']):''}${jam&&oth?' · ':''}${oth?oth+' '+pl(oth,['событие','события','событий']):''}`:'свободно';ilNowPaint();
   if(l)l.innerHTML=is.length?is.slice(0,10).map(i=>`<div class="ev"><span class="bd mcb k-road" style="--c:#c2410c">${esc(i.r||'!')}</span><span><b>${lab(i)}${min(i)}</b><small>${esc([i.f,i.to].filter(Boolean).join(' → ')||i.e.map(ilEv).join(', '))}</small></span></div>`).join(''):'<p class="more2">На дорогах свободно.</p>'})
  .catch(e=>{console.warn('il roads',e);ILNOW.rd='нет данных';ilNowPaint()})}
-function renderMapIL(){const news=ilPins();ILNOW={};
+function renderMapIL(){const all=(DATA.il||[]).filter(p=>p.geo&&!gone(p)),evs=all.filter(p=>p.start&&new Date(p.end||p.start)>Date.now()).sort((a,b)=>new Date(a.start)-new Date(b.start)),trf=all.filter(p=>ilTraffic(p)&&Date.now()-new Date(p.date)<7*864e5);ILNOW={};
  $('#feed').innerHTML=`<section class="mapv mcmapv ilmapv">
   <div class="mapcard"><div class="mhead"><b>Израиль Live</b><span class="mlive"><i class="live"></i><span class="ilwx">${ilWxLine()}</span></span></div>
    <div class="mcfl">${Object.keys(ILF).map(k=>`<button class="${k===ilf?'on':''}" data-ilf="${k}">${k}</button>`).join('')}</div>
    <div class="lwrap"><div class="lmap" id="lmap"></div><div class="ljump"><button data-ilj="all" class="on">Израиль</button><button data-ilj="ta">Тель-Авив</button><button data-ilj="jer">Иерусалим</button><button data-ilj="haifa">Хайфа</button></div><div class="ltrs"><button class="ltr on" id="iltr">Поезда live <b id="iltn"></b></button><button class="ltr on" id="ilq">Землетрясения <b id="ilqn"></b></button></div></div>
-   <div class="mleg">${Object.entries(IL_COL).map(([k,c])=>`<span><i style="background:${c}"></i>${k}</span>`).join('')}<span><i style="background:transparent;border:2px solid #fff"></i>Землетрясение M2+ за 30 дней</span><span><i style="background:#5aa9ff;border:2px solid #fff"></i>Поезд live</span><span><i style="background:#7d8aa3;border-radius:1px;height:2px;width:14px"></i>Железная дорога</span><span><i style="background:#e33b3b;border-radius:1px;height:3px;width:14px"></i>Лёгкое метро</span></div>
-   <p class="zline">Нажмите на точку, чтобы открыть новость. Цифры на карте — погода сейчас.</p></div>
-  <div class="minfo"><div class="mlive"><i class="live"></i>Погода, море и воздух — в реальном времени · новости обновляются дважды в день</div>
+   <div class="mleg">${Object.entries(IL_COL).map(([k,c])=>`<span><i style="background:${c}"></i>${k}</span>`).join('')}<span><i class="lnow"></i>Идёт сейчас</span><span><i style="background:transparent;border:2px solid #fff"></i>Землетрясение M2+ за 30 дней</span><span><i style="background:#5aa9ff;border:2px solid #fff"></i>Поезд live</span><span><i style="background:#7d8aa3;border-radius:1px;height:2px;width:14px"></i>Железная дорога</span><span><i style="background:#e33b3b;border-radius:1px;height:3px;width:14px"></i>Лёгкое метро</span></div>
+   <p class="zline">Метки с датой — события, точки — транспорт и ДТП. Цифры на карте — погода сейчас.</p></div>
+  <div class="minfo"><div class="mlive"><i class="live"></i>Погода, море и воздух — в реальном времени · события и дороги обновляются дважды в день</div>
    <h1 class="h">Израиль Live</h1>
    <p class="ilshbp"><span class="ilshb">${shabbatLine()}</span></p>
    <div class="mstats ilwt">${ilTiles()}</div>
    <h3>Израиль сейчас</h3><div class="ilnow" id="ilnow"></div>
    <h3 id="ilwl">Погодные предупреждения</h3><div class="evl" id="ilwlist"><p class="more2">Загружаем данные ЦГМ…</p></div>
    <h3 id="ilrl">Дороги</h3><div class="evl" id="ilrlist"><p class="more2">Загружаем…</p></div>
-   <h3>Новости на карте</h3><div class="evl">${news.map(ilRow).join('')||'<p class="more2">Скоро добавим новые.</p>'}</div>
+   <h3>Ближайшие события</h3><div class="evl">${evs.map(ilEvRow).join('')||'<p class="more2">Скоро добавим новые.</p>'}</div>
+   ${trf.length?`<h3>Транспорт и ДТП</h3><div class="evl">${trf.map(ilRow).join('')}</div>`:''}
    <h3 id="ilql">Землетрясения за 30 дней</h3><div class="evl" id="ilqlist"><p class="more2">Загружаем данные USGS…</p></div>
-   <p class="msrc">Карта, железная дорога и лёгкое метро © OpenStreetMap · поезда live — данные Минтранса Израиля через Open Bus (Ха-Садна), задержка 1–2 мин · погода, море, воздух и UV — Open-Meteo · землетрясения — USGS · время шаббата рассчитано по закату (Open-Meteo) · новости — по источникам в каждой статье</p></div></section>`;
+   <p class="msrc">Карта, железная дорога и лёгкое метро © OpenStreetMap · поезда live — данные Минтранса Израиля через Open Bus (Ха-Садна), задержка 1–2 мин · погода, море, воздух и UV — Open-Meteo · землетрясения — USGS · время шаббата рассчитано по закату (Open-Meteo) · события и новости — по источникам в каждой статье</p></div></section>`;
  document.querySelectorAll('[data-ilf]').forEach(b=>b.onclick=()=>{ilf=b.dataset.ilf;document.querySelectorAll('[data-ilf]').forEach(x=>x.classList.toggle('on',x===b));ilDraw()});
  document.querySelectorAll('[data-ilev]').forEach(b=>b.onclick=()=>{const m=ilMk[b.dataset.ilev];if(!m){ilf='Всё';document.querySelectorAll('[data-ilf]').forEach(x=>x.classList.toggle('on',x.dataset.ilf==='Всё'));ilDraw()}
   $('#lmap').scrollIntoView({behavior:'smooth',block:'center'});const mk=ilMk[b.dataset.ilev];if(mk&&ilMap){ilMap.flyTo(mk.getLatLng(),13,{duration:.8});setTimeout(()=>mk.openPopup(),850)}});
@@ -1028,7 +1036,7 @@ function renderMapIL(){const news=ilPins();ILNOW={};
   ilMap=L.map(el,{zoomSnap:.5,zoomControl:false}).fitBounds(ILB.all);const m=ilMap;L.control.zoom({position:innerWidth<600?'bottomleft':'topleft'}).addTo(m);let moved=false;
   ['pointerdown','wheel','touchstart'].forEach(t=>el.addEventListener(t,()=>{moved=true},{passive:true}));
   const b=()=>document.querySelector('[data-ilj].on')?.dataset.ilj||'all';
-  const ro=new ResizeObserver(()=>{if(ilMap!==m){ro.disconnect();return}m.invalidateSize(false);if(!moved)m.fitBounds(ILB[b()],{animate:false})});ro.observe(el);
+  const ro=new ResizeObserver(()=>{if(ilMap!==m||!el.isConnected){ro.disconnect();return}m.invalidateSize(false);if(!moved)m.fitBounds(ILB[b()],{animate:false})});ro.observe(el);
   document.querySelectorAll('[data-ilj]').forEach(x=>x.onclick=()=>{moved=false;document.querySelectorAll('[data-ilj]').forEach(y=>y.classList.toggle('on',y===x));m.flyToBounds(ILB[x.dataset.ilj],{duration:.8})});
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,className:'osmdark',attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · Natural Earth · USGS · Open-Meteo'}).addTo(m);focusCountry(m,'il');
   // Russian city names at country zoom (the tiles show local names)
@@ -1043,11 +1051,21 @@ function renderMapIL(){const news=ilPins();ILNOW={};
     .bindPopup(`<div class="lpop"><small>Землетрясение · USGS</small><b>Магнитуда ${q.m.toFixed(1)}</b><span>${DTF('ru-RU',{timeZone:'Asia/Jerusalem',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}).format(new Date(q.t))} · глубина ${Math.round(q.d)} км</span></div>`,{maxWidth:240}).addTo(qLayer));
    ILNOW.qk=String(qs.length);ilNowPaint();const ql=$('#ilqlist');if(ql)ql.innerHTML=qs.length?qs.slice(0,6).map(q=>`<div class="ev"><span class="bd mcb" style="--c:#fff">M${q.m.toFixed(1)}</span><span><b>${DTF('ru-RU',{timeZone:'Asia/Jerusalem',day:'numeric',month:'long'}).format(new Date(q.t))}</b><small>глубина ${Math.round(q.d)} км · ${q.ll[0].toFixed(2)}, ${q.ll[1].toFixed(2)}</small></span></div>`).join(''):'<p class="more2">За 30 дней толчков сильнее M2 не было.</p>'});
   const qb=$('#ilq');if(qb)qb.onclick=()=>{qOn=!qOn;qb.classList.toggle('on',qOn);qOn?qLayer.addTo(m):qLayer.remove()};
-  ilPaint();ilDraw();requestAnimationFrame(()=>{m.invalidateSize(false);m.fitBounds(ILB.all,{animate:false})})})
+  let lz=null;m.on('zoomend',()=>{const z=Math.round(m.getZoom());if(z!==lz){lz=z;ilDraw()}});
+  ilPaint();ilDraw();requestAnimationFrame(()=>{if(ilMap!==m||!el.isConnected)return;m.invalidateSize(false);m.fitBounds(ILB.all,{animate:false})})})
   .catch(e=>{console.error('map',e);const el=$('#lmap');if(el)el.innerHTML='<p class="more2" style="padding:20px">Карта не загрузилась.</p>'})}
 function ilDraw(){if(!ilMap)return;if(ilLayer)ilLayer.remove();ilLayer=L.layerGroup().addTo(ilMap);ilMk={};const seen={};
- const pop=p=>`${p.img?`<img src="${esc(sized(p.img,'t'))}" alt="" loading="lazy">`:''}<small style="color:${ilCol(p.cat)}">${esc(p.cat)}</small><b>${esc(p.title)}</b><span>${esc(p.place||p.city)}</span><a href="#${p.id}">Читать</a>`;
- for(const p of ilPins()){const k=p.geo.join(),n=seen[k]=(seen[k]||0)+1,ll=[p.geo[0]+(n-1)*.004,p.geo[1]+(n-1)*.005];
+ const pop=p=>`${p.img?`<img src="${esc(sized(p.img,'t'))}" alt="" loading="lazy">`:''}<small style="color:${ilCol(p.cat)}">${esc(p.cat)}${p.when?' · '+esc(p.when):''}</small><b>${esc(p.title)}</b><span>${esc(p.place||p.city)}</span><a href="#${p.id}">Читать</a>`;
+ const pins=ilPins(),evs=pins.filter(p=>p.start).sort((a,b)=>(mcNow(b)-mcNow(a))||new Date(a.start)-new Date(b.start)),groups=[];
+ // events that would overlap on screen share one pin («+N»); the radius grows as the map zooms out, and the pins split again when zooming in
+ const px=ll=>ilMap.project(ll,ilMap.getZoom());
+ for(const p of evs){const q=px(p.geo),g=groups.find(g=>Math.abs(g.q.x-q.x)<78&&Math.abs(g.q.y-q.y)<30);if(g)g.ps.push(p);else groups.push({ll:p.geo,q,ps:[p]})}
+ for(const g of groups){const p=g.ps[0],now=mcNow(p),[d,m]=mcDate(p,'Asia/Jerusalem'),more=g.ps.length-1;
+  const html=`<span class="lpin${now?' now':''}" style="--c:${ilCol(p.cat)}">${now?'сейчас':`${d} ${m}`}${more?` <i>+${more}</i>`:''}</span>`;
+  const mk=L.marker(g.ll,{icon:L.divIcon({className:'lic',html,iconSize:null}),title:g.ps.map(x=>x.title).join(' · '),zIndexOffset:now?600:500}).addTo(ilLayer);
+  mk.bindPopup(`<div class="lpop${more?' lmany':''}">${g.ps.map((x,i)=>i?`<hr>${pop({...x,img:null})}`:pop(x)).join('')}</div>`,{maxWidth:260,minWidth:220,maxHeight:360});
+  g.ps.forEach(x=>{ilMk[x.id]=mk})}
+ for(const p of pins.filter(p=>!p.start)){const k=p.geo.join(),n=seen[k]=(seen[k]||0)+1,ll=[p.geo[0]+(n-1)*.004,p.geo[1]+(n-1)*.005];
   const mk=L.marker(ll,{icon:L.divIcon({className:'lic',html:`<span class="ldot" style="--c:${ilCol(p.cat)}"></span>`,iconSize:null}),title:p.title,zIndexOffset:400}).addTo(ilLayer);
   mk.bindPopup(`<div class="lpop">${pop(p)}</div>`,{maxWidth:260,minWidth:220});ilMk[p.id]=mk}}
 setInterval(()=>{if(location.hash==='#il-map'){ILW.t=0;loadILW().then(ilPaint);if(ilMap){ilWarn(ilMap);ilRoads(ilMap)}}},6e5);
