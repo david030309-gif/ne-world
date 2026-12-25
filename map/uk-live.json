@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:06:04.938Z",
+ "updated": "2026-12-25T15:43:21.097Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -281,10 +281,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 14,
+  "total": 15,
   "severe": 0,
   "warnings": 1,
-  "alerts": 13,
+  "alerts": 14,
   "items": [
    {
     "level": 2,
@@ -372,6 +372,17 @@
     "ll": [
      0.48414,
      52.92924
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Tidal River Avon at Bristol, Pill and Shirehampton",
+    "county": "City of Bristol, North Somerset, South Gloucestershire",
+    "river": "River Avon",
+    "ll": [
+     -2.63762,
+     51.46764
     ]
    },
    {
