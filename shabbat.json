@@ -179,7 +179,7 @@
     "Дом № 9 куплен за ~100 млн шекелей",
     "В доме 8А будет галерея"
    ],
-   "img": null,
+   "img": "img/il/il-191.jpg",
    "src": {
     "name": "Globes",
     "url": "https://en.globes.co.il/en/article-patrick-drahi-renovating-historic-tel-aviv-homes-1001568786"
@@ -193,7 +193,13 @@
     34.7701
    ],
    "place": "Тель-Авив, Неве-Цедек",
-   "pic": "Neve Tzedek Tel Aviv"
+   "pic": "Neve Tzedek Tel Aviv",
+   "credit": {
+    "by": "Radosław Botev",
+    "lic": "CC BY 3.0 pl",
+    "url": "https://commons.wikimedia.org/wiki/File:Neve_Tzedek_Tel_Aviv_(3).jpg",
+    "file": "File:Neve Tzedek Tel Aviv (3).jpg"
+   }
   },
   {
    "id": "il-190",
