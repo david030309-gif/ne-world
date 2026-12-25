@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:56:25.033Z",
+ "updated": "2026-12-25T00:29:57.359Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "items": [
    {
     "id": "district",
@@ -33,31 +33,19 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
-   },
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Central Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 5,
+  "total": 4,
   "items": [
    {
     "badge": "A406",
     "title": "Angel Road (Enfield)",
-    "text": "Авария",
+    "text": "Авария, дорога частично перекрыта",
     "severity": "Serious",
-    "rank": 5,
+    "rank": 6,
     "ll": [
      -0.053928,
      51.613337
@@ -72,17 +60,6 @@
     "ll": [
      -0.098252,
      51.593518
-    ]
-   },
-   {
-    "badge": "A20",
-    "title": "Lee High Road (Lewisham)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.002694,
-     51.458832
     ]
    },
    {
