@@ -444,68 +444,6 @@
   ],
   "src": "В Цюрихе тысячи квартир для краткосрочной аренды могут оказаться под запретом"
  },
- "ch-1097": {
-  "t": "Kim Jong Un's sister threatens to close the Swiss office in Pyongyang",
-  "p": [
-   "Less than a month after Ignazio Cassis visited Pyongyang, North Korea is threatening to close Switzerland's diplomatic office.",
-   "The reason is sanctions. On 3 November the FDFA and Seco added the Songdowon children's camp to the sanctions list. According to the EU, on whose data Switzerland relies, children from the occupied territories of Ukraine were taken there together with pro-Russian forces. It is not yet known how many children were affected.",
-   "Kim Yo Jong called the sanctions an 'openly hostile act' and said the office had 'lost its reason to exist of its own accord'. She will advise North Korea's foreign ministry to consider closing it in the coming days.",
-   "The office opened on 19 October and reports to the embassy in Beijing. Cassis was in Pyongyang on 29 and 30 October, the first visit by a Federal Councillor in 23 years."
-  ],
-  "b": [
-   "Less than a month after Ignazio Cassis visited Pyongyang, North Korea is threatening to close Switzerland's diplomatic office.",
-   "The reason is sanctions.",
-   "On 3 November the FDFA and Seco added the Songdowon children's camp to the sanctions list."
-  ],
-  "src": "Сестра Ким Чен Ына пригрозила закрыть швейцарское бюро в Пхеньяне"
- },
- "ch-1096": {
-  "t": "Direct flights between Switzerland and Kazakhstan may be on the way",
-  "p": [
-   "The aviation authorities of the two countries agreed in Astana on rules for direct air services. Swiss and Kazakh airlines will be able to operate up to 28 passenger flights a week, with no limits at all on cargo flights.",
-   "Air Astana, SCAT, SWISS and Basel airport took part in the talks. The two sides initialled a draft intergovernmental agreement, which still has to be signed.",
-   "In Switzerland, people say scheduled flights to Kazakhstan are being considered. But nobody has named routes or dates yet; it all depends on the airlines themselves."
-  ],
-  "b": [
-   "The aviation authorities of the two countries agreed in Astana on rules for direct air services.",
-   "Swiss and Kazakh airlines will be able to operate up to 28 passenger flights a week.",
-   "Air Astana, SCAT, SWISS and Basel airport took part in the talks."
-  ],
-  "src": "Между Швейцарией и Казахстаном могут появиться прямые рейсы"
- },
- "ch-1094": {
-  "t": "Ne Alpy launches a live map of Switzerland",
-  "p": [
-   "The image in this post updates itself every 5 minutes. The post is pinned, so it is easy to find.",
-   "What's on the map?<br>Disruption on SBB, BLS and other operators' trains, accidents and traffic jams on the motorways, avalanche danger in the mountains and official warnings. Each event has its own number, and the same number appears in the list below the map.",
-   "How do I use it?<br>Open the image. The time of the last update is shown at the top right. To see the latest situation, close the image and open it again after 5 minutes.",
-   "What should I know?<br>The data comes from the official sources SBB, ASTRA, SLF and Alertswiss with a slight delay. Before travelling, check the SBB app, and in an emergency follow the authorities' instructions.",
-   "What's missing?<br>Tell us in the comments what else to add to the map. We'll make the best ideas happen.",
-   "The map only updates in our channel. A forwarded or saved image stays old, so share the link to this post."
-  ],
-  "b": [
-   "The image in this post updates itself every 5 minutes.",
-   "The post is pinned, so it is easy to find.",
-   "What's on the map?"
-  ],
-  "src": "Ne Alpy запускает живую карту Швейцарии"
- },
- "ch-1092": {
-  "t": "SBB steps up the fight against Easyride cheating",
-  "p": [
-   "SBB conductors are increasingly noticing passengers cheating with Easyride, 20 Minuten writes, citing 'Schweiz heute'. The trick is simple. A passenger starts the journey when boarding, switches it off right after the ticket check and travels on for free.",
-   "There are no official figures. Almost one in five tickets in the SBB app is already paid via Easyride, and the share is growing. Conductors easily catch those who start Easyride too late and fine them.",
-   "Since April, Bluetooth has to be switched on for Easyride. This lets the system track movement during the journey and spot inconsistencies.",
-   "The transport sector is also testing a 'Be-in, Be-out' system, in which the phone itself detects when a passenger gets on and off the train. The first test went well; when it will be introduced everywhere is not yet known. Easyride will remain.",
-   "Do you use Easyride?<br>Yes<br>No"
-  ],
-  "b": [
-   "SBB conductors are increasingly noticing passengers cheating with Easyride, 20 Minuten writes.",
-   "The trick is simple.",
-   "A passenger starts the journey when boarding, switches it off right after the ticket check and travels on for free."
-  ],
-  "src": "SBB усиливают борьбу с обманом в Easyride"
- },
  "ch-1117": {
   "t": "Six arrested after counter-terrorism operation at mosque in Neuhausen",
   "p": [
@@ -801,6 +739,60 @@
    "The Swiss airline is once again among the best in the world.",
    "The passenger association APEX gave SWISS five stars in its ratings for 2027.",
    "At the World Travel Awards, SWISS was named the best airline for flights to Europe for the second year running."
+  ]
+ },
+ "ch-1170": {
+  "src": "Бензин и дизель дешевеют, резервы больше не нужны",
+  "t": "Petrol and diesel are getting cheaper, reserves no longer needed",
+  "p": [
+   "Since September the Confederation has tapped its compulsory fuel stocks several times, releasing a total of 80,000 cubic metres of diesel. The reasons were drought, a shallow Rhine and a breakdown at the only refinery, in Cressier. Now the Rhine has risen, shipping by water is cheap again, and from Monday no further withdrawals from the reserves are possible.",
+   "In September petrol peaked at 2.14 francs a litre and diesel at 2.46. Since then prices at the pumps have been falling. The stocks must be replenished within six months, SRF reports."
+  ],
+  "b": [
+   "Since September the Confederation has tapped its compulsory fuel stocks several times, releasing a total of 80,000 cubic metres of diesel.",
+   "The reasons were drought, a shallow Rhine and a breakdown at the only refinery, in Cressier.",
+   "Now the Rhine has risen, shipping by water is cheap again, and from Monday no further withdrawals from the reserves are possible."
+  ]
+ },
+ "ch-1169": {
+  "src": "Covid в Швейцарии на максимуме с конца 2023 года",
+  "t": "Covid in Switzerland at its highest since late 2023",
+  "p": [
+   "The FOPH (BAG) counted 1,517 Covid cases in a week, 4% more than the week before. Flu is rising even faster: 1,226 cases against 727, up 69%. The peak has not yet passed.",
+   "In Geneva, intensive care units at the HUG are almost full, and masks are required for staff and visitors on the wards. The pressure in Zurich is lower."
+  ],
+  "b": [
+   "The FOPH (BAG) counted 1,517 Covid cases in a week, 4% more than the week before.",
+   "Flu is rising even faster: 1,226 cases against 727, up 69%.",
+   "In Geneva, intensive care units at the HUG are almost full, and masks are required for staff and visitors on the wards."
+  ]
+ },
+ "ch-1168": {
+  "src": "Двойное гражданство в Швейцарии бьёт рекорд, второй паспорт у 1,23 млн человек",
+  "t": "Dual citizenship in Switzerland hits a record: 1.23 million people hold a second passport",
+  "p": [
+   "That is 22.3% of residents aged over 15. The number grew by 86,000 in a year, the most since counting began in 2010. The year before, the increase was 22,000.",
+   "The most common second passport is Italian (around 272,000), followed by German and French. In Geneva 51.4% of residents hold dual citizenship, in Obwalden only 7.5%."
+  ],
+  "b": [
+   "That is 22.3% of residents aged over 15.",
+   "The number grew by 86,000 in a year, the most since counting began in 2010.",
+   "The year before, the increase was 22,000."
+  ]
+ },
+ "ch-1167": {
+  "src": "Корь в Базеле. 73 человека на карантине, среди них 9 младенцев",
+  "t": "Measles in Basel: 73 people in quarantine, including 9 babies",
+  "p": [
+   "Three cases of measles have been confirmed in Basel, two in Basel-Stadt and one in Basel-Landschaft. It is the region’s first outbreak in three years. The authorities believe the virus is circulating locally.",
+   "Around 350 people had contact with those infected. Most of them live in Basel, but 22 contacts were found in other cantons, 12 in Germany and 17 in France. Tracing everyone was difficult because one of the patients had been treated in three different hospitals.",
+   "73 people are currently in quarantine, 9 of them babies under six months old. No new cases have appeared in the past week, but the outbreak has not yet been declared over. People can fall ill up to three weeks after contact.",
+   "94% of the population in Switzerland is vaccinated, while 95% is needed to stop the spread."
+  ],
+  "b": [
+   "Three cases of measles have been confirmed in Basel, two in Basel-Stadt and one in Basel-Landschaft.",
+   "It is the region’s first outbreak in three years.",
+   "The authorities believe the virus is circulating locally."
   ]
  }
 }
