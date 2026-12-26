@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:12:55.659Z",
+ "updated": "2026-12-26T15:40:35.744Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -219,10 +219,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 27,
+  "total": 24,
   "severe": 0,
   "warnings": 4,
-  "alerts": 23,
+  "alerts": 20,
   "items": [
    {
     "level": 2,
@@ -299,17 +299,6 @@
     "ll": [
      0.48414,
      52.92924
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Coast at North Morecambe Bay",
-    "county": "Lancashire, Westmorland and Furness",
-    "river": "Irish Sea",
-    "ll": [
-     -2.91313,
-     54.20247
     ]
    },
    {
@@ -464,28 +453,6 @@
     "ll": [
      -2.98151,
      53.39389
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Coast from Gretna to Silloth",
-    "county": "Cumberland",
-    "river": "Irish Sea",
-    "ll": [
-     -3.18313,
-     54.923
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Coast at Barrow in Furness",
-    "county": "Westmorland and Furness",
-    "river": "Irish Sea",
-    "ll": [
-     -3.23274,
-     54.08185
     ]
    },
    {
