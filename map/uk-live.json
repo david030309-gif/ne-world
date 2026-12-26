@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:40:42.544Z",
+ "updated": "2026-12-26T15:12:55.659Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -161,6 +161,17 @@
   "total": 5,
   "items": [
    {
+    "badge": "A3220",
+    "title": "West Cross Route (Hammersmith & Fulham,Kensington & Chelsea)",
+    "text": "Задержки",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.219526,
+     51.510693
+    ]
+   },
+   {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
     "text": "Дорожные работы, дорога частично перекрыта",
@@ -191,17 +202,6 @@
     "ll": [
      -0.214323,
      51.465613
-    ]
-   },
-   {
-    "badge": "A3220",
-    "title": "West Cross Route (Hammersmith & Fulham,Kensington & Chelsea)",
-    "text": "Задержки",
-    "severity": "Moderate",
-    "rank": 2,
-    "ll": [
-     -0.219526,
-     51.510693
     ]
    },
    {
