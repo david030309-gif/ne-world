@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:39:08.189Z",
+ "updated": "2026-12-26T18:08:39.839Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 12,
+  "total": 13,
   "items": [
    {
     "id": "elizabeth",
@@ -153,6 +153,18 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "WINDRUSH LINE: Boxing Day, 26 December, no service between Surrey Quays and Battersea Park / Clapham Junction / New Cross."
+   },
+   {
+    "id": "dlr",
+    "name": "DLR",
+    "bg": "#00A4A7",
+    "fg": "#fff",
+    "mode": "dlr",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "неисправность поезда",
+    "text": "Небольшие задержки, неисправность поезда",
+    "reason": "Docklands Light Railway: Minor delays between Canary Wharf and Stratford while we fix a faulty train at Bow Church. GOOD SERVICE on other DLR routes."
    }
   ]
  },
@@ -230,22 +242,11 @@
  },
  "floods": {
   "ok": true,
-  "total": 22,
+  "total": 21,
   "severe": 0,
-  "warnings": 4,
+  "warnings": 3,
   "alerts": 18,
   "items": [
-   {
-    "level": 2,
-    "label": "Наводнение ожидается",
-    "area": "South Hayling and South Eastoke seafront",
-    "county": "Hampshire",
-    "river": "Langstone Harbour, The Solent",
-    "ll": [
-     -0.96176,
-     50.78148
-    ]
-   },
    {
     "level": 2,
     "label": "Наводнение ожидается",
