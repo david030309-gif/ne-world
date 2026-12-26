@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:19:40.900Z",
+ "updated": "2026-12-26T10:53:14.195Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -10,18 +10,6 @@
   "ok": true,
   "total": 12,
   "items": [
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "сбой сигнализации",
-    "text": "Не ходит на части линии, сбой сигнализации",
-    "reason": "Mildmay Line: No service between Clapham Junction and Shepherd's Bush while we fix a signal failure at Clapham Junction. London Buses are accepting valid tickets via any reasonable route. NO SERVICE between Willesden Junction and Shepherd's / Richmond due to planned engineering work. GOOD SERVICE on the rest of the line."
-   },
    {
     "id": "elizabeth",
     "name": "Elizabeth",
@@ -131,6 +119,18 @@
     "reason": "HAMMERSMITH & CITY LINE: Boxing Day, 26 December to Tuesday 29 December, no service between Moorgate and Barking. There will also be no DISTRICT LINE service between East Ham and Barking / Upney. c2c services will not operate on Boxing Day but operate between Fenchurch Street, Limehouse, West Ham, Barking and Upminster on other days (no trains to/from Liverpool Street). Replacement bus service DL7 operates between East Ham, Barking and Upney."
    },
    {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 5,
+    "status": "Частично закрыта",
+    "cause": "погода",
+    "text": "Частично закрыта, погода",
+    "reason": "MILDMAY LINE: Boxing Day, 26 December, no service between Willesden Junction and Richmond / Shepherds Bush. Please use local London Buses services, and DISTRICT LINE services between Gunnersbury, Kew Gardens and Richmond."
+   },
+   {
     "id": "piccadilly",
     "name": "Piccadilly",
     "bg": "#003688",
@@ -197,10 +197,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 18,
+  "total": 21,
   "severe": 0,
-  "warnings": 2,
-  "alerts": 16,
+  "warnings": 4,
+  "alerts": 17,
   "items": [
    {
     "level": 2,
@@ -222,6 +222,28 @@
     "ll": [
      -3.15139,
      54.60049
+    ]
+   },
+   {
+    "level": 2,
+    "label": "Наводнение ожидается",
+    "area": "Irish Sea at New Brighton",
+    "county": "Wirral",
+    "river": "Irish Sea",
+    "ll": [
+     -3.04452,
+     53.44045
+    ]
+   },
+   {
+    "level": 2,
+    "label": "Наводнение ожидается",
+    "area": "Mersey Estuary at Arpley Bridge, Warrington",
+    "county": "Warrington",
+    "river": "Mersey Estuary",
+    "ll": [
+     -2.59212,
+     53.38424
     ]
    },
    {
@@ -321,6 +343,17 @@
     "ll": [
      -2.97249,
      54.38244
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Rivers Ehen, Calder, Irt and Esk",
+    "county": "Cumberland",
+    "river": "River Ehen, Rive Calder, River Irt, River Esk",
+    "ll": [
+     -3.44839,
+     54.5053
     ]
    },
    {
