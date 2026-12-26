@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:49:37.924Z",
+ "updated": "2026-12-26T10:19:40.900Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -197,10 +197,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 16,
+  "total": 18,
   "severe": 0,
   "warnings": 2,
-  "alerts": 14,
+  "alerts": 16,
   "items": [
    {
     "level": 2,
@@ -277,6 +277,17 @@
     "ll": [
      -2.63762,
      51.46764
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Wyre estuary from Fleetwood and Knott End to Little Eccleston",
+    "county": "Lancashire",
+    "river": "Wyre Estuary",
+    "ll": [
+     -2.98009,
+     53.8766
     ]
    },
    {
@@ -365,6 +376,17 @@
     "ll": [
      -3.23274,
      54.08185
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Coast from Heysham to Cockerham",
+    "county": "Lancashire",
+    "river": "Irish Sea",
+    "ll": [
+     -2.85287,
+     53.96197
     ]
    },
    {
