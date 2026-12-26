@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:12:42.453Z",
+ "updated": "2026-12-26T17:39:08.189Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -263,7 +263,10 @@
     "area": "Irish Sea at New Brighton",
     "county": "Wirral",
     "river": "Irish Sea",
-    "ll": null
+    "ll": [
+     -3.04452,
+     53.44045
+    ]
    },
    {
     "level": 2,
@@ -312,17 +315,6 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "River Rede",
-    "county": "Northumberland",
-    "river": "River Rede",
-    "ll": [
-     -2.23266,
-     55.24175
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "Hunstanton coast in Norfolk",
     "county": "Norfolk",
     "river": "North Sea",
@@ -356,12 +348,45 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "Upper River Tees",
-    "county": "County Durham, Darlington, North Yorkshire, Westmorland and Furness",
-    "river": "River Tees",
+    "area": "Isle of Sheppey and coast from Kemsley to Seasalter",
+    "county": "Kent",
+    "river": "English Channel, The Swale",
     "ll": [
-     -2.15869,
-     54.62192
+     0.84071,
+     51.3714
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Coast from Dartford to Allhallows",
+    "county": "Bexley, Greater London, Kent, Medway",
+    "river": "River Thames",
+    "ll": [
+     0.50315,
+     51.4624
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Tidal Medway, Medway estuary and Isle of Grain",
+    "county": "Kent, Medway",
+    "river": "River Medway",
+    "ll": [
+     0.61042,
+     51.40034
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Coast from Whitstable to Margate",
+    "county": "Kent",
+    "river": "North Sea",
+    "ll": [
+     1.20636,
+     51.3599
     ]
    },
    {
@@ -378,32 +403,13 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "Rivers Duddon, Crake and Mill Beck",
-    "county": "Cumberland, Westmorland and Furness",
-    "river": "River Duddon, River Crake, Mill Beck",
-    "ll": [
-     -3.21857,
-     54.30575
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Kent and Bela",
-    "county": "Lancashire, Westmorland and Furness",
-    "river": "River Kent, River Bela",
-    "ll": [
-     -2.76589,
-     54.3691
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "Rivers Brathay, Rothay and Winster",
     "county": "Westmorland and Furness",
     "river": "River Brathay, River Rothay, River Winster",
-    "ll": null
+    "ll": [
+     -2.97249,
+     54.38244
+    ]
    },
    {
     "level": 3,
