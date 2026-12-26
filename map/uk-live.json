@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:51:44.282Z",
+ "updated": "2026-12-26T00:20:16.741Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,68 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 19,
+  "total": 6,
   "items": [
-   {
-    "id": "bakerloo",
-    "name": "Bakerloo",
-    "bg": "#B36305",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 4,
-    "status": "Закрыта (плановые работы)",
-    "cause": "погода",
-    "text": "Закрыта (плановые работы), погода",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
-   },
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 4,
-    "status": "Закрыта (плановые работы)",
-    "cause": "погода",
-    "text": "Закрыта (плановые работы), погода",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
-   },
-   {
-    "id": "circle",
-    "name": "Circle",
-    "bg": "#FFD300",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 4,
-    "status": "Закрыта (плановые работы)",
-    "cause": "погода",
-    "text": "Закрыта (плановые работы), погода",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
-   },
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 4,
-    "status": "Закрыта (плановые работы)",
-    "cause": "погода",
-    "text": "Закрыта (плановые работы), погода",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
-   },
-   {
-    "id": "dlr",
-    "name": "DLR",
-    "bg": "#00A4A7",
-    "fg": "#fff",
-    "mode": "dlr",
-    "severity": 4,
-    "status": "Закрыта (плановые работы)",
-    "cause": "погода",
-    "text": "Закрыта (плановые работы), погода",
-    "reason": "DOCKLANDS LIGHT RAILWAY: Christmas Day, 25 December, no service throughout the network. Services resume on Boxing Day morning to a revised Sunday timetable."
-   },
    {
     "id": "elizabeth",
     "name": "Elizabeth",
@@ -81,30 +21,6 @@
     "cause": "погода",
     "text": "Закрыта (плановые работы), погода",
     "reason": "ELIZABETH LINE: Christmas Day, 25 December, and Boxing Day, 26 December, no service throughout the network. Services resume on Sunday 27 December to a revised Sunday timetable."
-   },
-   {
-    "id": "hammersmith-city",
-    "name": "Hammersmith & City",
-    "bg": "#F3A9BB",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 4,
-    "status": "Закрыта (плановые работы)",
-    "cause": "погода",
-    "text": "Закрыта (плановые работы), погода",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
-   },
-   {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 4,
-    "status": "Закрыта (плановые работы)",
-    "cause": "погода",
-    "text": "Закрыта (плановые работы), погода",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
    },
    {
     "id": "liberty",
@@ -131,54 +47,6 @@
     "reason": "LIONESS LINE: Christmas Day, 25 December, and Boxing Day, 26 December, no service on the line. Services resume on Sunday 27 December to a revised Sunday timetable. On Boxing Day, use BAKERLOO LINE services between Queens Park and Harrow & Wealdstone."
    },
    {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 4,
-    "status": "Закрыта (плановые работы)",
-    "cause": "погода",
-    "text": "Закрыта (плановые работы), погода",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
-   },
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 4,
-    "status": "Закрыта (плановые работы)",
-    "cause": "погода",
-    "text": "Закрыта (плановые работы), погода",
-    "reason": "MILDMAY LINE: Christmas Day, 25 December, no service throughout the line. Services resume on Boxing Day morning to a revised Sunday timetable."
-   },
-   {
-    "id": "northern",
-    "name": "Northern",
-    "bg": "#000000",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 4,
-    "status": "Закрыта (плановые работы)",
-    "cause": "погода",
-    "text": "Закрыта (плановые работы), погода",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
-   },
-   {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 4,
-    "status": "Закрыта (плановые работы)",
-    "cause": "погода",
-    "text": "Закрыта (плановые работы), погода",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
-   },
-   {
     "id": "suffragette",
     "name": "Suffragette",
     "bg": "#18A95D",
@@ -191,18 +59,6 @@
     "reason": "SUFFRAGETTE LINE: Christmas Day, 25 December, and Boxing Day, 26 December, no service on the line. Services resume on Sunday 27 December to a revised Sunday timetable."
    },
    {
-    "id": "victoria",
-    "name": "Victoria",
-    "bg": "#0098D4",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 4,
-    "status": "Закрыта (плановые работы)",
-    "cause": "погода",
-    "text": "Закрыта (плановые работы), погода",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
-   },
-   {
     "id": "waterloo-city",
     "name": "Waterloo & City",
     "bg": "#95CDBA",
@@ -212,7 +68,7 @@
     "status": "Закрыта (плановые работы)",
     "cause": "погода",
     "text": "Закрыта (плановые работы), погода",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day."
+    "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
    },
    {
     "id": "weaver",
@@ -225,18 +81,6 @@
     "cause": "погода",
     "text": "Закрыта (плановые работы), погода",
     "reason": "WEAVER LINE: Christmas Day, 25 December, and Boxing Day, 26 December, no service on the line. Services resume on Sunday 27 December to a revised Sunday timetable."
-   },
-   {
-    "id": "windrush",
-    "name": "Windrush",
-    "bg": "#DC241F",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 4,
-    "status": "Закрыта (плановые работы)",
-    "cause": "погода",
-    "text": "Закрыта (плановые работы), погода",
-    "reason": "WINDRUSH LINE: Christmas Day, 25 December, no service throughout the line. Services resume on Boxing Day morning to a revised Sunday timetable."
    }
   ]
  },
@@ -292,10 +136,7 @@
     "area": "South Hayling and South Eastoke seafront",
     "county": "Hampshire",
     "river": "Langstone Harbour, The Solent",
-    "ll": [
-     -0.96176,
-     50.78148
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -336,10 +177,7 @@
     "area": "Tidal Fal Estuary",
     "county": "Cornwall",
     "river": "South Cornwall Coast, Tidal Fal Estuary",
-    "ll": [
-     -5.11166,
-     50.20627
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -358,10 +196,7 @@
     "area": "Hunstanton coast in Norfolk",
     "county": "Norfolk",
     "river": "North Sea",
-    "ll": [
-     0.48414,
-     52.92924
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -369,10 +204,7 @@
     "area": "Tidal River Avon at Bristol, Pill and Shirehampton",
     "county": "City of Bristol, North Somerset, South Gloucestershire",
     "river": "River Avon",
-    "ll": [
-     -2.63762,
-     51.46764
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -380,10 +212,7 @@
     "area": "Mersey Estuary at Warrington",
     "county": "Halton, Warrington",
     "river": "Mersey Estuary",
-    "ll": [
-     -2.64631,
-     53.36908
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -391,10 +220,7 @@
     "area": "The tidal Rivers Bure, Ant and Thurne",
     "county": "Norfolk",
     "river": "Bure, Ant, Thurne",
-    "ll": [
-     1.56221,
-     52.70167
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -402,10 +228,7 @@
     "area": "Irish Sea from New Brighton to Hoylake",
     "county": "Wirral",
     "river": "Irish Sea",
-    "ll": [
-     -3.12438,
-     53.41221
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -413,10 +236,7 @@
     "area": "Irish Sea from Hilbre Island to Heswall",
     "county": "Cheshire West and Chester, Wirral",
     "river": "Irish Sea",
-    "ll": [
-     -3.17332,
-     53.35421
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -424,10 +244,7 @@
     "area": "Mersey Estuary from Liverpool and Wirral to Widnes",
     "county": "Cheshire West and Chester, Halton, Knowsley, Liverpool, Sefton, Wirral",
     "river": "Mersey Estuary",
-    "ll": [
-     -2.98151,
-     53.39389
-    ]
+    "ll": null
    },
    {
     "level": 3,
@@ -435,10 +252,7 @@
     "area": "Dee Estuary from Parkgate to Chester",
     "county": "Cheshire West and Chester, Wirral",
     "river": "Dee Estuary",
-    "ll": [
-     -3.04979,
-     53.26071
-    ]
+    "ll": null
    }
   ]
  },
