@@ -126,7 +126,7 @@
    "id": "il-200",
    "date": "2026-12-26T00:56:00+02:00",
    "views": 0,
-   "img": null,
+   "img": "img/il/il-200.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -157,7 +157,13 @@
    "start": "2027-01-25T08:00:00+02:00",
    "end": "2027-01-27T18:00:00+02:00",
    "when": "25–27 января",
-   "tg": "https://www.cybertechisrael.com/"
+   "tg": "https://www.cybertechisrael.com/",
+   "credit": {
+    "by": "Ynhockey",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Exhibition_Grounds_01.jpg",
+    "file": "File:Tel Aviv Exhibition Grounds 01.jpg"
+   }
   },
   {
    "id": "il-201",
