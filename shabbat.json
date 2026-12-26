@@ -40,7 +40,7 @@
    "id": "il-198",
    "date": "2026-12-26T00:56:00+02:00",
    "views": 0,
-   "img": null,
+   "img": "img/il/il-198.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -71,7 +71,13 @@
    "start": "2027-01-01T13:00:00+02:00",
    "end": "2027-01-13T22:00:00+02:00",
    "when": "1–13 января",
-   "tg": "https://www.israel-opera.co.il/en/?p=30154"
+   "tg": "https://www.israel-opera.co.il/en/?p=30154",
+   "credit": {
+    "by": "User:Sambach",
+    "lic": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Performing_Arts_03.JPG",
+    "file": "File:Tel Aviv Performing Arts 03.JPG"
+   }
   },
   {
    "id": "il-199",
