@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:12:18.477Z",
+ "updated": "2026-12-26T16:43:19.788Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -158,7 +158,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 5,
+  "total": 6,
   "items": [
    {
     "badge": "A3220",
@@ -205,6 +205,17 @@
     ]
    },
    {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 2,
+    "ll": [
+     -0.15332,
+     51.504823
+    ]
+   },
+   {
     "badge": "!",
     "title": "South Africa Road (Hammersmith & Fulham)",
     "text": "Мероприятие",
@@ -219,10 +230,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 25,
+  "total": 22,
   "severe": 0,
   "warnings": 4,
-  "alerts": 21,
+  "alerts": 18,
   "items": [
    {
     "level": 2,
@@ -326,17 +337,6 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "Wyre estuary from Fleetwood and Knott End to Little Eccleston",
-    "county": "Lancashire",
-    "river": "Wyre Estuary",
-    "ll": [
-     -2.98009,
-     53.8766
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "Mersey Estuary at Warrington",
     "county": "Halton, Warrington",
     "river": "Mersey Estuary",
@@ -414,17 +414,6 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "Rivers Lowther and Eamont",
-    "county": "Westmorland and Furness",
-    "river": "River Lowther, River Eamont",
-    "ll": [
-     -2.83228,
-     54.56817
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "Rivers Ehen, Calder, Irt and Esk",
     "county": "Cumberland",
     "river": "River Ehen, Rive Calder, River Irt, River Esk",
@@ -475,17 +464,6 @@
     "ll": [
      -3.36361,
      54.61875
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Coast from Heysham to Cockerham",
-    "county": "Lancashire",
-    "river": "Irish Sea",
-    "ll": [
-     -2.85287,
-     53.96197
     ]
    },
    {
