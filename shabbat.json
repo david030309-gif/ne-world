@@ -151,7 +151,7 @@
    "id": "il-201",
    "date": "2026-12-26T00:56:00+02:00",
    "views": 0,
-   "img": null,
+   "img": "img/il/il-201.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -182,7 +182,13 @@
    "start": "2027-01-25T00:00:00+02:00",
    "end": "2027-01-26T23:59:00+02:00",
    "when": "25 и 26 января",
-   "tg": "https://www.ynetnews.com/culture/article/rjaupvimgl"
+   "tg": "https://www.ynetnews.com/culture/article/rjaupvimgl",
+   "credit": {
+    "by": "Herzel Yogev",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Charles_bronfman_auditorium_Herzel_Yogev_1.jpg",
+    "file": "File:Charles bronfman auditorium Herzel Yogev 1.jpg"
+   }
   },
   {
    "id": "il-202",
@@ -225,7 +231,7 @@
    "id": "il-203",
    "date": "2026-12-26T00:56:00+02:00",
    "views": 0,
-   "img": null,
+   "img": "img/il/il-203.jpg",
    "digest": false,
    "london": false,
    "urgent": false,
@@ -256,7 +262,13 @@
    "start": "2027-02-26T06:00:00+02:00",
    "end": "2027-02-26T13:00:00+02:00",
    "when": "26 февраля",
-   "tg": "https://www.touristisrael.com/tel-aviv-marathon/3332/"
+   "tg": "https://www.touristisrael.com/tel-aviv-marathon/3332/",
+   "credit": {
+    "by": "MoserB",
+    "lic": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Runners_of_the_Tel_Aviv_Marathon_2026.jpg",
+    "file": "File:Runners of the Tel Aviv Marathon 2026.jpg"
+   }
   },
   {
    "id": "il-204",
