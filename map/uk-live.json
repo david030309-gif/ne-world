@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:44:46.264Z",
+ "updated": "2026-12-26T12:14:39.502Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -249,17 +249,6 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "South Devon coast from Start Point to Dawlish Warren",
-    "county": "Devon, Torbay",
-    "river": "South Devon Coast",
-    "ll": [
-     -3.64452,
-     50.28593
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
     "county": "Cumberland",
     "river": "Derwent, Stonethwaite Beck",
@@ -332,6 +321,17 @@
     "ll": [
      1.56221,
      52.70167
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Rivers Wampool and Ellen",
+    "county": "Cumberland",
+    "river": "River Wampool, River Ellen",
+    "ll": [
+     -3.1897,
+     54.83449
     ]
    },
    {
