@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:08:39.839Z",
+ "updated": "2026-12-26T18:48:44.601Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 13,
+  "total": 12,
   "items": [
    {
     "id": "elizabeth",
@@ -153,24 +153,12 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "WINDRUSH LINE: Boxing Day, 26 December, no service between Surrey Quays and Battersea Park / Clapham Junction / New Cross."
-   },
-   {
-    "id": "dlr",
-    "name": "DLR",
-    "bg": "#00A4A7",
-    "fg": "#fff",
-    "mode": "dlr",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Docklands Light Railway: Minor delays between Canary Wharf and Stratford while we fix a faulty train at Bow Church. GOOD SERVICE on other DLR routes."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 6,
+  "total": 5,
   "items": [
    {
     "badge": "A3220",
@@ -226,26 +214,15 @@
      -0.15332,
      51.504823
     ]
-   },
-   {
-    "badge": "!",
-    "title": "South Africa Road (Hammersmith & Fulham)",
-    "text": "Мероприятие",
-    "severity": "Moderate",
-    "rank": 2,
-    "ll": [
-     -0.231788,
-     51.509297
-    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 21,
+  "total": 20,
   "severe": 0,
   "warnings": 3,
-  "alerts": 18,
+  "alerts": 17,
   "items": [
    {
     "level": 2,
@@ -410,17 +387,6 @@
     "ll": [
      -2.97249,
      54.38244
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Ehen, Calder, Irt and Esk",
-    "county": "Cumberland",
-    "river": "River Ehen, Rive Calder, River Irt, River Esk",
-    "ll": [
-     -3.44839,
-     54.5053
     ]
    },
    {
