@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:46:52.092Z",
+ "updated": "2026-12-26T21:14:45.580Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -158,7 +158,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 5,
+  "total": 6,
   "items": [
    {
     "badge": "A1080",
@@ -213,6 +213,17 @@
     "ll": [
      -0.15332,
      51.504823
+    ]
+   },
+   {
+    "badge": "A4201",
+    "title": "Regent Street (Westminster)",
+    "text": "Сломанная машина",
+    "severity": "Moderate",
+    "rank": 2,
+    "ll": [
+     -0.139904,
+     51.511963
     ]
    }
   ]
