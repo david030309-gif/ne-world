@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:25:31.615Z",
+ "updated": "2026-12-26T19:54:14.437Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -172,17 +172,6 @@
     ]
    },
    {
-    "badge": "A3220",
-    "title": "West Cross Route (Hammersmith & Fulham,Kensington & Chelsea)",
-    "text": "Задержки",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.219526,
-     51.510693
-    ]
-   },
-   {
     "badge": "A40",
     "title": "Westway (Westminster)",
     "text": "Дорожные работы, сужение полос",
@@ -202,6 +191,17 @@
     "ll": [
      -0.214323,
      51.465613
+    ]
+   },
+   {
+    "badge": "A13",
+    "title": "Newham Way (Newham)",
+    "text": "Авария",
+    "severity": "Moderate",
+    "rank": 2,
+    "ll": [
+     0.024774,
+     51.517376
     ]
    },
    {
