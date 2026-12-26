@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:28:16.143Z",
+ "updated": "2026-12-26T04:18:00.548Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 6,
   "items": [
    {
     "id": "elizabeth",
@@ -57,6 +57,18 @@
     "cause": "погода",
     "text": "Закрыта (плановые работы), погода",
     "reason": "SUFFRAGETTE LINE: Christmas Day, 25 December, and Boxing Day, 26 December, no service on the line. Services resume on Sunday 27 December to a revised Sunday timetable."
+   },
+   {
+    "id": "waterloo-city",
+    "name": "Waterloo & City",
+    "bg": "#95CDBA",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 4,
+    "status": "Закрыта (плановые работы)",
+    "cause": "погода",
+    "text": "Закрыта (плановые работы), погода",
+    "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
    },
    {
     "id": "weaver",
