@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:53:14.195Z",
+ "updated": "2026-12-26T11:16:03.434Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -197,10 +197,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 21,
+  "total": 22,
   "severe": 0,
   "warnings": 4,
-  "alerts": 17,
+  "alerts": 18,
   "items": [
    {
     "level": 2,
@@ -343,6 +343,17 @@
     "ll": [
      -2.97249,
      54.38244
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Rivers Lowther and Eamont",
+    "county": "Westmorland and Furness",
+    "river": "River Lowther, River Eamont",
+    "ll": [
+     -2.83228,
+     54.56817
     ]
    },
    {
