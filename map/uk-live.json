@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:57:21.995Z",
+ "updated": "2026-12-26T13:36:06.360Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -158,7 +158,7 @@
  },
  "roads": {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "items": [
    {
     "badge": "A1080",
@@ -203,15 +203,26 @@
      -0.219526,
      51.510693
     ]
+   },
+   {
+    "badge": "!",
+    "title": "South Africa Road (Hammersmith & Fulham)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 2,
+    "ll": [
+     -0.231788,
+     51.509297
+    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 25,
+  "total": 27,
   "severe": 0,
   "warnings": 4,
-  "alerts": 21,
+  "alerts": 23,
   "items": [
    {
     "level": 2,
@@ -266,6 +277,17 @@
     "ll": [
      -3.1482,
      54.55941
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Rede",
+    "county": "Northumberland",
+    "river": "River Rede",
+    "ll": [
+     -2.23266,
+     55.24175
     ]
    },
    {
@@ -332,6 +354,17 @@
     "ll": [
      1.56221,
      52.70167
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper River Tees",
+    "county": "County Durham, Darlington, North Yorkshire, Westmorland and Furness",
+    "river": "River Tees",
+    "ll": [
+     -2.15869,
+     54.62192
     ]
    },
    {
