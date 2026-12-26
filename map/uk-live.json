@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:16:08.139Z",
+ "updated": "2026-12-26T09:49:37.924Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 13,
+  "total": 12,
   "items": [
    {
     "id": "mildmay",
@@ -21,18 +21,6 @@
     "cause": "сбой сигнализации",
     "text": "Не ходит на части линии, сбой сигнализации",
     "reason": "Mildmay Line: No service between Clapham Junction and Shepherd's Bush while we fix a signal failure at Clapham Junction. London Buses are accepting valid tickets via any reasonable route. NO SERVICE between Willesden Junction and Shepherd's / Richmond due to planned engineering work. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "piccadilly",
-    "name": "Piccadilly",
-    "bg": "#003688",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "сбой сигнализации",
-    "text": "Не ходит на части линии, сбой сигнализации",
-    "reason": "Piccadilly Line: No service between Acton Town and Rayners Lane while fix a signal failure at Alperton and NO SERVICE between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "elizabeth",
@@ -143,6 +131,18 @@
     "reason": "HAMMERSMITH & CITY LINE: Boxing Day, 26 December to Tuesday 29 December, no service between Moorgate and Barking. There will also be no DISTRICT LINE service between East Ham and Barking / Upney. c2c services will not operate on Boxing Day but operate between Fenchurch Street, Limehouse, West Ham, Barking and Upminster on other days (no trains to/from Liverpool Street). Replacement bus service DL7 operates between East Ham, Barking and Upney."
    },
    {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "bg": "#003688",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 5,
+    "status": "Частично закрыта",
+    "cause": "погода",
+    "text": "Частично закрыта, погода",
+    "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+   },
+   {
     "id": "windrush",
     "name": "Windrush",
     "bg": "#DC241F",
@@ -153,18 +153,6 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "WINDRUSH LINE: Boxing Day, 26 December, no service between Surrey Quays and Battersea Park / Clapham Junction / New Cross."
-   },
-   {
-    "id": "bakerloo",
-    "name": "Bakerloo",
-    "bg": "#B36305",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "плановые работы",
-    "text": "Сильные задержки, плановые работы",
-    "reason": "Bakerloo Line: Severe delays between Stonebridge Park and Harrow & Wealdstone following a late finish of Network Rail engineering work at Harrow & Wealdstone. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -209,10 +197,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 18,
+  "total": 16,
   "severe": 0,
   "warnings": 2,
-  "alerts": 16,
+  "alerts": 14,
   "items": [
    {
     "level": 2,
@@ -245,39 +233,6 @@
     "ll": [
      -3.64452,
      50.28593
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "South Cornwall coast from Lizard Point to Gribbin Head excluding the Tidal Fal Estuary",
-    "county": "Cornwall",
-    "river": "South Cornwall Coast",
-    "ll": [
-     -4.70175,
-     50.35387
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "South Cornwall coast from Gribbin Head to Rame Head",
-    "county": "Cornwall",
-    "river": "South Cornwall Coast",
-    "ll": [
-     -4.45951,
-     50.3715
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Tidal Fal Estuary",
-    "county": "Cornwall",
-    "river": "South Cornwall Coast, Tidal Fal Estuary",
-    "ll": [
-     -5.11166,
-     50.20627
     ]
    },
    {
@@ -344,6 +299,17 @@
     "ll": [
      1.56221,
      52.70167
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Rivers Brathay, Rothay and Winster",
+    "county": "Westmorland and Furness",
+    "river": "River Brathay, River Rothay, River Winster",
+    "ll": [
+     -2.97249,
+     54.38244
     ]
    },
    {
