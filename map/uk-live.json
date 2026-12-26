@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:12:49.395Z",
+ "updated": "2026-12-26T22:40:57.910Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -155,34 +155,34 @@
     "reason": "WINDRUSH LINE: Boxing Day, 26 December, no service between Surrey Quays and Battersea Park / Clapham Junction / New Cross."
    },
    {
-    "id": "circle",
-    "name": "Circle",
-    "bg": "#FFD300",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "происшествие с пассажиром",
-    "text": "Сильные задержки, происшествие с пассажиром",
-    "reason": "Circle Line: Severe delays due to an earlier customer incident at King's Cross St. Pancras. Tickets are being accepted on London Buses."
-   },
-   {
     "id": "metropolitan",
     "name": "Metropolitan",
     "bg": "#9B0056",
     "fg": "#fff",
     "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "происшествие с пассажиром",
+    "text": "Сильные задержки, происшествие с пассажиром",
+    "reason": "Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge due to an earlier customer incident at King's Cross St. Pancras. MINOR DELAYS on the rest of the line."
+   },
+   {
+    "id": "circle",
+    "name": "Circle",
+    "bg": "#FFD300",
+    "fg": "#111",
+    "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
     "cause": "происшествие с пассажиром",
     "text": "Небольшие задержки, происшествие с пассажиром",
-    "reason": "Metropolitan Line: Minor delays between Baker Street and Aldgate while we deal with a customer incident at King's Cross St. Pancras. GOOD SERVICE on the rest of the line."
+    "reason": "Circle Line: Minor delays due to an earlier customer incident at King's Cross St. Pancras."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 5,
+  "total": 4,
   "items": [
    {
     "badge": "A1080",
@@ -215,17 +215,6 @@
     "ll": [
      -0.214323,
      51.465613
-    ]
-   },
-   {
-    "badge": "A102",
-    "title": "Blackwall Tunnel Southern Approach (Greenwich)",
-    "text": "Авария",
-    "severity": "Moderate",
-    "rank": 2,
-    "ll": [
-     0.007846,
-     51.492605
     ]
    },
    {
