@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:16:03.434Z",
+ "updated": "2026-12-26T11:44:46.264Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -197,10 +197,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 22,
+  "total": 24,
   "severe": 0,
   "warnings": 4,
-  "alerts": 18,
+  "alerts": 20,
   "items": [
    {
     "level": 2,
@@ -337,6 +337,17 @@
    {
     "level": 3,
     "label": "Может подняться вода",
+    "area": "Rivers Kent and Bela",
+    "county": "Lancashire, Westmorland and Furness",
+    "river": "River Kent, River Bela",
+    "ll": [
+     -2.76589,
+     54.3691
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
     "area": "Rivers Brathay, Rothay and Winster",
     "county": "Westmorland and Furness",
     "river": "River Brathay, River Rothay, River Winster",
@@ -420,6 +431,17 @@
     "ll": [
      -3.23274,
      54.08185
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Rivers Cocker, Marron and Derwent",
+    "county": "Cumberland",
+    "river": "River Cocker, River Marron, River Derwent",
+    "ll": [
+     -3.36361,
+     54.61875
     ]
    },
    {
