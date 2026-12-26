@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:36:06.360Z",
+ "updated": "2026-12-26T14:09:58.968Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -525,24 +525,8 @@
  },
  "weather": {
   "ok": true,
-  "total": 3,
-  "items": [
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: дождь",
-    "title": "Yellow warning of rain affecting Dumfries, Galloway, Lothian &amp; Borders"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: дождь",
-    "title": "Yellow warning of rain affecting Central, Tayside &amp; Fife"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: дождь",
-    "title": "Yellow warning of rain affecting Strathclyde"
-   }
-  ]
+  "total": 0,
+  "items": []
  },
  "motorways": {
   "ok": false,
