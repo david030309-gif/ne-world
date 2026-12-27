@@ -1,4 +1,17 @@
 {
+ "ch-1173": {
+  "src": "Китайские электромобили могут отправлять данные о вас в Китай",
+  "t": "Chinese electric cars may be sending data about you to China",
+  "p": [
+   "Chinese cars are estimated to make up more than 10% of new cars sold this year. According to the SonntagsZeitung, they are packed with cameras, microphones and sensors. Norwegian researchers monitored a Nio ES8 for 2.5 years and found that almost 90% of its connections went to China.",
+   "The Federal Roads Office admits that manufacturers' access to the data cannot be ruled out. The manufacturers point to servers in Europe."
+  ],
+  "b": [
+   "Chinese cars are estimated to make up more than 10% of new cars sold this year.",
+   "According to the SonntagsZeitung, they are packed with cameras, microphones and sensors.",
+   "Norwegian researchers monitored a Nio ES8 for 2.5 years and found that almost 90% of its connections went to China."
+  ]
+ },
  "ch-1172": {
   "src": "Вода в Цюрихском озере за ночь стала красной",
   "t": "Water in Lake Zurich turned red overnight",
@@ -414,18 +427,6 @@
    "The company itself has not yet commented."
   ],
   "src": "Anthropic арендует историческое здание в центре Цюриха"
- },
- "ch-1102": {
-  "t": "Kim Jong Un's sister threatens to close the Swiss office in Pyongyang",
-  "p": [
-   "Less than a month after Ignazio Cassis visited Pyongyang, North Korea is threatening to close Switzerland's diplomatic office. The reason is sanctions. On 3 November the FDFA and Seco added to the sanctions list the children's…"
-  ],
-  "b": [
-   "Less than a month after Ignazio Cassis visited Pyongyang, North Korea is threatening to close Switzerland's diplomatic office.",
-   "The reason is sanctions.",
-   "On 3 November the FDFA and Seco added a children's camp to the sanctions list."
-  ],
-  "src": "Сестра Ким Чен Ына пригрозила закрыть швейцарское бюро в Пхеньяне"
  },
  "ch-1117": {
   "t": "Six arrested after counter-terrorism operation at mosque in Neuhausen",
