@@ -1,4 +1,16 @@
 {
+ "eho-454": {
+  "src": "KUCHENDAMPF | VAPE SHOP SCHWEIZ",
+  "t": "KUCHENDAMPF | VAPE SHOP SCHWEIZ",
+  "p": [
+   "The best vape shop in Switzerland!",
+   "A wide range:<br>Salt-nic e-liquids (5–7%)<br>Disposable e-cigarettes<br>Pod systems<br>Cartridges<br>Snus",
+   "Delivery all over Switzerland.",
+   "Courier delivery.<br>Payment in person when you meet the courier.<br>Fast, tasty, top quality.",
+   "Our Telegram:"
+  ],
+  "b": []
+ },
  "eho-453": {
   "src": "Крипту теперь можно купить прямо в магазине",
   "t": "You can now buy crypto right at the shop",
@@ -470,17 +482,6 @@
   ],
   "b": [],
   "src": "Аэропорт Цюриха временно приостановил приём и отправку рейсов из-за неблагоприятных погодных условий."
- },
- "eho-360": {
-  "t": "Interview with Tyomny",
-  "p": [
-   "1: @ТЕМНЫЙ2.0",
-   "_prih_arti_",
-   "Hoohlya Shop",
-   "1: @HoohlyaShop"
-  ],
-  "b": [],
-  "src": "Интервью с Темным"
  },
  "eho-421": {
   "t": "C.P. COMPANY • STONE ISLAND — SPECIAL PRICES",
