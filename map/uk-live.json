@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:18:29.659Z",
+ "updated": "2026-12-27T20:48:34.861Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 10,
+  "total": 8,
   "items": [
    {
     "id": "waterloo-city",
@@ -59,18 +59,6 @@
     "reason": "HAMMERSMITH & CITY LINE: Boxing Day, 26 December to Tuesday 29 December, no service between Moorgate and Barking. There will also be no DISTRICT LINE service between East Ham and Barking / Upney. c2c services will not operate on Boxing Day but operate between Fenchurch Street, Limehouse, West Ham, Barking and Upminster on other days (no trains to/from Liverpool Street). Replacement bus service DL7 operates between East Ham, Barking and Upney."
    },
    {
-    "id": "lioness",
-    "name": "Lioness",
-    "bg": "#FAA61A",
-    "fg": "#111",
-    "mode": "overground",
-    "severity": 5,
-    "status": "Частично закрыта",
-    "cause": "",
-    "text": "Частично закрыта",
-    "reason": "LIONESS LINE: Sunday 27 December, the 0645 first train from Euston to Watford Junction will start from Willesden Junction at 0700. Customers from Euston and intermediate stations should use the Bakerloo line. The 1000 train from Watford Junction to Euston will start from Willesden Junction at 1034"
-   },
-   {
     "id": "piccadilly",
     "name": "Piccadilly",
     "bg": "#003688",
@@ -107,34 +95,22 @@
     "reason": "WINDRUSH LINE: Sunday 27 December, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
    },
    {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Metropolitan Line: Minor delays between Moor Park and Amersham / Watford due to train cancellations. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "victoria",
-    "name": "Victoria",
-    "bg": "#0098D4",
+    "id": "bakerloo",
+    "name": "Bakerloo",
+    "bg": "#B36305",
     "fg": "#fff",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
     "cause": "",
     "text": "Небольшие задержки",
-    "reason": "Victoria Line: Minor delays due to train cancellations."
+    "reason": "Bakerloo Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 3,
+  "total": 4,
   "items": [
    {
     "badge": "A1080",
@@ -168,15 +144,26 @@
      -0.214323,
      51.465613
     ]
+   },
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 2,
+    "ll": [
+     -0.15332,
+     51.504823
+    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 24,
+  "total": 11,
   "severe": 0,
-  "warnings": 4,
-  "alerts": 20,
+  "warnings": 1,
+  "alerts": 10,
   "items": [
    {
     "level": 2,
@@ -187,61 +174,6 @@
     "ll": [
      -3.15139,
      54.60049
-    ]
-   },
-   {
-    "level": 2,
-    "label": "Наводнение ожидается",
-    "area": "Irish Sea at New Brighton",
-    "county": "Wirral",
-    "river": "Irish Sea",
-    "ll": [
-     -3.04452,
-     53.44045
-    ]
-   },
-   {
-    "level": 2,
-    "label": "Наводнение ожидается",
-    "area": "Bawdsey Quay and Felixstowe Ferry",
-    "county": "Suffolk",
-    "river": "River Deben, North Sea",
-    "ll": [
-     1.3963,
-     51.99077
-    ]
-   },
-   {
-    "level": 2,
-    "label": "Наводнение ожидается",
-    "area": "Mersey Estuary at Arpley Bridge, Warrington",
-    "county": "Warrington",
-    "river": "Mersey Estuary",
-    "ll": [
-     -2.59212,
-     53.38424
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper Bristol Avon area",
-    "county": "Gloucestershire, South Gloucestershire, Wiltshire",
-    "river": "Bristol River Avon",
-    "ll": [
-     -2.05331,
-     51.53083
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Mid Bristol Avon area",
-    "county": "Bath and North East Somerset, Wiltshire",
-    "river": "Bristol River Avon",
-    "ll": [
-     -2.13772,
-     51.34434
     ]
    },
    {
@@ -258,6 +190,17 @@
    {
     "level": 3,
     "label": "Может подняться вода",
+    "area": "Tidal Thames riverside from Putney Bridge to Teddington Weir",
+    "county": "Greater London, Hammersmith and Fulham, Hounslow, Richmond upon Thames, Wandsworth",
+    "river": "River Thames",
+    "ll": [
+     -0.28707,
+     51.46896
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
     "area": "Hunstanton coast in Norfolk",
     "county": "Norfolk",
     "river": "North Sea",
@@ -269,45 +212,12 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "Mersey Estuary at Warrington",
-    "county": "Halton, Warrington",
-    "river": "Mersey Estuary",
+    "area": "Tidal Thames riverside from the Thames Barrier to Putney Bridge",
+    "county": "City of London, Greater London, Greenwich, Hammersmith and Fulham, Kensington and Chelsea, Lambeth, Lewisham, Newham, Southwark, Tower Hamlets, Wandsworth, Westminster",
+    "river": "River Thames",
     "ll": [
-     -2.64631,
-     53.36908
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "The tidal Deben estuary",
-    "county": "Suffolk",
-    "river": "River Deben, North Sea",
-    "ll": [
-     1.36909,
-     52.03963
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "The Suffolk and Essex coast from Felixstowe to Clacton including Orwell and Stour estuaries",
-    "county": "Essex, Suffolk",
-    "river": "North Sea, River Orwell, River Deben",
-    "ll": [
-     1.20021,
-     52.00877
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "The Essex coast from Clacton to and including, St Peters Flat and the Colne and Blackwater estuaries",
-    "county": "Essex",
-    "river": "North Sea",
-    "ll": [
-     0.83896,
-     51.7719
+     -0.06914,
+     51.4952
     ]
    },
    {
@@ -368,78 +278,12 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "The Essex coast at Coalhouse Fort",
-    "county": "Thurrock",
-    "river": "Thames Estuary",
-    "ll": [
-     0.42865,
-     51.46292
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "Rivers Brathay, Rothay and Winster",
     "county": "Westmorland and Furness",
     "river": "River Brathay, River Rothay, River Winster",
     "ll": [
      -2.97249,
      54.38244
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Irish Sea from New Brighton to Hoylake",
-    "county": "Wirral",
-    "river": "Irish Sea",
-    "ll": [
-     -3.12438,
-     53.41221
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Irish Sea from Hilbre Island to Heswall",
-    "county": "Cheshire West and Chester, Wirral",
-    "river": "Irish Sea",
-    "ll": [
-     -3.17332,
-     53.35421
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Mersey Estuary from Liverpool and Wirral to Widnes",
-    "county": "Cheshire West and Chester, Halton, Knowsley, Liverpool, Sefton, Wirral",
-    "river": "Mersey Estuary",
-    "ll": [
-     -2.98151,
-     53.39389
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "The Essex coast from St Peters Flat to and including Shoeburyness and the Crouch and Roach estuaries",
-    "county": "Essex, Southend-on-Sea",
-    "river": "River Crouch, River Roach, North Sea",
-    "ll": [
-     0.89491,
-     51.66179
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Dee Estuary from Parkgate to Chester",
-    "county": "Cheshire West and Chester, Wirral",
-    "river": "Dee Estuary",
-    "ll": [
-     -3.04979,
-     53.26071
     ]
    }
   ]
