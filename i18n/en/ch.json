@@ -1,4 +1,17 @@
 {
+ "ch-1172": {
+  "src": "Вода в Цюрихском озере за ночь стала красной",
+  "t": "Water in Lake Zurich turned red overnight",
+  "p": [
+   "By the Bellevue waterfront and in Oberrieden, the water is covered with a red film that looks like thick paint. It is burgundy blood algae, which are in fact cyanobacteria. According to the cantonal office AWEL, they appear in the canton's lakes every autumn and winter, especially when there is no wind.",
+   "They can cause nausea and allergies, so it is best to keep dogs out of the water. The canton cannot monitor every shoreline or close beaches, so people need to check the water themselves."
+  ],
+  "b": [
+   "By the Bellevue waterfront and in Oberrieden, the water is covered with a red film that looks like thick paint.",
+   "It is burgundy blood algae, which are in fact cyanobacteria.",
+   "According to the cantonal office AWEL, they appear in the canton's lakes every autumn and winter, especially when there is no wind."
+  ]
+ },
  "ch-1156": {
   "src": "Швейцария больше не самая дорогая страна Европы, её обогнала Исландия",
   "t": "Switzerland is no longer Europe’s most expensive country: Iceland has overtaken it",
@@ -413,20 +426,6 @@
    "On 3 November the FDFA and Seco added a children's camp to the sanctions list."
   ],
   "src": "Сестра Ким Чен Ына пригрозила закрыть швейцарское бюро в Пхеньяне"
- },
- "ch-1099": {
-  "t": "The missiles that hit the Crimean Bridge are developed in Switzerland",
-  "p": [
-   "The company Destinus said its Ruta cruise missiles struck the bridge two days running and brought down the roadway. Zelensky has a different version. According to him, the Ruta missiles hit the railway section, while the road section was destroyed by Ukrainian 'Palianytsia' missiles. What actually happened is still unclear, NZZ writes.",
-   "Destinus was founded in 2021 in Payerne (canton of Vaud) by Mikhail Kokorich, an entrepreneur from Siberia. In 2024 he gave up his Russian citizenship in protest against the war. Because of Swiss arms export bans, production moved to the Netherlands, but around 200 engineers work in Payerne, building engines and guidance systems.",
-   "One Ruta costs around 350,000 euros, several times cheaper than Western equivalents. The Netherlands has allocated 250 million euros for 700 of these missiles for Ukraine."
-  ],
-  "b": [
-   "Destinus said its Ruta cruise missiles struck the bridge two days running and brought down the roadway.",
-   "Zelensky has a different version.",
-   "According to him, the Ruta missiles hit the railway section, while the road section was destroyed by Ukrainian 'Palianytsia' missiles."
-  ],
-  "src": "Ракеты, которыми ударили по Крымскому мосту, разрабатывают в Швейцарии"
  },
  "ch-1117": {
   "t": "Six arrested after counter-terrorism operation at mosque in Neuhausen",
