@@ -1,27 +1,15 @@
 {
- "updated": "2026-12-28T06:59:10.171Z",
+ "updated": "2026-12-28T17:37:47.242Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
-  "floods": "ok",
+  "floods": "error: HTTP 503",
   "weather": "ok"
  },
  "lines": {
   "ok": true,
   "total": 7,
   "items": [
-   {
-    "id": "northern",
-    "name": "Northern",
-    "bg": "#000000",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "сбой сигнализации",
-    "text": "Не ходит на части линии, сбой сигнализации",
-    "reason": "Northern Line: No service between Stockwell and Morden southbound only due to a signal failure at Clapham South. Tickets will be accepted London Buses, London Trams, Thameslink and South Western Railway services. GOOD SERVICE on the rest of the line."
-   },
    {
     "id": "waterloo-city",
     "name": "Waterloo & City",
@@ -93,13 +81,36 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "SUFFRAGETTE LINE: Sunday 27, Monday 28 and Tuesday 29 December, no service between Woodgrange Park and Barking Riverside. Replacement bus service T operates between Woodgrange Park, East Ham and Barking, use local London Buses services for Barking Riverside."
+   },
+   {
+    "id": "central",
+    "name": "Central",
+    "bg": "#E32017",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Central Line: Minor delays between White City and West Ruislip/ Ealing Broadway and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 3,
+  "total": 6,
   "items": [
+   {
+    "badge": "A3220",
+    "title": "West Cross Route (W11 ,W12 )",
+    "text": "Задержки",
+    "severity": "Serious",
+    "rank": 5,
+    "ll": [
+     -0.218597,
+     51.507286
+    ]
+   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -132,138 +143,33 @@
      -0.214323,
      51.465613
     ]
+   },
+   {
+    "badge": "A3031",
+    "title": "Albert Bridge Road (Kensington & Chelsea,Wandsworth)",
+    "text": "Дорожные работы, дорога частично перекрыта",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.167217,
+     51.48322
+    ]
+   },
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 2,
+    "ll": [
+     -0.15332,
+     51.504823
+    ]
    }
   ]
  },
  "floods": {
-  "ok": true,
-  "total": 11,
-  "severe": 0,
-  "warnings": 1,
-  "alerts": 10,
-  "items": [
-   {
-    "level": 2,
-    "label": "Наводнение ожидается",
-    "area": "Keswick Campsite",
-    "county": "Cumberland",
-    "river": "Derwentwater",
-    "ll": [
-     -3.15139,
-     54.60049
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
-    "county": "Cumberland",
-    "river": "Derwent, Stonethwaite Beck",
-    "ll": [
-     -3.1482,
-     54.55941
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Tidal Thames riverside from Putney Bridge to Teddington Weir",
-    "county": "Greater London, Hammersmith and Fulham, Hounslow, Richmond upon Thames, Wandsworth",
-    "river": "River Thames",
-    "ll": [
-     -0.28707,
-     51.46896
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Hunstanton coast in Norfolk",
-    "county": "Norfolk",
-    "river": "North Sea",
-    "ll": [
-     0.48414,
-     52.92924
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Tidal Thames riverside from the Thames Barrier to Putney Bridge",
-    "county": "City of London, Greater London, Greenwich, Hammersmith and Fulham, Kensington and Chelsea, Lambeth, Lewisham, Newham, Southwark, Tower Hamlets, Wandsworth, Westminster",
-    "river": "River Thames",
-    "ll": [
-     -0.06914,
-     51.4952
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "The tidal Rivers Bure, Ant and Thurne",
-    "county": "Norfolk",
-    "river": "Bure, Ant, Thurne",
-    "ll": [
-     1.56221,
-     52.70167
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Isle of Sheppey and coast from Kemsley to Seasalter",
-    "county": "Kent",
-    "river": "English Channel, The Swale",
-    "ll": [
-     0.84071,
-     51.3714
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Coast from Dartford to Allhallows",
-    "county": "Bexley, Greater London, Kent, Medway",
-    "river": "River Thames",
-    "ll": [
-     0.50315,
-     51.4624
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Tidal Medway, Medway estuary and Isle of Grain",
-    "county": "Kent, Medway",
-    "river": "River Medway",
-    "ll": [
-     0.61042,
-     51.40034
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Coast from Whitstable to Margate",
-    "county": "Kent",
-    "river": "North Sea",
-    "ll": [
-     1.20636,
-     51.3599
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Brathay, Rothay and Winster",
-    "county": "Westmorland and Furness",
-    "river": "River Brathay, River Rothay, River Winster",
-    "ll": [
-     -2.97249,
-     54.38244
-    ]
-   }
-  ]
+  "ok": false
  },
  "weather": {
   "ok": true,
