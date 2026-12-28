@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-27T20:48:34.861Z",
+ "updated": "2026-12-28T00:20:28.266Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
-  "floods": "ok",
+  "floods": "error: HTTP 503",
   "weather": "ok"
  },
  "lines": {
   "ok": true,
-  "total": 8,
+  "total": 9,
   "items": [
    {
     "id": "waterloo-city",
@@ -105,12 +105,24 @@
     "cause": "",
     "text": "Небольшие задержки",
     "reason": "Bakerloo Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. The next - and last - southbound service from Watford will depart at 00:07. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 4,
+  "total": 3,
   "items": [
    {
     "badge": "A1080",
@@ -144,149 +156,11 @@
      -0.214323,
      51.465613
     ]
-   },
-   {
-    "badge": "A4202",
-    "title": "Park Lane (Westminster)",
-    "text": "Мероприятие",
-    "severity": "Moderate",
-    "rank": 2,
-    "ll": [
-     -0.15332,
-     51.504823
-    ]
    }
   ]
  },
  "floods": {
-  "ok": true,
-  "total": 11,
-  "severe": 0,
-  "warnings": 1,
-  "alerts": 10,
-  "items": [
-   {
-    "level": 2,
-    "label": "Наводнение ожидается",
-    "area": "Keswick Campsite",
-    "county": "Cumberland",
-    "river": "Derwentwater",
-    "ll": [
-     -3.15139,
-     54.60049
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
-    "county": "Cumberland",
-    "river": "Derwent, Stonethwaite Beck",
-    "ll": [
-     -3.1482,
-     54.55941
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Tidal Thames riverside from Putney Bridge to Teddington Weir",
-    "county": "Greater London, Hammersmith and Fulham, Hounslow, Richmond upon Thames, Wandsworth",
-    "river": "River Thames",
-    "ll": [
-     -0.28707,
-     51.46896
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Hunstanton coast in Norfolk",
-    "county": "Norfolk",
-    "river": "North Sea",
-    "ll": [
-     0.48414,
-     52.92924
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Tidal Thames riverside from the Thames Barrier to Putney Bridge",
-    "county": "City of London, Greater London, Greenwich, Hammersmith and Fulham, Kensington and Chelsea, Lambeth, Lewisham, Newham, Southwark, Tower Hamlets, Wandsworth, Westminster",
-    "river": "River Thames",
-    "ll": [
-     -0.06914,
-     51.4952
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "The tidal Rivers Bure, Ant and Thurne",
-    "county": "Norfolk",
-    "river": "Bure, Ant, Thurne",
-    "ll": [
-     1.56221,
-     52.70167
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Isle of Sheppey and coast from Kemsley to Seasalter",
-    "county": "Kent",
-    "river": "English Channel, The Swale",
-    "ll": [
-     0.84071,
-     51.3714
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Coast from Dartford to Allhallows",
-    "county": "Bexley, Greater London, Kent, Medway",
-    "river": "River Thames",
-    "ll": [
-     0.50315,
-     51.4624
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Tidal Medway, Medway estuary and Isle of Grain",
-    "county": "Kent, Medway",
-    "river": "River Medway",
-    "ll": [
-     0.61042,
-     51.40034
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Coast from Whitstable to Margate",
-    "county": "Kent",
-    "river": "North Sea",
-    "ll": [
-     1.20636,
-     51.3599
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Brathay, Rothay and Winster",
-    "county": "Westmorland and Furness",
-    "river": "River Brathay, River Rothay, River Winster",
-    "ll": [
-     -2.97249,
-     54.38244
-    ]
-   }
-  ]
+  "ok": false
  },
  "weather": {
   "ok": true,
