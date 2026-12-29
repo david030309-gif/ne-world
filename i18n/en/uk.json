@@ -1,4 +1,16 @@
 {
+ "uk-257": {
+  "src": "Путин ответил Бёрнему на слова об Украине, сказанные на G20",
+  "t": "Putin responds to Burnham's comments on Ukraine at the G20",
+  "p": [
+   "At his first G20 summit, in Miami, British Prime Minister Andy Burnham condemned Russia's invasion of Ukraine and called on Putin to end the war. He added that Britain is not seeking escalation or a strategic defeat for Russia.",
+   "In an interview with Rossiya 1, Putin called the discussion of Ukraine at the G20 inappropriate, but said he had been obliged to respond. He rejected the words \"illegal invasion\" and said a deal is impossible until Kyiv confirms its \"legitimacy\", The Independent reports."
+  ],
+  "b": [
+   "He added that Britain is not seeking escalation or a strategic defeat for Russia.",
+   "In an interview with Rossiya 1, Putin called the discussion of Ukraine at the G20 inappropriate, but said he had been obliged to respond."
+  ]
+ },
  "uk-256": {
   "src": "В Лондоне 18-летнего парня насмерть сбила полицейская машина, ехавшая на экстренный вызов",
   "t": "18-year-old killed in London by police car responding to emergency call",
@@ -680,20 +692,6 @@
    "Housing minister Matthew Pennycook is today introducing a bill in Parliament to reform leasehold in England and Wales.",
    "According to the BBC and the Guardian, new flats will almost no longer be sold as leasehold.",
    "The minister says the cap will take effect in 2028."
-  ]
- },
- "uk-188": {
-  "src": "Завтра Британия не останется без света, «предупреждение National Grid» оказалось фейком",
-  "t": "Britain will not lose power tomorrow: the “National Grid warning” is fake",
-  "p": [
-   "An image supposedly from National Grid has been shared thousands of times on Facebook and Instagram. It claimed that on Thursday, 19 November, from 4pm most of the country would be left without electricity because of a “critical fault” in the grid. People were advised to charge their phones, get a torch ready and not open the fridge.",
-   "National Grid responded that the post is false and no outages are expected. The company asks people to ignore it and report such posts on social media. The fact-checking service Full Fact examined the image on 17 November and found it to be fake. The link in it leads to a page that does not exist.",
-   "If your power does go off, call 105. It is the single number for power cuts in England, Scotland and Wales."
-  ],
-  "b": [
-   "An image supposedly from National Grid has been shared thousands of times on Facebook and Instagram.",
-   "People were advised to charge their phones, get a torch ready and not open the fridge.",
-   "National Grid responded that the post is false and no outages are expected."
   ]
  },
  "uk-240": {
