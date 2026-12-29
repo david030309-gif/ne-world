@@ -18,7 +18,7 @@
     "30 декабря — ярмарка, концерт и комедия",
     "«Кармелит» в новогоднюю ночь до 03:00"
    ],
-   "img": null,
+   "img": "img/il/il-217.jpg",
    "src": {
     "name": "Вести",
     "url": "https://www.vesty.co.il/main/article/b1tidtdbme"
@@ -35,7 +35,13 @@
    "place": "Хайфский театр",
    "start": "2026-12-28T00:00:00+02:00",
    "end": "2026-12-31T23:59:00+02:00",
-   "when": "28–31 декабря"
+   "when": "28–31 декабря",
+   "credit": {
+    "by": "Zvi Roger",
+    "lic": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Haifa_Theatre_0401.jpg",
+    "file": "File:Haifa Theatre 0401.jpg"
+   }
   },
   {
    "id": "il-216",
