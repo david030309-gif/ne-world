@@ -1,99 +1,4 @@
 {
- "il-160": {
-  "src": "Nvidia собирает в Израиле команду по защите ИИ-агентов",
-  "t": "Nvidia is building a team in Israel to secure AI agents",
-  "p": [
-   "Nvidia is setting up a new group of developers in Israel to work on the security of autonomous AI agents, Calcalist reported on 15 December. The group will have several dozen people; the company has not given the exact number of positions.",
-   "Nvidia is currently looking for a group leader, who will hire staff and managers, assign tasks and draw up a work plan. The team will be part of Nvidia's international AI agents division and will work alongside the company's other Israeli teams.",
-   "Unlike ordinary chatbots, AI agents carry out tasks on their own and get access to corporate systems, so what data they see and what they do has to be controlled.",
-   "Earlier in December it was reported that Nvidia plans to double its headcount in Israel. According to the company's August report, it employs about 6,200 people in the country."
-  ],
-  "b": [
-   "Several dozen new jobs will be created.",
-   "The company is looking for a group leader.",
-   "Nvidia currently has about 6,200 employees in Israel."
-  ],
-  "pl": "Israel"
- },
- "il-159": {
-  "src": "Минфин хочет брать плату за вывоз мусора отдельно от арноны",
-  "t": "Finance Ministry wants to charge for rubbish collection separately from arnona",
-  "p": [
-   "The Finance Ministry is considering a separate charge for rubbish collection for Israeli households, on top of arnona (municipal tax). The idea comes from the recommendations of an inter-ministerial committee on waste, NEWSru.co.il reported on 15 December.",
-   "The first option is to pay the Waste Authority according to the size of the flat or the actual amount of rubbish; the recommendations do not name a price per kilogram. The second is the Taipei model, where since 2000 residents have bought special rubbish bags: according to the city, the amount of waste there fell by 39% in the first four months.",
-   "The aim is to reduce the share of rubbish sent to landfill, currently about 80%. The plan also proposes building 38 waste-to-energy plants.",
-   "The Environmental Protection Ministry did not sign the recommendations: under them, powers over waste would pass to a separate body. The decision will be made by Finance Minister Liran Avisar Ben-Horin and Environment Minister Noam Tibon during the discussion of the 2027 budget."
-  ],
-  "b": [
-   "The rubbish charge may become separate from arnona.",
-   "About 80% of waste currently goes to landfill.",
-   "The Environment Ministry did not sign the recommendations."
-  ],
-  "pl": "Israel"
- },
- "il-158": {
-  "src": "«Латет»: в бедности живут около трёх миллионов израильтян",
-  "t": "Latet: around three million Israelis live in poverty",
-  "p": [
-   "The charity Latet presented its alternative poverty report, published every two years, on 15 December. By its count, about 30% of Israel's population, roughly 3 million people, live in poverty.",
-   "Among children, 35% are poor, and according to the organisation about one child in five faces severe food shortages. The situation of poor families has worsened: 75% of them live in extreme poverty, up from 70% in 2024.",
-   "Latet's figures are higher than the official ones because the methodology differs. Bituah Leumi (National Insurance) compares a family's income with the median income, while Latet also takes into account whether a family can cover its basic needs.",
-   "According to official data for 2024, 20.7% of the population (about 2 million), 28% of children and 12.5% of pensioners were below the poverty line. Bituah Leumi's preliminary estimate for 2025 is 21% of the population and 28.8% of children."
-  ],
-  "b": [
-   "Latet puts poverty at 30% of the population, Bituah Leumi at about 21%.",
-   "35% of children live in poverty.",
-   "75% of poor families live in extreme poverty."
-  ],
-  "pl": "Israel"
- },
- "il-157": {
-  "src": "OECD: израильтяне чаще всех в мире пользуются ИИ на работе",
-  "t": "OECD: Israelis use AI at work more than anyone else in the world",
-  "p": [
-   "Israel ranks first among 62 countries for daily use of generative AI at work, according to a new OECD report covered by NEWSru.co.il on 15 December. Every day, 16.5% of Israeli adults use AI for work. In Singapore the figure is about 11%, in the Netherlands about 10%, and the OECD average is 6%.",
-   "About two thirds of working Israelis use AI at work, and 38% use it for their core tasks (the OECD average is about 20%). Including personal use, 87% of adults in Israel use AI, 40% of them every day.",
-   "The survey was carried out together with Google and Ipsos and covered more than 70,000 people. AI is used most by young professionals with higher education and by managers, and least by agricultural and manual workers. The main thing holding people back in developed countries is distrust: fear of data leaks, errors and biased answers.",
-   "OECD economists estimate that the current level of AI adoption could add 0.2–0.6 percentage points a year to productivity growth."
-  ],
-  "b": [
-   "16.5% of adults use AI for work every day.",
-   "The OECD average is 6%.",
-   "More than 70,000 people took part in the survey."
-  ],
-  "pl": "Israel"
- },
- "il-156": {
-  "src": "Посол США в порту Хайфы обсудил возвращение американских круизных лайнеров",
-  "t": "US ambassador discusses the return of American cruise ships at Haifa port",
-  "p": [
-   "On Monday, 14 December, US Ambassador to Israel Mike Huckabee visited Haifa port and met its CEO, David Cohen. The main topic was the resumption of American cruise lines' operations in Israel.",
-   "Besides cruises, they discussed trade between the two countries and the port's inclusion in the planned India–Middle East–Europe Economic Corridor (IMEC). The port's management described its operations and its role in Israel's foreign trade.",
-   "The two sides talked about how to strengthen Haifa's place as a link in the future trade route between Asia and Europe. No dates for the return of cruise ships were given at the meeting."
-  ],
-  "b": [
-   "The meeting took place on 14 December.",
-   "The topic was the return of American cruises.",
-   "Haifa is seen as part of the IMEC corridor."
-  ],
-  "pl": "Haifa, port"
- },
- "il-155": {
-  "src": "Правительство единогласно утвердило госкомиссию по расследованию 7 октября",
-  "t": "Cabinet unanimously approves state commission of inquiry into October 7",
-  "p": [
-   "On Monday, 14 December, Gadi Eisenkot's government unanimously decided to set up a state commission of inquiry into the events of 7 October 2023. The decision came 1,164 days after the Hamas attack.",
-   "The commission will have five members. Under the Commissions of Inquiry Law, the government sets the scope of its work, while the chair and members are appointed by Supreme Court President Yitzhak Amit. The government recommended that he consult his deputy Noam Sohlberg and President Isaac Herzog. The inquiry will cover the period from the end of Operation Protective Edge in August 2014 to the return of Ran Gvili's body in January 2026: military doctrine and readiness, the work of intelligence, the authorities' conduct during the war, the evacuation of residents and the decisions on bringing back the hostages.",
-   "An interim report is expected within a year and final conclusions within two years. During the meeting the scope was narrowed: Transport Minister Keren Terner's proposal to examine Qatar's role was not included in the mandate.",
-   "Supporters of the decision, among them Yair Lapid and the October Council, which brings together bereaved families and former hostages, say the inquiry is long overdue. Opponents, including Itamar Ben-Gvir, some Likud MKs and the Gvura forum of bereaved families, see the commission as political and do not trust the Supreme Court."
-  ],
-  "b": [
-   "The decision was unanimous.",
-   "An interim report is due in a year, the final one in two.",
-   "The members will be appointed by the Supreme Court president."
-  ],
-  "pl": "Jerusalem, Prime Minister's Office"
- },
  "il-161": {
   "src": "Кнессет отменил закон, ограничивавший полномочия юрсоветника правительства",
   "t": "Knesset repeals law that curbed the powers of the government's legal adviser",
@@ -949,5 +854,101 @@
    "The print edition of «Vesti» closed in 2018."
   ],
   "pl": "Israel"
+ },
+ "il-218": {
+  "src": "McDonald's Israel вложит больше 100 млн шекелей в обновление ресторанов",
+  "t": "McDonald's Israel to spend more than NIS 100 million upgrading its restaurants",
+  "p": [
+   "McDonald's Israel announced on 29 December that it will spend more than NIS 100 million on upgrading its restaurants. It is the first major decision by the franchise's new owners: in early December it was bought for 20 years by four Wiz co-founders — Assaf Rappaport, Ami Luttwak, Yinon Costica and Roy Reznik.",
+   "The work will begin in early 2027 and continue in stages throughout the year. Kitchens, self-service kiosks and interiors will be refurbished to the new design McDonald's is rolling out worldwide. The first step will be new grills in the kitchens.",
+   "In 2027 the chain promises to bring in more items from the international menu and to create new ones for Israeli tastes, while continuing to work with local farmers. It recently launched the MyMcDonald's loyalty programme, with points for purchases on the website, in the app and at kiosks.",
+   "McDonald's currently has 238 restaurants in Israel, about 80 of them kosher. The franchise deal was valued at around NIS 500 million."
+  ],
+  "b": [
+   "More than NIS 100 million will go on renovations and new kitchens.",
+   "The work will run through all of 2027, starting with the grills.",
+   "The chain has 238 restaurants, about 80 of them kosher."
+  ],
+  "pl": "Israel"
+ },
+ "il-219": {
+  "src": "Рекорд экзитов — 86,8 млрд долларов, но инвесторы всё чаще уходят за границу",
+  "t": "Exits hit a record $86.8 billion, but investors are increasingly moving abroad",
+  "p": [
+   "Israeli high-tech ended 2026 with a record total of exits: $86.8 billion (as of 10 December). This is according to a report by the IATI association and EY, presented on 27 December.",
+   "About three quarters of the total, $64.8 billion, came from just three cybersecurity deals: Wiz, CyberArk and Armis. Without them, exits came to $22.1 billion, compared with $20.5 billion a year earlier. The number of deals fell: 179 against 207. Almost a third of the exits were generative and agentic AI companies.",
+   "A survey of 61 executives of international companies painted a worrying picture: 43% said that over the past two years at least one project intended for Israel had been moved abroad. 40% rate the country's attractiveness for new investment as low, and 10% as high. The main obstacles are rising salaries (59%) and security uncertainty (53%).",
+   "Israel has 592 R&D centres of international companies, employing about 100,800 people. Almost all the new centres in 2025–2026 came from acquisitions of start-ups rather than being opened from scratch."
+  ],
+  "b": [
+   "Exits totalled $86.8 billion, with three deals accounting for 75%.",
+   "43% of companies have moved projects out of Israel.",
+   "There are 592 international R&D centres with 100,800 employees."
+  ],
+  "pl": "Israel"
+ },
+ "il-220": {
+  "src": "Минобороны: до принятия бюджета не сможем платить поставщикам",
+  "t": "Defence Ministry: we won't be able to pay suppliers until the budget is passed",
+  "p": [
+   "The Defence Ministry has warned that it will not be able to pay its suppliers until the new state budget is approved. The 2027 budget is expected to be passed only around 9 May.",
+   "Until then, an interim arrangement applies: each ministry may spend one twelfth of its 2026 budget per month. For defence, the basis is the core budget — about NIS 85 billion, excluding the costs of the operation and reservists. That comes to around NIS 7 billion a month for January to April.",
+   "Under the coalition agreements, the 2027 defence budget should be NIS 185 billion, about NIS 15 billion a month. The ministry says NIS 7 billion will cover only running costs, pensions, payments to soldiers and the rehabilitation of the wounded, leaving large contractors and small suppliers without money.",
+   "The Defence Ministry is seeking a separate decision that would let it spend more. The Finance Ministry replied that it is preparing a two-year budget and will try to take the ministries' needs into account within the rules."
+  ],
+  "b": [
+   "The 2027 budget is expected around 9 May.",
+   "Until then, defence gets about NIS 7 billion a month.",
+   "Under the agreements, NIS 185 billion a year is needed."
+  ],
+  "pl": "HaKirya, Tel Aviv"
+ },
+ "il-221": {
+  "src": "Минфин сильно поднял прогноз роста экономики: 6% в 2026-м и 6,3% в 2027-м",
+  "t": "Finance Ministry sharply raises growth forecast: 6% in 2026 and 6.3% in 2027",
+  "p": [
+   "The Finance Ministry's chief economist, Shmuel Abramzon, revised the forecast on 21 December: Israel's economy will grow by 6% in 2026 and by 6.3% in 2027. That is 2 and 1.5 percentage points above previous estimates. Growth of 4.9% is expected in 2028.",
+   "Most of the growth comes from Israeli companies expanding production abroad. Without it, growth would be 3.1% in 2026 and 4.5% in 2027. If production abroad grows quickly, 2027 could see 7.3%; with moderate growth, 5.7%.",
+   "Among the risks, the Finance Ministry lists a global downturn, geopolitics, possible international measures against Israel and financial risks in real estate. Growth could be boosted by normalisation with new countries, defence exports and AI.",
+   "The forecast was prepared for the two-year budget for 2027–2028. In October the Bank of Israel expected 5.6% in 2026 and 7.5% in 2027."
+  ],
+  "b": [
+   "The forecast is 6% for 2026 and 6.3% for 2027.",
+   "Without production abroad, it would be 3.1% and 4.5%.",
+   "The best-case scenario for 2027 is 7.3%."
+  ],
+  "pl": "Jerusalem"
+ },
+ "il-222": {
+  "src": "Комиссию Кнессета по алие и абсорбции возглавит Йоси Тайеб из ШАС",
+  "t": "Shas MK Yossi Taieb to chair the Knesset Aliyah and Absorption Committee",
+  "p": [
+   "The Knesset Arrangements Committee on 29 December unanimously approved the chairs of three parliamentary committees from the opposition.",
+   "The Aliyah, Absorption and Diaspora Committee will be chaired by Shas MK Yossi Taieb. It deals with issues facing new immigrants, from the absorption basket to the recognition of diplomas and housing. The State Control Committee went to Moshe Saada (Likud), and the Special Committee for the Rights of the Child to Itamar Ben-Gvir (Otzma Yehudit).",
+   "Overnight into 29 December, the Knesset also expanded the Foreign Affairs and Defence Committee from 17 to 19 members, adding one representative each from the coalition faction Yashar and the opposition Likud. The decision passed 12 votes to none.",
+   "The allocation of committees in the 26th Knesset is continuing: the opposition gets five of more than 30 committees."
+  ],
+  "b": [
+   "Aliyah and Absorption goes to Yossi Taieb (Shas).",
+   "State Control goes to Moshe Saada, and Children's Rights to Ben-Gvir.",
+   "The Defence Committee has been expanded to 19 members."
+  ],
+  "pl": "Knesset"
+ },
+ "il-223": {
+  "src": "Стоп-кран без причины — штраф до 14 400 шекелей: железная дорога подала жалобы в полицию",
+  "t": "Pulling the emergency brake for no reason can cost up to NIS 14,400: Israel Railways files police complaints",
+  "p": [
+   "Israel Railways has filed several complaints with the police, with video footage, after a protest in Tel Aviv on the evening of 19 December. They concern emergency brakes being pulled for no reason, people walking onto the tracks and damage to property.",
+   "At the time, anti-government protesters walked onto the tracks near HaShalom station and stopped trains. The Transport Ministry also reported people climbing overhead line masts near HaHagana station. Service resumed after the people were removed from the tracks.",
+   "Israel Railways reminded the public that pulling the emergency brake or opening an emergency door without need is a criminal offence, with a fine of up to NIS 14,400. Walking onto electrified tracks is forbidden and potentially fatal.",
+   "Ahead of the coming Saturday evenings, when trains are crowded, passengers are asked to be patient and follow the instructions of train crews."
+  ],
+  "b": [
+   "Pulling the emergency brake for no reason carries a fine of up to NIS 14,400.",
+   "The complaints were filed after the protest on 19 December.",
+   "Walking onto live tracks is forbidden."
+  ],
+  "pl": "HaShalom station"
  }
 }
