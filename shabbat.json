@@ -184,7 +184,7 @@
     "Жалобы подали после протеста 19 декабря",
     "Выходить на пути под напряжением запрещено"
    ],
-   "img": null,
+   "img": "img/il/il-223.jpg",
    "src": {
     "name": "The Jerusalem Post",
     "url": "https://www.jpost.com/israel-news/article-919179"
@@ -198,7 +198,13 @@
     32.0736,
     34.793
    ],
-   "place": "Станция «А-Шалом»"
+   "place": "Станция «А-Шалом»",
+   "credit": {
+    "by": "Ynhockey",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_HaShalom_Railway_Station_01.jpg",
+    "file": "File:Tel Aviv HaShalom Railway Station 01.jpg"
+   }
   },
   {
    "id": "il-217",
