@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:38:09.805Z",
+ "updated": "2026-12-29T22:25:10.061Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -71,6 +71,18 @@
     "reason": "SUFFRAGETTE LINE: Sunday 27, Monday 28 and Tuesday 29 December, no service between Woodgrange Park and Barking Riverside. Replacement bus service T operates between Woodgrange Park, East Ham and Barking, use local London Buses services for Barking Riverside."
    },
    {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 7,
+    "status": "Сокращённое движение",
+    "cause": "",
+    "text": "Сокращённое движение",
+    "reason": "MILDMAY LINE: Tuesday 29, Wednesday 30 and Thursday 31 December, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249"
+   },
+   {
     "id": "central",
     "name": "Central",
     "bg": "#E32017",
@@ -78,48 +90,25 @@
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between, Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line."
-   },
-   {
-    "id": "jubilee",
-    "name": "Jubilee",
-    "bg": "#A0A5A9",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "неисправность поезда",
-    "text": "Небольшие задержки, неисправность поезда",
-    "reason": "Jubilee Line: Minor delays due to an earlier faulty train at West Ham."
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Central Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 10,
+  "total": 4,
   "items": [
    {
     "badge": "A13",
     "title": "Alfreds Way (Barking & Dagenham,Newham)",
     "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
+    "severity": "Moderate",
+    "rank": 4,
     "ll": [
      0.084986,
      51.528677
-    ]
-   },
-   {
-    "badge": "A21",
-    "title": "Rushey Green (Lewisham)",
-    "text": "Emergency service incidents",
-    "severity": "Serious",
-    "rank": 5,
-    "ll": [
-     -0.019965,
-     51.444821
     ]
    },
    {
@@ -154,27 +143,27 @@
      -0.214323,
      51.465613
     ]
-   },
-   {
-    "badge": "A315",
-    "title": "Kensington Road (Kensington & Chelsea,Westminster)",
-    "text": "Asset issues",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.180357,
-     51.501477
-    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 3,
+  "total": 9,
   "severe": 0,
-  "warnings": 0,
-  "alerts": 3,
+  "warnings": 1,
+  "alerts": 8,
   "items": [
+   {
+    "level": 2,
+    "label": "Наводнение ожидается",
+    "area": "Dragley Beck at Ulverston from Dragley Beck Bridge on Well Lane downstream to South Ulverston",
+    "county": "Westmorland and Furness",
+    "river": "Dragley Beck",
+    "ll": [
+     -3.07665,
+     54.18964
+    ]
+   },
    {
     "level": 3,
     "label": "Может подняться вода",
@@ -184,6 +173,17 @@
     "ll": [
      -3.1482,
      54.55941
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Seven catchment",
+    "county": "North Yorkshire",
+    "river": "River Seven",
+    "ll": [
+     -0.86206,
+     54.22369
     ]
    },
    {
@@ -206,6 +206,50 @@
     "ll": [
      1.56221,
      52.70167
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Rivers Duddon, Crake and Mill Beck",
+    "county": "Cumberland, Westmorland and Furness",
+    "river": "River Duddon, River Crake, Mill Beck",
+    "ll": [
+     -3.21857,
+     54.30575
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper River Ure",
+    "county": "North Yorkshire",
+    "river": "River Ure",
+    "ll": [
+     -1.97954,
+     54.28988
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper River Wharfe",
+    "county": "Bradford, Leeds, North Yorkshire",
+    "river": "River Wharfe",
+    "ll": [
+     -1.95038,
+     54.04696
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Lower River Wharfe",
+    "county": "Leeds, North Yorkshire",
+    "river": "River Wharfe, Kel Beck, Town Beck, Collingham Beck, Fir Green Beck, Bramham Beck",
+    "ll": [
+     -1.44798,
+     53.89685
     ]
    }
   ]
