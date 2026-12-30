@@ -679,21 +679,6 @@
   ],
   "b": []
  },
- "uk-189": {
-  "src": "Британия начинает отменять лизхолд, плату за землю ограничат £250 в год",
-  "t": "Britain begins abolishing leasehold, with ground rent capped at £250 a year",
-  "p": [
-   "Housing minister Matthew Pennycook is today introducing a bill in Parliament to reform leasehold in England and Wales. According to the BBC and the Guardian, new flats will almost no longer be sold as leasehold. It will be replaced by commonhold, under which residents collectively own and run the building themselves.",
-   "Ground rent for existing owners will be capped at £250 a year and become a peppercorn after 40 years. The minister says the cap will take effect in 2028. Switching to commonhold will require the agreement of half of a building's residents, not all of them. Freeholders will also lose the right to take back a flat over small debts.",
-   "The ban on new leasehold flats, according to Pennycook, will only come into force after the next election. Freeholders are threatening legal action and say investors will lose £18.7 billion.",
-   "If you own a leasehold flat, nothing changes straight away. But from 2028 you will not have to pay more than £250 a year in ground rent."
-  ],
-  "b": [
-   "Housing minister Matthew Pennycook is today introducing a bill in Parliament to reform leasehold in England and Wales.",
-   "According to the BBC and the Guardian, new flats will almost no longer be sold as leasehold.",
-   "The minister says the cap will take effect in 2028."
-  ]
- },
  "uk-240": {
   "src": "JPMorgan хочет построить в Лондоне стеклянную пирамиду высотой 265 метров",
   "t": "JPMorgan wants to build a 265-metre glass pyramid in London",
@@ -856,6 +841,18 @@
    "Outsiders gained access to customer records in an old data centre, gov.uk says.",
    "They contain names, addresses and the dates people contacted HMRC.",
    "Tax accounts were not affected, and HMRC found no signs of fraud."
+  ]
+ },
+ "uk-258": {
+  "src": "Morrisons закроет 36 магазинов у дома, первые уже в январе",
+  "t": "Morrisons to close 36 convenience stores, the first in January",
+  "p": [
+   "These are former McColl's shops, which the chain calls Morrisons Daily. The closures will affect about 2% of its convenience stores, with a tough market and rising costs given as the reason. According to Post Office notices, 12 shops will close between 13 and 25 January and another 4 in May, among them branches in Cardiff, Walsall, Wolverhampton, Sunderland and Bath. The remaining locations and the number of jobs lost have not yet been named, The Independent reports."
+  ],
+  "b": [
+   "These are former McColl's shops, which the chain calls Morrisons Daily.",
+   "The closures will affect about 2% of its convenience stores, with a tough market and rising costs given as the reason.",
+   "The remaining locations and the number of jobs lost have not yet been named, The Independent reports."
   ]
  }
 }
