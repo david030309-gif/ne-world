@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:58:47.743Z",
+ "updated": "2026-12-30T17:33:02.093Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 3,
   "items": [
    {
     "id": "elizabeth",
@@ -33,24 +33,25 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+   },
+   {
+    "id": "district",
+    "name": "District",
+    "bg": "#00782A",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "происшествие с пассажиром",
+    "text": "Небольшие задержки, происшествие с пассажиром",
+    "reason": "District Line: Minor delays between Whitechapel and Tower Hill due to an earlier customer incident at Aldgate East. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 6,
+  "total": 4,
   "items": [
-   {
-    "badge": "A13",
-    "title": "Alfreds Way (Barking & Dagenham,Newham)",
-    "text": "Дорожные работы, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
-    "ll": [
-     0.084986,
-     51.528677
-    ]
-   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -85,17 +86,6 @@
     ]
    },
    {
-    "badge": "A2204",
-    "title": "Ferry Approach (Greenwich)",
-    "text": "Задержки",
-    "severity": "Moderate",
-    "rank": 2,
-    "ll": [
-     0.060331,
-     51.496148
-    ]
-   },
-   {
     "badge": "A107",
     "title": "Lower Clapton Road (Hackney)",
     "text": "Дорожные работы",
@@ -110,10 +100,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 4,
+  "total": 2,
   "severe": 0,
   "warnings": 0,
-  "alerts": 4,
+  "alerts": 2,
   "items": [
    {
     "level": 3,
@@ -129,17 +119,6 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "Hunstanton coast in Norfolk",
-    "county": "Norfolk",
-    "river": "North Sea",
-    "ll": [
-     0.48414,
-     52.92924
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
     "area": "The tidal Rivers Bure, Ant and Thurne",
     "county": "Norfolk",
     "river": "Bure, Ant, Thurne",
@@ -147,28 +126,52 @@
      1.56221,
      52.70167
     ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Lower River Wharfe",
-    "county": "Leeds, North Yorkshire",
-    "river": "River Wharfe, Kel Beck, Town Beck, Collingham Beck, Fir Green Beck, Bramham Beck",
-    "ll": [
-     -1.44798,
-     53.89685
-    ]
    }
   ]
  },
  "weather": {
   "ok": true,
-  "total": 5,
+  "total": 22,
   "items": [
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: снег",
+    "title": "Yellow warning of snow affecting South West England"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: ветер",
+    "title": "Yellow warning of wind affecting South West England"
+   },
    {
     "color": "Yellow",
     "text": "Жёлтое предупреждение: снег, гололёд",
     "title": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian &amp; Borders"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: снег, гололёд",
+    "title": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian &amp; Borders"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: снег",
+    "title": "Yellow warning of snow affecting East of England"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: снег",
+    "title": "Yellow warning of snow affecting East Midlands"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: снег, гололёд",
+    "title": "Yellow warning of snow, ice affecting East Midlands"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: снег, гололёд",
+    "title": "Yellow warning of snow, ice affecting Grampian"
    },
    {
     "color": "Yellow",
@@ -183,7 +186,57 @@
    {
     "color": "Yellow",
     "text": "Жёлтое предупреждение: снег, гололёд",
+    "title": "Yellow warning of snow, ice affecting Highlands &amp; Eilean Siar"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: снег, гололёд",
+    "title": "Yellow warning of snow, ice affecting North East England"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: снег, гололёд",
+    "title": "Yellow warning of snow, ice affecting North West England"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: снег, гололёд",
+    "title": "Yellow warning of snow, ice affecting Orkney &amp; Shetland"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: снег",
+    "title": "Yellow warning of snow affecting London &amp; South East England"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: снег, гололёд",
     "title": "Yellow warning of snow, ice affecting Central, Tayside &amp; Fife"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: снег, гололёд",
+    "title": "Yellow warning of snow, ice affecting Central, Tayside &amp; Fife"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: снег",
+    "title": "Yellow warning of snow affecting Wales"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: снег",
+    "title": "Yellow warning of snow affecting West Midlands"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: снег, гололёд",
+    "title": "Yellow warning of snow, ice affecting Yorkshire &amp; Humber"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: снег, гололёд",
+    "title": "Yellow warning of snow, ice affecting Strathclyde"
    },
    {
     "color": "Yellow",
