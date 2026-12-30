@@ -1,4 +1,18 @@
 {
+ "ch-1175": {
+  "src": "У страховой Mobiliar украли данные почти 700 000 клиентов",
+  "t": "Data of almost 700,000 Mobiliar customers stolen",
+  "p": [
+   "The insurer had initially spoken of 10,000. The hackers saw names, customer numbers and email addresses, and in some cases contracts and claims documents. No passwords were stolen. Mobiliar will contact everyone affected itself.",
+   "In the past week, Interdiscount, Landi, Datasport and Railaway (SBB) have also reported data breaches.",
+   "If you are a customer of any of them, be careful with emails, text messages and calls in their name. Fraudsters may know your name and what you ordered. Do not click on links and do not give out any codes."
+  ],
+  "b": [
+   "The insurer had initially spoken of 10,000.",
+   "The hackers saw names, customer numbers and email addresses, and in some cases contracts and claims documents.",
+   "Mobiliar will contact everyone affected itself."
+  ]
+ },
  "ch-1173": {
   "src": "Китайские электромобили могут отправлять данные о вас в Китай",
   "t": "Chinese electric cars may be sending data about you to China",
@@ -397,21 +411,6 @@
    "According to the Zurich cantonal police, 10 people were injured: six with minor injuries and four with moderate injuries."
   ],
   "src": "Крупная авария на A1 под Цюрихом, 10 человек пострадали"
- },
- "ch-1106": {
-  "t": "Switzerland has frozen Russian assets worth CHF 8.5 billion",
-  "p": [
-   "The value of Russian financial assets blocked in Switzerland has reached CHF 8.5 billion.",
-   "The increase is due both to new freezes and to a rise in the market value of certain assets, in particular gold.",
-   "In addition to financial assets, the following have been frozen:<br>14 properties;<br>sports and luxury cars;<br>aircraft;<br>works of art;<br>furniture and musical instruments.",
-   "The assets belong to individuals, companies and organisations on the sanctions lists in connection with Russia."
-  ],
-  "b": [
-   "The value of Russian financial assets blocked in Switzerland has reached CHF 8.5 billion.",
-   "The increase is due both to new freezes and to a rise in the market value of certain assets, in particular gold.",
-   "Besides financial assets, 14 properties, cars, aircraft, works of art, furniture and musical instruments have been frozen."
-  ],
-  "src": "Швейцария заморозила российские активы на 8,5 млрд франков"
  },
  "ch-1117": {
   "t": "Six arrested after counter-terrorism operation at mosque in Neuhausen",
