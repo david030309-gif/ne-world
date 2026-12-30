@@ -406,7 +406,7 @@
     "Курс — средний банковский за прошлый рабочий день",
     "Цены на сайте всё ещё в долларах"
    ],
-   "img": null,
+   "img": "img/il/il-212.jpg",
    "src": {
     "name": "NEWSru.co.il",
     "url": "https://www.newsru.co.il/finance/28dec2026/elal305.html"
@@ -420,7 +420,13 @@
     32.0055,
     34.8854
    ],
-   "place": "Аэропорт Бен-Гурион"
+   "place": "Аэропорт Бен-Гурион",
+   "credit": {
+    "by": "Mitchul Hope",
+    "lic": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:20241029_141255_El_Al_Boeing_787-8_Dreamliner_%E2%80%93_4X-ERC.jpg",
+    "file": "File:20241029 141255 El Al Boeing 787-8 Dreamliner – 4X-ERC.jpg"
+   }
   },
   {
    "id": "il-211",
