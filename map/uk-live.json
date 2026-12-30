@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:25:10.061Z",
+ "updated": "2026-12-30T09:58:47.743Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,20 +8,8 @@
  },
  "lines": {
   "ok": true,
-  "total": 7,
+  "total": 2,
   "items": [
-   {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 5,
-    "status": "Частично закрыта",
-    "cause": "погода",
-    "text": "Частично закрыта, погода",
-    "reason": "DISTRICT LINE: Boxing Day, 26 December to Tuesday 29 December, no westbound service from Upney to East Ham, and no eastbound service from East Ham to Barking. There will also be no HAMMERSMITH & CITY LINE services between Moorgate and Barking. c2c services will not operate on Boxing Day but operate between Fenchurch Street, Limehouse, West Ham, Barking and Upminster on other days (no trains to/from Liverpool Street). Replacement bus service DL7 operates between East Ham, Barking and Upney."
-   },
    {
     "id": "elizabeth",
     "name": "Elizabeth",
@@ -35,18 +23,6 @@
     "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
    },
    {
-    "id": "hammersmith-city",
-    "name": "Hammersmith & City",
-    "bg": "#F3A9BB",
-    "fg": "#111",
-    "mode": "tube",
-    "severity": 5,
-    "status": "Частично закрыта",
-    "cause": "погода",
-    "text": "Частично закрыта, погода",
-    "reason": "HAMMERSMITH & CITY LINE: Boxing Day, 26 December to Tuesday 29 December, no service between Moorgate and Barking. There will also be no DISTRICT LINE service between East Ham and Barking / Upney. c2c services will not operate on Boxing Day but operate between Fenchurch Street, Limehouse, West Ham, Barking and Upminster on other days (no trains to/from Liverpool Street). Replacement bus service DL7 operates between East Ham, Barking and Upney."
-   },
-   {
     "id": "piccadilly",
     "name": "Piccadilly",
     "bg": "#003688",
@@ -57,48 +33,12 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
-   },
-   {
-    "id": "suffragette",
-    "name": "Suffragette",
-    "bg": "#18A95D",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 5,
-    "status": "Частично закрыта",
-    "cause": "погода",
-    "text": "Частично закрыта, погода",
-    "reason": "SUFFRAGETTE LINE: Sunday 27, Monday 28 and Tuesday 29 December, no service between Woodgrange Park and Barking Riverside. Replacement bus service T operates between Woodgrange Park, East Ham and Barking, use local London Buses services for Barking Riverside."
-   },
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 7,
-    "status": "Сокращённое движение",
-    "cause": "",
-    "text": "Сокращённое движение",
-    "reason": "MILDMAY LINE: Tuesday 29, Wednesday 30 and Thursday 31 December, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249"
-   },
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Central Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 4,
+  "total": 6,
   "items": [
    {
     "badge": "A13",
@@ -143,27 +83,38 @@
      -0.214323,
      51.465613
     ]
+   },
+   {
+    "badge": "A2204",
+    "title": "Ferry Approach (Greenwich)",
+    "text": "Задержки",
+    "severity": "Moderate",
+    "rank": 2,
+    "ll": [
+     0.060331,
+     51.496148
+    ]
+   },
+   {
+    "badge": "A107",
+    "title": "Lower Clapton Road (Hackney)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 2,
+    "ll": [
+     -0.051569,
+     51.551132
+    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 9,
+  "total": 4,
   "severe": 0,
-  "warnings": 1,
-  "alerts": 8,
+  "warnings": 0,
+  "alerts": 4,
   "items": [
-   {
-    "level": 2,
-    "label": "Наводнение ожидается",
-    "area": "Dragley Beck at Ulverston from Dragley Beck Bridge on Well Lane downstream to South Ulverston",
-    "county": "Westmorland and Furness",
-    "river": "Dragley Beck",
-    "ll": [
-     -3.07665,
-     54.18964
-    ]
-   },
    {
     "level": 3,
     "label": "Может подняться вода",
@@ -173,17 +124,6 @@
     "ll": [
      -3.1482,
      54.55941
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Seven catchment",
-    "county": "North Yorkshire",
-    "river": "River Seven",
-    "ll": [
-     -0.86206,
-     54.22369
     ]
    },
    {
@@ -206,39 +146,6 @@
     "ll": [
      1.56221,
      52.70167
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Rivers Duddon, Crake and Mill Beck",
-    "county": "Cumberland, Westmorland and Furness",
-    "river": "River Duddon, River Crake, Mill Beck",
-    "ll": [
-     -3.21857,
-     54.30575
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper River Ure",
-    "county": "North Yorkshire",
-    "river": "River Ure",
-    "ll": [
-     -1.97954,
-     54.28988
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper River Wharfe",
-    "county": "Bradford, Leeds, North Yorkshire",
-    "river": "River Wharfe",
-    "ll": [
-     -1.95038,
-     54.04696
     ]
    },
    {
