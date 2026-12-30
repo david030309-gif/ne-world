@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:33:02.093Z",
+ "updated": "2026-12-30T22:54:36.672Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -35,22 +35,22 @@
     "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
    },
    {
-    "id": "district",
-    "name": "District",
-    "bg": "#00782A",
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
     "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "происшествие с пассажиром",
-    "text": "Небольшие задержки, происшествие с пассажиром",
-    "reason": "District Line: Minor delays between Whitechapel and Tower Hill due to an earlier customer incident at Aldgate East. GOOD SERVICE on the rest of the line."
+    "mode": "overground",
+    "severity": 7,
+    "status": "Сокращённое движение",
+    "cause": "",
+    "text": "Сокращённое движение",
+    "reason": "MILDMAY LINE: Tuesday 29, Wednesday 30 and Thursday 31 December, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249"
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 4,
+  "total": 3,
   "items": [
    {
     "badge": "A1080",
@@ -83,17 +83,6 @@
     "ll": [
      -0.214323,
      51.465613
-    ]
-   },
-   {
-    "badge": "A107",
-    "title": "Lower Clapton Road (Hackney)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 2,
-    "ll": [
-     -0.051569,
-     51.551132
     ]
    }
   ]
