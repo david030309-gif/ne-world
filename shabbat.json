@@ -150,7 +150,7 @@
     "Госконтроль — Моше Саада, права ребёнка — Бен-Гвир",
     "Комиссия по обороне расширена до 19 человек"
    ],
-   "img": null,
+   "img": "img/il/il-222.jpg",
    "src": {
     "name": "NEWSru.co.il",
     "url": "https://www.newsru.co.il/israel/29dec2026/vaadot514.html"
@@ -164,7 +164,13 @@
     31.7767,
     35.2052
    ],
-   "place": "Кнессет"
+   "place": "Кнессет",
+   "credit": {
+    "by": "Suicasmo",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Knesset_building_20180705.jpg",
+    "file": "File:Knesset building 20180705.jpg"
+   }
   },
   {
    "id": "il-223",
