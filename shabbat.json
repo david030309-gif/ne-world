@@ -273,7 +273,7 @@
     "Регистрацию на Россию суд отменил в 2022 году",
     "Участок куплен в 1859 году"
    ],
-   "img": null,
+   "img": "img/il/il-216.jpg",
    "src": {
     "name": "NEWSru.co.il",
     "url": "https://www.newsru.co.il/press/28dec2026/apj_107.html"
@@ -287,7 +287,13 @@
     31.7781,
     35.2298
    ],
-   "place": "Старый город Иерусалима"
+   "place": "Старый город Иерусалима",
+   "credit": {
+    "by": "معتز توفيق اغبارية",
+    "lic": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Church_of_St_Alexander_Nevsky,_Jerusalem.jpg",
+    "file": "File:Church of St Alexander Nevsky, Jerusalem.jpg"
+   }
   },
   {
    "id": "il-215",
