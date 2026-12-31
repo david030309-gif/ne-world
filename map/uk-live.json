@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:44:24.259Z",
+ "updated": "2026-12-31T18:13:48.893Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 4,
   "items": [
    {
     "id": "waterloo-city",
@@ -47,35 +47,34 @@
     "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
    },
    {
-    "id": "bakerloo",
-    "name": "Bakerloo",
-    "bg": "#B36305",
-    "fg": "#fff",
+    "id": "hammersmith-city",
+    "name": "Hammersmith & City",
+    "bg": "#F3A9BB",
+    "fg": "#111",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
     "cause": "",
     "text": "Небольшие задержки",
-    "reason": "Bakerloo Line: Minor delays due to train cancellations."
-   },
-   {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 9,
-    "status": "Небольшие задержки",
-    "cause": "погода",
-    "text": "Небольшие задержки, погода",
-    "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line."
+    "reason": "Hammersmith and City Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 3,
+  "total": 6,
   "items": [
+   {
+    "badge": "!",
+    "title": "Belvedere Road",
+    "text": "Мероприятие, дорога частично перекрыта",
+    "severity": "Serious",
+    "rank": 6,
+    "ll": [
+     -0.133147,
+     51.505246
+    ]
+   },
    {
     "badge": "A1080",
     "title": "Westbury Avenue (Haringey)",
@@ -108,16 +107,159 @@
      -0.214323,
      51.465613
     ]
+   },
+   {
+    "badge": "A4020",
+    "title": "the Broadway (Ealing)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 2,
+    "ll": [
+     -0.389156,
+     51.513107
+    ]
+   },
+   {
+    "badge": "A107",
+    "title": "Lower Clapton Road (Hackney)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 2,
+    "ll": [
+     -0.051569,
+     51.551132
+    ]
    }
   ]
  },
  "floods": {
   "ok": true,
-  "total": 3,
+  "total": 17,
   "severe": 0,
   "warnings": 0,
-  "alerts": 3,
+  "alerts": 17,
   "items": [
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper Bristol Avon area",
+    "county": "Gloucestershire, South Gloucestershire, Wiltshire",
+    "river": "Bristol River Avon",
+    "ll": [
+     -2.05331,
+     51.53083
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Christchurch Harbour",
+    "county": "Bournemouth, Christchurch and Poole",
+    "river": "English Channel",
+    "ll": [
+     -1.76465,
+     50.72976
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Climping Seafront",
+    "county": "West Sussex",
+    "river": "English Channel",
+    "ll": [
+     -0.56745,
+     50.80291
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Axe area",
+    "county": "Devon, Dorset Council, Somerset",
+    "river": "River Coly, River Yarty, Umborne Brook",
+    "ll": [
+     -3.01594,
+     50.78851
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Combe Haven",
+    "county": "East Sussex",
+    "river": "Combe Haven",
+    "ll": [
+     0.50116,
+     50.86811
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "North Somerset area",
+    "county": "Bath and North East Somerset, North Somerset, Somerset",
+    "river": "Congresbury Yeo, Cheddar Yeo, River Axe, River Banwell",
+    "ll": [
+     -2.82904,
+     51.26
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Teign area",
+    "county": "Devon, Torbay",
+    "river": "River Teign, River Bovey, River Lemon, River Kenn",
+    "ll": [
+     -3.68379,
+     50.61404
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "South Somerset Rivers, Upper Reaches",
+    "county": "Dorset Council, Somerset",
+    "river": "River Parrett, River Isle",
+    "ll": [
+     -2.85611,
+     50.96685
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Western Rother",
+    "county": "Hampshire, West Sussex",
+    "river": "Western Rother",
+    "ll": [
+     -0.72489,
+     50.98655
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Cuckmere River",
+    "county": "East Sussex",
+    "river": "Cuckmere River",
+    "ll": [
+     0.19718,
+     50.85065
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Adur East Branch",
+    "county": "East Sussex, West Sussex",
+    "river": "Adur",
+    "ll": [
+     -0.21887,
+     50.96028
+    ]
+   },
    {
     "level": 3,
     "label": "Может подняться вода",
@@ -132,12 +274,45 @@
    {
     "level": 3,
     "label": "Может подняться вода",
-    "area": "Somerset coast at Porlock Weir",
+    "area": "West Somerset Streams",
     "county": "Somerset",
-    "river": "Bristol Channel",
+    "river": "Horner Water, River Aller, Washford River, Hawkcombe Stream, Monksilver Stream, Doniford Stream",
     "ll": [
-     -3.60262,
-     51.2194
+     -3.3772,
+     51.15203
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "West coast of Dorset",
+    "county": "Dorset Council",
+    "river": "English Channel",
+    "ll": [
+     -2.69556,
+     50.68631
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Langney Haven",
+    "county": "East Sussex",
+    "river": "Langney Haven",
+    "ll": [
+     0.33522,
+     50.84123
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Uck",
+    "county": "East Sussex",
+    "river": "Uck",
+    "ll": [
+     0.11121,
+     50.96537
     ]
    },
    {
@@ -155,7 +330,7 @@
  },
  "weather": {
   "ok": true,
-  "total": 30,
+  "total": 20,
   "items": [
    {
     "color": "Yellow",
@@ -174,11 +349,6 @@
    },
    {
     "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег, гололёд",
-    "title": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian &amp; Borders"
-   },
-   {
-    "color": "Yellow",
     "text": "Жёлтое предупреждение: снег",
     "title": "Yellow warning of snow affecting East of England"
    },
@@ -194,18 +364,8 @@
    },
    {
     "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег, гололёд",
-    "title": "Yellow warning of snow, ice affecting East Midlands"
-   },
-   {
-    "color": "Yellow",
     "text": "Жёлтое предупреждение: гололёд",
     "title": "Yellow warning of ice affecting Grampian"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег, гололёд",
-    "title": "Yellow warning of snow, ice affecting Grampian"
    },
    {
     "color": "Yellow",
@@ -214,18 +374,8 @@
    },
    {
     "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег, гололёд",
-    "title": "Yellow warning of snow, ice affecting Highlands &amp; Eilean Siar"
-   },
-   {
-    "color": "Yellow",
     "text": "Жёлтое предупреждение: гололёд",
     "title": "Yellow warning of ice affecting North East England"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег, гололёд",
-    "title": "Yellow warning of snow, ice affecting North East England"
    },
    {
     "color": "Yellow",
@@ -239,18 +389,8 @@
    },
    {
     "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег, гололёд",
-    "title": "Yellow warning of snow, ice affecting North West England"
-   },
-   {
-    "color": "Yellow",
     "text": "Жёлтое предупреждение: гололёд",
     "title": "Yellow warning of ice affecting Orkney &amp; Shetland"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег, гололёд",
-    "title": "Yellow warning of snow, ice affecting Orkney &amp; Shetland"
    },
    {
     "color": "Yellow",
@@ -261,11 +401,6 @@
     "color": "Yellow",
     "text": "Жёлтое предупреждение: гололёд",
     "title": "Yellow warning of ice affecting Central, Tayside &amp; Fife"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег, гололёд",
-    "title": "Yellow warning of snow, ice affecting Central, Tayside &amp; Fife"
    },
    {
     "color": "Yellow",
@@ -294,18 +429,8 @@
    },
    {
     "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег, гололёд",
-    "title": "Yellow warning of snow, ice affecting Yorkshire &amp; Humber"
-   },
-   {
-    "color": "Yellow",
     "text": "Жёлтое предупреждение: гололёд",
     "title": "Yellow warning of ice affecting Strathclyde"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег, гололёд",
-    "title": "Yellow warning of snow, ice affecting Strathclyde"
    }
   ]
  },
