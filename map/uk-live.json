@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:13:48.893Z",
+ "updated": "2026-12-31T23:35:41.440Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 4,
+  "total": 5,
   "items": [
    {
     "id": "waterloo-city",
@@ -47,22 +47,34 @@
     "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
    },
    {
-    "id": "hammersmith-city",
-    "name": "Hammersmith & City",
-    "bg": "#F3A9BB",
-    "fg": "#111",
+    "id": "windrush",
+    "name": "Windrush",
+    "bg": "#DC241F",
+    "fg": "#fff",
+    "mode": "overground",
+    "severity": 5,
+    "status": "Частично закрыта",
+    "cause": "погода",
+    "text": "Частично закрыта, погода",
+    "reason": "WINDRUSH LINE: From 2045 Thursday 31 December until 1030 New Years Day 1 January, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
     "mode": "tube",
     "severity": 9,
     "status": "Небольшие задержки",
-    "cause": "",
-    "text": "Небольшие задержки",
-    "reason": "Hammersmith and City Line: Minor delays due to train cancellations."
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Metropolitan Line: Minor delays between Amersham and Moor Park due to train cancellations. The next southbound train to depart from Amersham will be at 23:18. GOOD SERVICE on the rest of the line."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 6,
+  "total": 4,
   "items": [
    {
     "badge": "!",
@@ -106,28 +118,6 @@
     "ll": [
      -0.214323,
      51.465613
-    ]
-   },
-   {
-    "badge": "A4020",
-    "title": "the Broadway (Ealing)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 2,
-    "ll": [
-     -0.389156,
-     51.513107
-    ]
-   },
-   {
-    "badge": "A107",
-    "title": "Lower Clapton Road (Hackney)",
-    "text": "Дорожные работы",
-    "severity": "Moderate",
-    "rank": 2,
-    "ll": [
-     -0.051569,
-     51.551132
     ]
    }
   ]
