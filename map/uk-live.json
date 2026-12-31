@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:54:36.672Z",
+ "updated": "2026-12-31T03:11:06.808Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 2,
   "items": [
    {
     "id": "elizabeth",
@@ -33,18 +33,6 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
-   },
-   {
-    "id": "mildmay",
-    "name": "Mildmay",
-    "bg": "#006FE6",
-    "fg": "#fff",
-    "mode": "overground",
-    "severity": 7,
-    "status": "Сокращённое движение",
-    "cause": "",
-    "text": "Сокращённое движение",
-    "reason": "MILDMAY LINE: Tuesday 29, Wednesday 30 and Thursday 31 December, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249"
    }
   ]
  },
@@ -120,7 +108,7 @@
  },
  "weather": {
   "ok": true,
-  "total": 22,
+  "total": 17,
   "items": [
    {
     "color": "Yellow",
@@ -131,11 +119,6 @@
     "color": "Yellow",
     "text": "Жёлтое предупреждение: ветер",
     "title": "Yellow warning of wind affecting South West England"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег, гололёд",
-    "title": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian &amp; Borders"
    },
    {
     "color": "Yellow",
@@ -161,16 +144,6 @@
     "color": "Yellow",
     "text": "Жёлтое предупреждение: снег, гололёд",
     "title": "Yellow warning of snow, ice affecting Grampian"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег, гололёд",
-    "title": "Yellow warning of snow, ice affecting Grampian"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег, гололёд",
-    "title": "Yellow warning of snow, ice affecting Highlands &amp; Eilean Siar"
    },
    {
     "color": "Yellow",
@@ -204,11 +177,6 @@
    },
    {
     "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег, гололёд",
-    "title": "Yellow warning of snow, ice affecting Central, Tayside &amp; Fife"
-   },
-   {
-    "color": "Yellow",
     "text": "Жёлтое предупреждение: снег",
     "title": "Yellow warning of snow affecting Wales"
    },
@@ -221,11 +189,6 @@
     "color": "Yellow",
     "text": "Жёлтое предупреждение: снег, гололёд",
     "title": "Yellow warning of snow, ice affecting Yorkshire &amp; Humber"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег, гололёд",
-    "title": "Yellow warning of snow, ice affecting Strathclyde"
    },
    {
     "color": "Yellow",
