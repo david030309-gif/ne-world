@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:11:06.808Z",
+ "updated": "2026-12-31T10:44:24.259Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,8 +8,20 @@
  },
  "lines": {
   "ok": true,
-  "total": 2,
+  "total": 5,
   "items": [
+   {
+    "id": "waterloo-city",
+    "name": "Waterloo & City",
+    "bg": "#95CDBA",
+    "fg": "#111",
+    "mode": "tube",
+    "severity": 4,
+    "status": "Закрыта (плановые работы)",
+    "cause": "погода",
+    "text": "Закрыта (плановые работы), погода",
+    "reason": "WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+   },
    {
     "id": "elizabeth",
     "name": "Elizabeth",
@@ -20,7 +32,7 @@
     "status": "Частично закрыта",
     "cause": "погода",
     "text": "Частично закрыта, погода",
-    "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone."
+    "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
    },
    {
     "id": "piccadilly",
@@ -33,6 +45,30 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+   },
+   {
+    "id": "bakerloo",
+    "name": "Bakerloo",
+    "bg": "#B36305",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Bakerloo Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -77,10 +113,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 2,
+  "total": 3,
   "severe": 0,
   "warnings": 0,
-  "alerts": 2,
+  "alerts": 3,
   "items": [
    {
     "level": 3,
@@ -91,6 +127,17 @@
     "ll": [
      -3.1482,
      54.55941
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Somerset coast at Porlock Weir",
+    "county": "Somerset",
+    "river": "Bristol Channel",
+    "ll": [
+     -3.60262,
+     51.2194
     ]
    },
    {
@@ -108,7 +155,7 @@
  },
  "weather": {
   "ok": true,
-  "total": 17,
+  "total": 30,
   "items": [
    {
     "color": "Yellow",
@@ -119,6 +166,11 @@
     "color": "Yellow",
     "text": "Жёлтое предупреждение: ветер",
     "title": "Yellow warning of wind affecting South West England"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: гололёд",
+    "title": "Yellow warning of ice affecting Dumfries, Galloway, Lothian &amp; Borders"
    },
    {
     "color": "Yellow",
@@ -137,8 +189,18 @@
    },
    {
     "color": "Yellow",
+    "text": "Жёлтое предупреждение: гололёд",
+    "title": "Yellow warning of ice affecting East Midlands"
+   },
+   {
+    "color": "Yellow",
     "text": "Жёлтое предупреждение: снег, гололёд",
     "title": "Yellow warning of snow, ice affecting East Midlands"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: гололёд",
+    "title": "Yellow warning of ice affecting Grampian"
    },
    {
     "color": "Yellow",
@@ -147,8 +209,18 @@
    },
    {
     "color": "Yellow",
+    "text": "Жёлтое предупреждение: гололёд",
+    "title": "Yellow warning of ice affecting Highlands &amp; Eilean Siar"
+   },
+   {
+    "color": "Yellow",
     "text": "Жёлтое предупреждение: снег, гололёд",
     "title": "Yellow warning of snow, ice affecting Highlands &amp; Eilean Siar"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: гололёд",
+    "title": "Yellow warning of ice affecting North East England"
    },
    {
     "color": "Yellow",
@@ -157,8 +229,23 @@
    },
    {
     "color": "Yellow",
+    "text": "Жёлтое предупреждение: гололёд",
+    "title": "Yellow warning of ice affecting Northern Ireland"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: гололёд",
+    "title": "Yellow warning of ice affecting North West England"
+   },
+   {
+    "color": "Yellow",
     "text": "Жёлтое предупреждение: снег, гололёд",
     "title": "Yellow warning of snow, ice affecting North West England"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: гололёд",
+    "title": "Yellow warning of ice affecting Orkney &amp; Shetland"
    },
    {
     "color": "Yellow",
@@ -172,6 +259,11 @@
    },
    {
     "color": "Yellow",
+    "text": "Жёлтое предупреждение: гололёд",
+    "title": "Yellow warning of ice affecting Central, Tayside &amp; Fife"
+   },
+   {
+    "color": "Yellow",
     "text": "Жёлтое предупреждение: снег, гололёд",
     "title": "Yellow warning of snow, ice affecting Central, Tayside &amp; Fife"
    },
@@ -182,13 +274,33 @@
    },
    {
     "color": "Yellow",
+    "text": "Жёлтое предупреждение: гололёд",
+    "title": "Yellow warning of ice affecting Wales"
+   },
+   {
+    "color": "Yellow",
     "text": "Жёлтое предупреждение: снег",
     "title": "Yellow warning of snow affecting West Midlands"
    },
    {
     "color": "Yellow",
+    "text": "Жёлтое предупреждение: гололёд",
+    "title": "Yellow warning of ice affecting West Midlands"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: гололёд",
+    "title": "Yellow warning of ice affecting Yorkshire &amp; Humber"
+   },
+   {
+    "color": "Yellow",
     "text": "Жёлтое предупреждение: снег, гололёд",
     "title": "Yellow warning of snow, ice affecting Yorkshire &amp; Humber"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: гололёд",
+    "title": "Yellow warning of ice affecting Strathclyde"
    },
    {
     "color": "Yellow",
