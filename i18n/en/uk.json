@@ -1,4 +1,19 @@
 {
+ "uk-259": {
+  "src": "Дорогие подписчики!",
+  "t": "Dear subscribers!",
+  "p": [
+   "On behalf of the Ne Mayfair channel, we wish you a Happy New Year and sincerely hope that 2027 brings as many happy moments, good news and loved ones by your side as possible.",
+   "Thank you for reading us, sharing your views and staying with us. Your trust matters a great deal to us, and in the new year we will keep telling you about what matters most in the UK.",
+   "Health, peace and warmth to you and your families",
+   "Happy New Year 2027!"
+  ],
+  "b": [
+   "Thank you for reading us, sharing your views and staying with us.",
+   "Your trust matters a great deal to us, and in the new year we will keep telling you about what matters most in the UK.",
+   "Health, peace and warmth to you and your families. Happy New Year 2027!"
+  ]
+ },
  "uk-257": {
   "src": "Путин ответил Бёрнему на слова об Украине, сказанные на G20",
   "t": "Putin responds to Burnham's comments on Ukraine at the G20",
