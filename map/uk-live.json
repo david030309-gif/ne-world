@@ -1,27 +1,15 @@
 {
- "updated": "2027-01-01T03:58:49.239Z",
+ "updated": "2027-01-01T12:27:37.339Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
-  "floods": "ok",
+  "floods": "error: HTTP 503",
   "weather": "ok"
  },
  "lines": {
   "ok": true,
-  "total": 6,
+  "total": 5,
   "items": [
-   {
-    "id": "central",
-    "name": "Central",
-    "bg": "#E32017",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 3,
-    "status": "Не ходит на части линии",
-    "cause": "неисправность поезда",
-    "text": "Не ходит на части линии, неисправность поезда",
-    "reason": "Central Line: No service between White City and Ealing Broadway / West Ruislip and SEVERE DELAYS on the rest of the line while we fix a faulty train at North Acton."
-   },
    {
     "id": "waterloo-city",
     "name": "Waterloo & City",
@@ -47,18 +35,6 @@
     "reason": "ELIZABETH LINE: Thursday 31 December, New Years Day 1 January and Saturday 2 January, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford, with some long distance services diverted to/from Euston, not serving Reading. Replacement buses operate."
    },
    {
-    "id": "metropolitan",
-    "name": "Metropolitan",
-    "bg": "#9B0056",
-    "fg": "#fff",
-    "mode": "tube",
-    "severity": 5,
-    "status": "Частично закрыта",
-    "cause": "погода",
-    "text": "Частично закрыта, погода",
-    "reason": "METROPOLITAN LINE: New Years Day, 1 January, between 0200 and 0900, no service between Baker Street and Aldgate. Use CIRCLE and HAMMERSMITH & CITY LINE services instead."
-   },
-   {
     "id": "piccadilly",
     "name": "Piccadilly",
     "bg": "#003688",
@@ -71,40 +47,41 @@
     "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
    },
    {
-    "id": "windrush",
-    "name": "Windrush",
-    "bg": "#DC241F",
+    "id": "bakerloo",
+    "name": "Bakerloo",
+    "bg": "#B36305",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 6,
+    "status": "Сильные задержки",
+    "cause": "неисправность поезда",
+    "text": "Сильные задержки, неисправность поезда",
+    "reason": "Bakerloo Line: Severe delays due to an earlier faulty train at Baker Street. Tickets are being accepted on London Buses, Lioness Line, London Northwestern Railway and Thameslink services."
+   },
+   {
+    "id": "mildmay",
+    "name": "Mildmay",
+    "bg": "#006FE6",
     "fg": "#fff",
     "mode": "overground",
-    "severity": 5,
-    "status": "Частично закрыта",
-    "cause": "погода",
-    "text": "Частично закрыта, погода",
-    "reason": "WINDRUSH LINE: From 2045 Thursday 31 December until 1030 New Years Day 1 January, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453."
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Mildmay Line: Minor delays due to train cancellations."
    }
   ]
  },
  "roads": {
   "ok": true,
-  "total": 7,
+  "total": 6,
   "items": [
-   {
-    "badge": "!",
-    "title": "Belvedere Road",
-    "text": "Мероприятие, дорога частично перекрыта",
-    "severity": "Serious",
-    "rank": 6,
-    "ll": [
-     -0.133147,
-     51.505246
-    ]
-   },
    {
     "badge": "A4",
     "title": "Piccadilly (Westminster)",
     "text": "Мероприятие, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 4,
+    "severity": "Serious",
+    "rank": 6,
     "ll": [
      -0.144004,
      51.506209
@@ -119,6 +96,28 @@
     "ll": [
      -0.098252,
      51.593518
+    ]
+   },
+   {
+    "badge": "A23",
+    "title": "Brixton Hill (Lambeth)",
+    "text": "Asset issues",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.124397,
+     51.445424
+    ]
+   },
+   {
+    "badge": "A3",
+    "title": "Kingston Road (Wandsworth)",
+    "text": "Сломанная машина",
+    "severity": "Moderate",
+    "rank": 3,
+    "ll": [
+     -0.233943,
+     51.444394
     ]
    },
    {
@@ -142,219 +141,15 @@
      -0.214323,
      51.465613
     ]
-   },
-   {
-    "badge": "A105",
-    "title": "Green Lanes (Haringey)",
-    "text": "Авария, дорога частично перекрыта",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.099746,
-     51.582368
-    ]
    }
   ]
  },
  "floods": {
-  "ok": true,
-  "total": 17,
-  "severe": 0,
-  "warnings": 0,
-  "alerts": 17,
-  "items": [
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper Bristol Avon area",
-    "county": "Gloucestershire, South Gloucestershire, Wiltshire",
-    "river": "Bristol River Avon",
-    "ll": [
-     -2.05331,
-     51.53083
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Christchurch Harbour",
-    "county": "Bournemouth, Christchurch and Poole",
-    "river": "English Channel",
-    "ll": [
-     -1.76465,
-     50.72976
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Climping Seafront",
-    "county": "West Sussex",
-    "river": "English Channel",
-    "ll": [
-     -0.56745,
-     50.80291
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Axe area",
-    "county": "Devon, Dorset Council, Somerset",
-    "river": "River Coly, River Yarty, Umborne Brook",
-    "ll": [
-     -3.01594,
-     50.78851
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Combe Haven",
-    "county": "East Sussex",
-    "river": "Combe Haven",
-    "ll": [
-     0.50116,
-     50.86811
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "North Somerset area",
-    "county": "Bath and North East Somerset, North Somerset, Somerset",
-    "river": "Congresbury Yeo, Cheddar Yeo, River Axe, River Banwell",
-    "ll": [
-     -2.82904,
-     51.26
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Teign area",
-    "county": "Devon, Torbay",
-    "river": "River Teign, River Bovey, River Lemon, River Kenn",
-    "ll": [
-     -3.68379,
-     50.61404
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "South Somerset Rivers, Upper Reaches",
-    "county": "Dorset Council, Somerset",
-    "river": "River Parrett, River Isle",
-    "ll": [
-     -2.85611,
-     50.96685
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Western Rother",
-    "county": "Hampshire, West Sussex",
-    "river": "Western Rother",
-    "ll": [
-     -0.72489,
-     50.98655
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Cuckmere River",
-    "county": "East Sussex",
-    "river": "Cuckmere River",
-    "ll": [
-     0.19718,
-     50.85065
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Adur East Branch",
-    "county": "East Sussex, West Sussex",
-    "river": "Adur",
-    "ll": [
-     -0.21887,
-     50.96028
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
-    "county": "Cumberland",
-    "river": "Derwent, Stonethwaite Beck",
-    "ll": [
-     -3.1482,
-     54.55941
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "West Somerset Streams",
-    "county": "Somerset",
-    "river": "Horner Water, River Aller, Washford River, Hawkcombe Stream, Monksilver Stream, Doniford Stream",
-    "ll": [
-     -3.3772,
-     51.15203
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "West coast of Dorset",
-    "county": "Dorset Council",
-    "river": "English Channel",
-    "ll": [
-     -2.69556,
-     50.68631
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "Langney Haven",
-    "county": "East Sussex",
-    "river": "Langney Haven",
-    "ll": [
-     0.33522,
-     50.84123
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "River Uck",
-    "county": "East Sussex",
-    "river": "Uck",
-    "ll": [
-     0.11121,
-     50.96537
-    ]
-   },
-   {
-    "level": 3,
-    "label": "Может подняться вода",
-    "area": "The tidal Rivers Bure, Ant and Thurne",
-    "county": "Norfolk",
-    "river": "Bure, Ant, Thurne",
-    "ll": [
-     1.56221,
-     52.70167
-    ]
-   }
-  ]
+  "ok": false
  },
  "weather": {
   "ok": true,
-  "total": 20,
+  "total": 21,
   "items": [
    {
     "color": "Yellow",
@@ -363,18 +158,18 @@
    },
    {
     "color": "Yellow",
-    "text": "Жёлтое предупреждение: ветер",
-    "title": "Yellow warning of wind affecting South West England"
-   },
-   {
-    "color": "Yellow",
     "text": "Жёлтое предупреждение: гололёд",
-    "title": "Yellow warning of ice affecting Dumfries, Galloway, Lothian &amp; Borders"
+    "title": "Yellow warning of ice affecting South West England"
    },
    {
     "color": "Yellow",
     "text": "Жёлтое предупреждение: снег",
     "title": "Yellow warning of snow affecting East of England"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: гололёд",
+    "title": "Yellow warning of ice affecting East of England"
    },
    {
     "color": "Yellow",
@@ -420,6 +215,11 @@
     "color": "Yellow",
     "text": "Жёлтое предупреждение: снег",
     "title": "Yellow warning of snow affecting London &amp; South East England"
+   },
+   {
+    "color": "Yellow",
+    "text": "Жёлтое предупреждение: гололёд",
+    "title": "Yellow warning of ice affecting London &amp; South East England"
    },
    {
     "color": "Yellow",
