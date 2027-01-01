@@ -85,7 +85,7 @@
     "Страховщики +37%, энергетика +39%",
     "Доллар — 3,364 шекеля"
    ],
-   "img": null,
+   "img": "img/il/il-238.jpg",
    "src": {
     "name": "Globes",
     "url": "https://en.globes.co.il/en/article-thu-tel-aviv-35-up-16-in-2026-1001569939"
@@ -99,7 +99,13 @@
     32.0645,
     34.7735
    ],
-   "place": "Тель-Авивская биржа"
+   "place": "Тель-Авивская биржа",
+   "credit": {
+    "by": "Yaniv Morozovsky",
+    "lic": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Stock_Exchange_-_New_Building_Lobby_2.jpg",
+    "file": "File:Tel Aviv Stock Exchange - New Building Lobby 2.jpg"
+   }
   },
   {
    "id": "il-235",
