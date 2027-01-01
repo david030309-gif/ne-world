@@ -1,4 +1,16 @@
 {
+ "ch-1177": {
+  "src": "Трагедия в Crans-Montana: ночной бар стал местом катастрофы",
+  "t": "Tragedy in Crans-Montana: a nightclub becomes the scene of a disaster",
+  "p": [
+   "In the resort of Crans-Montana, New Year's night turned into a tragedy. An explosion and fire broke out in the underground bar-lounge Le Constellation during the New Year celebrations. According to preliminary information, there are…"
+  ],
+  "b": [
+   "In the resort of Crans-Montana, New Year's night turned into a tragedy.",
+   "An explosion and fire broke out in the underground bar-lounge Le Constellation during the New Year celebrations.",
+   "According to preliminary information, there are…"
+  ]
+ },
  "ch-1176": {
   "src": "Дорогие подписчики!",
   "t": "Dear subscribers!",
@@ -396,18 +408,6 @@
    "According to the Kantonspolizei Graubünden, this was not an accident but a break-in"
   ],
   "src": "В Санкт-Морице грабители протаранили на машине витрину Dior"
- },
- "ch-1109": {
-  "t": "Anthropic rents a historic building in central Zurich",
-  "p": [
-   "The US company Anthropic, developer of the AI assistant Claude, has rented about 2,500 sq m in the historic Fraumünsterpost building on the banks of the Limmat. Tages-Anzeiger reports this, citing…"
-  ],
-  "b": [
-   "The US company Anthropic, developer of the AI assistant Claude, has rented about 2,500 sq m.",
-   "The space is in the historic Fraumünsterpost building on the banks of the Limmat.",
-   "Tages-Anzeiger reported the news."
-  ],
-  "src": "Anthropic арендует историческое здание в центре Цюриха"
  },
  "ch-1117": {
   "t": "Six arrested after counter-terrorism operation at mosque in Neuhausen",
