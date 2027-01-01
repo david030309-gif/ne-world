@@ -1,14 +1,14 @@
 {
- "updated": "2027-01-01T12:27:37.339Z",
+ "updated": "2027-01-01T20:19:45.893Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
-  "floods": "error: HTTP 503",
+  "floods": "ok",
   "weather": "ok"
  },
  "lines": {
   "ok": true,
-  "total": 5,
+  "total": 6,
   "items": [
    {
     "id": "waterloo-city",
@@ -52,11 +52,23 @@
     "bg": "#B36305",
     "fg": "#fff",
     "mode": "tube",
-    "severity": 6,
-    "status": "Сильные задержки",
-    "cause": "неисправность поезда",
-    "text": "Сильные задержки, неисправность поезда",
-    "reason": "Bakerloo Line: Severe delays due to an earlier faulty train at Baker Street. Tickets are being accepted on London Buses, Lioness Line, London Northwestern Railway and Thameslink services."
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "",
+    "text": "Небольшие задержки",
+    "reason": "Bakerloo Line: Minor delays due to train cancellations."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Metropolitan Line: Minor delays between Moor Park and Amersham due to train cancellations. After the 20:18 departure from Amersham, the next southbound train will be at 21:18. GOOD SERVICE on the rest of the line."
    },
    {
     "id": "mildmay",
@@ -99,28 +111,6 @@
     ]
    },
    {
-    "badge": "A23",
-    "title": "Brixton Hill (Lambeth)",
-    "text": "Asset issues",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.124397,
-     51.445424
-    ]
-   },
-   {
-    "badge": "A3",
-    "title": "Kingston Road (Wandsworth)",
-    "text": "Сломанная машина",
-    "severity": "Moderate",
-    "rank": 3,
-    "ll": [
-     -0.233943,
-     51.444394
-    ]
-   },
-   {
     "badge": "A40",
     "title": "Westway (Westminster)",
     "text": "Дорожные работы, сужение полос",
@@ -141,21 +131,275 @@
      -0.214323,
      51.465613
     ]
+   },
+   {
+    "badge": "A4020",
+    "title": "the Broadway (Ealing)",
+    "text": "Дорожные работы",
+    "severity": "Moderate",
+    "rank": 2,
+    "ll": [
+     -0.389156,
+     51.513107
+    ]
+   },
+   {
+    "badge": "A4202",
+    "title": "Park Lane (Westminster)",
+    "text": "Мероприятие",
+    "severity": "Moderate",
+    "rank": 2,
+    "ll": [
+     -0.15332,
+     51.504823
+    ]
    }
   ]
  },
  "floods": {
-  "ok": false
+  "ok": true,
+  "total": 21,
+  "severe": 0,
+  "warnings": 0,
+  "alerts": 21,
+  "items": [
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper Bristol Avon area",
+    "county": "Gloucestershire, South Gloucestershire, Wiltshire",
+    "river": "Bristol River Avon",
+    "ll": [
+     -2.05331,
+     51.53083
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Mole and its tributaries from Kinnersley Manor to South Hersham",
+    "county": "Surrey",
+    "river": "River Mole",
+    "ll": [
+     -0.32897,
+     51.26756
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Climping Seafront",
+    "county": "West Sussex",
+    "river": "English Channel",
+    "ll": [
+     -0.56745,
+     50.80291
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Combe Haven",
+    "county": "East Sussex",
+    "river": "Combe Haven",
+    "ll": [
+     0.50116,
+     50.86811
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Redhill Brook at Redhill and Salfords Stream at Salfords",
+    "county": "Surrey",
+    "river": "Redhill Brook, Salfords Stream",
+    "ll": [
+     -0.14041,
+     51.21348
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream",
+    "county": "Surrey, West Sussex",
+    "river": "Ifield Brook, River Mole, Gatwick Stream, Burstow Stream",
+    "ll": [
+     -0.17359,
+     51.15541
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Western Rother",
+    "county": "Hampshire, West Sussex",
+    "river": "Western Rother",
+    "ll": [
+     -0.72489,
+     50.98655
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper River Tamar",
+    "county": "Cornwall, Devon",
+    "river": "River Tamar, River Strat, River Neet, River Ottery, River Kensey",
+    "ll": [
+     -4.39732,
+     50.72813
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Chertsey Bourne",
+    "county": "Bracknell Forest, Surrey, Windsor and Maidenhead",
+    "river": "Chertsey Bourne, The Moat, Moat",
+    "ll": [
+     -0.54411,
+     51.40163
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Tributaries on the Upper River Thames above Cricklade",
+    "county": "Gloucestershire, Wiltshire",
+    "river": "Flagham Brook, Swill Brook, Hankerton Brook, Hykemeres Stream, Derry Brook, River Key",
+    "ll": [
+     -1.87391,
+     51.61711
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Cranleigh Waters",
+    "county": "Surrey",
+    "river": "Littlemead Brook, Cranleigh Waters, Hascombe Stream",
+    "ll": [
+     -0.49112,
+     51.14154
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Rivers Eden and Eden Brook",
+    "county": "Kent, Surrey, West Sussex",
+    "river": "Eden, Eden Brook",
+    "ll": [
+     0.04002,
+     51.19359
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Cuckmere River",
+    "county": "East Sussex",
+    "river": "Cuckmere River",
+    "ll": [
+     0.19718,
+     50.85065
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Mid Bristol Avon area",
+    "county": "Bath and North East Somerset, Wiltshire",
+    "river": "Bristol River Avon",
+    "ll": [
+     -2.13772,
+     51.34434
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Adur East Branch",
+    "county": "East Sussex, West Sussex",
+    "river": "Adur",
+    "ll": [
+     -0.21887,
+     50.96028
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Upper River Stour",
+    "county": "Kent",
+    "river": "Great Stour, East Stour, Aylesford Stream, Ruckinge Dyke, Whitewater Dyke, Stour",
+    "ll": [
+     0.87369,
+     51.13646
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "Langney Haven",
+    "county": "East Sussex",
+    "river": "Langney Haven",
+    "ll": [
+     0.33522,
+     50.84123
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Uck",
+    "county": "East Sussex",
+    "river": "Uck",
+    "ll": [
+     0.11121,
+     50.96537
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Cole, Dorcan Brook and South Marston Brook",
+    "county": "Oxfordshire, Swindon",
+    "river": "River Cole",
+    "ll": [
+     -1.69256,
+     51.6096
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "The tidal Rivers Bure, Ant and Thurne",
+    "county": "Norfolk",
+    "river": "Bure, Ant, Thurne",
+    "ll": [
+     1.56221,
+     52.70167
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Darent from Westerham to Dartford",
+    "county": "Bexley, Greater London, Kent",
+    "river": "River Darent",
+    "ll": [
+     0.19904,
+     51.37342
+    ]
+   }
+  ]
  },
  "weather": {
   "ok": true,
-  "total": 21,
+  "total": 15,
   "items": [
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег",
-    "title": "Yellow warning of snow affecting South West England"
-   },
    {
     "color": "Yellow",
     "text": "Жёлтое предупреждение: гололёд",
@@ -163,18 +407,8 @@
    },
    {
     "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег",
-    "title": "Yellow warning of snow affecting East of England"
-   },
-   {
-    "color": "Yellow",
     "text": "Жёлтое предупреждение: гололёд",
     "title": "Yellow warning of ice affecting East of England"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег",
-    "title": "Yellow warning of snow affecting East Midlands"
    },
    {
     "color": "Yellow",
@@ -213,11 +447,6 @@
    },
    {
     "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег",
-    "title": "Yellow warning of snow affecting London &amp; South East England"
-   },
-   {
-    "color": "Yellow",
     "text": "Жёлтое предупреждение: гололёд",
     "title": "Yellow warning of ice affecting London &amp; South East England"
    },
@@ -228,18 +457,8 @@
    },
    {
     "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег",
-    "title": "Yellow warning of snow affecting Wales"
-   },
-   {
-    "color": "Yellow",
     "text": "Жёлтое предупреждение: гололёд",
     "title": "Yellow warning of ice affecting Wales"
-   },
-   {
-    "color": "Yellow",
-    "text": "Жёлтое предупреждение: снег",
-    "title": "Yellow warning of snow affecting West Midlands"
    },
    {
     "color": "Yellow",
