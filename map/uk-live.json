@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:20:07.550Z",
+ "updated": "2027-01-02T07:52:58.632Z",
  "sources": {
   "lines": "ok",
   "roads": "ok",
@@ -8,7 +8,7 @@
  },
  "lines": {
   "ok": true,
-  "total": 3,
+  "total": 4,
   "items": [
    {
     "id": "waterloo-city",
@@ -45,6 +45,18 @@
     "cause": "погода",
     "text": "Частично закрыта, погода",
     "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+   },
+   {
+    "id": "metropolitan",
+    "name": "Metropolitan",
+    "bg": "#9B0056",
+    "fg": "#fff",
+    "mode": "tube",
+    "severity": 9,
+    "status": "Небольшие задержки",
+    "cause": "погода",
+    "text": "Небольшие задержки, погода",
+    "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line."
    }
   ]
  },
@@ -89,10 +101,10 @@
  },
  "floods": {
   "ok": true,
-  "total": 21,
+  "total": 22,
   "severe": 0,
   "warnings": 0,
-  "alerts": 21,
+  "alerts": 22,
   "items": [
    {
     "level": 3,
@@ -257,6 +269,17 @@
     "ll": [
      -0.21887,
      50.96028
+    ]
+   },
+   {
+    "level": 3,
+    "label": "Может подняться вода",
+    "area": "River Beult from Pluckley and Bethersden to Stilebridge",
+    "county": "Kent",
+    "river": "River Beult",
+    "ll": [
+     0.62743,
+     51.15763
     ]
    },
    {
